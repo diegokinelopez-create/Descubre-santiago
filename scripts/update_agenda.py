@@ -52,13 +52,20 @@ MAX_BYTES = 3_000_000
 ARCHIVE_MAX = 3000
 
 TP_RULES = [  # (palabras clave, tipo "tp", categoría "k")
+    (r"rodeo|medialuna|media luna|domadura|trilla|topeadura", "Rodeo y tradiciones", "cul"),
+    (r"vendimia|cosecha de uva", "Vendimia", "food"),
+    (r"chilenidad|fiestas patrias|ramada|fonda", "Fiesta de la chilenidad", "cul"),
+    (r"costumbrist|fiesta tradicional|fiesta del|fiesta de la|cuasimodo|fiesta religiosa", "Fiesta costumbrista", "cul"),
+    (r"aniversario comunal|aniversario de la comuna|aniversario de", "Aniversario comunal", "top"),
+    (r"feria (agricola|campesina|huerter|rural)|productores locales|mercado campesino", "Feria agrícola", "shop"),
+    (r"turismo rural|agroturismo|ruta del vino|viña|vina ", "Turismo rural", "out"),
+    (r"folclor|folklor|cueca", "Festival folclórico", "cul"),
     (r"feria.*(navide|navidad)|navidad.*feria|mercado navide", "Feria navideña", "shop"),
     (r"feria.*(gastron|comida|cerveza|vino)|gastron", "Evento gastronómico", "food"),
     (r"feria.*artesan|artesan", "Feria artesanal", "shop"),
     (r"feria.*antig|antigüedad|antiguedad", "Feria de antigüedades", "shop"),
     (r"feria.*(emprend|diseño|diseno)|emprendedor", "Feria de emprendimiento", "shop"),
     (r"feria.*libro|libro|lectura|literari|poes", "Feria de libros", "cul"),
-    (r"vendimia|costumbrist|fiesta de la|fiesta criolla", "Celebración comunal", "cul"),
     (r"concierto|orquesta|sinfón|sinfon|coro|recital", "Concierto", "cul"),
     (r"música|musica|banda|tocata|jazz|rock|cumbia|folclor", "Música en vivo", "cul"),
     (r"stand.?up|comedia|humor", "Stand-up", "cul"),
@@ -388,7 +395,7 @@ def run(force=False, dry=False):
     with ThreadPoolExecutor(max_workers=8) as ex:
         results = list(ex.map(lambda s: (s, *check_source(s, today)), due))
 
-    found = []
+    found, promoted = [], []
     for s, state, err, evs, info in results:
         st = status["sources"].setdefault(s["source_id"], {"consecutive_failures": 0, "events_found": 0})
         st.update({"name": s["name"], "comuna": s["comuna"], "url": s["url"], "last_check": now.isoformat(timespec="minutes")})
@@ -398,6 +405,11 @@ def run(force=False, dry=False):
                        "last_error": None, "info": info, "events_found": len(evs)})
             st["next_check"] = (now + timedelta(hours=freq)).isoformat(timespec="minutes")
             found += evs
+            if s.get("official_status") == "pending" and info and info.get("mentions_comuna"):
+                s["official_status"] = "verified"
+                s["verification_url"] = info.get("final_url")
+                s["notes"] = (s.get("notes") or "") + f" Verificada automáticamente el {today.isoformat()}: responde ('{info.get('title','')[:60]}') y menciona la comuna."
+                promoted.append(s["source_id"])
         else:
             st["consecutive_failures"] = st.get("consecutive_failures", 0) + 1
             st.update({"status": state, "last_error": err})
@@ -507,6 +519,10 @@ def run(force=False, dry=False):
             open(SW, "w", encoding="utf-8").write(sw2)
         except OSError:
             pass
+    if promoted:
+        registry["updated"] = today.isoformat()
+        save(SOURCES, registry)
+        print("Fuentes verificadas automáticamente:", ", ".join(promoted))
     save(STATUS, status)
     return 0
 
