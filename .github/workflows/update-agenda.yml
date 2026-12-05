@@ -1,0 +1,50 @@
+name: Actualizar agenda
+
+# Cuatro revisiones diarias a las 07:00, 12:00, 18:00 y 22:00 de Santiago.
+# GitHub programa en UTC y Chile cambia de horario (UTC-3 en verano, UTC-4 en invierno),
+# por eso hay dos horarios UTC por cada hora local; el script ejecuta solo uno
+# (revisa la hora de Santiago y que no haya corrido en las últimas 2,5 horas).
+on:
+  schedule:
+    - cron: "7 10,11,15,16,21,22,1,2 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Revisar todas las fuentes ahora (ignora horario y frecuencias)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-agenda
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Actualizar, validar y publicar
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '--force' || '' }}
+        run: |
+          git config user.name "agenda-bot"
+          git config user.email "agenda-bot@users.noreply.github.com"
+          # Hasta 3 intentos por si la tarea diaria de Claude publica al mismo tiempo
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 scripts/update_agenda.py $FORCE || { echo "La actualización falló: se conserva la agenda anterior."; exit 1; }
+            git add events.json sw.js data/
+            if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+            git commit -q -m "Agenda: actualización automática $(TZ=America/Santiago date '+%d-%m-%Y %H:%M')"
+            if git push -q origin HEAD:main; then echo "Publicado."; exit 0; fi
+            echo "Otro proceso publicó antes; reintentando ($i)..."; sleep 10
+          done
+          exit 1
