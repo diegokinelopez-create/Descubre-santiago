@@ -1,0 +1,17 @@
+{
+  "name": "Descubre Santiago",
+  "short_name": "Santiago",
+  "description": "Zonas imprescindibles, actividades municipales de la semana, lugares, vino, nieve y naturaleza en Santiago de Chile.",
+  "lang": "es-CL",
+  "start_url": "./#inicio",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7fb",
+  "theme_color": "#263f8f",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

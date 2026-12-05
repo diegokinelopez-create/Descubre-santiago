@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descubre Santiago</title>
+<meta name="description" content="Zonas imprescindibles, actividades municipales de la semana, lugares, vino, nieve y naturaleza en Santiago de Chile.">
+<meta name="theme-color" content="#263f8f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Santiago">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+/* VOICE: guía local cercana, útil para vecinos y para turistas que llegan a conocer Santiago.
+   IDEA: una guía de la ciudad con la cordillera siempre en el horizonte: zonas imprescindibles, agenda de la semana y lugares.
+   PICTURE: cordillera en capas con nieve sobre una ciudad baja; debajo, las zonas como fichas grandes numeradas en el mapa mental del visitante.
+   COLOUR and TYPE: índigo cordillera domina, verde parque apoya, rojo copihue acento; Archivo 800 + Archivo.
+   LAYOUT: título, montañas, pestañas (Imprescindibles, Esta semana, Lugares, Para turistas), contenido y panel "Mi semana". */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0f1630);--ink:light-dark(#141a33,#eef1fa);--soft:light-dark(#5a6283,#a9b1cf);--card:light-dark(#ffffff,#18214a);--line:light-dark(#dfe3ef,#2a3566);--ind:light-dark(#263f8f,#8fa6ff);--indbg:light-dark(#263f8f,#1d2b66);--grn:light-dark(#2f7d4f,#6fd39a);--red:#d7263d;--chip:light-dark(#eef0f8,#212c5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+[hidden]{display:none!important}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+[data-view]:not([hidden]){animation:rise .45s ease both}
+.anim .zone,.anim .card,.anim .evi,.anim .it,.anim .tp{animation:rise .55s cubic-bezier(.2,.7,.2,1) both}
+.anim :is(.zone,.card,.evi,.it,.tp):nth-child(2){animation-delay:.06s}.anim :is(.zone,.card,.evi,.it,.tp):nth-child(3){animation-delay:.12s}.anim :is(.zone,.card,.evi,.it,.tp):nth-child(4){animation-delay:.18s}.anim :is(.zone,.card,.evi,.it,.tp):nth-child(5){animation-delay:.24s}.anim :is(.zone,.card,.evi,.it,.tp):nth-child(n+6){animation-delay:.3s}
+.zone,.card,.evi,.it,.tp{transition:transform .25s ease,box-shadow .25s ease}
+@media(hover:hover){.zone:hover,.card:hover,.evi:hover,.it:hover{transform:translateY(-3px);box-shadow:0 14px 28px -16px rgb(20 30 80 / .45)}}
+.chip,.btn,.route,.tabs a,.addsel{transition:background-color .2s ease,color .2s ease,transform .15s ease}
+.chip:active,.btn:active,.route:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--indbg);color:#fff}
+.top .wrap{padding-top:28px;padding-bottom:10px}
+.top h1{font-size:clamp(32px,5vw,48px)}
+.top p{margin:6px 0 0;color:#cfd7ff;max-width:62ch}
+.top .tag{color:#ffd1d7}
+.hills{display:block;width:100%;height:clamp(170px,24vw,300px)}
+#hero .cl{animation:drift var(--d) linear var(--o) infinite}
+@keyframes drift{from{transform:translate(-120px,var(--y))}to{transform:translate(1320px,var(--y))}}
+#hero .bd{animation:fly var(--d) linear var(--o) infinite}
+@keyframes fly{from{transform:translate(-40px,var(--y))}to{transform:translate(1240px,calc(var(--y) - 50px))}}
+#hero .sunglow{transform-box:fill-box;transform-origin:center;animation:pulse 7s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.55;transform:scale(1.1)}}
+#hero .shim{animation:shim 7s linear infinite}@keyframes shim{to{stroke-dashoffset:-120}}
+#hero .lights rect:nth-child(3n){animation:tw 5s ease-in-out infinite}#hero .lights rect:nth-child(4n){animation:tw 7s ease-in-out -2s infinite}
+@keyframes tw{50%{opacity:.3}}
+#hero .par{will-change:transform}
+@media(max-width:600px){.hills{height:auto;aspect-ratio:3/1}}
+.tabs{background:var(--indbg);border-top:1px solid #ffffff22}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:6px;padding-bottom:0}
+.tabs a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 16px;color:#cfd7ff;text-decoration:none;font-weight:600;border-radius:10px 10px 0 0}
+.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <h1 id="h1">Descubre Santiago</h1>
+    <p id="sub">Las zonas que tienes que conocer, las actividades de las municipalidades esta semana y los mejores lugares por comuna. Para vecinos y para quienes llegan a conocer la ciudad.</p>
+  </div>
+  <svg class="hills" id="hero" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Santiago: la cordillera nevada con un andarivel, el Cerro San Cristóbal con su teleférico, la ciudad con la Torre Costanera, el río Mapocho, parques y viñedos">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#263f8f"/><stop offset=".55" stop-color="#6c6fb3"/><stop offset="1" stop-color="#f0a28a"/></linearGradient>
+      <linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d80cf"/><stop offset="1" stop-color="#3a4d9a"/></linearGradient>
+      <linearGradient id="riv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fa0e6"/><stop offset=".5" stop-color="#a9c1f2"/><stop offset="1" stop-color="#7fa0e6"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#ffe3b0" stop-opacity=".7"/><stop offset="1" stop-color="#ffe3b0" stop-opacity="0"/></radialGradient>
+      <g id="cloud"><ellipse cx="0" cy="0" rx="46" ry="14"/><ellipse cx="-22" cy="-8" rx="22" ry="14"/><ellipse cx="16" cy="-12" rx="26" ry="16"/></g>
+      <g id="tree"><rect x="-2" y="0" width="4" height="12" fill="#3b2a1e"/><circle cx="0" cy="-4" r="11" fill="#2c6e45"/><circle cx="-5" cy="-9" r="7" fill="#3b8a57"/></g>
+      <g id="bird"><path d="M0 0 q5 -6 10 0 q5 -6 10 0" fill="none" stroke="#1d2b5a" stroke-width="1.6" stroke-linecap="round"/></g>
+    </defs>
+    <rect width="1200" height="300" fill="url(#sky)"/>
+    <circle class="sunglow" cx="985" cy="92" r="90" fill="url(#glow)"/>
+    <circle cx="985" cy="92" r="36" fill="#ffd9a0"/>
+    <g fill="#ffffff" opacity=".75">
+      <use href="#cloud" class="cl" style="--y:72px;--d:95s;--o:-10s"/>
+      <use href="#cloud" class="cl" style="--y:108px;--d:120s;--o:-70s;opacity:.7"/>
+      <use href="#cloud" class="cl" style="--y:58px;--d:140s;--o:-35s;opacity:.55"/>
+    </g>
+    <g class="par" data-k=".05">
+      <path d="M0 190 L80 140 L170 165 L280 80 L360 130 L450 58 L560 140 L650 70 L760 130 L860 52 L960 125 L1060 84 L1200 118 L1200 300 L0 300Z" fill="url(#mt)"/>
+      <g fill="#f4f6ff">
+        <path d="M280 80 L252 99 L270 96 L284 104 L300 95 L312 100Z"/><path d="M450 58 L420 78 L440 75 L455 84 L472 75 L486 80Z"/>
+        <path d="M650 70 L622 89 L642 86 L656 94 L672 86 L684 90Z"/><path d="M860 52 L826 75 L848 71 L864 81 L882 72 L898 77Z"/>
+        <path d="M1060 84 L1036 100 L1054 97 L1066 104 L1080 97 L1090 100Z"/>
+      </g>
+      <path id="lift" d="M1000 152 L1052 104" stroke="#f4f6ff" stroke-width="1.2" opacity=".8" fill="none"/>
+      <g fill="#d7263d"><rect x="-3" y="0" width="6" height="5" rx="1"><animateMotion dur="14s" repeatCount="indefinite" path="M1000 152 L1052 104"/></rect>
+      <rect x="-3" y="0" width="6" height="5" rx="1"><animateMotion dur="14s" begin="-7s" repeatCount="indefinite" path="M1000 152 L1052 104"/></rect></g>
+    </g>
+    <g class="par" data-k=".1"><g transform="translate(120 0)">
+      <path d="M-200 250 L0 238 Q70 186 150 158 Q185 146 215 160 Q300 198 390 222 Q430 196 470 186 Q510 182 560 214 L560 300 L-200 300Z" fill="#2f4797"/>
+      <rect x="172" y="133" width="5" height="16" rx="2" fill="#f4f6ff"/><circle cx="174.5" cy="130" r="4" fill="#f4f6ff"/>
+      <path d="M190 164 L462 189" stroke="#e8ecff" stroke-width="1" opacity=".8" fill="none"/>
+      <g><line x1="0" y1="0" x2="0" y2="6" stroke="#e8ecff" stroke-width="1"/><rect x="-5" y="6" width="10" height="8" rx="2" fill="#d7263d"/>
+        <animateMotion dur="22s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear" path="M190 164 L462 189"/></g>
+      <g><line x1="0" y1="0" x2="0" y2="6" stroke="#e8ecff" stroke-width="1"/><rect x="-5" y="6" width="10" height="8" rx="2" fill="#ffd9a0"/>
+        <animateMotion dur="22s" begin="-11s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear" path="M190 164 L462 189"/></g>
+    </g></g>
+    <g class="par" data-k=".16"><g transform="translate(60 0)">
+      <g fill="#1b2d69">
+        <rect x="540" y="205" width="34" height="55"/><rect x="578" y="190" width="26" height="70"/><rect x="608" y="214" width="40" height="46"/>
+        <rect x="652" y="176" width="30" height="84"/><rect x="686" y="200" width="36" height="60"/><rect x="726" y="168" width="22" height="92"/>
+        <path d="M752 260 L756 112 L764 98 L772 112 L776 260Z"/>
+        <rect x="782" y="186" width="34" height="74"/><rect x="820" y="206" width="28" height="54"/><rect x="852" y="194" width="36" height="66"/>
+        <rect x="892" y="216" width="30" height="44"/><rect x="926" y="200" width="26" height="60"/><rect x="956" y="222" width="40" height="38"/>
+      </g>
+      <g fill="#ffd9a0" class="lights">
+        <rect x="546" y="214" width="4" height="4"/><rect x="558" y="226" width="4" height="4"/><rect x="584" y="200" width="4" height="4"/><rect x="592" y="222" width="4" height="4"/>
+        <rect x="616" y="224" width="4" height="4"/><rect x="660" y="186" width="4" height="4"/><rect x="670" y="210" width="4" height="4"/><rect x="694" y="212" width="4" height="4"/>
+        <rect x="732" y="180" width="4" height="4"/><rect x="759" y="130" width="3" height="3"/><rect x="759" y="160" width="3" height="3"/><rect x="759" y="196" width="3" height="3"/>
+        <rect x="790" y="198" width="4" height="4"/><rect x="804" y="226" width="4" height="4"/><rect x="828" y="216" width="4" height="4"/><rect x="862" y="204" width="4" height="4"/>
+        <rect x="876" y="230" width="4" height="4"/><rect x="900" y="226" width="4" height="4"/><rect x="932" y="210" width="4" height="4"/><rect x="964" y="232" width="4" height="4"/>
+      </g>
+    </g></g>
+    <g class="birds">
+      <use href="#bird" class="bd" style="--y:120px;--d:38s;--o:-5s"/>
+      <use href="#bird" class="bd" style="--y:136px;--d:38s;--o:-6.4s"/>
+    </g>
+    <path d="M0 262 Q150 252 300 262 T600 262 T900 262 T1200 262 L1200 276 Q1050 268 900 276 T600 276 T300 276 T0 276Z" fill="url(#riv)"/>
+    <path class="shim" d="M20 268 Q170 260 320 268 T620 268 T920 268 T1180 268" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="14 26" opacity=".7"/>
+    <rect x="0" y="274" width="1200" height="26" fill="#2f7d4f"/>
+    <g>
+      <use href="#tree" x="40" y="270"/><use href="#tree" x="78" y="274"/><use href="#tree" x="120" y="268"/><use href="#tree" x="168" y="274"/>
+      <use href="#tree" x="214" y="270"/><use href="#tree" x="262" y="275"/><use href="#tree" x="320" y="272"/><use href="#tree" x="372" y="276"/>
+    </g>
+    <path d="M900 300 Q1030 226 1200 232 L1200 300Z" fill="#3e8f5c"/>
+    <g stroke="#2a6b44" stroke-width="2" fill="none"><path d="M940 296 Q1050 246 1200 244"/><path d="M965 300 Q1065 258 1200 256"/><path d="M1000 300 Q1085 270 1200 268"/><path d="M1045 300 Q1110 282 1200 280"/><path d="M1095 300 Q1140 292 1200 291"/></g>
+    <g fill="#57a872"><circle cx="990" cy="276" r="3"/><circle cx="1040" cy="258" r="3"/><circle cx="1100" cy="250" r="3"/><circle cx="1160" cy="246" r="3"/><circle cx="1030" cy="281" r="3"/><circle cx="1090" cy="268" r="3"/><circle cx="1150" cy="259" r="3"/><circle cx="1070" cy="285" r="3"/><circle cx="1130" cy="276" r="3"/><circle cx="1185" cy="270" r="3"/></g>
+    <g fill="#6b2a5a"><circle cx="1105" cy="254" r="2.6"/><circle cx="1155" cy="263" r="2.6"/><circle cx="1095" cy="272" r="2.6"/><circle cx="1180" cy="284" r="2.6"/></g>
+    <g><use href="#tree" x="430" y="272"/><use href="#tree" x="486" y="276"/></g>
+  </svg>
+  <nav class="tabs" aria-label="Secciones"><div class="wrap">
+    <a href="#inicio" data-v="inicio">Imprescindibles</a>
+    <a href="#semana" data-v="semana">Esta semana</a>
+    <a href="#lugares" data-v="lugares">Lugares</a>
+    <a href="#escapadas" data-v="escapadas">Vino, nieve y naturaleza</a>
+    <a href="#turistas" data-v="turistas">Para turistas</a>
+  </div></nav>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:grid;gap:10px;padding-top:12px;padding-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sel,.search{min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:16px}
+.sel{font-weight:600}.search{flex:1 1 200px}
+.chip{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-weight:600;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ind);border-color:var(--ind);color:var(--bg)}
+.wx{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.wx button{min-height:40px;padding:6px 14px;border:0;background:var(--card);cursor:pointer;font-weight:600;font-size:15px}
+.wx button[aria-pressed=true]{background:var(--red);color:#fff}
+.go{min-height:44px;padding:8px 16px;border:0;border-radius:10px;background:var(--red);color:#fff;font-weight:800;cursor:pointer}
+@media(max-width:600px){.bar{position:static}}
+</style>
+<nav class="bar" id="bar" aria-label="Filtros" hidden>
+  <div class="wrap">
+    <div class="row">
+      <label for="comuna" class="sr">Comuna</label>
+      <select id="comuna" class="sel"></select>
+      <input id="q" class="search" type="search" placeholder="Busca: feria, concierto, museo, cerro, café…" aria-label="Buscar">
+      <button class="go" id="surprise" type="button">Sorpréndeme</button>
+    </div>
+    <div class="row" id="cats" role="group" aria-label="Tipo de panorama"></div>
+    <div class="row" id="wxRow">
+      <span style="color:var(--soft);font-size:14px">Clima:</span>
+      <div class="wx" role="group" aria-label="Clima">
+        <button type="button" data-w="any" aria-pressed="true">Cualquiera</button>
+        <button type="button" data-w="sun" aria-pressed="false">Sol, al aire libre</button>
+        <button type="button" data-w="rain" aria-pressed="false">Lluvia o calor, bajo techo</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<style>
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;padding-top:24px;padding-bottom:48px}
+@media(max-width:900px){main .wrap{grid-template-columns:minmax(0,1fr)}}
+.meta{display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;align-items:baseline;margin-bottom:14px}
+.meta h2{font-size:26px}.meta small{color:var(--soft);font-size:13px}
+.lead{margin:0 0 18px;color:var(--soft);max-width:66ch}
+.zones{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.zone{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.zh{display:flex;gap:14px;align-items:center;padding:16px 16px 12px;background:linear-gradient(135deg,var(--indbg),#3c55b0);color:#fff}
+.zn{flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-weight:800;font-size:20px}
+.zh h3{font-size:20px}.zh small{display:block;color:#cfd7ff;font-size:13px;margin-top:3px}
+.zb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.zb p{margin:0;font-size:15px}
+.zb ul{margin:0;padding-left:18px;font-size:15px}
+.zb .k{font-size:13px;font-weight:600;color:var(--soft)}
+.zbtn{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 14px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;cursor:pointer;flex:1 1 auto;text-align:center}
+.btn.pri{background:var(--ind);color:var(--bg);border-color:var(--ind)}
+.ev{display:grid;gap:10px}
+.evi{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.when{border-radius:10px;background:var(--indbg);color:#fff;text-align:center;padding:8px 4px;align-self:start}
+.when b{display:block;font-size:28px;line-height:1}.when span{font-size:13px}
+.evi h3{font-size:18px;margin:2px 0 4px}
+.evi p{margin:0;font-size:15px}
+.src{font-size:13px;color:var(--soft)}.src a{color:var(--ind)}
+.muni{display:inline-block;font-size:13px;font-weight:600;color:var(--red)}
+.official{font-size:14px;margin:-4px 0 12px}.official a{color:var(--ind);font-weight:600}
+.days{margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card.hi,.evi.hi{outline:3px solid var(--red);outline-offset:2px}
+.card h3{font-size:19px}
+.where{font-size:13px;color:var(--soft);font-weight:600}
+.card p{margin:0;font-size:15px}
+.tip{font-size:14px;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tg{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--chip)}
+.tg.free{background:var(--grn);color:var(--bg);font-weight:600}
+.tg.top{background:var(--red);color:#fff;font-weight:600}
+.award{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:linear-gradient(90deg,#d7263d,#b0185f);color:#fff}
+.maps{display:flex;flex-wrap:wrap;gap:0 14px}
+.map{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:600;color:var(--ind);text-decoration:none}
+.map:hover{text-decoration:underline}
+.addsel{margin-top:auto;width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--chip);font-weight:600;font-size:15px;padding:6px 10px;cursor:pointer}
+.explore{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:28px}
+.xl{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
+.xl:hover{background:var(--ind);color:var(--bg)}
+.empty{padding:24px;border:2px dashed var(--line);border-radius:14px;text-align:center;color:var(--soft)}
+.empty a{color:var(--ind)}
+.itin{display:grid;gap:14px;margin-bottom:32px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.it h3{font-size:19px;margin-bottom:8px}
+.it ol{margin:0 0 10px;padding-left:20px}
+.it li{margin:3px 0}
+.it li small{color:var(--soft)}
+.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.tp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.tp h3{font-size:16px;margin-bottom:6px;color:var(--ind)}
+.tp p{margin:0;font-size:15px}
+@media(max-width:520px){.evi{grid-template-columns:minmax(0,1fr)}.when{display:flex;gap:8px;align-items:baseline;justify-content:center}.when b{font-size:20px}}
+</style>
+<main>
+  <div class="wrap">
+    <div aria-live="polite">
+      <section id="v-inicio" data-view>
+        <div class="meta"><h2>Zonas imprescindibles de Santiago</h2></div>
+        <p class="lead">Si llegas a conocer Santiago, empieza por aquí. Cada zona se recorre a pie en medio día y tiene su ruta lista en Google Maps.</p>
+        <div class="zones" id="zones"></div>
+      </section>
+
+      <section id="v-semana" data-view hidden>
+        <div class="meta"><h2 id="evTitle">Esta semana</h2><small id="evUpd">Cargando agenda…</small></div>
+        <div class="official" id="official"></div>
+        <div class="row days" id="days" role="group" aria-label="Día"></div>
+        <div class="ev" id="ev"></div>
+      </section>
+
+      <section id="v-lugares" data-view hidden>
+        <div class="explore">
+          <h2 id="expT" style="font-size:22px">Lo mejor valorado en Google Maps</h2>
+          <p class="tip" style="margin:6px 0 10px">Abre Google Maps con los lugares de la comuna y sus reseñas. Ordena por valoración para ver los más recomendados.</p>
+          <div class="row" id="exp"></div>
+        </div>
+        <div class="meta"><h2 id="count">Lugares</h2><small>Selección de lugares conocidos. Revisa horarios y precios antes de ir.</small></div>
+        <div class="grid" id="grid"></div>
+      </section>
+
+      <section id="v-escapadas" data-view hidden>
+        <div class="meta"><h2>Vino, nieve y naturaleza</h2></div>
+        <p class="lead">Santiago está a una hora de viñas históricas, centros de ski y la alta cordillera. Las escapadas favoritas para un día.</p>
+        <div class="row days" id="xTabs" role="group" aria-label="Tipo de escapada"></div>
+        <p class="tip" id="xNote" style="margin:0 0 14px"></p>
+        <div class="grid" id="xgrid"></div>
+      </section>
+
+      <section id="v-turistas" data-view hidden>
+        <div class="meta"><h2>Santiago en 1, 2 o 3 días</h2></div>
+        <p class="lead">Itinerarios armados con las zonas imprescindibles. Ábrelos en Google Maps o pásalos a tu semana.</p>
+        <div class="itin" id="itin"></div>
+        <div class="meta"><h2>Datos útiles al llegar</h2></div>
+        <div class="tips">
+          <div class="tp"><h3>Moverse</h3><p>El Metro y los buses de la red RED se pagan con la tarjeta bip!, que se compra y carga en las estaciones de Metro. Para la mayoría de las zonas, Metro más caminata es lo más rápido.</p></div>
+          <div class="tp"><h3>Emergencias</h3><p>Ambulancia (SAMU) 131 · Bomberos 132 · Carabineros 133. Llamadas gratuitas desde cualquier teléfono.</p></div>
+          <div class="tp"><h3>Propina</h3><p>En restaurantes se sugiere un 10%. Normalmente te preguntan si la agregas a la cuenta; es voluntaria.</p></div>
+          <div class="tp"><h3>Clima</h3><p>Veranos (diciembre a febrero) secos y calurosos, con sol fuerte: protector solar, agua y cerros temprano. Inviernos fríos en la mañana y la noche.</p></div>
+          <div class="tp"><h3>Dinero</h3><p>La moneda es el peso chileno (CLP). Las tarjetas se aceptan en casi todas partes; lleva algo de efectivo para mercados y ferias.</p></div>
+          <div class="tp"><h3>Seguridad</h3><p>Como en toda gran ciudad, cuida el celular y la billetera en el centro, el Metro y las zonas con mucha gente.</p></div>
+        </div>
+      </section>
+    </div>
+
+    <style>
+    .plan{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;align-self:start;position:sticky;top:20px}
+    @media(max-width:900px){.plan{position:static}}
+    .plan h2{font-size:22px;margin-bottom:4px}
+    .day{margin-top:14px}
+    .day h3{font-size:16px;color:var(--ind);margin-bottom:6px}
+    .day ol{margin:0;padding-left:20px}
+    .day li{margin:4px 0}
+    .day li div{display:flex;justify-content:space-between;gap:8px;align-items:center}
+    .day li span{flex:1}
+    .route{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:8px;border-radius:10px;background:var(--ind);color:var(--bg);font-weight:600;font-size:14px;text-decoration:none;text-align:center;padding:6px 10px}
+    .x{min-width:36px;min-height:36px;border:0;border-radius:8px;background:var(--chip);cursor:pointer}
+    .none{font-size:14px;color:var(--soft);margin:0}
+    .acts{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+    .acts button{flex:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-weight:600}
+    .ok{font-size:13px;color:var(--grn);min-height:1.2em;margin-top:6px}
+    </style>
+    <aside class="plan" aria-label="Mi semana">
+      <h2>Mi semana</h2>
+      <p class="none" id="planHint">Agrega zonas, actividades o lugares a cualquier día de los próximos 7. Tu plan queda guardado en este navegador.</p>
+      <div id="planDays"></div>
+      <div class="acts"><button type="button" id="copy">Copiar plan</button><button type="button" id="clear">Borrar</button></div>
+      <div class="ok" id="ok"></div>
+    </aside>
+  </div>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .wrap{padding-top:18px;padding-bottom:28px}
+</style>
+<footer><div class="wrap">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir.</div></footer>
+
+<script>
+{
+const CATS=[["top","Imperdibles"],["out","Aire libre"],["cul","Cultura"],["food","Comida y ferias"],["fam","Familia y niños"],["free","Gratis"]];
+const MUNI={"Santiago":"https://www.munistgo.cl","Providencia":"https://providencia.cl/provi/site/edic/base/port/actividades.html","Las Condes":"https://www.lascondes.cl/vive-las-condes/panorama-mensual/","Vitacura":"https://vitacura.cl/actividades","Ñuñoa":"https://disfrutanunoa.cl/panoramas","La Reina":"http://www.culturalareina.cl/","Recoleta":"https://www.recoleta.cl","Lo Barnechea":"https://lobarnechea.cl/eventos/","Peñalolén":"https://www.penalolen.cl","Puente Alto":"https://www.mpuentealto.cl","Maipú":"https://www.municipalidadmaipu.cl","Quinta Normal":"https://www.quintanormal.cl","Estación Central":"https://www.ecentral.cl","Huechuraba":"https://www.huechuraba.cl"};
+const P=[
+["Cerro Santa Lucía","Santiago",["out","cul","free"],0,"Cerro histórico en pleno centro, con escaleras, terrazas y vista a la ciudad.","Ve en la mañana; en la entrada suelen pedir registro."],
+["Museo Nacional de Bellas Artes","Santiago",["cul","free"],1,"El principal museo de arte de Chile, en un gran edificio junto al Parque Forestal.","Combínalo con el Parque Forestal y el Barrio Lastarria."],
+["Parque Forestal y Barrio Lastarria","Santiago",["out","food","free"],0,"Parque junto al río y un barrio de cafés, librerías y vida de calle el fin de semana.","Ideal para un almuerzo tranquilo el sábado."],
+["Mercado Central","Santiago",["food"],1,"Clásico mercado de pescados y mariscos con restaurantes bajo techo de fierro.","Ve a la hora de almuerzo; prueba una paila marina o un caldillo."],
+["Centro Cultural GAM","Santiago",["cul","fam"],1,"Centro de artes con teatro, danza, exposiciones y biblioteca.","Revisa la cartelera; muchas funciones del finde se agotan."],
+["Museo Chileno de Arte Precolombino","Santiago",["cul"],1,"Colección de arte precolombino de toda América, cerca de la Plaza de Armas.","Súmale la Plaza de Armas y la Catedral."],
+["Museo de la Memoria y los Derechos Humanos","Santiago",["cul","free"],1,"Museo sobre las violaciones a los derechos humanos durante la dictadura 1973–1990.","Considera al menos dos horas; es una visita intensa."],
+["Parque O'Higgins y Fantasilandia","Santiago",["out","fam"],0,"Gran parque con zonas deportivas y el parque de diversiones Fantasilandia.","Fantasilandia es pagado; el parque es abierto."],
+["Barrio Yungay","Santiago",["cul","food","free"],0,"Barrio antiguo de casas de colores, murales y picadas.","Recórrelo a pie un domingo tranquilo."],
+["Parque Metropolitano · Cerro San Cristóbal","Providencia",["out","fam","free"],0,"El gran parque cerro de la ciudad: senderos, miradores, piscinas en verano y teleférico.","Sube temprano caminando o en bici; funicular y teleférico son pagados."],
+["Barrio Italia","Providencia",["food","cul"],1,"Tiendas de diseño, galerías y cafés en casas antiguas con patios interiores.","Los sábados hay más movimiento; bueno para un brunch."],
+["Parque de las Esculturas","Providencia",["out","cul","free"],0,"Jardín de esculturas al aire libre junto al río Mapocho.","Lindo al atardecer; corto y fácil con niños."],
+["La Chascona (Casa de Neruda)","Providencia",["cul"],1,"La casa de Pablo Neruda en Barrio Bellavista, hoy museo.","Visita con audioguía; compra antes los fines de semana."],
+["La Vega Central","Recoleta",["food"],1,"Enorme mercado de frutas, verduras y cocinerías económicas.","Ve temprano y lleva efectivo."],
+["Cementerio General","Recoleta",["cul","free"],0,"Cementerio histórico con mausoleos de presidentes y artistas.","Algunas fechas tiene recorridos nocturnos guiados."],
+["Parque Bicentenario","Vitacura",["out","fam","free"],0,"Prados, lagunas con flamencos y cisnes de cuello negro, y vista a la ciudad.","Lleva mantel para picnic; perfecto con niños chicos."],
+["Museo Ralli","Vitacura",["cul","free"],1,"Museo tranquilo de arte contemporáneo latinoamericano y europeo.","Revisa los días de apertura; cierra algunos meses."],
+["Parque Araucano","Las Condes",["out","fam","free"],0,"Parque central con juegos infantiles, rosedal y zonas para patinar.","Al lado de un mall si cambia el clima."],
+["Pueblito Los Dominicos","Las Condes",["cul","food","fam"],0,"Aldea de artesanos con talleres, iglesia histórica y restaurantes.","Bueno para regalos hechos por artesanos locales."],
+["Parque Mahuida","La Reina",["out","fam"],0,"Parque precordillerano con senderos, zonas de picnic y actividades al aire libre.","Lleva agua y protector solar en verano."],
+["Parque Aguas de Ramón","La Reina",["out"],0,"Parque natural con sendero por una quebrada hasta una cascada.","Parte temprano; los senderos largos cierran en la tarde."],
+["Plaza Ñuñoa","Ñuñoa",["food","cul","free"],0,"Plaza animada con bares, cafés y un teatro alrededor.","La tarde y la noche son el mejor momento."],
+["Parque Estadio Nacional","Ñuñoa",["out","fam","free"],0,"Área verde en torno al Estadio Nacional, llena de corredores y ciclistas.","Los fines de semana en la mañana hay muchas familias."],
+["Quebrada de Macul","Peñalolén",["out"],0,"Ruta de trekking por una quebrada precordillerana con vista a Santiago.","Evita las tardes de mucho calor; lleva harta agua."],
+["Parque Quinta Normal","Quinta Normal",["out","fam","free"],0,"Parque histórico con laguna, botes y varios museos.","Día completo: parque en la mañana, museos después de almuerzo."],
+["Museo Nacional de Historia Natural","Quinta Normal",["cul","fam","free"],1,"Museo de historia natural con el famoso esqueleto de ballena.","A los niños les encanta; llega a la hora de apertura."],
+["MAC Quinta Normal","Quinta Normal",["cul","free"],1,"Museo de Arte Contemporáneo de la Universidad de Chile.","Pequeño y fácil de sumar al paseo por el parque."],
+["Museo Ferroviario","Quinta Normal",["cul","fam"],0,"Colección al aire libre de locomotoras a vapor y vagones históricos.","Favorito de los niños fanáticos de los trenes."],
+["Planetario Chile (USACH)","Estación Central",["cul","fam"],1,"Funciones en domo sobre astronomía y los cielos de Chile.","Compra entradas con anticipación el finde."],
+["Museo a Cielo Abierto","San Miguel",["cul","out","free"],0,"Decenas de murales gigantes pintados en blocks de departamentos.","Hazlo como ruta a pie, de día."],
+["Centro Nacional de Arte Contemporáneo","Cerrillos",["cul","free"],1,"Centro de arte contemporáneo en el antiguo terminal del aeropuerto.","Revisa qué exposición hay antes de ir."],
+["Templo Votivo de Maipú","Maipú",["cul","free"],1,"Gran santuario nacional ligado a la Batalla de Maipú.","Combínalo con el Museo del Carmen, al lado."],
+["Laguna Carén","Pudahuel",["out","fam"],0,"Parque en torno a una laguna, en terrenos de la Universidad de Chile.","Revisa días y horarios de acceso antes."],
+["Santuario Yerba Loca","Lo Barnechea",["out"],0,"Santuario de la naturaleza en un valle andino con senderos hacia glaciares.","Paseo de día completo; entrada pagada y salida temprano."],
+["Reserva Nacional Río Clarillo","Pirque",["out","fam"],0,"Área protegida con pozones en el río y senderos cortos de bosque nativo.","Entrada pagada; llega temprano en verano."],
+["Viña Concha y Toro","Pirque",["food","cul"],1,"Viña histórica con tours y degustaciones.","Reserva antes; degustaciones solo para adultos."],
+["Embalse El Yeso","San José de Maipo",["out"],0,"Embalse turquesa en lo alto del Cajón del Maipo.","Camino largo y de ripio; ve en tour o con un auto adecuado."],
+["Fuente Alemana","Santiago",["food"],1,"Fuente de soda clásica, famosa por sus lomitos y churrascos.","Hay fila a la hora de almuerzo; siéntate en la barra."],
+["Confitería Torres","Santiago",["food","cul"],1,"Uno de los cafés y restaurantes más antiguos de Santiago, en plena Alameda.","Pide algo de la carta chilena tradicional."],
+["Café Haití","Santiago",["food"],1,"Café de pie clásico del centro, parte de la vida diaria del Paseo Ahumada.","Para un café rápido entre paseos por el centro."],
+["Boulevard Lavaud (Peluquería Francesa)","Santiago",["food","cul"],1,"Restaurante y bar en una antigua peluquería con objetos de época, en Barrio Yungay.","Ideal para cerrar el recorrido por Yungay."],
+["Persa Biobío","Santiago",["food","cul"],0,"Gran mercado persa del fin de semana: antigüedades, muebles, ropa y comida.","Ve temprano, con calma y efectivo."],
+["Mercado Tirso de Molina","Recoleta",["food"],1,"Mercado de cocinerías con comida de Chile, Perú y otros países, junto a La Vega.","Almuerzo abundante y económico."],
+["Liguria","Providencia",["food"],1,"Bar restaurante chileno emblemático, con ambiente de picada elegante.","Reserva o llega temprano el fin de semana."],
+["Galindo","Providencia",["food"],1,"Picada tradicional de Barrio Bellavista, conocida por sus platos chilenos.","Pide un plato de la casa antes de subir al San Cristóbal."],
+["Boragó","Vitacura",["food"],1,"Restaurante de alta cocina chilena con ingredientes nativos.","Reserva con bastante anticipación; es caro."],
+["Sky Costanera","Providencia",["cul","fam"],1,"Mirador en lo alto de la Gran Torre Santiago, con vista de 360° a la ciudad.","Mejor al atardecer y en un día despejado; entrada pagada."],
+["Cerro Manquehue","Vitacura",["out"],0,"El cerro más reconocible de la ciudad, entre Vitacura y Lo Barnechea, con vista de toda la cuenca.","Subida exigente; parte temprano y lleva agua."],
+["Cerro Pochoco","Lo Barnechea",["out"],0,"Trekking clásico de media dificultad en el camino a Farellones.","Hay poca sombra; evita las horas de más calor."],
+["Cerro Calán (Observatorio Nacional)","Las Condes",["out","cul","fam"],0,"Cerro con el observatorio de la Universidad de Chile y vista a la ciudad.","Revisa las fechas de visitas guiadas y noches de observación."],
+["Cerro Blanco","Recoleta",["out","cul","free"],0,"Cerro con arte rupestre y vista al norte de Santiago.","Corto y fácil de combinar con La Vega."],
+["Parque Cerro Renca","Renca",["out","free"],0,"Gran parque cerro del sector norte, con senderos y miradores.","Muy bueno para ver el atardecer sobre la ciudad."],
+["Cerro Chena","San Bernardo",["out","cul"],0,"Cerro con senderos y restos de una antigua fortaleza inca.","Lleva agua y gorro; casi no hay sombra."],
+["Centro Cultural La Moneda","Santiago",["cul","fam"],1,"Centro de exposiciones bajo la Plaza de la Ciudadanía, junto al palacio presidencial.","Revisa qué exposición hay; algunas son pagadas."],
+["Centro Cultural Estación Mapocho","Santiago",["cul"],1,"Antigua estación de trenes convertida en sede de ferias, conciertos y exposiciones.","Casi todos los findes tiene alguna feria."],
+["Teatro Municipal de Santiago","Santiago",["cul"],1,"El principal teatro de ópera, ballet y conciertos de Chile.","Revisa la cartelera; hay funciones con entradas más económicas."],
+["Matucana 100","Estación Central",["cul"],1,"Centro cultural en antiguas bodegas ferroviarias: teatro, cine, música y artes visuales.","Combínalo con la Quinta Normal, que está cerca."],
+["Factoría Franklin","Santiago",["cul","food"],1,"Espacio cultural en el Barrio Franklin con arte, oficios y comida.","Súmalo a un recorrido por el Persa Biobío."],
+["Centro Cultural de España","Providencia",["cul","free"],1,"Centro cultural con exposiciones, charlas, cine y actividades gratuitas.","Revisa la programación mensual."],
+["Corpartes","Las Condes",["cul"],1,"Centro de arte con exposiciones internacionales y conciertos.","Algunas exposiciones son gratuitas."],
+["Lo Matta Cultura","Vitacura",["cul","fam"],1,"Casona y centro cultural de Vitacura con teatro, música y actividades familiares.","Revisa la agenda; suele tener panoramas para niños."],
+["Casa de la Cultura de Ñuñoa","Ñuñoa",["cul","fam"],1,"Casona patrimonial con exposiciones, talleres y actividades culturales.","Combínala con una vuelta por Plaza Ñuñoa."]
+];
+const TOP=new Set(["Cerro Santa Lucía","Museo Nacional de Bellas Artes","Mercado Central","Parque Metropolitano · Cerro San Cristóbal","La Chascona (Casa de Neruda)","Barrio Italia","Parque Bicentenario","Pueblito Los Dominicos","Parque Quinta Normal","Museo de la Memoria y los Derechos Humanos","Sky Costanera","Centro Cultural La Moneda","Teatro Municipal de Santiago","Cerro Manquehue","La Vega Central","Barrio Yungay","Embalse El Yeso","Fuente Alemana","Liguria","Museo Nacional de Historia Natural"]);
+P.forEach(p=>{if(TOP.has(p[0])&&!p[2].includes("top"))p[2].unshift("top")});
+
+const Z=[
+ ["Centro Histórico","Santiago","Donde nació la ciudad: plazas, edificios coloniales, el palacio de gobierno y el gran mercado de mariscos.",["Plaza de Armas y Catedral Metropolitana","Museo Chileno de Arte Precolombino","Mercado Central","Palacio de La Moneda y Centro Cultural La Moneda","Teatro Municipal"],["Plaza de Armas, Santiago","Museo Chileno de Arte Precolombino, Santiago","Mercado Central, Santiago","Palacio de La Moneda, Santiago","Teatro Municipal de Santiago"]],
+ ["Santa Lucía, Lastarria y Parque Forestal","Santiago","El Santiago más bohemio y cultural: un cerro histórico en pleno centro, museos y calles de cafés.",["Cerro Santa Lucía","Barrio Lastarria","Centro Cultural GAM","Museo Nacional de Bellas Artes","Parque Forestal"],["Cerro Santa Lucía, Santiago","Barrio Lastarria, Santiago","Centro Cultural Gabriela Mistral, Santiago","Museo Nacional de Bellas Artes, Santiago"]],
+ ["Bellavista y Cerro San Cristóbal","Providencia y Recoleta","El barrio de Neruda y la mejor vista de la ciudad, con la cordillera de fondo.",["La Chascona, casa de Neruda","Barrio Bellavista","Funicular y cumbre del San Cristóbal","Teleférico y miradores del Parque Metropolitano"],["La Chascona, Providencia","Funicular Cerro San Cristóbal, Pío Nono, Recoleta","Santuario Inmaculada Concepción, Cerro San Cristóbal"]],
+ ["Mercados de La Chimba","Recoleta y Santiago","Los mercados populares a ambos lados del Mapocho: frutas, cocinerías y el ritmo diario de la ciudad.",["Mercado Central","Mercado Tirso de Molina","La Vega Central","Cerro Blanco"],["Mercado Central, Santiago","Mercado Tirso de Molina, Recoleta","La Vega Central, Recoleta"]],
+ ["Barrio Yungay y Quinta Normal","Santiago y Quinta Normal","Barrio patrimonial de casonas, murales y picadas, junto a un parque histórico con museos.",["Museo de la Memoria y los Derechos Humanos","Parque Quinta Normal y sus museos","Plaza Yungay","Boulevard Lavaud (Peluquería Francesa)"],["Museo de la Memoria y los Derechos Humanos, Santiago","Parque Quinta Normal, Santiago","Plaza Yungay, Santiago","Boulevard Lavaud, Santiago"]],
+ ["Providencia y Barrio Italia","Providencia","El Santiago de los barrios: diseño, cafés y restaurantes, y el mirador más alto de Sudamérica.",["Barrio Italia","Parque de las Esculturas","Sky Costanera","Liguria y los cafés de Providencia"],["Barrio Italia, Providencia","Parque de las Esculturas, Providencia","Sky Costanera, Providencia"]],
+ ["Santiago oriente","Vitacura y Las Condes","Parques amplios, artesanía y vistas a la cordillera en el sector alto de la ciudad.",["Parque Bicentenario","Pueblito Los Dominicos","Parque Araucano","Cerro Manquehue (trekking)"],["Parque Bicentenario, Vitacura","Parque Araucano, Las Condes","Pueblito Los Dominicos, Las Condes"]],
+ ["Escapada a la cordillera y las viñas","Pirque y San José de Maipo","A una o dos horas: el Cajón del Maipo, ríos de montaña y viñas históricas.",["Embalse El Yeso","Reserva Nacional Río Clarillo","Viña Concha y Toro"],["Viña Concha y Toro, Pirque","Embalse El Yeso, San José de Maipo"]]
+];
+const XG=[["vino","Vino","El Valle del Maipo, a unos 45 minutos del centro, es la zona de vino más tradicional de Chile y la tierra del Cabernet Sauvignon. Los tours parten en torno a $20.500 e incluyen viñedos, bodegas y degustación. Reserva antes y no manejes si vas a degustar. Las premiadas van primero; las de Colchagua, Aconcagua y Millahue son para un día completo o más. En noviembre de 2026 Santiago fue sede, por primera vez, de The 50 Best Vineyards."],["nieve","Nieve","La temporada de ski va de junio a septiembre u octubre, según la nieve. En invierno revisa los horarios de subida y bajada del camino a Farellones y si se exigen cadenas. En verano, Valle Nevado abre su góndola y andarivel para ver la cordillera."],["nat","Naturaleza","Montañas, ríos, termas y glaciares a una o dos horas. Lleva agua, protector solar y abrigo: en la cordillera el clima cambia rápido. Si vas en bus al Cajón del Maipo, los buses de regreso a Santiago funcionan hasta las 20:00 o 21:00."]];
+const X=[
+ ["Viña Don Melchor","vino","Pirque","Casona en Pirque con una experiencia de lujo: degustación, bodega de guarda y almuerzo. Su Cabernet Sauvignon de Puente Alto 2021 fue elegido Vino del Año 2024 por Wine Spectator, y la cosecha 2018 obtuvo 100 puntos de James Suckling. En 2026 fue sede de la gala de The 50 Best Vineyards.","Experiencia exclusiva; reserva con anticipación.","Vino del Año 2024 · Wine Spectator"],
+ ["Viña Concha y Toro","vino","Pirque","Casona del siglo XIX en la entrada de Pirque, donde se cuenta la leyenda del Casillero del Diablo y se recorren las cavas. Debutó en el puesto 23 de The 50 Best Vineyards 2026 y fue elegida mejor viña turística de Sudamérica en los World Travel Awards 2026.","El tour más clásico; reserva con anticipación.","Puesto 23 · The 50 Best Vineyards 2026"],
+ ["Viña Almaviva","vino","Puente Alto","Viña ícono de Puente Alto, con una bodega premiada por su arquitectura que dialoga con el paisaje. Almaviva Puente Alto 2017 obtuvo 100 puntos de James Suckling.","Visitas solo con reserva previa.","100 puntos · James Suckling"],
+ ["Viña Errázuriz","vino","Panquehue","Casa de la familia Chadwick en el Valle de Aconcagua, al norte de Santiago. En la Cata de Berlín de 2004, sus vinos Viñedo Chadwick 2000 y Seña 2001 quedaron primero y segundo, por sobre Château Lafite y Château Margaux.","Día completo hacia el norte; reserva antes.","1.º y 2.º lugar · Cata de Berlín 2004"],
+ ["Clos Apalta","vino","Santa Cruz","Viña del Valle de Colchagua con bodega de seis pisos bajo tierra. Su Clos Apalta 2005 es el único vino sudamericano que ha sido n.º 1 del Top 100 de Wine Spectator (2008).","A unos 161 km de Santiago; visitas con reserva.","N.º 1 del mundo · Wine Spectator 2008"],
+ ["Viña Montes","vino","Santa Cruz","Viña del Valle de Colchagua, 3.ª en The 50 Best Vineyards 2026 y elegida la mejor de Sudamérica en ese ranking.","Ideal para una escapada con noche en Santa Cruz.","3.º del mundo · The 50 Best Vineyards 2026"],
+ ["Viña VIK","vino","Millahue","Viña del valle de Millahue con hotel, galería de arte y arquitectura de autor. Fue elegida la mejor viña del mundo en The World's 50 Best Vineyards 2025 y desde 2026 integra su Salón de la Fama.","Escapada de uno o dos días; reserva con mucha anticipación.","Mejor viña del mundo 2025 · 50 Best Vineyards"],
+ ["Viña Viu Manent","vino","Valle de Colchagua","Viña familiar del Valle de Colchagua que alcanzó su mejor posición, el puesto 19, en The 50 Best Vineyards 2026.","Combínala con Montes o Clos Apalta el mismo día.","Puesto 19 · The 50 Best Vineyards 2026"],
+ ["Viña Santa Rita","vino","Buin (Alto Jahuel)","Viña histórica del Valle del Maipo con tours por la bodega, los jardines y su casona.","Combínala con almuerzo en la misma viña."],
+ ["Viña Cousiño Macul","vino","Peñalolén","Viña dentro de la ciudad, con viñedos, bodega centenaria, museo y tours con degustación.","La más cerca del centro: ideal si tienes poco tiempo."],
+ ["Viña Undurraga","vino","Talagante","Viña tradicional del Valle del Maipo con recorridos por viñedos, parque y bodega.","Queda hacia el poniente; ve en auto o con tour."],
+ ["Viña Haras de Pirque","vino","Pirque","Viña con bodega en forma de herradura, en medio de cerros de la precordillera.","Buena para combinar con Concha y Toro el mismo día."],
+ ["Valle de Casablanca","vino","Casablanca","Capital de los vinos blancos de clima frío, a unos 82 km, camino a la costa. Viñas como Indómita o Viña Mar.","Súmalo a un día en Valparaíso o Viña del Mar."],
+ ["Centro de Montaña Farellones","nieve","Lo Barnechea","Parque de nieve para toda la familia, con trineos y canopy, a más de 2.300 metros y unos 36 km por la Ruta G-21.","La mejor opción si no esquías."],
+ ["El Colorado","nieve","Lo Barnechea","Centro de ski favorito de familias y grupos de amigos, con gran variedad de pistas cerca de la capital.","Los fines de semana sube temprano."],
+ ["La Parva","nieve","Lo Barnechea","Pueblo de montaña con pistas técnicas, favorito de esquiadores con experiencia.","Se conecta con Valle Nevado con ticket especial."],
+ ["Valle Nevado","nieve","Lo Barnechea","Uno de los centros de ski más grandes de Sudamérica, a más de 3.000 metros. En verano, paseos en góndola y andarivel.","Hay tours por el día con traslado desde el hotel."],
+ ["Portillo","nieve","Los Andes","El centro de ski más antiguo de Sudamérica, junto a la Laguna del Inca, a unas 2 horas y media por el camino internacional.","Cerca del paso a Argentina; revisa el estado del camino."],
+ ["Cajón del Maipo","nat","San José de Maipo","Valle andino con montañas, ríos, termas y pueblos de montaña. Trekking, ciclismo, rafting y salones de té.","San José de Maipo, a unos 60 km, es la puerta de entrada."],
+ ["Monumento Natural El Morado","nat","San José de Maipo","Área protegida de 2.900 hectáreas cerca de Baños Morales, con la Laguna El Morado y el Glaciar San Francisco tras unas 2 horas de caminata.","A unas 2 horas de Santiago; parte muy temprano."],
+ ["Embalse El Yeso","nat","San José de Maipo","Embalse turquesa en lo alto del Cajón del Maipo, a unos 110 km de Santiago.","Camino de ripio; ideal con tour o auto alto."],
+ ["Termas Valle de Colina","nat","San José de Maipo","Pozones termales naturales en plena alta cordillera, al final del Cajón del Maipo.","Camino largo; llega temprano."],
+ ["Rafting en el río Maipo","nat","San José de Maipo","Bajada en balsa por el río Maipo, uno de los panoramas de aventura más populares cerca de Santiago.","Contrata con un operador certificado."],
+ ["Santuario de la Naturaleza Yerba Loca","nat","Lo Barnechea","Valle cordillerano con senderos y vistas hacia los glaciares, camino a Farellones.","Paseo de día completo; entrada pagada."],
+ ["Reserva Nacional Río Clarillo","nat","Pirque","Bosque nativo y pozones en el río, con senderos cortos para familias.","En verano llega temprano; hay cupos."]
+];
+const IT=[["Santiago en 1 día",[0,1,2]],["Santiago en 2 días",[0,1,2],[3,4,5]],["Santiago en 3 días",[0,1,2],[3,4],[5,6]],["Para sumar un día afuera",[7]]];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const label=k=>(CATS.find(c=>c[0]===k)||[k,k])[1];
+const pd=s=>{const[y,m,d]=String(s).split("-").map(Number);return new Date(y,(m||1)-1,d||1)};
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const DIAS=["dom","lun","mar","mié","jue","vie","sáb"],DIASL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const today=new Date();today.setHours(0,0,0,0);
+const WEEK=[...Array(7)].map((_,i)=>{const d=new Date(today);d.setDate(d.getDate()+i);return{iso:iso(d),date:d,label:i===0?"Hoy":i===1?"Mañana":`${DIASL[d.getDay()]} ${d.getDate()}`}});
+const gm=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const gd=q=>"https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(q);
+const route=(stops,mode)=>{if(!stops.length)return"";const dest=stops[stops.length-1],w=stops.slice(0,-1);
+  return "https://www.google.com/maps/dir/?api=1&travelmode="+(mode||"walking")+"&destination="+encodeURIComponent(dest)+(w.length?"&waypoints="+encodeURIComponent(w.join("|")):"")};
+const mapA=q=>`<div class="maps"><a class="map" href="${esc(gm(q))}" target="_blank" rel="noopener">Ver en Google Maps y reseñas ↗</a><a class="map" href="${esc(gd(q))}" target="_blank" rel="noopener">Cómo llegar ↗</a></div>`;
+const EXP=[["Atracciones turísticas","atracciones turísticas"],["Restaurantes","restaurantes"],["Cafeterías","cafeterías"],["Cerros y miradores","cerros y miradores"],["Parques","parques"],["Centros culturales","centros culturales"],["Museos","museos"]];
+
+const st={view:"inicio",xg:"vino",com:load("fs-com","all"),cats:new Set(),wx:"any",q:"",day:"all",hi:""};
+let EV=[],META={},plan=load("fs-plan3",{});
+for(const k of Object.keys(plan))if(pd(k)<today||!Array.isArray(plan[k]))delete plan[k];
+
+const itemInfo=id=>{const n=+id.slice(1);
+  if(id[0]==="p"){const p=P[n];return p?{t:p[0],c:p[1],a:`${p[0]}, ${p[1]}, Chile`}:null}
+  if(id[0]==="x"){const x=X[n];return x?{t:x[0],c:x[2],a:`${x[0]}, ${x[2]}, Chile`}:null}
+  if(id[0]==="z"){const z=Z[n];return z?{t:"Zona: "+z[0],c:z[1],a:z[4]}:null}
+  const e=EV[n];return e?{t:e.t,c:e.c,a:`${e.l||e.t}, ${e.c}, Chile`}:null};
+const addSel=(id,from,to)=>{const opts=WEEK.filter(w=>(!from||w.iso>=from)&&(!to||w.iso<=to));
+  if(!opts.length)return"";
+  return `<label class="sr" for="s-${id}">Agregar a mi semana</label><select class="addsel" id="s-${id}" data-add="${id}"><option value="">+ Agregar a mi semana…</option>${opts.map(w=>`<option value="${w.iso}">${(plan[w.iso]||[]).includes(id)?"✓ ":""}${esc(w.label)}</option>`).join("")}</select>`};
+
+function comunas(){return[...new Set([...P.map(p=>p[1]),...EV.map(e=>e.c)])].filter(Boolean).sort((a,b)=>a.localeCompare(b,"es"))}
+function fillComunas(){const cs=comunas();if(st.com!=="all"&&!cs.includes(st.com))st.com="all";
+  $("comuna").innerHTML='<option value="all">Todas las comunas</option>'+cs.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");$("comuna").value=st.com}
+$("cats").innerHTML=CATS.map(([k,l])=>`<button type="button" class="chip" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+
+function renderZones(){
+  $("zones").innerHTML=Z.map((z,i)=>`<article class="zone" id="c-z${i}"><div class="zh"><div class="zn">${i+1}</div><div><h3>${esc(z[0])}</h3><small>${esc(z[1])}</small></div></div>
+   <div class="zb"><p>${esc(z[2])}</p><div class="k">Qué ver</div><ul>${z[3].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+   <div class="zbtn"><a class="btn pri" href="${esc(route(z[4],i===7?"driving":"walking"))}" target="_blank" rel="noopener">${i===7?"Ruta en auto":"Ruta a pie"} en Google Maps ↗</a><a class="btn" href="${esc(gm(z[4][0]))}" target="_blank" rel="noopener">Ver zona ↗</a></div>
+   ${addSel("z"+i)}</div></article>`).join("");
+}
+function renderX(){
+  $("xTabs").innerHTML=XG.map(([k,l])=>`<button type="button" class="chip" data-xg="${k}" aria-pressed="${st.xg===k}">${l}</button>`).join("");
+  $("xNote").textContent=(XG.find(g=>g[0]===st.xg)||XG[0])[2];
+  $("xgrid").innerHTML=X.map((x,i)=>[x,i]).filter(([x])=>x[1]===st.xg).map(([x,i])=>`<article class="card" id="c-x${i}"><div class="where">${esc(x[2])}</div>${x[5]?`<div class="award">${esc(x[5])}</div>`:""}<h3>${esc(x[0])}</h3><p>${esc(x[3])}</p><div class="tip">Dato: ${esc(x[4])}</div>${mapA(x[0]+", "+x[2]+", Chile")}${addSel("x"+i)}</article>`).join("");
+}
+function renderItin(){
+  $("itin").innerHTML=IT.map(([t,...days])=>`<div class="it"><h3>${esc(t)}</h3>${days.map((zs,di)=>`<div class="k" style="font-weight:600;margin-top:6px">${days.length>1?"Día "+(di+1):""}</div><ol>${zs.map(n=>`<li>${esc(Z[n][0])} <small>· ${esc(Z[n][1])}</small></li>`).join("")}</ol><div class="zbtn" style="margin-bottom:8px"><a class="btn pri" href="${esc(route(zs.flatMap(n=>Z[n][4]).slice(0,10),zs.includes(7)?"driving":"transit"))}" target="_blank" rel="noopener">Abrir ${days.length>1?"día "+(di+1):"recorrido"} en Google Maps ↗</a><button type="button" class="btn" data-itadd="${zs.join(",")}" data-off="${di}">Agregar a mi semana</button></div>`).join("")}</div>`).join("");
+}
+function evList(){const q=st.q.toLowerCase();
+  return EV.map((e,i)=>({e,i})).filter(({e})=>{
+    const s=e.d,en=e.d2||e.d;if(pd(en)<today)return false;
+    if(st.day!=="all"&&(st.day<s||st.day>en))return false;
+    if(st.com!=="all"&&e.c!==st.com)return false;
+    for(const c of st.cats){if(c==="free"){if(e.g!==true)return false}else if(e.k!==c)return false}
+    if(st.wx==="sun"&&e.k!=="out")return false;
+    return !q||[e.t,e.c,e.l,e.o,e.n].join(" ").toLowerCase().includes(q)}).sort((a,b)=>pd(a.e.d)-pd(b.e.d))}
+function plList(){const q=st.q.toLowerCase();
+  return P.map((p,i)=>({p,i})).filter(({p})=>(st.com==="all"||p[1]===st.com)&&[...st.cats].every(c=>p[2].includes(c))&&
+    (st.wx==="any"||(st.wx==="rain"?p[3]===1:p[3]===0))&&(!q||(p[0]+" "+p[1]+" "+p[4]).toLowerCase().includes(q)))
+    .sort((a,b)=>b.p[2].includes("top")-a.p[2].includes("top"))}
+function renderWeek(){
+  const url=MUNI[st.com];
+  $("official").innerHTML=st.com!=="all"&&url?`Agenda oficial: <a href="${url}" target="_blank" rel="noopener">Municipalidad de ${esc(st.com)} ↗</a>`:"";
+  $("evTitle").textContent=st.com==="all"?"Esta semana en Santiago":"Esta semana en "+st.com;
+  $("days").innerHTML=[["all","Toda la semana"],...WEEK.map(w=>[w.iso,w.label])].map(([v,l])=>`<button type="button" class="chip" data-day="${v}" aria-pressed="${st.day===v}">${esc(l)}</button>`).join("");
+  const E=evList();
+  $("ev").innerHTML=E.length?E.map(({e,i})=>{const d=pd(e.d),id="e"+i,link=/^https:\/\//.test(e.u||"")?e.u:"";
+    const range=e.d2&&e.d2!==e.d?` al ${pd(e.d2).getDate()}`:"";
+    return `<article class="evi${st.hi===id?" hi":""}" id="c-${id}"><div class="when"><span>${DIAS[d.getDay()]}</span><b>${d.getDate()}</b><span>${MES[d.getMonth()]}${esc(range)}</span></div>
+      <div>${e.o?`<span class="muni">${esc(e.o)}</span>`:`<span class="where">${esc(e.c)}</span>`}<h3>${esc(e.t)}</h3>
+      <p>${[e.h,e.l,e.o?e.c:""].filter(Boolean).map(esc).join(" · ")}</p>${e.n?`<p class="tip">${esc(e.n)}</p>`:""}
+      <div class="tags" style="margin:6px 0">${e.k?`<span class="tg">${label(e.k)}</span>`:""}${e.g===true?'<span class="tg free">Gratis</span>':e.g===false?'<span class="tg">Pagado</span>':""}</div>
+      ${e.l?mapA(e.l+", "+e.c+", Chile"):""}${link?`<div class="src">Fuente: <a href="${esc(link)}" target="_blank" rel="noopener">${esc(new URL(link).hostname.replace(/^www\./,""))} ↗</a></div>`:""}
+      <div style="margin-top:8px">${addSel(id,e.d,e.d2||e.d)}</div></div></article>`}).join("")
+   :`<div class="empty">${EV.length?"No hay actividades publicadas que coincidan con tu búsqueda.":"La agenda de esta semana aún no está disponible."}${url?`<br>Revisa la <a href="${url}" target="_blank" rel="noopener">agenda de la municipalidad ↗</a>`:""}</div>`;
+}
+function renderPlaces(){
+  const place=st.com==="all"?"Santiago":st.com;
+  $("expT").textContent="Lo mejor valorado de "+place+" en Google Maps";
+  $("exp").innerHTML=EXP.map(([l,q])=>`<a class="chip xl" href="${esc(gm(q+" en "+place+", Chile"))}" target="_blank" rel="noopener">${l} ↗</a>`).join("");
+  const L=plList();$("count").textContent=L.length===1?"1 lugar":L.length+" lugares";
+  $("grid").innerHTML=L.length?L.map(({p,i})=>{const id="p"+i;
+    return `<article class="card${st.hi===id?" hi":""}" id="c-${id}"><div class="where">${esc(p[1])}${p[3]?" · bajo techo":" · al aire libre"}</div>
+      <h3>${esc(p[0])}</h3><p>${esc(p[4])}</p><div class="tip">Dato: ${esc(p[5])}</div>
+      <div class="tags">${p[2].map(c=>`<span class="tg${c==="free"?" free":c==="top"?" top":""}">${label(c)}</span>`).join("")}</div>
+      ${mapA(p[0]+", "+p[1]+", Chile")}${addSel(id)}</article>`}).join("")
+   :`<div class="empty">No hay lugares con estos filtros.<br><button type="button" class="chip" id="reset" style="margin-top:10px">Limpiar filtros</button></div>`;
+}
+function renderPlan(){
+  const ds=WEEK.filter(w=>(plan[w.iso]||[]).length);
+  $("planHint").hidden=ds.length>0;
+  $("planDays").innerHTML=ds.map(w=>{const items=plan[w.iso].map(id=>[id,itemInfo(id)]).filter(x=>x[1]);
+    const stops=items.flatMap(([,n])=>Array.isArray(n.a)?n.a:[n.a]).slice(0,10);
+    return `<div class="day"><h3>${esc(w.label)}</h3><ol>${items.map(([id,n])=>`<li><div><span>${esc(n.t)} <small style="color:var(--soft)">· ${esc(n.c)}</small></span><button type="button" class="x" data-r="${w.iso}" data-i="${id}" aria-label="Quitar ${esc(n.t)}">✕</button></div></li>`).join("")}</ol>
+    <a class="route" href="${esc(route(stops,"transit"))}" target="_blank" rel="noopener">Ruta de ${esc(w.label.toLowerCase())} en Google Maps ↗</a></div>`}).join("");
+}
+let lastView="";
+function render(){
+  const v=st.view;
+  if(v!==lastView){lastView=v;const m=document.querySelector("main");m.classList.add("anim");clearTimeout(render.t);render.t=setTimeout(()=>m.classList.remove("anim"),1000)}
+  document.querySelectorAll("[data-view]").forEach(s=>s.hidden=s.id!=="v-"+v);
+  document.querySelectorAll(".tabs a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  $("bar").hidden=!(v==="semana"||v==="lugares");$("wxRow").hidden=v!=="lugares";
+  const place=st.com==="all"?"Santiago":st.com;
+  $("h1").innerHTML=v==="semana"?`¿Qué hacer esta semana en <span class="tag">${esc(place)}</span>?`:v==="lugares"?`Lugares para conocer en <span class="tag">${esc(place)}</span>`:"Descubre Santiago";
+  if(v==="inicio")renderZones();if(v==="semana")renderWeek();if(v==="lugares")renderPlaces();if(v==="turistas")renderItin();if(v==="escapadas")renderX();
+  renderPlan();
+}
+const VIEWS=["inicio","semana","lugares","escapadas","turistas"];
+const fromHash=()=>{const h=location.hash.slice(1);st.view=VIEWS.includes(h)?h:"inicio";render()};
+window.addEventListener("hashchange",()=>{fromHash();window.scrollTo({top:0})});
+
+$("comuna").addEventListener("change",e=>{st.com=e.target.value;st.hi="";save("fs-com",st.com);render()});
+$("q").addEventListener("input",e=>{st.q=e.target.value;render()});
+$("cats").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;const c=b.dataset.c;st.cats.has(c)?st.cats.delete(c):st.cats.add(c);b.setAttribute("aria-pressed",st.cats.has(c));render()});
+document.querySelector(".wx").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(!b)return;st.wx=b.dataset.w;document.querySelectorAll(".wx button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+const addTo=(day,id)=>{const l=plan[day]||[];plan[day]=l.includes(id)?l.filter(x=>x!==id):[...l,id];if(!plan[day].length)delete plan[day];save("fs-plan3",plan)};
+document.addEventListener("change",e=>{const s=e.target.closest("[data-add]");if(!s||!s.value)return;addTo(s.value,s.dataset.add);$("ok").textContent="Agregado a tu semana.";render()});
+document.addEventListener("click",e=>{
+  const dy=e.target.closest("[data-day]");if(dy){st.day=dy.dataset.day;render();return}
+  const xg=e.target.closest("[data-xg]");if(xg){st.xg=xg.dataset.xg;render();return}
+  const r=e.target.closest("[data-r]");if(r){addTo(r.dataset.r,r.dataset.i);render();return}
+  const it=e.target.closest("[data-itadd]");if(it){const day=WEEK[Math.min(+it.dataset.off,6)].iso;it.dataset.itadd.split(",").forEach(n=>{const id="z"+n;if(!(plan[day]||[]).includes(id))addTo(day,id)});$("ok").textContent="Itinerario agregado a tu semana.";render();return}
+  if(e.target.id==="reset"){st.cats.clear();st.wx="any";st.q="";$("q").value="";document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed","false"));document.querySelectorAll(".wx button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.w==="any"));render()}
+});
+$("surprise").addEventListener("click",()=>{
+  let L=st.view==="semana"?evList().map(x=>"e"+x.i):plList().map(x=>"p"+x.i);if(!L.length)return;
+  st.hi=L[Math.floor(Math.random()*L.length)];render();const el=$("c-"+st.hi);if(el)el.scrollIntoView({behavior:"smooth",block:"center"})});
+$("clear").addEventListener("click",()=>{plan={};save("fs-plan3",plan);render();$("ok").textContent="Plan borrado."});
+$("copy").addEventListener("click",async()=>{
+  const ds=WEEK.filter(w=>(plan[w.iso]||[]).length);
+  const txt="Mi semana en Santiago\n\n"+(ds.length?ds.map(w=>`${w.label}\n`+plan[w.iso].map(itemInfo).filter(Boolean).map(n=>`- ${n.t} (${n.c})`).join("\n")).join("\n\n"):"(nada todavía)");
+  try{await navigator.clipboard.writeText(txt);$("ok").textContent="Copiado. Pégalo en WhatsApp o donde quieras."}
+  catch(e){$("ok").textContent="El navegador bloqueó la copia; selecciona la lista y cópiala a mano."}});
+fillComunas();fromHash();
+const fitHero=()=>{const h=$("hero");if(h)h.setAttribute("viewBox",innerWidth<600?"170 0 900 300":"0 0 1200 300")};fitHero();addEventListener("resize",fitHero);
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,HERO=$("hero");
+if(RM&&HERO&&HERO.pauseAnimations)HERO.pauseAnimations();
+if(!RM&&HERO){const L=[...HERO.querySelectorAll(".par")];let tk=false;
+  addEventListener("scroll",()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{const y=Math.min(scrollY,400);L.forEach(g=>g.setAttribute("transform",`translate(0 ${(y*+g.dataset.k).toFixed(1)})`));tk=false})},{passive:true})}
+const timer=setTimeout(()=>{$("evUpd").textContent="No se pudo cargar la agenda."},10000);
+fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{clearTimeout(timer);EV=Array.isArray(j.eventos)?j.eventos:[];META=j||{};
+  const u=META.actualizado?pd(META.actualizado):null;
+  $("evUpd").textContent=(META.semana?META.semana+" · ":"")+(u?`Actualizado el ${u.getDate()} de ${MES[u.getMonth()]}`:"");
+  fillComunas();render()}).catch(()=>{clearTimeout(timer);$("evUpd").textContent="No se pudo cargar la agenda.";render()});
+}
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}</script>
+</body>
+</html>
