@@ -146,9 +146,10 @@ button,select,input{font:inherit;color:inherit}
   <nav class="tabs" aria-label="Secciones"><div class="wrap">
     <a href="#inicio" data-v="inicio">Imprescindibles</a>
     <a href="#semana" data-v="semana">Esta semana</a>
+    <a href="#shows" data-v="shows">Conciertos y festivales</a>
     <a href="#lugares" data-v="lugares">Lugares</a>
     <a href="#escapadas" data-v="escapadas">Vino, nieve y naturaleza</a>
-    <a href="#turistas" data-v="turistas">Para turistas</a>
+    <a href="#tips" data-v="tips">Tips</a>
   </div></nav>
 </header>
 
@@ -163,6 +164,11 @@ button,select,input{font:inherit;color:inherit}
 .wx{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .wx button{min-height:40px;padding:6px 14px;border:0;background:var(--card);cursor:pointer;font-weight:600;font-size:15px}
 .wx button[aria-pressed=true]{background:var(--red);color:#fff}
+#bar .row:first-child .sel{flex:1 1 0;min-width:0}#bar .go{padding:8px 14px;flex:none}
+.lupa{flex:none;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ind);cursor:pointer}
+.lupa[aria-expanded=true]{background:var(--ind);color:var(--bg);border-color:var(--ind)}
+.search{flex:1 1 100%}
+#cats,#days{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}#cats::-webkit-scrollbar,#days::-webkit-scrollbar{display:none}#cats .chip,#days .chip{flex:none}
 .go{min-height:44px;padding:8px 16px;border:0;border-radius:10px;background:var(--red);color:#fff;font-weight:800;cursor:pointer}
 @media(max-width:600px){.bar{position:static}}
 </style>
@@ -171,8 +177,9 @@ button,select,input{font:inherit;color:inherit}
     <div class="row">
       <label for="comuna" class="sr">Comuna</label>
       <select id="comuna" class="sel"></select>
-      <input id="q" class="search" type="search" placeholder="Busca: feria, concierto, museo, cerro, café…" aria-label="Buscar">
+      <button class="lupa" id="lupa" type="button" aria-label="Buscar" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
       <button class="go" id="surprise" type="button">Sorpréndeme</button>
+      <input id="q" class="search" type="search" placeholder="Busca: feria, concierto, museo, cerro, café…" aria-label="Buscar" hidden>
     </div>
     <div class="row" id="cats" role="group" aria-label="Tipo de panorama"></div>
     <div class="row" id="wxRow">
@@ -253,6 +260,23 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
 .it ol{margin:0 0 10px;padding-left:20px}
 .it li{margin:3px 0}
 .it li small{color:var(--soft)}
+.mh{font-size:15px;font-weight:800;color:var(--soft);margin:22px 0 10px;text-transform:capitalize}
+.sh{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.sh .when{background:linear-gradient(160deg,#3a1d6e,#d7263d)}
+.sh h3{font-size:19px;margin:2px 0 4px}.sh p{margin:0;font-size:15px}
+.kind{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--chip);color:var(--ind)}
+.kind.fest{background:var(--red);color:#fff}
+@media(max-width:520px){.sh{grid-template-columns:minmax(0,1fr)}}
+.tipnav{margin:0 0 6px}.tipnav .chip{text-decoration:none;color:var(--ink);display:inline-flex;align-items:center}
+.th{font-size:22px;margin:30px 0 10px;scroll-margin-top:16px}
+.tp.wide{margin-bottom:12px}
+.lines{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:10px}
+.ln{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.lb{grid-row:span 2;min-width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px}
+.ln b{font-size:15px}.ln span{font-size:14px;color:var(--soft)}
+.sos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sn{display:grid;gap:2px;padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.sn b{font-size:30px;line-height:1;color:var(--red)}.sn span{font-size:14px;font-weight:600}.sn small{font-size:13px;color:var(--soft)}
 .tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .tp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
 .tp h3{font-size:16px;margin-bottom:6px;color:var(--ind)}
@@ -276,6 +300,14 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
         <div class="ev" id="ev"></div>
       </section>
 
+      <section id="v-shows" data-view hidden>
+        <div class="meta"><h2>Conciertos y festivales</h2><small id="shUpd"></small></div>
+        <p class="lead">Los grandes shows en Santiago y alrededores, de las ticketeras y la prensa de espectáculos. Se actualiza dos veces por semana.</p>
+        <div class="row days" id="shf" role="group" aria-label="Tipo de show"></div>
+        <div id="shl"></div>
+        <div class="tp wide" style="margin-top:18px"><h3>Compra seguro</h3><p>Compra solo en las ticketeras oficiales de cada evento, como Ticketmaster o Puntoticket, y desconfía de reventas y de sitios que imitan sus nombres o logos. Revisa siempre la fecha, el recinto y las condiciones de acceso antes de pagar.</p></div>
+      </section>
+
       <section id="v-lugares" data-view hidden>
         <div class="explore">
           <h2 id="expT" style="font-size:22px">Lo mejor valorado en Google Maps</h2>
@@ -294,18 +326,45 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
         <div class="grid" id="xgrid"></div>
       </section>
 
-      <section id="v-turistas" data-view hidden>
-        <div class="meta"><h2>Santiago en 1, 2 o 3 días</h2></div>
+      <section id="v-tips" data-view hidden>
+        <div class="meta"><h2>Tips para moverse y disfrutar Santiago</h2></div>
+        <div class="row tipnav"><a class="chip" href="#t-itin">Itinerarios</a><a class="chip" href="#t-metro">Metro y buses</a><a class="chip" href="#t-aero">Aeropuerto</a><a class="chip" href="#t-sos">Ayuda y emergencias</a><a class="chip" href="#t-datos">Datos útiles</a></div>
+
+        <h3 class="th" id="t-itin">Santiago en 1, 2 o 3 días</h3>
         <p class="lead">Itinerarios armados con las zonas imprescindibles. Ábrelos en Google Maps o pásalos a tu semana.</p>
         <div class="itin" id="itin"></div>
-        <div class="meta"><h2>Datos útiles al llegar</h2></div>
+
+        <h3 class="th" id="t-metro">Metro y buses</h3>
+        <div class="tp wide"><h3>Cómo pagar</h3><p>El Metro tiene 7 líneas y 143 estaciones. Desde el 13 de febrero de 2026 puedes pagar el Metro y el Tren Nos acercando tu tarjeta Visa o Mastercard contactless (crédito, débito o prepago), el celular o el reloj, sin costo extra. Los buses RED todavía se pagan solo con la tarjeta bip!, que cuesta $1.550 y se compra en las boleterías del Metro y en centros bip!.</p></div>
+        <div class="lines" id="lines"></div>
+        <p class="tip">La futura Línea 7, de Renca a Vitacura, se espera para fines de 2028. Mapa oficial y horarios en <a href="https://www.metro.cl" target="_blank" rel="noopener">metro.cl ↗</a> y recorridos de buses en <a href="https://www.red.cl" target="_blank" rel="noopener">red.cl ↗</a>.</p>
+
+        <h3 class="th" id="t-aero">Aeropuerto</h3>
         <div class="tips">
-          <div class="tp"><h3>Moverse</h3><p>El Metro y los buses de la red RED se pagan con la tarjeta bip!, que se compra y carga en las estaciones de Metro. Para la mayoría de las zonas, Metro más caminata es lo más rápido.</p></div>
-          <div class="tp"><h3>Emergencias</h3><p>Ambulancia (SAMU) 131 · Bomberos 132 · Carabineros 133. Llamadas gratuitas desde cualquier teléfono.</p></div>
+          <div class="tp"><h3>Dónde queda</h3><p>El Aeropuerto Arturo Merino Benítez (SCL) está en Pudahuel, a unos 17 km al noroeste del centro. El Metro todavía no llega al aeropuerto.</p></div>
+          <div class="tp"><h3>En bus (lo más barato)</h3><p>Centropuerto y Turbus salen frente al terminal y llegan a estaciones de Metro como Pajaritos y Los Héroes. El pasaje de Centropuerto cuesta unos $2.400 solo ida; desde ahí sigues en Metro.</p></div>
+          <div class="tp"><h3>En taxi o app</h3><p>Usa los mesones oficiales de taxis y transfers dentro del terminal o una app de transporte. No aceptes ofertas de personas que se acercan en el hall.</p></div>
+        </div>
+        <div class="zbtn" style="margin-top:10px"><a class="btn pri" href="https://www.google.com/maps/dir/?api=1&amp;destination=Aeropuerto+Internacional+Arturo+Merino+Ben%C3%ADtez%2C+Pudahuel%2C+Chile" target="_blank" rel="noopener">Cómo llegar al aeropuerto ↗</a></div>
+
+        <h3 class="th" id="t-sos">Ayuda y emergencias</h3>
+        <p class="lead">Llamadas gratuitas desde cualquier teléfono, también celulares extranjeros.</p>
+        <div class="sos" id="sos"></div>
+        <div class="tips" style="margin-top:12px">
+          <div class="tp"><h3>Información turística</h3><p>Sernatur, el Servicio Nacional de Turismo: llama al 600 600 60 66, escribe por WhatsApp al +56 9 9458 0453 o a turismoatiende@sernatur.cl.</p></div>
+          <div class="tp"><h3>Si pierdes el pasaporte o te roban</h3><p>Denuncia en Carabineros (133) o en una comisaría, y contacta al consulado de tu país para un documento de reemplazo.</p></div>
+          <div class="tp"><h3>Urgencias médicas</h3><p>Llama al SAMU (131). En el centro está la Posta Central (Hospital de Urgencia Asistencia Pública); en el sector oriente, clínicas privadas como Clínica Alemana, Clínica Las Condes o Clínica Santa María.</p></div>
+          <div class="tp"><h3>En la montaña</h3><p>Si tienes un problema haciendo trekking o en la nieve, llama al Cuerpo de Socorro Andino (136). Avisa siempre tu ruta a alguien antes de salir.</p></div>
+        </div>
+
+        <h3 class="th" id="t-datos">Datos útiles</h3>
+        <div class="tips">
           <div class="tp"><h3>Propina</h3><p>En restaurantes se sugiere un 10%. Normalmente te preguntan si la agregas a la cuenta; es voluntaria.</p></div>
-          <div class="tp"><h3>Clima</h3><p>Veranos (diciembre a febrero) secos y calurosos, con sol fuerte: protector solar, agua y cerros temprano. Inviernos fríos en la mañana y la noche.</p></div>
           <div class="tp"><h3>Dinero</h3><p>La moneda es el peso chileno (CLP). Las tarjetas se aceptan en casi todas partes; lleva algo de efectivo para mercados y ferias.</p></div>
-          <div class="tp"><h3>Seguridad</h3><p>Como en toda gran ciudad, cuida el celular y la billetera en el centro, el Metro y las zonas con mucha gente.</p></div>
+          <div class="tp"><h3>Clima</h3><p>Veranos (diciembre a febrero) secos y calurosos, con sol fuerte: protector solar, agua y cerros temprano. Inviernos fríos en la mañana y la noche.</p></div>
+          <div class="tp"><h3>Enchufes</h3><p>220 V, con enchufes tipo C y L (dos o tres patas redondas). Trae adaptador si vienes de un país con otro tipo.</p></div>
+          <div class="tp"><h3>Agua</h3><p>El agua de la llave es potable en Santiago.</p></div>
+          <div class="tp"><h3>Seguridad</h3><p>Como en toda gran ciudad, cuida el celular y la billetera en el centro, el Metro y las zonas con mucha gente. De noche, prefiere moverte en app de transporte.</p></div>
         </div>
       </section>
     </div>
@@ -342,13 +401,13 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 .bnav{display:none}
 @media(max-width:700px){.tabs{display:none}
 .bnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-.bnav a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;font-size:11px;font-weight:600;color:var(--soft);text-decoration:none;transition:color .2s ease}
+.bnav a{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;font-size:10.5px;font-weight:600;color:var(--soft);text-decoration:none;transition:color .2s ease}
 .bnav a[aria-current=page]{color:var(--ind)}.bnav a[aria-current=page] svg{transform:translateY(-1px)}
 body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}}
 footer .wrap{padding-top:18px;padding-bottom:28px}
 </style>
-<nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Semana</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Lugares</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span>Escapadas</span></a><a href="#turistas" data-v="turistas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/></svg><span>Turistas</span></a></nav>
-<footer><div class="wrap">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. <span id="ver">Versión 5 dic 2026, 23:10</span></div></footer>
+<nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Semana</span></a><a href="#shows" data-v="shows"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Shows</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Lugares</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span>Escapadas</span></a><a href="#tips" data-v="tips"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><span>Tips</span></a></nav>
+<footer><div class="wrap">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. <span id="ver">Versión 5 dic 2026, 23:40</span></div></footer>
 
 <script>
 {
@@ -459,6 +518,14 @@ const X=[
  ["Santuario de la Naturaleza Yerba Loca","nat","Lo Barnechea","Valle cordillerano con senderos y vistas hacia los glaciares, camino a Farellones.","Paseo de día completo; entrada pagada."],
  ["Reserva Nacional Río Clarillo","nat","Pirque","Bosque nativo y pozones en el río, con senderos cortos para familias.","En verano llega temprano; hay cupos."]
 ];
+const LINES=[["1","#e1251b","San Pablo – Los Dominicos","La Moneda, Universidad de Chile, Santa Lucía, Baquedano (Plaza Italia y Bellavista), Los Leones, Tobalaba (Costanera Center), Los Dominicos"],
+ ["2","#f5b400","Vespucio Norte – Hospital El Pino","Puente Cal y Canto (Mercado Central y La Vega), Los Héroes, Franklin (Persa Biobío)"],
+ ["3","#8c5a2b","Los Libertadores – Fernando Castillo Velasco","Puente Cal y Canto, Plaza de Armas, Universidad de Chile, Ñuñoa, Plaza Egaña"],
+ ["4","#1a4a9c","Tobalaba – Plaza de Puente Alto","Tobalaba, Grecia, Vicente Valdés, Plaza de Puente Alto (camino al Cajón del Maipo)"],
+ ["4A","#45a3dd","Vicuña Mackenna – La Cisterna","Conecta las líneas 4 y 2 por el sur"],
+ ["5","#2e9a4a","Plaza de Maipú – Vicente Valdés","Plaza de Maipú, Quinta Normal (parque y museos), Plaza de Armas, Bellas Artes, Baquedano, Parque Bustamante"],
+ ["6","#8a3fa0","Cerrillos – Los Leones","Cerrillos (Centro de Arte Contemporáneo), Estadio Nacional, Ñuñoa, Los Leones"]];
+const SOS=[["131","Ambulancia","SAMU"],["132","Bomberos",""],["133","Carabineros","Policía, robos, accidentes"],["134","PDI","Policía de Investigaciones"],["136","Socorro Andino","Rescate en montaña"],["130","Conaf","Incendios forestales"],["1455","Violencia contra la mujer","Orientación 24 horas"],["147","Fono Niños","Carabineros"]];
 const IT=[["Santiago en 1 día",[0,1,2]],["Santiago en 2 días",[0,1,2],[3,4,5]],["Santiago en 3 días",[0,1,2],[3,4],[5,6]],["Para sumar un día afuera",[7]]];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -479,12 +546,13 @@ const route=(stops,mode)=>{if(!stops.length)return"";const dest=stops[stops.leng
 const mapA=q=>`<div class="maps"><a class="map" href="${esc(gm(q))}" target="_blank" rel="noopener">Ver en Google Maps y reseñas ↗</a><a class="map" href="${esc(gd(q))}" target="_blank" rel="noopener">Cómo llegar ↗</a></div>`;
 const EXP=[["Atracciones turísticas","atracciones turísticas"],["Restaurantes","restaurantes"],["Cafeterías","cafeterías"],["Cerros y miradores","cerros y miradores"],["Parques","parques"],["Centros culturales","centros culturales"],["Museos","museos"]];
 
-const st={view:"inicio",xg:"vino",com:load("fs-com","all"),cats:new Set(),wx:"any",q:"",day:"all",hi:""};
-let EV=[],META={},plan=load("fs-plan3",{});
+const st={view:"inicio",xg:"vino",shf:"all",com:load("fs-com","all"),cats:new Set(),wx:"any",q:"",day:"all",hi:""};
+let SH=[],SHM={},EV=[],META={},plan=load("fs-plan3",{});
 for(const k of Object.keys(plan))if(pd(k)<today||!Array.isArray(plan[k]))delete plan[k];
 
 const itemInfo=id=>{const n=+id.slice(1);
   if(id[0]==="p"){const p=P[n];return p?{t:p[0],c:p[1],a:`${p[0]}, ${p[1]}, Chile`}:null}
+  if(id[0]==="s"){const e=SH[n];return e?{t:e.t,c:e.c||"Santiago",a:`${e.l||e.t}, ${e.c||"Santiago"}, Chile`}:null}
   if(id[0]==="x"){const x=X[n];return x?{t:x[0],c:x[2],a:`${x[0]}, ${x[2]}, Chile`}:null}
   if(id[0]==="z"){const z=Z[n];return z?{t:"Zona: "+z[0],c:z[1],a:z[4]}:null}
   const e=EV[n];return e?{t:e.t,c:e.c,a:`${e.l||e.t}, ${e.c}, Chile`}:null};
@@ -527,6 +595,29 @@ function renderX(){
   $("xTabs").innerHTML=XG.map(([k,l])=>`<button type="button" class="chip" data-xg="${k}" aria-pressed="${st.xg===k}">${l}</button>`).join("");
   $("xNote").textContent=(XG.find(g=>g[0]===st.xg)||XG[0])[2];
   $("xgrid").innerHTML=X.map((x,i)=>[x,i]).filter(([x])=>x[1]===st.xg).map(([x,i])=>`<article class="card" id="c-x${i}"><div class="where">${esc(x[2])}</div>${x[5]?`<div class="award">${esc(x[5])}</div>`:""}<h3>${esc(x[0])}</h3>${desc(x[3])}<div class="tip">Dato: ${esc(x[4])}</div>${mapA(x[0]+", "+x[2]+", Chile")}${addSel("x"+i)}</article>`).join("");
+}
+function renderShows(){
+  const F=[["all","Todos"],["concierto","Conciertos"],["festival","Festivales"],["mes","Próximos 30 días"]];
+  $("shf").innerHTML=F.map(([k,l])=>`<button type="button" class="chip" data-shf="${k}" aria-pressed="${st.shf===k}">${l}</button>`).join("");
+  const u=SHM.actualizado?pd(SHM.actualizado):null;$("shUpd").textContent=u?`Actualizado el ${u.getDate()} de ${MES[u.getMonth()]}`:"";
+  const lim=new Date(today);lim.setDate(lim.getDate()+30);
+  const L=SH.map((e,i)=>({e,i})).filter(({e})=>pd(e.d2||e.d)>=today&&(st.shf==="all"||(st.shf==="mes"?pd(e.d)<=lim:e.k===st.shf))).sort((a,b)=>pd(a.e.d)-pd(b.e.d));
+  if(!L.length){$("shl").innerHTML=`<div class="empty">${SH.length?"No hay shows con este filtro.":"Cargando conciertos…"}</div>`;return}
+  let last="",out="";
+  for(const {e,i} of L){const d=pd(e.d),m=`${["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"][d.getMonth()]} ${d.getFullYear()}`;
+    if(m!==last){out+=`<h3 class="mh">${m}</h3>`;last=m}
+    const id="s"+i,link=/^https:\/\//.test(e.u||"")?e.u:"",range=e.d2&&e.d2!==e.d?` al ${pd(e.d2).getDate()} ${MES[pd(e.d2).getMonth()]}`:"";
+    out+=`<article class="sh" id="c-${id}"><div class="when"><span>${DIAS[d.getDay()]}</span><b>${d.getDate()}</b><span>${MES[d.getMonth()]}${esc(range)}</span></div><div>
+      <span class="kind${e.k==="festival"?" fest":""}">${e.k==="festival"?"Festival":"Concierto"}</span><h3>${esc(e.t)}</h3>
+      <p>${[e.h,e.l,e.c].filter(Boolean).map(esc).join(" · ")}</p>${e.p?`<p class="tip">Entradas: ${esc(e.p)}</p>`:""}${e.n?`<p class="tip">${esc(e.n)}</p>`:""}
+      ${e.l?mapA(e.l+", "+(e.c||"Santiago")+", Chile"):""}${link?`<div class="src">Más información: <a href="${esc(link)}" target="_blank" rel="noopener">${esc(new URL(link).hostname.replace(/^www\./,""))} ↗</a></div>`:""}
+      <div style="margin-top:8px">${addSel(id,e.d,e.d2||e.d)}</div></div></article>`}
+  $("shl").innerHTML=out;
+}
+function renderTips(){
+  $("lines").innerHTML=LINES.map(([n,c,r,k])=>`<div class="ln"><div class="lb" style="background:${c}">L${n}</div><b>${esc(r)}</b><span>${esc(k)}</span></div>`).join("");
+  $("sos").innerHTML=SOS.map(([n,t,d])=>`<a class="sn" href="tel:${n}"><b>${n}</b><span>${esc(t)}</span>${d?`<small>${esc(d)}</small>`:""}</a>`).join("");
+  renderItin();
 }
 function renderItin(){
   $("itin").innerHTML=IT.map(([t,...days])=>`<div class="it"><h3>${esc(t)}</h3>${days.map((zs,di)=>`<div class="k" style="font-weight:600;margin-top:6px">${days.length>1?"Día "+(di+1):""}</div><ol>${zs.map(n=>`<li>${esc(Z[n][0])} <small>· ${esc(Z[n][1])}</small></li>`).join("")}</ol><div class="zbtn" style="margin-bottom:8px"><a class="btn pri" href="${esc(route(zs.flatMap(n=>Z[n][4]).slice(0,10),zs.includes(7)?"driving":"transit"))}" target="_blank" rel="noopener">Abrir ${days.length>1?"día "+(di+1):"recorrido"} en Google Maps ↗</a><button type="button" class="btn" data-itadd="${zs.join(",")}" data-off="${di}">Agregar a mi semana</button></div>`).join("")}</div>`).join("");
@@ -585,15 +676,15 @@ function render(){
   if(v!==lastView){lastView=v;const m=document.querySelector("main");m.classList.add("anim");clearTimeout(render.t);render.t=setTimeout(()=>m.classList.remove("anim"),1000)}
   document.querySelectorAll("[data-view]").forEach(s=>s.hidden=s.id!=="v-"+v);
   document.querySelectorAll(".tabs a,.bnav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-  $("bar").hidden=!(v==="semana"||v==="lugares");$("wxRow").hidden=v!=="lugares";
+  $("bar").hidden=!(v==="semana"||v==="lugares");$("sub").hidden=v!=="inicio";$("wxRow").hidden=v!=="lugares";
   const place=st.com==="all"?"Santiago":st.com;
-  $("h1").innerHTML=v==="semana"?`¿Qué hacer esta semana en <span class="tag">${esc(place)}</span>?`:v==="lugares"?`Lugares para conocer en <span class="tag">${esc(place)}</span>`:"Descubre Santiago";
-  if(v==="inicio")renderZones();if(v==="semana")renderWeek();if(v==="lugares")renderPlaces();if(v==="turistas")renderItin();if(v==="escapadas")renderX();
+  $("h1").innerHTML=v==="shows"?"Conciertos y festivales":v==="semana"?`¿Qué hacer esta semana en <span class="tag">${esc(place)}</span>?`:v==="lugares"?`Lugares para conocer en <span class="tag">${esc(place)}</span>`:"Descubre Santiago";
+  if(v==="inicio")renderZones();if(v==="semana")renderWeek();if(v==="lugares")renderPlaces();if(v==="tips")renderTips();if(v==="shows")renderShows();if(v==="escapadas")renderX();
   renderPlan();
 }
-const VIEWS=["inicio","semana","lugares","escapadas","turistas"];
-const fromHash=()=>{const h=location.hash.slice(1);st.view=VIEWS.includes(h)?h:"inicio";render()};
-window.addEventListener("hashchange",()=>{fromHash();window.scrollTo({top:0})});
+const VIEWS=["inicio","semana","shows","lugares","escapadas","tips"];
+const fromHash=()=>{let h=location.hash.slice(1);if(h==="turistas")h="tips";if(h.startsWith("t-")){st.view="tips";render();const el=$(h);if(el)el.scrollIntoView();return}st.view=VIEWS.includes(h)?h:"inicio";render()};
+window.addEventListener("hashchange",()=>{const t=location.hash.startsWith("#t-");fromHash();if(!t)window.scrollTo({top:0})});
 
 $("comuna").addEventListener("change",e=>{st.com=e.target.value;st.hi="";save("fs-com",st.com);render()});
 $("q").addEventListener("input",e=>{st.q=e.target.value;render()});
@@ -607,11 +698,13 @@ document.addEventListener("click",e=>{
   const ad=e.target.closest("[data-addday]");if(ad){addTo(ad.dataset.addday,ad.dataset.i);$("ok").textContent="Agregado a tu semana.";render();return}
   const mo=e.target.closest(".more");if(mo){const p=mo.previousElementSibling;const open=p.classList.toggle("clamp");mo.textContent=open?"Leer más":"Leer menos";return}
   const dy=e.target.closest("[data-day]");if(dy){st.day=dy.dataset.day;render();return}
+  const sf=e.target.closest("[data-shf]");if(sf){st.shf=sf.dataset.shf;render();return}
   const xg=e.target.closest("[data-xg]");if(xg){st.xg=xg.dataset.xg;render();return}
   const r=e.target.closest("[data-r]");if(r){addTo(r.dataset.r,r.dataset.i);render();return}
   const it=e.target.closest("[data-itadd]");if(it){const day=WEEK[Math.min(+it.dataset.off,6)].iso;it.dataset.itadd.split(",").forEach(n=>{const id="z"+n;if(!(plan[day]||[]).includes(id))addTo(day,id)});$("ok").textContent="Itinerario agregado a tu semana.";render();return}
   if(e.target.id==="reset"){st.cats.clear();st.wx="any";st.q="";$("q").value="";document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed","false"));document.querySelectorAll(".wx button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.w==="any"));render()}
 });
+$("lupa").addEventListener("click",()=>{const q=$("q"),open=q.hidden;q.hidden=!open;$("lupa").setAttribute("aria-expanded",open);if(open)q.focus();else if(st.q){st.q="";q.value="";render()}});
 $("surprise").addEventListener("click",()=>{
   let L=st.view==="semana"?evList().map(x=>"e"+x.i):plList().map(x=>"p"+x.i);if(!L.length)return;
   st.hi=L[Math.floor(Math.random()*L.length)];render();const el=$("c-"+st.hi);if(el)el.scrollIntoView({behavior:"smooth",block:"center"})});
@@ -627,6 +720,7 @@ const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,HERO=$("hero");
 if(RM&&HERO&&HERO.pauseAnimations)HERO.pauseAnimations();
 if(!RM&&HERO){const L=[...HERO.querySelectorAll(".par")];let tk=false;
   addEventListener("scroll",()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{const y=Math.min(scrollY,400);L.forEach(g=>g.setAttribute("transform",`translate(0 ${(y*+g.dataset.k).toFixed(1)})`));tk=false})},{passive:true})}
+fetch("conciertos.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{SH=Array.isArray(j.shows)?j.shows:[];SHM=j||{};render()}).catch(()=>{});
 const timer=setTimeout(()=>{$("evUpd").textContent="No se pudo cargar la agenda."},10000);
 fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{clearTimeout(timer);EV=Array.isArray(j.eventos)?j.eventos:[];META=j||{};
   const u=META.actualizado?pd(META.actualizado):null;

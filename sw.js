@@ -1,6 +1,6 @@
 // Descubre Santiago: works offline. The app shell is cached; the weekly agenda is always fetched fresh when online.
-const CACHE = "descubre-santiago-v5";
-const SHELL = ["./", "./index.html", "./events.json", "./manifest.webmanifest",
+const CACHE = "descubre-santiago-v6";
+const SHELL = ["./", "./index.html", "./events.json", "./conciertos.json", "./manifest.webmanifest",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png", "./icons/favicon-32.png"];
 
 self.addEventListener("install", e => {
@@ -17,7 +17,7 @@ self.addEventListener("fetch", e => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
   // Agenda and page: network first, so updates show up; cache as fallback offline.
-  if (url.pathname.endsWith("events.json") || e.request.mode === "navigate") {
+  if (url.pathname.endsWith(".json") || e.request.mode === "navigate") {
     e.respondWith(fetch(e.request).then(r => {
       const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); return r;
     }).catch(() => caches.match(e.request).then(r => r || caches.match("./index.html"))));
