@@ -1,0 +1,242 @@
+{
+ "actualizado": "2026-12-05",
+ "museos": [
+  {
+   "n": "Museo Nacional de Bellas Artes",
+   "c": "Santiago",
+   "l": "José Miguel de la Barra 650, Parque Forestal",
+   "h": "Martes a domingo",
+   "p": "Gratis",
+   "web": "https://www.mnba.gob.cl/cartelera",
+   "w": "Museo Nacional de Bellas Artes (Chile)",
+   "d": "El museo de arte más importante de Chile, en un palacio de 1910 frente al Parque Forestal.",
+   "exp": [
+    {
+     "t": "La jaula invisible: retrospectiva de Víctor Castillo",
+     "hasta": "2027-04-11",
+     "u": "https://www.mnba.gob.cl/"
+    },
+    {
+     "t": "Luis Vargas Rosas. Un museo al ritmo de lo contemporáneo (1946–1970)",
+     "hasta": "2027-02-28",
+     "u": "https://www.mnba.gob.cl/cartelera"
+    },
+    {
+     "t": "145 años: Historias de una Colección",
+     "hasta": "",
+     "u": "https://www.mnba.gob.cl/cartelera"
+    }
+   ]
+  },
+  {
+   "n": "Centro Cultural La Moneda",
+   "c": "Santiago",
+   "l": "Plaza de la Ciudadanía 26 (bajo La Moneda)",
+   "h": "Exposiciones martes a domingo, 10:15–18:45",
+   "p": "Varias con entrada liberada",
+   "web": "https://www.cclm.cl/exposiciones/",
+   "w": "Centro Cultural La Moneda",
+   "d": "Grandes exposiciones bajo el palacio de gobierno, con cine, tiendas de diseño y cafés.",
+   "exp": [
+    {
+     "t": "Pop Art & Design: influencia en lo cotidiano (más de 120 piezas, con Warhol)",
+     "hasta": "2027-04-11",
+     "u": "https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/12/03/desde-el-silabario-a-un-marilyn-de-warhol-llegan-en-nueva-muestra-al-centro-cultural-la-moneda.shtml"
+    },
+    {
+     "t": "El universo de Matta: Être Cible (Ser el blanco)",
+     "hasta": "2027-01-03",
+     "u": "https://www.cclm.cl/exposiciones/"
+    },
+    {
+     "t": "Lo que la noche le cuenta al día",
+     "hasta": "2027-03-07",
+     "u": "https://www.cclm.cl/exposiciones/"
+    },
+    {
+     "t": "La Ronda del Sol y la Luna, de Andrea Franco",
+     "hasta": "2026-12-20",
+     "u": "https://www.cclm.cl/en/home/"
+    }
+   ]
+  },
+  {
+   "n": "Museo de Arte Contemporáneo (MAC) Parque Forestal",
+   "c": "Santiago",
+   "l": "Parque Forestal s/n, frente a calle Mosqueto (Metro Bellas Artes)",
+   "h": "Martes a domingo, 10:30–17:30",
+   "p": "Gratis",
+   "web": "https://mac.uchile.cl/",
+   "w": "Museo de Arte Contemporáneo (Chile)",
+   "d": "Arte contemporáneo de la Universidad de Chile en la otra cara del edificio de Bellas Artes.",
+   "exp": [
+    {
+     "t": "Love From Afar: primera muestra en Latinoamérica de Bruce Weber",
+     "hasta": "2027-01-24",
+     "u": "https://uchile.cl/noticias/246988/mac-parque-forestal-inauguro-su-tercer-ciclo-de-exposiciones-2026"
+    },
+    {
+     "t": "La oscuridad es la puerta, de Amparo Sard",
+     "hasta": "2027-01-24",
+     "u": "https://uchile.cl/noticias/246988/mac-parque-forestal-inauguro-su-tercer-ciclo-de-exposiciones-2026"
+    },
+    {
+     "t": "Trazos: grabados de Lily Garafulic",
+     "hasta": "2027-01-24",
+     "u": "https://uchile.cl/agenda/246355/inauguracion-ultimo-ciclo-de-exposiciones-en-mac-parque-forestal-"
+    },
+    {
+     "t": "De atajos y permanencias, de Antonia Moena",
+     "hasta": "2026-12-06",
+     "u": "https://uchile.cl/agenda/246097/de-atajos-y-permanencias-en-mac-parque-forestal"
+    }
+   ]
+  },
+  {
+   "n": "Museo Chileno de Arte Precolombino",
+   "c": "Santiago",
+   "l": "Bandera 361, a pasos de la Plaza de Armas",
+   "h": "Martes a domingo, 10:00–18:00",
+   "p": "Pagado (revisa días gratis en su web)",
+   "web": "https://museo.precolombino.cl/",
+   "w": "Museo Chileno de Arte Precolombino",
+   "d": "Una de las mejores colecciones de arte de los pueblos originarios de América.",
+   "exp": [
+    {
+     "t": "Resonandes: sonoridades andinas en relieve, de Clemente Mckay",
+     "hasta": "2026-12-27",
+     "u": "https://museo.precolombino.cl/"
+    },
+    {
+     "t": "Muestra permanente Chile antes de Chile",
+     "hasta": "",
+     "u": "https://museo.precolombino.cl/"
+    }
+   ]
+  },
+  {
+   "n": "Matucana 100",
+   "c": "Estación Central",
+   "l": "Av. Matucana 100 (Metro Quinta Normal)",
+   "h": "Martes a domingo",
+   "p": "Gratis",
+   "web": "https://www.m100.cl/programacion/artes-visuales/",
+   "w": "Matucana 100",
+   "d": "Centro cultural en antiguos galpones ferroviarios, con artes visuales, teatro y música.",
+   "exp": [
+    {
+     "t": "Odisea del Espacio: arte chileno 1908–2026 (25 años de M100)",
+     "hasta": "2027-01-24",
+     "u": "https://www.m100.cl/programacion/artes-visuales/odisea-del-espacio-25-anos-de-matucana-100/"
+    }
+   ]
+  },
+  {
+   "n": "MAC Quinta Normal",
+   "c": "Quinta Normal",
+   "l": "Av. Matucana 464",
+   "h": "Martes a domingo",
+   "p": "Gratis",
+   "web": "https://mac.uchile.cl/",
+   "w": "Museo de Arte Contemporáneo (Chile)",
+   "d": "La sede poniente del MAC, junto al Parque Quinta Normal.",
+   "exp": [
+    {
+     "t": "Por ambos lados",
+     "hasta": "2027-01-24",
+     "u": "https://uchile.cl/agenda/143"
+    }
+   ]
+  },
+  {
+   "n": "Museo de Artes Visuales (MAVI UC)",
+   "c": "Santiago",
+   "l": "José Victorino Lastarria 307, Plaza Mulato Gil de Castro",
+   "h": "10:00–18:00",
+   "p": "Revisa su web",
+   "web": "https://mavi.uc.cl/",
+   "w": "Museo de Artes Visuales",
+   "d": "Arte contemporáneo chileno en pleno Barrio Lastarria.",
+   "exp": [
+    {
+     "t": "La llegada de lo blanco: 25 años de la Colección MAVI UC",
+     "hasta": "2027-04-25",
+     "u": "https://www.uc.cl/agenda/actividad/mavi-uc-conmemora-su-25-aniversario-con-gran-exposicion-de-su-coleccion"
+    }
+   ]
+  },
+  {
+   "n": "Museo Nacional de Historia Natural",
+   "c": "Santiago",
+   "l": "Parque Quinta Normal",
+   "h": "Martes a domingo",
+   "p": "Gratis",
+   "web": "https://www.mnhn.gob.cl/",
+   "w": "Museo Nacional de Historia Natural (Chile)",
+   "d": "El museo de ciencias naturales más antiguo del país, ideal con niños.",
+   "exp": [
+    {
+     "t": "Vertebrados: anatomía, evolución, extinción",
+     "hasta": "2026-12-31",
+     "u": "https://www.mnba.gob.cl/cartelera/red-nacional"
+    }
+   ]
+  },
+  {
+   "n": "Museo de la Memoria y los Derechos Humanos",
+   "c": "Santiago",
+   "l": "Av. Matucana 501 (Metro Quinta Normal)",
+   "h": "Martes a domingo",
+   "p": "Gratis",
+   "web": "https://mmdh.cl/",
+   "w": "Museo de la Memoria y los Derechos Humanos",
+   "d": "Recorre la historia de las violaciones a los derechos humanos entre 1973 y 1990.",
+   "exp": [
+    {
+     "t": "Muestra permanente",
+     "hasta": "",
+     "u": "https://mmdh.cl/"
+    }
+   ]
+  },
+  {
+   "n": "Museo Violeta Parra",
+   "c": "Santiago",
+   "l": "Av. Vicuña Mackenna 37 (Metro Baquedano)",
+   "h": "Revisa su web",
+   "p": "Revisa su web",
+   "web": "https://www.museovioletaparra.cl/",
+   "w": "Museo Violeta Parra",
+   "d": "La obra visual, musical y poética de Violeta Parra, con actividades y talleres.",
+   "exp": [
+    {
+     "t": "Violeta siempre inspira (Fanzinoteca)",
+     "hasta": "",
+     "u": "https://www.museovioletaparra.cl/"
+    },
+    {
+     "t": "Colección permanente de arpilleras y óleos",
+     "hasta": "",
+     "u": "https://www.museovioletaparra.cl/"
+    }
+   ]
+  },
+  {
+   "n": "Museo Ralli",
+   "c": "Vitacura",
+   "l": "Vitacura",
+   "h": "Revisa su web",
+   "p": "Gratis",
+   "web": "",
+   "w": "Museo Ralli",
+   "d": "Museo tranquilo de arte latinoamericano y europeo, con esculturas de Dalí.",
+   "exp": [
+    {
+     "t": "Colección permanente",
+     "hasta": "",
+     "u": "https://www.museoralli.cl/"
+    }
+   ]
+  }
+ ]
+}
