@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-05",
- "semana": "Viernes 4 al domingo 13 de diciembre",
+ "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
    "t": "La Navidad Brilla: taller de adornos con material reciclado",
@@ -128,6 +128,20 @@
    "tp": "Evento de temporada"
   },
   {
+   "t": "Exposiciones del Centro Cultural Montecarmelo",
+   "c": "Providencia",
+   "d": "2026-12-04",
+   "h": "9:00–17:30",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-31",
+   "n": "«Lenguajes del cobre», «Aquí están las loceras», «Bellavista: raíces y recuerdos» y «Un tiempo sin fin»."
+  },
+  {
    "t": "Exposiciones de diciembre en Montecarmelo",
    "c": "Providencia",
    "d": "2026-12-04",
@@ -246,6 +260,18 @@
    "tp": "Mascotas"
   },
   {
+   "t": "Día del Patrimonio Social",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "10:00–13:00",
+   "l": "Plaza de la Aviación",
+   "g": true,
+   "k": "cul",
+   "tp": "Recorrido patrimonial",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+  },
+  {
    "t": "Mercado Sustentable",
    "c": "Vitacura",
    "d": "2026-12-05",
@@ -320,6 +346,20 @@
    "tp": "Feria"
   },
   {
+   "t": "Safari colectivo: feria de diseño en los parques",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00–19:00",
+   "l": "Parque Inés de Suárez y Parque Balmaceda",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de diseño",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-06",
+   "n": "Vuelve el 19 y 20 de diciembre."
+  },
+  {
    "t": "Remate literario en Paseo Bulnes",
    "c": "Santiago",
    "d": "2026-12-05",
@@ -330,6 +370,30 @@
    "o": "",
    "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/",
    "tp": "Feria de libros"
+  },
+  {
+   "t": "Mercado Ñuñoa Juega: juegos de mesa inéditos",
+   "c": "Ñuñoa",
+   "d": "2026-12-05",
+   "h": "11:00–20:00",
+   "l": "Casa de la Cultura de Ñuñoa (Irarrázaval 4055)",
+   "g": true,
+   "k": "fam",
+   "tp": "Feria",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/"
+  },
+  {
+   "t": "Cuentacuentos «Caperucita roja y abuelita, detectives privados»",
+   "c": "La Reina",
+   "d": "2026-12-05",
+   "h": "12:00",
+   "l": "Biblioteca Pública de La Reina (Fernando Castillo Velasco 8580)",
+   "g": false,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Corporación Cultural de La Reina",
+   "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/"
   },
   {
    "t": "Sábado en tu plaza: La Navidad de los juguetes",
@@ -621,6 +685,18 @@
    "tp": "Actividad infantil"
   },
   {
+   "t": "Ñuñoa Piensa: actualidad internacional con Alberto Rojas",
+   "c": "Ñuñoa",
+   "d": "2026-12-09",
+   "h": "19:00",
+   "l": "Café Literario de Ñuñoa",
+   "g": true,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+  },
+  {
    "t": "Encendido del árbol de Navidad del Parque Cuauhtémoc",
    "c": "Vitacura",
    "d": "2026-12-09",
@@ -658,6 +734,19 @@
    "tp": "Concierto"
   },
   {
+   "t": "Concierto de Navidad de la Camerata UNAB",
+   "c": "Providencia",
+   "d": "2026-12-09",
+   "h": "20:00",
+   "l": "Teatro Oriente",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Entrada liberada: retira entradas en Ticketmaster o boletería."
+  },
+  {
    "t": "Navidad Hecha a Mano en el Pueblito Los Dominicos",
    "c": "Las Condes",
    "d": "2026-12-09",
@@ -683,6 +772,19 @@
    "o": "Municipalidad de Maipú",
    "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
    "tp": "Evento de temporada"
+  },
+  {
+   "t": "Taller abierto: muestra de artes visuales y manualidades",
+   "c": "La Reina",
+   "d": "2026-12-10",
+   "h": "15:00–20:00",
+   "l": "Sede La Cañada (La Cañada 7003)",
+   "g": false,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Corporación Cultural de La Reina",
+   "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/",
+   "d2": "2026-12-11"
   },
   {
    "t": "Teatro: El Principito",
@@ -734,6 +836,31 @@
    "tp": "Concierto"
   },
   {
+   "t": "Premiación del concurso literario Pedro de Oña",
+   "c": "Ñuñoa",
+   "d": "2026-12-10",
+   "h": "19:30",
+   "l": "Café Literario de Ñuñoa",
+   "g": true,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+  },
+  {
+   "t": "Provillancicos: villancicos en plazas y parroquias",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "19:30",
+   "l": "10 dic Plaza A la Alcaldesa · 11 Parroquia Sagrada Familia · 16 Parroquia La Anunciación · 17 Plaza Uruguay · 18 Parque Augusto Errázuriz · 19 Parque Inés de Suárez",
+   "g": true,
+   "k": "fam",
+   "tp": "Concierto",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-19"
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Renca",
    "d": "2026-12-10",
@@ -744,6 +871,32 @@
    "o": "Municipalidad de Renca",
    "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
    "tp": "Evento de temporada"
+  },
+  {
+   "t": "Bazar Jacinta",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "h": "11:00–20:00",
+   "l": "Explanada Plaza Italia y Paseo Las Bellotas",
+   "g": true,
+   "k": "shop",
+   "tp": "Mercado o bazar",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-13"
+  },
+  {
+   "t": "Estación Navideña",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "h": "11:00–20:00",
+   "l": "Vereda Los Leones",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-12"
   },
   {
    "t": "Caminata patrimonial Barrio Bellavista",
@@ -757,6 +910,18 @@
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "n": "Requiere inscripción.",
    "tp": "Recorrido patrimonial"
+  },
+  {
+   "t": "Lanzamiento del libro «Charchazo»",
+   "c": "Ñuñoa",
+   "d": "2026-12-11",
+   "h": "19:00",
+   "l": "Café Literario de Ñuñoa",
+   "g": true,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
   },
   {
    "t": "Alma de Barro: festival de cerámica",
@@ -836,6 +1001,18 @@
    "tp": "Festival"
   },
   {
+   "t": "Gala Formativa de Talleres deportivos",
+   "c": "Ñuñoa",
+   "d": "2026-12-12",
+   "h": "10:00–12:00",
+   "l": "Polideportivo de Ñuñoa",
+   "g": true,
+   "k": "fam",
+   "tp": "Deporte",
+   "o": "Corporación de Deportes de Ñuñoa",
+   "u": "https://nunoadeportes.cl/"
+  },
+  {
    "t": "Bci SportFest Vitacura 2026",
    "c": "Vitacura",
    "d": "2026-12-12",
@@ -847,6 +1024,19 @@
    "u": "https://vitacura.cl/actividades",
    "n": "Entradas pagadas; descuento con Tarjeta Mi Vita.",
    "tp": "Concierto"
+  },
+  {
+   "t": "Creador Local",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "11:00–19:00",
+   "l": "Plaza Las Lilas",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de diseño",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-13"
   },
   {
    "t": "Patitas al parque",
@@ -897,6 +1087,19 @@
    "tp": "Feria"
   },
   {
+   "t": "Feria «Navidad hecha a mano» en Montecarmelo",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "12:00–21:00",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de diseño",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
    "t": "Ruta Navideña Barrio Italia",
    "c": "Providencia",
    "d": "2026-12-12",
@@ -907,6 +1110,18 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "tp": "Feria"
+  },
+  {
+   "t": "Ñuñoa Piensa: política y espiritualidad, con Daniel Ramírez y Jaime Hales",
+   "c": "Ñuñoa",
+   "d": "2026-12-12",
+   "h": "17:00",
+   "l": "Café Literario de Ñuñoa",
+   "g": true,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
   },
   {
    "t": "Teatro: El Principito",
@@ -921,6 +1136,18 @@
    "tp": "Teatro"
   },
   {
+   "t": "Cuentacuentos: Los tres cerditos",
+   "c": "Ñuñoa",
+   "d": "2026-12-12",
+   "h": "18:30",
+   "l": "Anfiteatro Griego (Parque Juan XXIII)",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+  },
+  {
    "t": "Concierto del Coro del Teatro Municipal",
    "c": "Santiago",
    "d": "2026-12-12",
@@ -933,6 +1160,30 @@
    "tp": "Concierto"
   },
   {
+   "t": "Coro navideño Ciudadano CEINA",
+   "c": "Ñuñoa",
+   "d": "2026-12-12",
+   "h": "20:00",
+   "l": "Anfiteatro Griego (Parque Juan XXIII)",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+  },
+  {
+   "t": "Muestras anuales de Ballet y K-pop",
+   "c": "La Reina",
+   "d": "2026-12-12",
+   "h": "Ballet 12:30 · K-pop 18:30",
+   "l": "Centro Cultural Vicente Bianchi (Santa Rita 1153)",
+   "g": false,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Corporación Cultural de La Reina",
+   "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/"
+  },
+  {
    "t": "Mercado de Verano del MUT",
    "c": "Las Condes",
    "d": "2026-12-12",
@@ -943,6 +1194,18 @@
    "o": "MUT",
    "u": "https://mut.cl/es/",
    "tp": "Feria"
+  },
+  {
+   "t": "Festival del libro infantil Zig-Zag",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "Desde las 12:00",
+   "l": "Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -971,6 +1234,31 @@
    "tp": "Evento de temporada"
   },
   {
+   "t": "Cuentacuentos navideño con Nico Toro",
+   "c": "Ñuñoa",
+   "d": "2026-12-13",
+   "h": "12:00",
+   "l": "Café Literario de Ñuñoa",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+  },
+  {
+   "t": "Cascanueces Late en Ñuñoa: ballet al aire libre",
+   "c": "Ñuñoa",
+   "d": "2026-12-13",
+   "h": "21:00",
+   "l": "Cancha Salvador Cruz Gana (Los Jazmines con San Juan)",
+   "g": true,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "n": "Compañía Neolírica y Academia de Danza Ítalo Jorquera."
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Peñalolén",
    "d": "2026-12-13",
@@ -981,6 +1269,211 @@
    "o": "Municipalidad de Peñalolén",
    "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
    "tp": "Evento de temporada"
+  },
+  {
+   "t": "Mercado Encantado",
+   "c": "Providencia",
+   "d": "2026-12-14",
+   "h": "15:00–23:00",
+   "l": "Frente a la Municipalidad de Providencia",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-18"
+  },
+  {
+   "t": "Navidad en los barrios: ferias navideñas",
+   "c": "Ñuñoa",
+   "d": "2026-12-16",
+   "h": "12:00–21:00",
+   "l": "Plazas Guillermo Franke, Augusto D'Halmar, Eusebio Lillo, Pedro Montt, Parque Ramón Cruz y Parque Pucará",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "d2": "2026-12-23"
+  },
+  {
+   "t": "Expo Navidad Plaza Ñuñoa",
+   "c": "Ñuñoa",
+   "d": "2026-12-16",
+   "h": "16 y 17: 15:00–22:00 · 18 al 23: 12:00–23:00",
+   "l": "Plaza Ñuñoa Sur",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "d2": "2026-12-23"
+  },
+  {
+   "t": "Villancicos con el coro Chile Gospel",
+   "c": "Ñuñoa",
+   "d": "2026-12-16",
+   "h": "19:00",
+   "l": "Las Encinas con Los Tres Antonios",
+   "g": true,
+   "k": "fam",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/"
+  },
+  {
+   "t": "Exposición «Tesoros de Monte Albán»",
+   "c": "Providencia",
+   "d": "2026-12-16",
+   "h": "Desde las 9:00",
+   "l": "Parque Bustamante",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-31"
+  },
+  {
+   "t": "Feria Navideña de San Miguel",
+   "c": "San Miguel",
+   "d": "2026-12-16",
+   "h": "Horario de feria",
+   "l": "Gran Avenida, entre Av. Salesianos y María Auxiliadora",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de San Miguel",
+   "u": "https://web.sanmiguel.cl/ya-tenemos-a-los-seleccionados-para-la-feria-navidena-2026/",
+   "d2": "2026-12-23",
+   "n": "210 puestos de emprendedores y organizaciones sociales."
+  },
+  {
+   "t": "IX Festival Bandas en Navidad",
+   "c": "Providencia",
+   "d": "2026-12-17",
+   "h": "18:30",
+   "l": "Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Concierto",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+  },
+  {
+   "t": "12ª Expo Artesanía de Ñuñoa",
+   "c": "Ñuñoa",
+   "d": "2026-12-18",
+   "h": "11:00–22:00",
+   "l": "Plaza Ñuñoa Norte",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de diseño",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "d2": "2026-12-23",
+   "n": "Inaugura el viernes 18 con concierto de Andrea Tessa y Chile Gospel."
+  },
+  {
+   "t": "Regala Local",
+   "c": "Providencia",
+   "d": "2026-12-18",
+   "h": "13:00–22:00",
+   "l": "Plaza Río de Janeiro",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-20"
+  },
+  {
+   "t": "Concierto de Navidad: Andrea Tessa y Chile Gospel",
+   "c": "Ñuñoa",
+   "d": "2026-12-18",
+   "h": "20:00",
+   "l": "Calle Jorge Washington, junto a Plaza Ñuñoa",
+   "g": true,
+   "k": "fam",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/"
+  },
+  {
+   "t": "Navidad comunal y Coro Comunal de Providencia",
+   "c": "Providencia",
+   "d": "2026-12-18",
+   "h": "8:30–21:00 (coro 19:00)",
+   "l": "Frontis del Palacio Falabella",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+  },
+  {
+   "t": "Fiesta intercultural «Un mundo que nos une»",
+   "c": "Providencia",
+   "d": "2026-12-19",
+   "h": "10:00–14:00",
+   "l": "Centro Cultural Montecarmelo",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Dinamización Barrio Triana",
+   "c": "Providencia",
+   "d": "2026-12-19",
+   "h": "13:00–20:00",
+   "l": "Calle Triana",
+   "g": true,
+   "k": "food",
+   "tp": "Fiesta y vida nocturna",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-20",
+   "n": "Actividades en el barrio patrimonial, a pasos del Metro Salvador."
+  },
+  {
+   "t": "Milonga callejera",
+   "c": "Providencia",
+   "d": "2026-12-19",
+   "h": "15:30",
+   "l": "Parque Bustamante",
+   "g": true,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+  },
+  {
+   "t": "Circuito de villancicos en plazas",
+   "c": "Ñuñoa",
+   "d": "2026-12-19",
+   "h": "20:00",
+   "l": "Plazas Augusto D'Halmar, Lillo, Guillermo Franke, Zañartu, Parque Ramón Cruz y San Eugenio",
+   "g": true,
+   "k": "fam",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/"
+  },
+  {
+   "t": "Caravana navideña Coca-Cola",
+   "c": "Ñuñoa",
+   "d": "2026-12-20",
+   "h": "20:30–22:30",
+   "l": "Sale de la Municipalidad de Ñuñoa y llega al Estadio Nacional",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "n": "El recorrido y horario pueden cambiar."
   }
  ]
 }
