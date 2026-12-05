@@ -11,7 +11,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Santiago",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Taller"
   },
   {
    "t": "María Mercado",
@@ -23,7 +24,8 @@
    "k": "food",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-06"
+   "d2": "2026-12-06",
+   "tp": "Feria"
   },
   {
    "t": "Cumbre Sin Gluten: la previa navideña",
@@ -35,7 +37,8 @@
    "g": true,
    "k": "food",
    "o": "",
-   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
+   "tp": "Evento gastronómico"
   },
   {
    "t": "Exposición «Ciudad Imaginada» de Álvaro Bindis",
@@ -46,7 +49,8 @@
    "g": true,
    "k": "cul",
    "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades"
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Exposición"
   },
   {
    "t": "Programación navideña: talleres y cuentacuentos",
@@ -58,7 +62,8 @@
    "k": "fam",
    "o": "Corporación Cultural de La Reina",
    "u": "http://www.culturalareina.cl/",
-   "d2": "2026-12-19"
+   "d2": "2026-12-19",
+   "tp": "Taller"
   },
   {
    "t": "Encendido del árbol de Navidad del Centro Cívico",
@@ -69,7 +74,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades"
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Evento de temporada"
   },
   {
    "t": "LaLa Renca Navideño: villancicos de artistas locales",
@@ -80,7 +86,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Renca",
-   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/"
+   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
+   "tp": "Concierto"
   },
   {
    "t": "Encendido del árbol de Navidad con Luis Jara",
@@ -91,7 +98,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Providencia",
-   "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/luis-jara-concierto-gratis-navidad-providencia-2026_20261201/"
+   "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/luis-jara-concierto-gratis-navidad-providencia-2026_20261201/",
+   "tp": "Evento de temporada"
   },
   {
    "t": "«La Carmela»: homenaje a la Virgen del Carmen",
@@ -104,7 +112,8 @@
    "k": "cul",
    "o": "",
    "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
-   "n": "Inscripción gratuita."
+   "n": "Inscripción gratuita.",
+   "tp": "Teatro"
   },
   {
    "t": "Encendido del gran árbol de Navidad",
@@ -115,7 +124,8 @@
    "g": true,
    "k": "fam",
    "o": "Corporación Cultural de La Reina",
-   "u": "http://www.culturalareina.cl/"
+   "u": "http://www.culturalareina.cl/",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Exposiciones de diciembre en Montecarmelo",
@@ -128,7 +138,8 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "d2": "2026-12-31",
-   "n": "Incluye «Lenguajes del cobre» y «Bellavista: Raíces y Recuerdos»."
+   "n": "Incluye «Lenguajes del cobre» y «Bellavista: Raíces y Recuerdos».",
+   "tp": "Exposición"
   },
   {
    "t": "Piscina Municipal de Maipú abre la temporada con precios rebajados",
@@ -141,7 +152,8 @@
    "k": "out",
    "o": "Municipalidad de Maipú",
    "u": "https://www.chilevision.cl/noticias/te-ayuda/piscina-municipal-de-maipu-ya-tiene-fecha-de-apertura-estos-son-los-descuentos-que-habra-en-diciembre/amp/",
-   "n": "En diciembre la entrada cuesta $2.000 menos para adultos y $1.000 menos para niños."
+   "n": "En diciembre la entrada cuesta $2.000 menos para adultos y $1.000 menos para niños.",
+   "tp": "Deporte"
   },
   {
    "t": "Navidad Entre Barrios: feria navideña de vinos y emprendedores",
@@ -154,7 +166,8 @@
    "n": "Entrada liberada; la degustación se paga aparte.",
    "k": "food",
    "o": "",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Evento gastronómico"
   },
   {
    "t": "Festival Fermenta: fermentos, degustaciones y talleres",
@@ -167,7 +180,8 @@
    "k": "food",
    "o": "MUT",
    "u": "https://www.centralweb.cl/festival-fermenta-llega-por-primera-vez-a-mut-para-celebrar-la-cultura-de-lo-vivo/",
-   "n": "Primera edición: 25 stands, charlas y talleres. Entrada liberada."
+   "n": "Primera edición: 25 stands, charlas y talleres. Entrada liberada.",
+   "tp": "Taller"
   },
   {
    "t": "Ángel Parra Trío",
@@ -179,7 +193,8 @@
    "k": "cul",
    "o": "Municipalidad de Las Condes",
    "u": "https://www.lascondes.cl/vive-las-condes/panorama-mensual/",
-   "n": "Entradas pagadas; descuento con Tarjeta Vecino."
+   "n": "Entradas pagadas; descuento con Tarjeta Vecino.",
+   "tp": "Concierto"
   },
   {
    "t": "Taller Pequeños Chefs: Manos a la chocotorta",
@@ -190,7 +205,8 @@
    "g": null,
    "k": "fam",
    "o": "Municipalidad de Lo Barnechea",
-   "u": "https://lobarnechea.cl/eventos/"
+   "u": "https://lobarnechea.cl/eventos/",
+   "tp": "Taller"
   },
   {
    "t": "Feria Geek",
@@ -201,7 +217,8 @@
    "g": null,
    "k": "fam",
    "o": "Municipalidad de Lo Barnechea",
-   "u": "https://lobarnechea.cl/eventos/"
+   "u": "https://lobarnechea.cl/eventos/",
+   "tp": "Feria"
   },
   {
    "t": "La Navidad Brilla: taller de Cascanueces del Teatro Municipal",
@@ -212,7 +229,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Santiago",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Teatro"
   },
   {
    "t": "Tenencia responsable de perros y gatos",
@@ -224,7 +242,8 @@
    "k": "fam",
    "o": "Municipalidad de Vitacura",
    "u": "https://vitacura.cl/actividades",
-   "n": "Requiere Tarjeta Mi Vita."
+   "n": "Requiere Tarjeta Mi Vita.",
+   "tp": "Mascotas"
   },
   {
    "t": "Mercado Sustentable",
@@ -235,7 +254,8 @@
    "g": true,
    "k": "food",
    "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades"
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Feria"
   },
   {
    "t": "Feria Empart",
@@ -246,7 +266,8 @@
    "g": true,
    "k": "food",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Feria"
   },
   {
    "t": "Mercado Circular especial Navidad",
@@ -257,7 +278,8 @@
    "g": false,
    "k": "shop",
    "o": "",
-   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
+   "tp": "Feria"
   },
   {
    "t": "Maratón de yoga",
@@ -269,7 +291,8 @@
    "n": "Entrada gratuita a través de gam.cl.",
    "k": "out",
    "o": "",
-   "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/"
+   "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/",
+   "tp": "Deporte"
   },
   {
    "t": "Bookish Fest",
@@ -280,7 +303,8 @@
    "g": true,
    "k": "cul",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Concierto"
   },
   {
    "t": "Safari colectivo: feria de artes gráficas",
@@ -292,7 +316,8 @@
    "k": "cul",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-06"
+   "d2": "2026-12-06",
+   "tp": "Feria"
   },
   {
    "t": "Remate literario en Paseo Bulnes",
@@ -303,7 +328,8 @@
    "g": true,
    "k": "cul",
    "o": "",
-   "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/"
+   "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/",
+   "tp": "Feria de libros"
   },
   {
    "t": "Sábado en tu plaza: La Navidad de los juguetes",
@@ -314,7 +340,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades"
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Recorrido guiado por «Cartografías del Multiverso» con Alejandra Musalem",
@@ -327,7 +354,8 @@
    "n": "Inscripción previa, cupos limitados.",
    "k": "cul",
    "o": "",
-   "u": "https://www.ex-ante.cl/cultura/panoramas-diciembre-2026-santiago/"
+   "u": "https://www.ex-ante.cl/cultura/panoramas-diciembre-2026-santiago/",
+   "tp": "Exposición"
   },
   {
    "t": "Recorrido guiado por Montecarmelo",
@@ -338,7 +366,8 @@
    "g": true,
    "k": "cul",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Recorrido patrimonial"
   },
   {
    "t": "FestiAnime Feria Navideña",
@@ -350,7 +379,8 @@
    "n": "No requiere inscripción.",
    "k": "fam",
    "o": "",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Feria"
   },
   {
    "t": "Vive Av. Central",
@@ -361,7 +391,8 @@
    "g": false,
    "k": "fam",
    "o": "",
-   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
+   "tp": "Fiesta de barrio"
   },
   {
    "t": "Water Lantern Festival",
@@ -373,7 +404,8 @@
    "n": "Entradas pagadas.",
    "k": "out",
    "o": "",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Festival"
   },
   {
    "t": "La Navidad Brilla: concierto de la Academia de Formación Musical",
@@ -384,7 +416,8 @@
    "g": true,
    "k": "cul",
    "o": "Municipalidad de Santiago",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Concierto"
   },
   {
    "t": "II Encuentro de Coros",
@@ -395,7 +428,8 @@
    "g": false,
    "k": "cul",
    "o": "",
-   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
+   "tp": "Concierto"
   },
   {
    "t": "Le Marché",
@@ -406,7 +440,8 @@
    "g": true,
    "k": "food",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Feria"
   },
   {
    "t": "Feria Pulsar 2026",
@@ -419,7 +454,8 @@
    "n": "Entradas pagadas por día.",
    "k": "cul",
    "o": "",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Feria"
   },
   {
    "t": "Huechuraba Fest 2026",
@@ -431,7 +467,8 @@
    "n": "Con Gondwana y Quique Neira, Karen Paola, Pablito Pesadilla y Otra Otra.",
    "k": "cul",
    "o": "",
-   "u": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-mejores-panoramas-eventos-y-actividades-para-disfrutar-durante-diciembre/"
+   "u": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-mejores-panoramas-eventos-y-actividades-para-disfrutar-durante-diciembre/",
+   "tp": "Concierto"
   },
   {
    "t": "Quilicura se Ilumina: encendido del árbol de Navidad",
@@ -442,7 +479,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Quilicura",
-   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Fiesta de Navidad: encendido del árbol, El Cascanueces y música en vivo",
@@ -454,7 +492,8 @@
    "k": "fam",
    "o": "Municipalidad de El Bosque",
    "u": "https://www.municipalidadelbosque.cl/cartelera-de-eventos/el-bosque-celebrara-la-fiesta-de-navidad-2026-en-plaza-lo-lillo-con-el-tradicional-encendido-del-arbol-y-musica-en-vivo",
-   "n": "Caravana de personajes, teatro y cierre bailable con La Gran Magia Tropical."
+   "n": "Caravana de personajes, teatro y cierre bailable con La Gran Magia Tropical.",
+   "tp": "Concierto"
   },
   {
    "t": "«The Party»: instalación de Manuel Santelices",
@@ -467,7 +506,8 @@
    "k": "cul",
    "o": "MUT",
    "u": "https://www.elmostrador.cl/cultura/agenda/2026/12/02/instalacion-de-manuel-santelices-en-mercado-urbano-tobalaba/",
-   "n": "Mural y obras del ilustrador chileno; en diciembre habrá tres pop-up shops."
+   "n": "Mural y obras del ilustrador chileno; en diciembre habrá tres pop-up shops.",
+   "tp": "Exposición"
   },
   {
    "t": "Feria Format edición Navidad: arte, diseño y oficios",
@@ -479,7 +519,8 @@
    "g": false,
    "k": "shop",
    "o": "",
-   "u": "https://www.santiagoadicto.cl/agenda-cultural"
+   "u": "https://www.santiagoadicto.cl/agenda-cultural",
+   "tp": "Feria"
   },
   {
    "t": "15ª Fiesta del Barrio Matta",
@@ -490,7 +531,8 @@
    "g": false,
    "k": "fam",
    "o": "",
-   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
+   "tp": "Fiesta de barrio"
   },
   {
    "t": "Teatro: Manual para arruinar la Navidad",
@@ -501,7 +543,8 @@
    "g": true,
    "k": "cul",
    "o": "Municipalidad de Peñalolén",
-   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/"
+   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
+   "tp": "Teatro"
   },
   {
    "t": "Mercado a un metro",
@@ -513,7 +556,8 @@
    "k": "food",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-11"
+   "d2": "2026-12-11",
+   "tp": "Feria"
   },
   {
    "t": "Encendido del árbol de Navidad de Maipú",
@@ -524,7 +568,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Maipú",
-   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/"
+   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Taller Tradición en la mesa: recetas navideñas",
@@ -536,7 +581,8 @@
    "k": "food",
    "o": "Municipalidad de Lo Barnechea",
    "u": "https://lobarnechea.cl/eventos/",
-   "n": "Requiere inscripción."
+   "n": "Requiere inscripción.",
+   "tp": "Taller"
   },
   {
    "t": "Lanzamiento Temporada de Verano 2026–2027",
@@ -547,7 +593,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Bazar de Navidad",
@@ -558,7 +605,8 @@
    "g": true,
    "k": "food",
    "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades"
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Feria"
   },
   {
    "t": "Cuentacuentos: La carta de Papá Noel",
@@ -569,7 +617,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades"
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Actividad infantil"
   },
   {
    "t": "Encendido del árbol de Navidad del Parque Cuauhtémoc",
@@ -580,7 +629,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades"
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Concierto de Navidad Camerata UNAB",
@@ -592,7 +642,8 @@
    "k": "cul",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Cupos limitados; entradas por Ticketmaster o boletería."
+   "n": "Cupos limitados; entradas por Ticketmaster o boletería.",
+   "tp": "Concierto"
   },
   {
    "t": "Ciclo «Tarde de cuerdas»",
@@ -603,7 +654,8 @@
    "g": true,
    "k": "cul",
    "o": "Corporación Cultural de Vitacura",
-   "u": "https://vitacuracultura.cl/"
+   "u": "https://vitacuracultura.cl/",
+   "tp": "Concierto"
   },
   {
    "t": "Navidad Hecha a Mano en el Pueblito Los Dominicos",
@@ -616,7 +668,8 @@
    "k": "fam",
    "o": "Corporación Cultural de Las Condes",
    "u": "https://www.culturallascondes.cl/2026/12/02/navidad-hecha-a-mano/",
-   "n": "Cuentacuentos, villancicos, conciertos, talleres y concurso de Nacimientos Chilenos."
+   "n": "Cuentacuentos, villancicos, conciertos, talleres y concurso de Nacimientos Chilenos.",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Caravanas «Sueños de Navidad» por los barrios",
@@ -628,7 +681,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Maipú",
-   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/"
+   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Teatro: El Principito",
@@ -639,7 +693,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Peñalolén",
-   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/"
+   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
+   "tp": "Teatro"
   },
   {
    "t": "Villancicos de la Orquesta del Teatro Municipal",
@@ -650,7 +705,8 @@
    "g": null,
    "k": "cul",
    "o": "Municipalidad de Santiago",
-   "u": "https://www.munistgo.cl/navidad2026/"
+   "u": "https://www.munistgo.cl/navidad2026/",
+   "tp": "Concierto"
   },
   {
    "t": "Ferias Navideñas Barriales",
@@ -662,7 +718,8 @@
    "g": true,
    "k": "shop",
    "o": "Municipalidad de Renca",
-   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/"
+   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
+   "tp": "Feria"
   },
   {
    "t": "Provillancicos",
@@ -673,7 +730,8 @@
    "g": true,
    "k": "cul",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Concierto"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -684,7 +742,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Renca",
-   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/"
+   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Caminata patrimonial Barrio Bellavista",
@@ -696,7 +755,8 @@
    "k": "out",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Requiere inscripción."
+   "n": "Requiere inscripción.",
+   "tp": "Recorrido patrimonial"
   },
   {
    "t": "Alma de Barro: festival de cerámica",
@@ -708,7 +768,8 @@
    "k": "cul",
    "o": "Corporación Cultural de La Reina",
    "u": "http://www.culturalareina.cl/",
-   "d2": "2026-12-13"
+   "d2": "2026-12-13",
+   "tp": "Feria de diseño"
   },
   {
    "t": "Encendido de árboles navideños",
@@ -719,7 +780,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Peñalolén",
-   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/"
+   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
+   "tp": "Evento de temporada"
   },
   {
    "t": "ULTRA-MAPOCHO: cine en vivo y fiesta electrónica",
@@ -731,7 +793,8 @@
    "k": "cul",
    "o": "MUT",
    "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/ultra-mapocho-llega-al-mut-concierto-visual-y-fiesta-electronica-reviviran-la-historia-del-rio-mapocho_20261202/",
-   "n": "Colectivo CEIS8 y el trío MKRNI. Revisa entradas en la fuente."
+   "n": "Colectivo CEIS8 y el trío MKRNI. Revisa entradas en la fuente.",
+   "tp": "Cine"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -743,7 +806,8 @@
    "k": "fam",
    "o": "",
    "u": "https://meganoticias.cl/tendencias/537057-caravana-navidena-coca-cola-primera-comuna-en-recibirla-fechas-recorrido-23-11-2026.html",
-   "n": "La ruta exacta se publica unos días antes; puede cambiar."
+   "n": "La ruta exacta se publica unos días antes; puede cambiar.",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Navidad en concierto",
@@ -756,7 +820,8 @@
    "o": "Municipalidad de Las Condes",
    "u": "https://www.lascondes.cl/vive-las-condes/panorama-mensual/",
    "d2": "2026-12-13",
-   "n": "Entradas pagadas; descuento con Tarjeta Vecino."
+   "n": "Entradas pagadas; descuento con Tarjeta Vecino.",
+   "tp": "Concierto"
   },
   {
    "t": "Festival Yerba Loca",
@@ -767,7 +832,8 @@
    "g": null,
    "k": "fam",
    "o": "Municipalidad de Lo Barnechea",
-   "u": "https://lobarnechea.cl/eventos/"
+   "u": "https://lobarnechea.cl/eventos/",
+   "tp": "Festival"
   },
   {
    "t": "Bci SportFest Vitacura 2026",
@@ -779,7 +845,8 @@
    "k": "out",
    "o": "Municipalidad de Vitacura",
    "u": "https://vitacura.cl/actividades",
-   "n": "Entradas pagadas; descuento con Tarjeta Mi Vita."
+   "n": "Entradas pagadas; descuento con Tarjeta Mi Vita.",
+   "tp": "Concierto"
   },
   {
    "t": "Patitas al parque",
@@ -790,7 +857,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Mascotas"
   },
   {
    "t": "Festival del Libro Infantil Zig-Zag",
@@ -801,7 +869,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Feria de libros"
   },
   {
    "t": "Cuentacuentos: «Lita y la llave esponjosa»",
@@ -812,7 +881,8 @@
    "g": true,
    "k": "fam",
    "o": "Corporación Cultural de Vitacura",
-   "u": "https://vitacuracultura.cl/"
+   "u": "https://vitacuracultura.cl/",
+   "tp": "Actividad infantil"
   },
   {
    "t": "Feria «Navidad hecha a mano»",
@@ -823,7 +893,8 @@
    "g": true,
    "k": "food",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Feria"
   },
   {
    "t": "Ruta Navideña Barrio Italia",
@@ -834,7 +905,8 @@
    "g": true,
    "k": "food",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Feria"
   },
   {
    "t": "Teatro: El Principito",
@@ -845,7 +917,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Peñalolén",
-   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/"
+   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
+   "tp": "Teatro"
   },
   {
    "t": "Concierto del Coro del Teatro Municipal",
@@ -856,7 +929,8 @@
    "g": null,
    "k": "cul",
    "o": "Municipalidad de Santiago",
-   "u": "https://www.munistgo.cl/navidad2026/"
+   "u": "https://www.munistgo.cl/navidad2026/",
+   "tp": "Concierto"
   },
   {
    "t": "Mercado de Verano del MUT",
@@ -867,7 +941,8 @@
    "g": true,
    "k": "shop",
    "o": "MUT",
-   "u": "https://mut.cl/es/"
+   "u": "https://mut.cl/es/",
+   "tp": "Feria"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -879,7 +954,8 @@
    "k": "fam",
    "o": "",
    "u": "https://meganoticias.cl/tendencias/537057-caravana-navidena-coca-cola-primera-comuna-en-recibirla-fechas-recorrido-23-11-2026.html",
-   "n": "La ruta exacta se publica unos días antes; puede cambiar."
+   "n": "La ruta exacta se publica unos días antes; puede cambiar.",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Parque de Juegos de Navidad",
@@ -891,7 +967,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Maipú",
-   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/"
+   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
+   "tp": "Evento de temporada"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -902,7 +979,8 @@
    "g": true,
    "k": "fam",
    "o": "Municipalidad de Peñalolén",
-   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/"
+   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
+   "tp": "Evento de temporada"
   }
  ]
 }
