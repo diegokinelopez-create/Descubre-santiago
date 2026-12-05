@@ -1,0 +1,88 @@
+{
+ "eventos": [
+  {
+   "t": "Encendido del gran árbol de Navidad",
+   "c": "La Reina",
+   "d": "2026-12-04",
+   "h": "20:00–22:00",
+   "l": "",
+   "g": true,
+   "k": "fam",
+   "o": "Corporación Cultural de La Reina",
+   "u": "http://www.culturalareina.cl/",
+   "tp": "Evento de temporada",
+   "id": "85c4aa5dd8",
+   "archivado": "2026-12-05"
+  },
+  {
+   "t": "Encendido del árbol de Navidad con Luis Jara",
+   "c": "Providencia",
+   "d": "2026-12-04",
+   "h": "20:00",
+   "l": "Frontis del Palacio Falabella",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/luis-jara-concierto-gratis-navidad-providencia-2026_20261201/",
+   "tp": "Evento de temporada",
+   "id": "5b220e42a7",
+   "archivado": "2026-12-05"
+  },
+  {
+   "t": "LaLa Renca Navideño: villancicos de artistas locales",
+   "c": "Renca",
+   "d": "2026-12-04",
+   "h": "19:00",
+   "l": "Parque Las Palmeras",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Renca",
+   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
+   "tp": "Concierto",
+   "id": "1b74d57f4a",
+   "archivado": "2026-12-05"
+  },
+  {
+   "t": "La Navidad Brilla: taller de adornos con material reciclado",
+   "c": "Santiago",
+   "d": "2026-12-04",
+   "h": "10:00",
+   "l": "Biblioteca Nicomedes Guzmán",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Santiago",
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Taller",
+   "id": "02880bf409",
+   "archivado": "2026-12-05"
+  },
+  {
+   "t": "Exposición «Ciudad Imaginada» de Álvaro Bindis",
+   "c": "Vitacura",
+   "d": "2026-12-04",
+   "h": "15:00–19:00",
+   "l": "Lo Matta Cultural, Av. Kennedy 9350",
+   "g": true,
+   "k": "cul",
+   "o": "Municipalidad de Vitacura",
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Exposición",
+   "id": "23f6c13054",
+   "archivado": "2026-12-05"
+  },
+  {
+   "t": "Encendido del árbol de Navidad del Centro Cívico",
+   "c": "Vitacura",
+   "d": "2026-12-04",
+   "h": "18:30–21:00",
+   "l": "Av. Bicentenario con Alonso de Córdova",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Vitacura",
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Evento de temporada",
+   "id": "f760bf2026",
+   "archivado": "2026-12-05"
+  }
+ ]
+}

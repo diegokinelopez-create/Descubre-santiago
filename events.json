@@ -13,19 +13,8 @@
    "o": "Corporación Cultural de La Reina",
    "u": "http://www.culturalareina.cl/",
    "d2": "2026-12-19",
-   "tp": "Taller"
-  },
-  {
-   "t": "Encendido del gran árbol de Navidad",
-   "c": "La Reina",
-   "d": "2026-12-04",
-   "h": "20:00–22:00",
-   "l": "",
-   "g": true,
-   "k": "fam",
-   "o": "Corporación Cultural de La Reina",
-   "u": "http://www.culturalareina.cl/",
-   "tp": "Evento de temporada"
+   "tp": "Taller",
+   "id": "7d8add6d9b"
   },
   {
    "t": "Festival Fermenta: fermentos, degustaciones y talleres",
@@ -39,7 +28,8 @@
    "o": "MUT",
    "u": "https://www.centralweb.cl/festival-fermenta-llega-por-primera-vez-a-mut-para-celebrar-la-cultura-de-lo-vivo/",
    "n": "Primera edición: 25 stands, charlas y talleres. Entrada liberada.",
-   "tp": "Taller"
+   "tp": "Taller",
+   "id": "60692798b7"
   },
   {
    "t": "«La Carmela»: homenaje a la Virgen del Carmen",
@@ -53,7 +43,8 @@
    "o": "",
    "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
    "n": "Inscripción gratuita.",
-   "tp": "Teatro"
+   "tp": "Teatro",
+   "id": "abc049ff6d"
   },
   {
    "t": "Piscina Municipal de Maipú abre la temporada con precios rebajados",
@@ -67,46 +58,8 @@
    "o": "Municipalidad de Maipú",
    "u": "https://www.chilevision.cl/noticias/te-ayuda/piscina-municipal-de-maipu-ya-tiene-fecha-de-apertura-estos-son-los-descuentos-que-habra-en-diciembre/amp/",
    "n": "En diciembre la entrada cuesta $2.000 menos para adultos y $1.000 menos para niños.",
-   "tp": "Deporte"
-  },
-  {
-   "t": "María Mercado",
-   "c": "Providencia",
-   "d": "2026-12-04",
-   "h": "11:00–20:00",
-   "l": "Plaza Patricio Aylwin",
-   "g": true,
-   "k": "food",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-06",
-   "tp": "Feria"
-  },
-  {
-   "t": "Encendido del árbol de Navidad con Luis Jara",
-   "c": "Providencia",
-   "d": "2026-12-04",
-   "h": "20:00",
-   "l": "Frontis del Palacio Falabella",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Providencia",
-   "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/luis-jara-concierto-gratis-navidad-providencia-2026_20261201/",
-   "tp": "Evento de temporada"
-  },
-  {
-   "t": "Exposiciones del Centro Cultural Montecarmelo",
-   "c": "Providencia",
-   "d": "2026-12-04",
-   "h": "9:00–17:30",
-   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
-   "g": true,
-   "k": "cul",
-   "tp": "Exposición",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-31",
-   "n": "«Lenguajes del cobre», «Aquí están las loceras», «Bellavista: raíces y recuerdos» y «Un tiempo sin fin»."
+   "tp": "Deporte",
+   "id": "ab6165bda4"
   },
   {
    "t": "Exposiciones de diciembre en Montecarmelo",
@@ -120,7 +73,37 @@
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "d2": "2026-12-31",
    "n": "Incluye «Lenguajes del cobre» y «Bellavista: Raíces y Recuerdos».",
-   "tp": "Exposición"
+   "tp": "Exposición",
+   "id": "e025790871"
+  },
+  {
+   "t": "Exposiciones del Centro Cultural Montecarmelo",
+   "c": "Providencia",
+   "d": "2026-12-04",
+   "h": "9:00–17:30",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-31",
+   "n": "«Lenguajes del cobre», «Aquí están las loceras», «Bellavista: raíces y recuerdos» y «Un tiempo sin fin».",
+   "id": "0e533058ca"
+  },
+  {
+   "t": "María Mercado",
+   "c": "Providencia",
+   "d": "2026-12-04",
+   "h": "11:00–20:00",
+   "l": "Plaza Patricio Aylwin",
+   "g": true,
+   "k": "food",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-06",
+   "tp": "Feria",
+   "id": "af18d139c7"
   },
   {
    "t": "Cumbre Sin Gluten: la previa navideña",
@@ -133,55 +116,8 @@
    "k": "food",
    "o": "",
    "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
-   "tp": "Evento gastronómico"
-  },
-  {
-   "t": "LaLa Renca Navideño: villancicos de artistas locales",
-   "c": "Renca",
-   "d": "2026-12-04",
-   "h": "19:00",
-   "l": "Parque Las Palmeras",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Renca",
-   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
-   "tp": "Concierto"
-  },
-  {
-   "t": "La Navidad Brilla: taller de adornos con material reciclado",
-   "c": "Santiago",
-   "d": "2026-12-04",
-   "h": "10:00",
-   "l": "Biblioteca Nicomedes Guzmán",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Santiago",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
-   "tp": "Taller"
-  },
-  {
-   "t": "Exposición «Ciudad Imaginada» de Álvaro Bindis",
-   "c": "Vitacura",
-   "d": "2026-12-04",
-   "h": "15:00–19:00",
-   "l": "Lo Matta Cultural, Av. Kennedy 9350",
-   "g": true,
-   "k": "cul",
-   "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades",
-   "tp": "Exposición"
-  },
-  {
-   "t": "Encendido del árbol de Navidad del Centro Cívico",
-   "c": "Vitacura",
-   "d": "2026-12-04",
-   "h": "18:30–21:00",
-   "l": "Av. Bicentenario con Alonso de Córdova",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades",
-   "tp": "Evento de temporada"
+   "tp": "Evento gastronómico",
+   "id": "0bc136df2a"
   },
   {
    "t": "Navidad Entre Barrios: feria navideña de vinos y emprendedores",
@@ -195,7 +131,8 @@
    "k": "food",
    "o": "",
    "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
-   "tp": "Evento gastronómico"
+   "tp": "Evento gastronómico",
+   "id": "1162a29cd1"
   },
   {
    "t": "Mercado Circular especial Navidad",
@@ -207,7 +144,8 @@
    "k": "shop",
    "o": "",
    "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
-   "tp": "Feria"
+   "tp": "Feria",
+   "id": "d2d69c9901"
   },
   {
    "t": "Zumbatón con Rodrigo Díaz",
@@ -220,7 +158,8 @@
    "tp": "Deporte",
    "o": "Conchalí En Movimiento",
    "u": "https://www.instagram.com/p/DgdvTHYtIJf/",
-   "n": "Con stand de salud y evaluaciones físicas. Entrada liberada."
+   "n": "Con stand de salud y evaluaciones físicas. Entrada liberada.",
+   "id": "ba16f65493"
   },
   {
    "t": "Fiesta de Navidad: encendido del árbol, El Cascanueces y música en vivo",
@@ -233,7 +172,8 @@
    "o": "Municipalidad de El Bosque",
    "u": "https://www.municipalidadelbosque.cl/cartelera-de-eventos/el-bosque-celebrara-la-fiesta-de-navidad-2026-en-plaza-lo-lillo-con-el-tradicional-encendido-del-arbol-y-musica-en-vivo",
    "n": "Caravana de personajes, teatro y cierre bailable con La Gran Magia Tropical.",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "b6c8ad8558"
   },
   {
    "t": "Huechuraba Fest 2026",
@@ -246,7 +186,8 @@
    "k": "cul",
    "o": "",
    "u": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-mejores-panoramas-eventos-y-actividades-para-disfrutar-durante-diciembre/",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "b46eed5b57"
   },
   {
    "t": "Cuentacuentos «Caperucita roja y abuelita, detectives privados»",
@@ -258,7 +199,8 @@
    "k": "fam",
    "tp": "Actividad infantil",
    "o": "Corporación Cultural de La Reina",
-   "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/"
+   "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/",
+   "id": "05cd2b86b7"
   },
   {
    "t": "Water Lantern Festival",
@@ -271,7 +213,8 @@
    "k": "out",
    "o": "",
    "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
-   "tp": "Festival"
+   "tp": "Festival",
+   "id": "d627afcb09"
   },
   {
    "t": "II Encuentro de Coros",
@@ -283,20 +226,22 @@
    "k": "cul",
    "o": "",
    "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "090c83e468"
   },
   {
-   "t": "Ángel Parra Trío",
+   "t": "Feria Format edición Navidad: arte, diseño y oficios",
    "c": "Las Condes",
    "d": "2026-12-05",
-   "h": "",
-   "l": "Teatro Municipal de Las Condes",
+   "d2": "2026-12-06",
+   "h": "Sáb y Dom",
+   "l": "Casona patrimonial en Barrio Vaticano Chico",
    "g": false,
-   "k": "cul",
-   "o": "Municipalidad de Las Condes",
-   "u": "https://www.lascondes.cl/vive-las-condes/panorama-mensual/",
-   "n": "Entradas pagadas; descuento con Tarjeta Vecino.",
-   "tp": "Concierto"
+   "k": "shop",
+   "o": "",
+   "u": "https://www.santiagoadicto.cl/agenda-cultural",
+   "tp": "Feria",
+   "id": "7e845f75bb"
   },
   {
    "t": "«The Party»: instalación de Manuel Santelices",
@@ -310,72 +255,22 @@
    "o": "MUT",
    "u": "https://www.elmostrador.cl/cultura/agenda/2026/12/02/instalacion-de-manuel-santelices-en-mercado-urbano-tobalaba/",
    "n": "Mural y obras del ilustrador chileno; en diciembre habrá tres pop-up shops.",
-   "tp": "Exposición"
+   "tp": "Exposición",
+   "id": "f6e646e947"
   },
   {
-   "t": "Feria Format edición Navidad: arte, diseño y oficios",
+   "t": "Ángel Parra Trío",
    "c": "Las Condes",
    "d": "2026-12-05",
-   "d2": "2026-12-06",
-   "h": "Sáb y Dom",
-   "l": "Casona patrimonial en Barrio Vaticano Chico",
+   "h": "",
+   "l": "Teatro Municipal de Las Condes",
    "g": false,
-   "k": "shop",
-   "o": "",
-   "u": "https://www.santiagoadicto.cl/agenda-cultural",
-   "tp": "Feria"
-  },
-  {
-   "t": "Taller Pequeños Chefs: Manos a la chocotorta",
-   "c": "Lo Barnechea",
-   "d": "2026-12-05",
-   "h": "",
-   "l": "Av. El Tranque 10300",
-   "g": null,
-   "k": "fam",
-   "o": "Municipalidad de Lo Barnechea",
-   "u": "https://lobarnechea.cl/eventos/",
-   "tp": "Taller"
-  },
-  {
-   "t": "Feria Geek",
-   "c": "Lo Barnechea",
-   "d": "2026-12-05",
-   "h": "",
-   "l": "Los Patos 13762",
-   "g": null,
-   "k": "fam",
-   "o": "Municipalidad de Lo Barnechea",
-   "u": "https://lobarnechea.cl/eventos/",
-   "tp": "Feria"
-  },
-  {
-   "t": "Obra «La madre del cordero»",
-   "c": "Lo Barnechea",
-   "d": "2026-12-05",
-   "d2": "2026-12-07",
-   "h": "20:00",
-   "l": "Parroquia María Madre de Misericordia",
-   "g": true,
    "k": "cul",
-   "tp": "Teatro",
-   "o": "Corporación Cultural de Lo Barnechea",
-   "u": "https://www.instagram.com/p/DgiAj20kd_P/",
-   "n": "Funciones 4, 5, 6 y 7 de diciembre. Entrada gratuita con inscripción en cclb.cl."
-  },
-  {
-   "t": "Exposición «Ideograma» del Colectivo Malfatti",
-   "c": "Lo Barnechea",
-   "d": "2026-12-05",
-   "d2": "2026-12-31",
-   "h": "Lun a vie 9:00–20:00 · sáb 9:00–13:00",
-   "l": "Centro de las Tradiciones",
-   "g": true,
-   "k": "cul",
-   "tp": "Exposición",
-   "o": "Corporación Cultural de Lo Barnechea",
-   "u": "https://www.instagram.com/p/DgiAj20kd_P/",
-   "n": "Abierta hasta el 18 de marzo. Entrada liberada."
+   "o": "Municipalidad de Las Condes",
+   "u": "https://www.lascondes.cl/vive-las-condes/panorama-mensual/",
+   "n": "Entradas pagadas; descuento con Tarjeta Vecino.",
+   "tp": "Concierto",
+   "id": "092419394c"
   },
   {
    "t": "Exposición «Burchard: trayectoria fundamental»",
@@ -389,7 +284,64 @@
    "tp": "Exposición",
    "o": "Corporación Cultural de Lo Barnechea",
    "u": "https://www.instagram.com/p/DgiAj20kd_P/",
-   "n": "Entrada liberada."
+   "n": "Entrada liberada.",
+   "id": "01c7bfb3d5"
+  },
+  {
+   "t": "Exposición «Ideograma» del Colectivo Malfatti",
+   "c": "Lo Barnechea",
+   "d": "2026-12-05",
+   "d2": "2026-12-31",
+   "h": "Lun a vie 9:00–20:00 · sáb 9:00–13:00",
+   "l": "Centro de las Tradiciones",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Corporación Cultural de Lo Barnechea",
+   "u": "https://www.instagram.com/p/DgiAj20kd_P/",
+   "n": "Abierta hasta el 18 de marzo. Entrada liberada.",
+   "id": "9608b0f7f0"
+  },
+  {
+   "t": "Feria Geek",
+   "c": "Lo Barnechea",
+   "d": "2026-12-05",
+   "h": "",
+   "l": "Los Patos 13762",
+   "g": null,
+   "k": "fam",
+   "o": "Municipalidad de Lo Barnechea",
+   "u": "https://lobarnechea.cl/eventos/",
+   "tp": "Feria",
+   "id": "2399d19a14"
+  },
+  {
+   "t": "Obra «La madre del cordero»",
+   "c": "Lo Barnechea",
+   "d": "2026-12-05",
+   "d2": "2026-12-07",
+   "h": "20:00",
+   "l": "Parroquia María Madre de Misericordia",
+   "g": true,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Corporación Cultural de Lo Barnechea",
+   "u": "https://www.instagram.com/p/DgiAj20kd_P/",
+   "n": "Funciones 4, 5, 6 y 7 de diciembre. Entrada gratuita con inscripción en cclb.cl.",
+   "id": "4eef8b0e52"
+  },
+  {
+   "t": "Taller Pequeños Chefs: Manos a la chocotorta",
+   "c": "Lo Barnechea",
+   "d": "2026-12-05",
+   "h": "",
+   "l": "Av. El Tranque 10300",
+   "g": null,
+   "k": "fam",
+   "o": "Municipalidad de Lo Barnechea",
+   "u": "https://lobarnechea.cl/eventos/",
+   "tp": "Taller",
+   "id": "73a282a458"
   },
   {
    "t": "FestiAnime Feria Navideña",
@@ -402,7 +354,8 @@
    "k": "fam",
    "o": "",
    "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
-   "tp": "Feria"
+   "tp": "Feria",
+   "id": "022bf228e8"
   },
   {
    "t": "Jornadas de adopción de perros y gatos",
@@ -415,7 +368,8 @@
    "k": "fam",
    "tp": "Mascotas",
    "o": "Municipalidad de Macul",
-   "u": "https://www.instagram.com/p/DgkUFziM_EN/"
+   "u": "https://www.instagram.com/p/DgkUFziM_EN/",
+   "id": "2430b7a615"
   },
   {
    "t": "Vive Av. Central",
@@ -427,7 +381,8 @@
    "k": "fam",
    "o": "",
    "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
-   "tp": "Fiesta de barrio"
+   "tp": "Fiesta de barrio",
+   "id": "256fc12ade"
   },
   {
    "t": "Primera Feria Medioambiental Pircana",
@@ -440,147 +395,8 @@
    "tp": "Festival",
    "o": "Comité Ambiental Comunal Pirque",
    "u": "https://www.instagram.com/p/DgilqduEszj/",
-   "n": "Música en vivo (Entre Púas, Chinoy y otros), charlas de ciencia, talleres y marionetas. Entrada liberada."
-  },
-  {
-   "t": "Cuentos en pañales",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "10:00",
-   "l": "Café Literario Parque Bustamante",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Día del Patrimonio Social",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "10:00–13:00",
-   "l": "Plaza de la Aviación",
-   "g": true,
-   "k": "cul",
-   "tp": "Recorrido patrimonial",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
-  },
-  {
-   "t": "Feria Empart",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "10:00–15:00",
-   "l": "Plaza Jacarandá",
-   "g": true,
-   "k": "food",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Feria"
-  },
-  {
-   "t": "Bookish Fest",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00",
-   "l": "Café Literario Parque Balmaceda, Av. Providencia 410",
-   "g": true,
-   "k": "cul",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Concierto"
-  },
-  {
-   "t": "Cuentonautas",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00",
-   "l": "Café Literario Santa Isabel",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Bebés y títeres",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00",
-   "l": "Café Literario Parque Bustamante",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Taller infantil: barriletes tradicionales",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00",
-   "l": "Café Literario Parque Bustamante",
-   "g": true,
-   "k": "fam",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Historias para tocar: arte y libros para la primera infancia",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00",
-   "l": "Café Literario Parque Balmaceda",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Taller de fanzines para adolescentes",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00",
-   "l": "Café Literario Parque Balmaceda",
-   "g": true,
-   "k": "cul",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Laboratorio de conservación y narrativas fotográficas",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00",
-   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
-   "g": true,
-   "k": "cul",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Memorias a través de la imagen: cine documental autobiográfico",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00",
-   "l": "Biblioteca Municipal (Manuel Montt 101)",
-   "g": true,
-   "k": "cul",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "n": "Música en vivo (Entre Púas, Chinoy y otros), charlas de ciencia, talleres y marionetas. Entrada liberada.",
+   "id": "39d32dcf7d"
   },
   {
    "t": "1ª Feria Comunal de la Niñez",
@@ -593,7 +409,253 @@
    "tp": "Panorama familiar",
    "o": "Dideco Providencia",
    "u": "https://providencia.cl/provi/explora/noticias/municipalidad/primera-feria-comunal-de-la-ninez",
-   "n": "Show de magia y títeres, globos y pintacaritas, juegos inflables, atriles para pintar, clínica veterinaria de juego, Orfeón de Carabineros y stands de fundaciones. Consultas: @didecoprovi."
+   "n": "Show de magia y títeres, globos y pintacaritas, juegos inflables, atriles para pintar, clínica veterinaria de juego, Orfeón de Carabineros y stands de fundaciones. Consultas: @didecoprovi.",
+   "id": "34cbdad7ec"
+  },
+  {
+   "t": "Bazar Navideño +60",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "10:00–14:30",
+   "l": "Espacio Mayor Diego de Almagro",
+   "g": false,
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "n": "También el sábado 12 de diciembre en el CIAM Diego de Almagro.",
+   "id": "5efce77786"
+  },
+  {
+   "t": "Bebés y títeres",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "be2457a25e"
+  },
+  {
+   "t": "Bookish Fest",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Parque Balmaceda, Av. Providencia 410",
+   "g": true,
+   "k": "cul",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Concierto",
+   "id": "d043515858"
+  },
+  {
+   "t": "Conversatorio LDP Magazine «Ruido interior»",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Biblioteca Municipal (Manuel Montt 101)",
+   "g": true,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "35b6ed0394"
+  },
+  {
+   "t": "Cuentacuentos musicales",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Se repite el viernes 11 a las 16:00. Con inscripción.",
+   "id": "fe06839229"
+  },
+  {
+   "t": "Cuentonautas",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "6712ae31f6"
+  },
+  {
+   "t": "Cuentos en pañales",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "10:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "90a82791e7"
+  },
+  {
+   "t": "Día del Patrimonio Social",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "10:00–13:00",
+   "l": "Plaza de la Aviación",
+   "g": true,
+   "k": "cul",
+   "tp": "Recorrido patrimonial",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "id": "d8b44012c8"
+  },
+  {
+   "t": "Feria Empart",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "10:00–15:00",
+   "l": "Plaza Jacarandá",
+   "g": true,
+   "k": "food",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Feria",
+   "id": "bb3f990c7d"
+  },
+  {
+   "t": "Historias para tocar: arte y libros para la primera infancia",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "0785c68885"
+  },
+  {
+   "t": "Laboratorio de conservación y narrativas fotográficas",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "cb12a58c13"
+  },
+  {
+   "t": "Le Marché",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "9:00–15:00",
+   "l": "Calle Pintor Casanova",
+   "g": true,
+   "k": "food",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Feria",
+   "id": "5bfa0f03e4"
+  },
+  {
+   "t": "Memorias a través de la imagen: cine documental autobiográfico",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Biblioteca Municipal (Manuel Montt 101)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "e1267ddb1e"
+  },
+  {
+   "t": "Mi historia en colores: taller de narrativa visual",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "3b2ce1446a"
+  },
+  {
+   "t": "Mi primer libro ilustrado",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "f808633161"
+  },
+  {
+   "t": "Presentación del libro «La revolución de las viejas pascueras»",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "id": "2cb48e02c6"
+  },
+  {
+   "t": "Presentación del libro «Yo soy grande, yo soy pequeña»",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "12:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "id": "5910a5fd1a"
+  },
+  {
+   "t": "Recorrido guiado por Montecarmelo",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "12:30 y 16:30",
+   "l": "Centro Cultural Montecarmelo, Bellavista 0594",
+   "g": true,
+   "k": "cul",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Recorrido patrimonial",
+   "id": "02b8ac23bf"
   },
   {
    "t": "Safari colectivo: feria de artes gráficas",
@@ -606,7 +668,8 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "d2": "2026-12-06",
-   "tp": "Feria"
+   "tp": "Feria",
+   "id": "f72c616850"
   },
   {
    "t": "Safari colectivo: feria de diseño en los parques",
@@ -620,69 +683,8 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "d2": "2026-12-06",
-   "n": "Vuelve el 19 y 20 de diciembre."
-  },
-  {
-   "t": "Presentación del libro «Yo soy grande, yo soy pequeña»",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "12:00",
-   "l": "Café Literario Santa Isabel",
-   "g": true,
-   "k": "cul",
-   "tp": "Feria de libros",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
-  },
-  {
-   "t": "Recorrido guiado por Montecarmelo",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "12:30 y 16:30",
-   "l": "Centro Cultural Montecarmelo, Bellavista 0594",
-   "g": true,
-   "k": "cul",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Recorrido patrimonial"
-  },
-  {
-   "t": "Presentación del libro «La revolución de las viejas pascueras»",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "16:00",
-   "l": "Café Literario Santa Isabel",
-   "g": true,
-   "k": "cul",
-   "tp": "Feria de libros",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
-  },
-  {
-   "t": "Mi primer libro ilustrado",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "16:00",
-   "l": "Café Literario Parque Balmaceda",
-   "g": true,
-   "k": "fam",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Taller familiar: diseñemos códices mesoamericanos",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "16:00",
-   "l": "Café Literario Parque Bustamante",
-   "g": true,
-   "k": "fam",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "n": "Vuelve el 19 y 20 de diciembre.",
+   "id": "75b290632c"
   },
   {
    "t": "Taller Ghanawi: canto oriental",
@@ -695,46 +697,22 @@
    "tp": "Taller",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "n": "Con inscripción.",
+   "id": "c2c3337fea"
   },
   {
-   "t": "Conversatorio LDP Magazine «Ruido interior»",
+   "t": "Taller de fanzines para adolescentes",
    "c": "Providencia",
    "d": "2026-12-05",
-   "h": "16:00",
-   "l": "Biblioteca Municipal (Manuel Montt 101)",
-   "g": true,
-   "k": "cul",
-   "tp": "Actividad municipal",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Mi historia en colores: taller de narrativa visual",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "16:00",
-   "l": "Café Literario Santa Isabel",
+   "h": "11:00",
+   "l": "Café Literario Parque Balmaceda",
    "g": true,
    "k": "cul",
    "tp": "Taller",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Cuentacuentos musicales",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "16:00",
-   "l": "Café Literario Parque Balmaceda",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Se repite el viernes 11 a las 16:00. Con inscripción."
+   "n": "Con inscripción.",
+   "id": "124735b4ae"
   },
   {
    "t": "Taller de libro ilustrado pop-up",
@@ -747,7 +725,36 @@
    "tp": "Taller",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "n": "Con inscripción.",
+   "id": "8be1047b02"
+  },
+  {
+   "t": "Taller familiar: diseñemos códices mesoamericanos",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "e7a915ecaf"
+  },
+  {
+   "t": "Taller infantil: barriletes tradicionales",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "c5caac159b"
   },
   {
    "t": "Viva los 70, 80 y 90",
@@ -759,32 +766,8 @@
    "k": "fam",
    "tp": "Fiesta y vida nocturna",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
-  },
-  {
-   "t": "Le Marché",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "9:00–15:00",
-   "l": "Calle Pintor Casanova",
-   "g": true,
-   "k": "food",
-   "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Feria"
-  },
-  {
-   "t": "Bazar Navideño +60",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "10:00–14:30",
-   "l": "Espacio Mayor Diego de Almagro",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
-   "n": "También el sábado 12 de diciembre en el CIAM Diego de Almagro."
+   "id": "597c5309a5"
   },
   {
    "t": "Quilicura se Ilumina: encendido del árbol de Navidad",
@@ -796,7 +779,8 @@
    "k": "fam",
    "o": "Municipalidad de Quilicura",
    "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
-   "tp": "Evento de temporada"
+   "tp": "Evento de temporada",
+   "id": "ba40fa9616"
   },
   {
    "t": "Festival de Villancicos Folclóricos",
@@ -809,7 +793,8 @@
    "tp": "Música en vivo",
    "o": "Municipalidad de Quinta Normal",
    "u": "https://www.instagram.com/p/DgiXot7mNe5/",
-   "n": "Entrada liberada."
+   "n": "Entrada liberada.",
+   "id": "434b432ee9"
   },
   {
    "t": "Vive Bellavista: feria navideña de arte y emprendimiento",
@@ -822,7 +807,8 @@
    "tp": "Feria navideña",
    "o": "Municipalidad de Recoleta",
    "u": "https://www.instagram.com/p/DgiVSCzBZ5d/",
-   "n": "Talleres, visita del Viejito Pascuero y espectáculo de luces."
+   "n": "Talleres, visita del Viejito Pascuero y espectáculo de luces.",
+   "id": "1b4b25b5ca"
   },
   {
    "t": "Masterclass de gimnasia rítmica con la campeona olímpica Darja Varfolomeev",
@@ -835,70 +821,21 @@
    "tp": "Deporte",
    "o": "Municipalidad de San Miguel",
    "u": "https://www.instagram.com/p/DgfzkybKTpR/",
-   "n": "Clase para 80 jóvenes gimnastas; entrada gratuita."
+   "n": "Clase para 80 jóvenes gimnastas; entrada gratuita.",
+   "id": "6ee8d24072"
   },
   {
-   "t": "La Navidad Brilla: taller de Cascanueces del Teatro Municipal",
+   "t": "15ª Fiesta del Barrio Matta",
    "c": "Santiago",
    "d": "2026-12-05",
-   "h": "10:00",
-   "l": "Museo de Santiago Casa Colorada",
-   "g": true,
+   "h": "Sábado",
+   "l": "Centro Comunitario Michelle Bachelet (Ventura Lavalle 470)",
+   "g": false,
    "k": "fam",
-   "o": "Municipalidad de Santiago",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
-   "tp": "Teatro"
-  },
-  {
-   "t": "Maratón de yoga",
-   "c": "Santiago",
-   "d": "2026-12-05",
-   "h": "10:00–17:15",
-   "l": "Centro GAM, Alameda 227",
-   "g": true,
-   "n": "Entrada gratuita a través de gam.cl.",
-   "k": "out",
    "o": "",
-   "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/",
-   "tp": "Deporte"
-  },
-  {
-   "t": "Remate literario en Paseo Bulnes",
-   "c": "Santiago",
-   "d": "2026-12-05",
-   "h": "11:00–20:00",
-   "l": "Librería FCE Gonzalo Rojas, Paseo Bulnes 152",
-   "g": true,
-   "k": "cul",
-   "o": "",
-   "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/",
-   "tp": "Feria de libros"
-  },
-  {
-   "t": "Recorrido guiado por «Cartografías del Multiverso» con Alejandra Musalem",
-   "c": "Santiago",
-   "d": "2026-12-05",
-   "d2": "2026-12-06",
-   "h": "12:30",
-   "l": "Factoría Franklin, Franklin 741",
-   "g": true,
-   "n": "Inscripción previa, cupos limitados.",
-   "k": "cul",
-   "o": "",
-   "u": "https://www.ex-ante.cl/cultura/panoramas-diciembre-2026-santiago/",
-   "tp": "Exposición"
-  },
-  {
-   "t": "La Navidad Brilla: concierto de la Academia de Formación Musical",
-   "c": "Santiago",
-   "d": "2026-12-05",
-   "h": "18:00",
-   "l": "Iglesia Dulce Nombre de María",
-   "g": true,
-   "k": "cul",
-   "o": "Municipalidad de Santiago",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
-   "tp": "Concierto"
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
+   "tp": "Fiesta de barrio",
+   "id": "53a9926ba3"
   },
   {
    "t": "Feria Pulsar 2026",
@@ -912,19 +849,102 @@
    "k": "cul",
    "o": "",
    "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
-   "tp": "Feria"
+   "tp": "Feria",
+   "id": "6b567fec98"
   },
   {
-   "t": "15ª Fiesta del Barrio Matta",
+   "t": "La Navidad Brilla: concierto de la Academia de Formación Musical",
    "c": "Santiago",
    "d": "2026-12-05",
-   "h": "Sábado",
-   "l": "Centro Comunitario Michelle Bachelet (Ventura Lavalle 470)",
-   "g": false,
+   "h": "18:00",
+   "l": "Iglesia Dulce Nombre de María",
+   "g": true,
+   "k": "cul",
+   "o": "Municipalidad de Santiago",
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Concierto",
+   "id": "998a2db66d"
+  },
+  {
+   "t": "La Navidad Brilla: taller de Cascanueces del Teatro Municipal",
+   "c": "Santiago",
+   "d": "2026-12-05",
+   "h": "10:00",
+   "l": "Museo de Santiago Casa Colorada",
+   "g": true,
    "k": "fam",
+   "o": "Municipalidad de Santiago",
+   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
+   "tp": "Teatro",
+   "id": "5d3f0ad802"
+  },
+  {
+   "t": "Maratón de yoga",
+   "c": "Santiago",
+   "d": "2026-12-05",
+   "h": "10:00–17:15",
+   "l": "Centro GAM, Alameda 227",
+   "g": true,
+   "n": "Entrada gratuita a través de gam.cl.",
+   "k": "out",
    "o": "",
-   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
-   "tp": "Fiesta de barrio"
+   "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/",
+   "tp": "Deporte",
+   "id": "2131301176"
+  },
+  {
+   "t": "Recorrido guiado por «Cartografías del Multiverso» con Alejandra Musalem",
+   "c": "Santiago",
+   "d": "2026-12-05",
+   "d2": "2026-12-06",
+   "h": "12:30",
+   "l": "Factoría Franklin, Franklin 741",
+   "g": true,
+   "n": "Inscripción previa, cupos limitados.",
+   "k": "cul",
+   "o": "",
+   "u": "https://www.ex-ante.cl/cultura/panoramas-diciembre-2026-santiago/",
+   "tp": "Exposición",
+   "id": "24b684a58b"
+  },
+  {
+   "t": "Remate literario en Paseo Bulnes",
+   "c": "Santiago",
+   "d": "2026-12-05",
+   "h": "11:00–20:00",
+   "l": "Librería FCE Gonzalo Rojas, Paseo Bulnes 152",
+   "g": true,
+   "k": "cul",
+   "o": "",
+   "u": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-5-y-6-de-diciembre/",
+   "tp": "Feria de libros",
+   "id": "de2828c41d"
+  },
+  {
+   "t": "Mercado Sustentable",
+   "c": "Vitacura",
+   "d": "2026-12-05",
+   "h": "10:00–14:00",
+   "l": "Parque Cuauhtémoc (acceso por Fernando de Argüello)",
+   "g": true,
+   "k": "food",
+   "o": "Municipalidad de Vitacura",
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Feria",
+   "id": "c41ba8df2f"
+  },
+  {
+   "t": "Sábado en tu plaza: La Navidad de los juguetes",
+   "c": "Vitacura",
+   "d": "2026-12-05",
+   "h": "12:00–13:00",
+   "l": "Plaza Honduras, Montana con Wisconsin",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Vitacura",
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Evento de temporada",
+   "id": "eace22ce45"
   },
   {
    "t": "Tenencia responsable de perros y gatos",
@@ -937,31 +957,8 @@
    "o": "Municipalidad de Vitacura",
    "u": "https://vitacura.cl/actividades",
    "n": "Requiere Tarjeta Mi Vita.",
-   "tp": "Mascotas"
-  },
-  {
-   "t": "Mercado Sustentable",
-   "c": "Vitacura",
-   "d": "2026-12-05",
-   "h": "10:00–14:00",
-   "l": "Parque Cuauhtémoc (acceso por Fernando de Argüello)",
-   "g": true,
-   "k": "food",
-   "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades",
-   "tp": "Feria"
-  },
-  {
-   "t": "Sábado en tu plaza: La Navidad de los juguetes",
-   "c": "Vitacura",
-   "d": "2026-12-05",
-   "h": "12:00–13:00",
-   "l": "Plaza Honduras, Montana con Wisconsin",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades",
-   "tp": "Evento de temporada"
+   "tp": "Mascotas",
+   "id": "bf69f1793f"
   },
   {
    "t": "Mercado Ñuñoa Juega: juegos de mesa inéditos",
@@ -973,7 +970,8 @@
    "k": "fam",
    "tp": "Feria",
    "o": "Corporación Cultural de Ñuñoa",
-   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/"
+   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/",
+   "id": "bb7035545d"
   },
   {
    "t": "Celebración del Día de las Personas Migrantes",
@@ -986,7 +984,8 @@
    "tp": "Celebración comunal",
    "o": "Municipalidad de La Granja",
    "u": "https://www.instagram.com/p/DgkY9cazgSY/",
-   "n": "Gastronomía, música y espectáculos."
+   "n": "Gastronomía, música y espectáculos.",
+   "id": "d9794b63ef"
   },
   {
    "t": "Misa a la chilena",
@@ -998,7 +997,8 @@
    "k": "cul",
    "tp": "Música en vivo",
    "o": "Corporación Cultural de Lo Barnechea",
-   "u": "https://www.instagram.com/p/DgiAj20kd_P/"
+   "u": "https://www.instagram.com/p/DgiAj20kd_P/",
+   "id": "f00838a43a"
   },
   {
    "t": "Maipú Ciudad Viva: BiciVías, zumba y yoga",
@@ -1011,7 +1011,8 @@
    "tp": "Deporte",
    "o": "Municipalidad de Maipú",
    "u": "https://www.instagram.com/p/DgkOv-hoMJn/",
-   "n": "Todos los domingos: pedalear, caminar o correr por Los Pajaritos; zumba y yoga en la plaza y funcional en el cerro."
+   "n": "Todos los domingos: pedalear, caminar o correr por Los Pajaritos; zumba y yoga en la plaza y funcional en el cerro.",
+   "id": "d34391e108"
   },
   {
    "t": "Teatro: Manual para arruinar la Navidad",
@@ -1023,7 +1024,8 @@
    "k": "cul",
    "o": "Municipalidad de Peñalolén",
    "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
-   "tp": "Teatro"
+   "tp": "Teatro",
+   "id": "8f37e88589"
   },
   {
    "t": "Caravana navideña «Quilicura se ilumina»",
@@ -1037,7 +1039,8 @@
    "tp": "Evento de temporada",
    "o": "Corporación Cultural de Quilicura",
    "u": "https://www.instagram.com/p/DgQe2KUmDFN/",
-   "n": "Con el Viejito Pascuero y show de la Compañía OtroArte. Recorrido por villa en @muniquilicura."
+   "n": "Con el Viejito Pascuero y show de la Compañía OtroArte. Recorrido por villa en @muniquilicura.",
+   "id": "d5dc1297de"
   },
   {
    "t": "Jornada por la Memoria y la Defensa del Cerro Chena",
@@ -1050,7 +1053,8 @@
    "tp": "Actividad municipal",
    "o": "Municipalidad de San Bernardo",
    "u": "https://www.instagram.com/p/Dgkf-cghAbs/",
-   "n": "Feria de organizaciones, conversatorios, poesía y concierto del Coro Amulén. Entrada liberada."
+   "n": "Feria de organizaciones, conversatorios, poesía y concierto del Coro Amulén. Entrada liberada.",
+   "id": "4f3292058b"
   },
   {
    "t": "Gran celebración navideña con las Huntrix",
@@ -1063,7 +1067,8 @@
    "tp": "Evento de temporada",
    "o": "Municipalidad de San Joaquín",
    "u": "https://www.instagram.com/p/Dginvh8seQr/",
-   "n": "Feria de emprendedores, shows, juegos inflables y musical infantil."
+   "n": "Feria de emprendedores, shows, juegos inflables y musical infantil.",
+   "id": "808505cbc0"
   },
   {
    "t": "«Luz, magia y Navidad»: concierto de Nico Ruiz",
@@ -1076,7 +1081,8 @@
    "tp": "Concierto",
    "o": "Corporación de Fomento de La Florida",
    "u": "https://www.instagram.com/p/DgI9mhiBkr3/",
-   "n": "Entradas gratis para vecinos de La Florida (máx. 2 por adulto), canjeando en el link de @fomentolaflorida."
+   "n": "Entradas gratis para vecinos de La Florida (máx. 2 por adulto), canjeando en el link de @fomentolaflorida.",
+   "id": "654ed01f37"
   },
   {
    "t": "Cine navideño en tu plaza",
@@ -1089,7 +1095,8 @@
    "tp": "Cine al aire libre",
    "o": "Municipalidad de Las Condes",
    "u": "https://www.instagram.com/p/DgkamJJGw27/",
-   "n": "Primera función del ciclo; el resto de la programación está en lascondes.cl."
+   "n": "Primera función del ciclo; el resto de la programación está en lascondes.cl.",
+   "id": "597dd7049b"
   },
   {
    "t": "La magia de lo cotidiano: narración, creatividad e ilusionismo",
@@ -1102,7 +1109,8 @@
    "tp": "Taller",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "n": "Con inscripción.",
+   "id": "479a3c25c7"
   },
   {
    "t": "Mercado a un metro",
@@ -1115,7 +1123,8 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "d2": "2026-12-11",
-   "tp": "Feria"
+   "tp": "Feria",
+   "id": "97ce1cbd3b"
   },
   {
    "t": "Inauguración de la Feria Navideña de Independencia",
@@ -1128,7 +1137,8 @@
    "tp": "Feria navideña",
    "o": "Municipalidad de Independencia",
    "u": "https://www.instagram.com/p/DggIf5Ln7cm/",
-   "n": "Villancicos, cuentacuentos y visita del Viejito Pascuero."
+   "n": "Villancicos, cuentacuentos y visita del Viejito Pascuero.",
+   "id": "0d0acf7e2a"
   },
   {
    "t": "Encendido del árbol de Navidad de Maipú",
@@ -1140,7 +1150,8 @@
    "k": "fam",
    "o": "Municipalidad de Maipú",
    "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
-   "tp": "Evento de temporada"
+   "tp": "Evento de temporada",
+   "id": "e7a04476c9"
   },
   {
    "t": "Raíces de Lourdes: feria de artesanos",
@@ -1152,7 +1163,8 @@
    "k": "shop",
    "tp": "Feria artesanal",
    "o": "Municipalidad de Quinta Normal",
-   "u": "https://www.instagram.com/p/DgiXot7mNe5/"
+   "u": "https://www.instagram.com/p/DgiXot7mNe5/",
+   "id": "8a653fd152"
   },
   {
    "t": "Día de los Derechos Humanos: conmemoración en el Gimnasio Municipal",
@@ -1165,7 +1177,8 @@
    "tp": "Actividad municipal",
    "o": "Municipalidad y Corporación Cultural de Estación Central",
    "u": "https://www.instagram.com/p/DgijaVClXBh/",
-   "n": "Incluye la apertura del expediente para declarar el sitio de memoria como Monumento Histórico."
+   "n": "Incluye la apertura del expediente para declarar el sitio de memoria como Monumento Histórico.",
+   "id": "15cfd9ed52"
   },
   {
    "t": "Encendido del árbol de Navidad de Plaza Chacabuco",
@@ -1178,7 +1191,8 @@
    "tp": "Evento de temporada",
    "o": "Municipalidad de Independencia",
    "u": "https://www.instagram.com/p/DgklpHxFUlT/",
-   "n": "Show artístico y visita del Viejito Pascuero."
+   "n": "Show artístico y visita del Viejito Pascuero.",
+   "id": "2b5f0b7aa0"
   },
   {
    "t": "Navidad Hecha a Mano en el Pueblito Los Dominicos",
@@ -1192,7 +1206,8 @@
    "o": "Corporación Cultural de Las Condes",
    "u": "https://www.culturallascondes.cl/2026/12/02/navidad-hecha-a-mano/",
    "n": "Cuentacuentos, villancicos, conciertos, talleres y concurso de Nacimientos Chilenos.",
-   "tp": "Evento de temporada"
+   "tp": "Evento de temporada",
+   "id": "873c51c817"
   },
   {
    "t": "Taller Tradición en la mesa: recetas navideñas",
@@ -1205,7 +1220,8 @@
    "o": "Municipalidad de Lo Barnechea",
    "u": "https://lobarnechea.cl/eventos/",
    "n": "Requiere inscripción.",
-   "tp": "Taller"
+   "tp": "Taller",
+   "id": "41ac7e1557"
   },
   {
    "t": "Mercadito Navideño de emprendedores",
@@ -1218,7 +1234,8 @@
    "k": "shop",
    "tp": "Feria navideña",
    "o": "Municipalidad de Lo Espejo",
-   "u": "https://www.instagram.com/p/Dgkcgi8j1IT/"
+   "u": "https://www.instagram.com/p/Dgkcgi8j1IT/",
+   "id": "b92ee08075"
   },
   {
    "t": "Caravanas «Sueños de Navidad» por los barrios",
@@ -1231,58 +1248,8 @@
    "k": "fam",
    "o": "Municipalidad de Maipú",
    "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
-   "tp": "Evento de temporada"
-  },
-  {
-   "t": "Lanzamiento Temporada de Verano 2026–2027",
-   "c": "Providencia",
-   "d": "2026-12-09",
-   "h": "10:00–17:00",
-   "l": "Plaza Italia (salida Metro Baquedano)",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Evento de temporada"
-  },
-  {
-   "t": "Fauna chilena en origami",
-   "c": "Providencia",
-   "d": "2026-12-09",
-   "h": "16:00",
-   "l": "Café Literario Parque Bustamante",
-   "g": true,
-   "k": "fam",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Crea tu corona navideña",
-   "c": "Providencia",
-   "d": "2026-12-09",
-   "h": "16:00",
-   "l": "Café Literario Parque Balmaceda",
-   "g": true,
-   "k": "fam",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Entrega de la Distinción Letras de Chile 2026",
-   "c": "Providencia",
-   "d": "2026-12-09",
-   "h": "18:30",
-   "l": "Café Literario Parque Balmaceda",
-   "g": true,
-   "k": "cul",
-   "tp": "Actividad municipal",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "tp": "Evento de temporada",
+   "id": "2ccb2159fa"
   },
   {
    "t": "Concierto de Navidad Camerata UNAB",
@@ -1295,7 +1262,63 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "n": "Cupos limitados; entradas por Ticketmaster o boletería.",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "a1b0e78ba4"
+  },
+  {
+   "t": "Crea tu corona navideña",
+   "c": "Providencia",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "e551d5dd05"
+  },
+  {
+   "t": "Entrega de la Distinción Letras de Chile 2026",
+   "c": "Providencia",
+   "d": "2026-12-09",
+   "h": "18:30",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "489ba5006a"
+  },
+  {
+   "t": "Fauna chilena en origami",
+   "c": "Providencia",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "f1f97dc9a8"
+  },
+  {
+   "t": "Lanzamiento Temporada de Verano 2026–2027",
+   "c": "Providencia",
+   "d": "2026-12-09",
+   "h": "10:00–17:00",
+   "l": "Plaza Italia (salida Metro Baquedano)",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Evento de temporada",
+   "id": "bdcda69dc3"
   },
   {
    "t": "Prueba masiva de fútbol de Universidad de Chile",
@@ -1308,7 +1331,8 @@
    "tp": "Deporte",
    "o": "Municipalidad de San Ramón",
    "u": "https://www.instagram.com/p/DgiIH_qkcHw/",
-   "n": "Para niños y jóvenes; desde las 11:00 la categoría 2014–2015. Horarios del resto en @municipalidadsanramon."
+   "n": "Para niños y jóvenes; desde las 11:00 la categoría 2014–2015. Horarios del resto en @municipalidadsanramon.",
+   "id": "328d682f46"
   },
   {
    "t": "Bazar de Navidad",
@@ -1320,31 +1344,8 @@
    "k": "food",
    "o": "Municipalidad de Vitacura",
    "u": "https://vitacura.cl/actividades",
-   "tp": "Feria"
-  },
-  {
-   "t": "Cuentacuentos: La carta de Papá Noel",
-   "c": "Vitacura",
-   "d": "2026-12-09",
-   "h": "17:00–18:00",
-   "l": "Biblioteca de Vitacura, Av. San Josemaría Escrivá de Balaguer 6420",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades",
-   "tp": "Actividad infantil"
-  },
-  {
-   "t": "Encendido del árbol de Navidad del Parque Cuauhtémoc",
-   "c": "Vitacura",
-   "d": "2026-12-09",
-   "h": "19:00–21:00",
-   "l": "Parque Cuauhtémoc",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Vitacura",
-   "u": "https://vitacura.cl/actividades",
-   "tp": "Evento de temporada"
+   "tp": "Feria",
+   "id": "3a37daa1c5"
   },
   {
    "t": "Ciclo «Tarde de cuerdas»",
@@ -1356,7 +1357,34 @@
    "k": "cul",
    "o": "Corporación Cultural de Vitacura",
    "u": "https://vitacuracultura.cl/",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "7f89a94d13"
+  },
+  {
+   "t": "Cuentacuentos: La carta de Papá Noel",
+   "c": "Vitacura",
+   "d": "2026-12-09",
+   "h": "17:00–18:00",
+   "l": "Biblioteca de Vitacura, Av. San Josemaría Escrivá de Balaguer 6420",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Vitacura",
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Actividad infantil",
+   "id": "3d6bc788d1"
+  },
+  {
+   "t": "Encendido del árbol de Navidad del Parque Cuauhtémoc",
+   "c": "Vitacura",
+   "d": "2026-12-09",
+   "h": "19:00–21:00",
+   "l": "Parque Cuauhtémoc",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Vitacura",
+   "u": "https://vitacura.cl/actividades",
+   "tp": "Evento de temporada",
+   "id": "14d2c5bf04"
   },
   {
    "t": "Ñuñoa Piensa: actualidad internacional con Alberto Rojas",
@@ -1368,7 +1396,8 @@
    "k": "cul",
    "tp": "Actividad municipal",
    "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "id": "bf7ca64dd6"
   },
   {
    "t": "Ciclo de cine navideño infantil",
@@ -1382,7 +1411,8 @@
    "tp": "Actividad infantil",
    "o": "Biblioteca Fatema Mernissi",
    "u": "https://www.instagram.com/p/DgdXzvipdQ2/",
-   "n": "Miércoles 10: Get Santa · miércoles 17: película sorpresa. Entrada gratuita."
+   "n": "Miércoles 10: Get Santa · miércoles 17: película sorpresa. Entrada gratuita.",
+   "id": "28c995b9d0"
   },
   {
    "t": "Exposición «Derechos humanos, humanos derechos» de Guillo",
@@ -1395,7 +1425,8 @@
    "tp": "Exposición",
    "o": "Municipalidad y Corporación Cultural de Estación Central",
    "u": "https://www.instagram.com/p/DgijaVClXBh/",
-   "n": "Retrospectiva de humor gráfico con 44 ilustraciones."
+   "n": "Retrospectiva de humor gráfico con 44 ilustraciones.",
+   "id": "0ccd197576"
   },
   {
    "t": "Taller abierto: muestra de artes visuales y manualidades",
@@ -1408,7 +1439,8 @@
    "tp": "Exposición",
    "o": "Corporación Cultural de La Reina",
    "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/",
-   "d2": "2026-12-11"
+   "d2": "2026-12-11",
+   "id": "de7403df83"
   },
   {
    "t": "Conciertos de Navidad de la Orquesta Juvenil de Lo Barnechea",
@@ -1422,7 +1454,8 @@
    "tp": "Concierto",
    "o": "Corporación Cultural de Lo Barnechea",
    "u": "https://www.instagram.com/p/DgiAj20kd_P/",
-   "n": "Presentaciones el 10, 11, 14, 15 y 16; concierto de Navidad OJLB el sábado 12 a las 19:00. Entrada liberada."
+   "n": "Presentaciones el 10, 11, 14, 15 y 16; concierto de Navidad OJLB el sábado 12 a las 19:00. Entrada liberada.",
+   "id": "225ea65786"
   },
   {
    "t": "Obra «Gaudí»",
@@ -1436,7 +1469,8 @@
    "tp": "Teatro",
    "o": "Corporación Cultural de Lo Barnechea",
    "u": "https://www.instagram.com/p/DgiAj20kd_P/",
-   "n": "Entrada gratuita con inscripción en cclb.cl."
+   "n": "Entrada gratuita con inscripción en cclb.cl.",
+   "id": "2add327818"
   },
   {
    "t": "Teatro: El Principito",
@@ -1448,46 +1482,8 @@
    "k": "fam",
    "o": "Municipalidad de Peñalolén",
    "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
-   "tp": "Teatro"
-  },
-  {
-   "t": "Taller «Crea tu propia locita»",
-   "c": "Providencia",
-   "d": "2026-12-10",
-   "h": "15:00",
-   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
-   "g": true,
-   "k": "cul",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Taller de tapicería: miniatura textil",
-   "c": "Providencia",
-   "d": "2026-12-10",
-   "h": "15:00",
-   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
-   "g": true,
-   "k": "cul",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Cuento «El dragón furioso», sobre terremotos y maremotos",
-   "c": "Providencia",
-   "d": "2026-12-10",
-   "h": "16:00",
-   "l": "Punto de lectura Los Misioneros",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "tp": "Teatro",
+   "id": "56affbcbb0"
   },
   {
    "t": "Amigas literarias: historias navideñas",
@@ -1500,7 +1496,35 @@
    "tp": "Feria de libros",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "n": "Con inscripción.",
+   "id": "0ee455be5b"
+  },
+  {
+   "t": "Bingo disco fiesta",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "19:30",
+   "l": "Club Providencia",
+   "g": false,
+   "k": "fam",
+   "tp": "Fiesta y vida nocturna",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "id": "47437e3520"
+  },
+  {
+   "t": "Cuento «El dragón furioso», sobre terremotos y maremotos",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "16:00",
+   "l": "Punto de lectura Los Misioneros",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "0a5d1c32b9"
   },
   {
    "t": "Presentación del libro «Encordado a la vida»",
@@ -1513,7 +1537,8 @@
    "tp": "Feria de libros",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "n": "Con inscripción.",
+   "id": "d9457d509b"
   },
   {
    "t": "Provillancicos",
@@ -1525,7 +1550,8 @@
    "k": "cul",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "df48ca30f1"
   },
   {
    "t": "Provillancicos: villancicos en plazas y parroquias",
@@ -1538,19 +1564,49 @@
    "tp": "Concierto",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-19"
+   "d2": "2026-12-19",
+   "id": "0eb9183466"
   },
   {
-   "t": "Bingo disco fiesta",
+   "t": "Taller de tapicería: miniatura textil",
    "c": "Providencia",
    "d": "2026-12-10",
-   "h": "19:30",
-   "l": "Club Providencia",
-   "g": false,
-   "k": "fam",
-   "tp": "Fiesta y vida nocturna",
+   "h": "15:00",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "14c5f84cf8"
+  },
+  {
+   "t": "Taller «Crea tu propia locita»",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "15:00",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "e6d4451c54"
+  },
+  {
+   "t": "Caravana navideña Coca-Cola",
+   "c": "Renca",
+   "d": "2026-12-10",
+   "h": "20:00",
+   "l": "Parte en la Plaza Mayor de Renca y sigue por Balmaceda, Arturo Prat, J. M. Infante, Vicuña Mackenna y Av. Brasil",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Renca",
+   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
+   "tp": "Evento de temporada",
+   "id": "683ea60de9"
   },
   {
    "t": "Ferias Navideñas Barriales",
@@ -1563,19 +1619,8 @@
    "k": "shop",
    "o": "Municipalidad de Renca",
    "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
-   "tp": "Feria"
-  },
-  {
-   "t": "Caravana navideña Coca-Cola",
-   "c": "Renca",
-   "d": "2026-12-10",
-   "h": "20:00",
-   "l": "Parte en la Plaza Mayor de Renca y sigue por Balmaceda, Arturo Prat, J. M. Infante, Vicuña Mackenna y Av. Brasil",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Renca",
-   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
-   "tp": "Evento de temporada"
+   "tp": "Feria",
+   "id": "e4b4743054"
   },
   {
    "t": "Villancicos de la Orquesta del Teatro Municipal",
@@ -1587,7 +1632,8 @@
    "k": "cul",
    "o": "Municipalidad de Santiago",
    "u": "https://www.munistgo.cl/navidad2026/",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "0d96832a11"
   },
   {
    "t": "Premiación del concurso literario Pedro de Oña",
@@ -1599,20 +1645,8 @@
    "k": "cul",
    "tp": "Actividad municipal",
    "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
-  },
-  {
-   "t": "Mercado Mágico de Navidad",
-   "c": "La Florida",
-   "d": "2026-12-11",
-   "d2": "2026-12-20",
-   "h": "18:00–23:00",
-   "l": "Parque Balneario Municipal",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de La Florida",
-   "u": "https://www.instagram.com/p/DgU4OQum2d4/"
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "id": "269a7b61aa"
   },
   {
    "t": "Cine de Navidad al aire libre",
@@ -1626,7 +1660,22 @@
    "tp": "Cine al aire libre",
    "o": "Municipalidad de La Florida",
    "u": "https://www.instagram.com/p/DgU4OQum2d4/",
-   "n": "Dos películas navideñas por noche (Klaus, El Grinch, Elf, Mi pobre angelito y más). Entrada gratuita."
+   "n": "Dos películas navideñas por noche (Klaus, El Grinch, Elf, Mi pobre angelito y más). Entrada gratuita.",
+   "id": "ca8003c76c"
+  },
+  {
+   "t": "Mercado Mágico de Navidad",
+   "c": "La Florida",
+   "d": "2026-12-11",
+   "d2": "2026-12-20",
+   "h": "18:00–23:00",
+   "l": "Parque Balneario Municipal",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de La Florida",
+   "u": "https://www.instagram.com/p/DgU4OQum2d4/",
+   "id": "9ae5c2c9e8"
   },
   {
    "t": "Alma de Barro: festival de cerámica",
@@ -1639,7 +1688,8 @@
    "o": "Corporación Cultural de La Reina",
    "u": "http://www.culturalareina.cl/",
    "d2": "2026-12-13",
-   "tp": "Feria de diseño"
+   "tp": "Feria de diseño",
+   "id": "2c0108a41a"
   },
   {
    "t": "ULTRA-MAPOCHO: cine en vivo y fiesta electrónica",
@@ -1652,7 +1702,8 @@
    "o": "MUT",
    "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/ultra-mapocho-llega-al-mut-concierto-visual-y-fiesta-electronica-reviviran-la-historia-del-rio-mapocho_20261202/",
    "n": "Colectivo CEIS8 y el trío MKRNI. Revisa entradas en la fuente.",
-   "tp": "Cine"
+   "tp": "Cine",
+   "id": "9516f7854f"
   },
   {
    "t": "Encendido de árboles navideños",
@@ -1664,7 +1715,8 @@
    "k": "fam",
    "o": "Municipalidad de Peñalolén",
    "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
-   "tp": "Evento de temporada"
+   "tp": "Evento de temporada",
+   "id": "fc289f0e18"
   },
   {
    "t": "Bazar Jacinta",
@@ -1677,46 +1729,8 @@
    "tp": "Mercado o bazar",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-13"
-  },
-  {
-   "t": "Estación Navideña",
-   "c": "Providencia",
-   "d": "2026-12-11",
-   "h": "11:00–20:00",
-   "l": "Vereda Los Leones",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria de emprendimiento",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-12"
-  },
-  {
-   "t": "Juegos de poeta",
-   "c": "Providencia",
-   "d": "2026-12-11",
-   "h": "16:00",
-   "l": "Café Literario Parque Bustamante",
-   "g": true,
-   "k": "fam",
-   "tp": "Taller",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
-  },
-  {
-   "t": "Cuentos mágicos y maravillosos",
-   "c": "Providencia",
-   "d": "2026-12-11",
-   "h": "17:00",
-   "l": "Café Literario Santa Isabel",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "d2": "2026-12-13",
+   "id": "512e820967"
   },
   {
    "t": "Caminata patrimonial Barrio Bellavista",
@@ -1729,7 +1743,50 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "n": "Requiere inscripción.",
-   "tp": "Recorrido patrimonial"
+   "tp": "Recorrido patrimonial",
+   "id": "9a1f5d3e80"
+  },
+  {
+   "t": "Cuentos mágicos y maravillosos",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "h": "17:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "694e414e6f"
+  },
+  {
+   "t": "Estación Navideña",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "h": "11:00–20:00",
+   "l": "Vereda Los Leones",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "d2": "2026-12-12",
+   "id": "dd85a6bcdd"
+  },
+  {
+   "t": "Juegos de poeta",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "h": "16:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "05bee104a9"
   },
   {
    "t": "Presentación del libro «Volver al mar»",
@@ -1741,7 +1798,8 @@
    "k": "cul",
    "tp": "Feria de libros",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "id": "25252eda04"
   },
   {
    "t": "Saludpalooza: mañana de salud y deporte",
@@ -1754,7 +1812,8 @@
    "tp": "Deporte",
    "o": "Dirección de Salud de Renca",
    "u": "https://www.instagram.com/p/DgievzmHYqm/",
-   "n": "Yoga, acondicionamiento físico y zumba, entre otras actividades."
+   "n": "Yoga, acondicionamiento físico y zumba, entre otras actividades.",
+   "id": "d0036f4a15"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -1767,7 +1826,8 @@
    "o": "",
    "u": "https://meganoticias.cl/tendencias/537057-caravana-navidena-coca-cola-primera-comuna-en-recibirla-fechas-recorrido-23-11-2026.html",
    "n": "La ruta exacta se publica unos días antes; puede cambiar.",
-   "tp": "Evento de temporada"
+   "tp": "Evento de temporada",
+   "id": "952d84a0c3"
   },
   {
    "t": "Lanzamiento del libro «Charchazo»",
@@ -1779,7 +1839,8 @@
    "k": "cul",
    "tp": "Feria de libros",
    "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "id": "4144ed750d"
   },
   {
    "t": "Ruta de la Memoria Centralina",
@@ -1791,7 +1852,8 @@
    "k": "cul",
    "tp": "Recorrido patrimonial",
    "o": "Municipalidad y Corporación Cultural de Estación Central",
-   "u": "https://www.instagram.com/p/DgijaVClXBh/"
+   "u": "https://www.instagram.com/p/DgijaVClXBh/",
+   "id": "a3bba7ecdf"
   },
   {
    "t": "Muestras anuales de Ballet y K-pop",
@@ -1803,7 +1865,35 @@
    "k": "cul",
    "tp": "Teatro",
    "o": "Corporación Cultural de La Reina",
-   "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/"
+   "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/",
+   "id": "c426d348d5"
+  },
+  {
+   "t": "Caravana navideña Coca-Cola",
+   "c": "Las Condes",
+   "d": "2026-12-12",
+   "h": "Noche (ruta y hora en coca-cola.com/cl)",
+   "l": "Recorrido por calles de Las Condes",
+   "g": true,
+   "k": "fam",
+   "o": "",
+   "u": "https://meganoticias.cl/tendencias/537057-caravana-navidena-coca-cola-primera-comuna-en-recibirla-fechas-recorrido-23-11-2026.html",
+   "n": "La ruta exacta se publica unos días antes; puede cambiar.",
+   "tp": "Evento de temporada",
+   "id": "ccade7bc46"
+  },
+  {
+   "t": "Mercado de Verano del MUT",
+   "c": "Las Condes",
+   "d": "2026-12-12",
+   "h": "Desde las 11:00 (todos los sábados)",
+   "l": "MUT (Av. Apoquindo 2730, Metro Tobalaba)",
+   "g": true,
+   "k": "shop",
+   "o": "MUT",
+   "u": "https://mut.cl/es/",
+   "tp": "Feria",
+   "id": "4eaf9f204f"
   },
   {
    "t": "Navidad en concierto",
@@ -1817,32 +1907,8 @@
    "u": "https://www.lascondes.cl/vive-las-condes/panorama-mensual/",
    "d2": "2026-12-13",
    "n": "Entradas pagadas; descuento con Tarjeta Vecino.",
-   "tp": "Concierto"
-  },
-  {
-   "t": "Mercado de Verano del MUT",
-   "c": "Las Condes",
-   "d": "2026-12-12",
-   "h": "Desde las 11:00 (todos los sábados)",
-   "l": "MUT (Av. Apoquindo 2730, Metro Tobalaba)",
-   "g": true,
-   "k": "shop",
-   "o": "MUT",
-   "u": "https://mut.cl/es/",
-   "tp": "Feria"
-  },
-  {
-   "t": "Caravana navideña Coca-Cola",
-   "c": "Las Condes",
-   "d": "2026-12-12",
-   "h": "Noche (ruta y hora en coca-cola.com/cl)",
-   "l": "Recorrido por calles de Las Condes",
-   "g": true,
-   "k": "fam",
-   "o": "",
-   "u": "https://meganoticias.cl/tendencias/537057-caravana-navidena-coca-cola-primera-comuna-en-recibirla-fechas-recorrido-23-11-2026.html",
-   "n": "La ruta exacta se publica unos días antes; puede cambiar.",
-   "tp": "Evento de temporada"
+   "tp": "Concierto",
+   "id": "2f24803539"
   },
   {
    "t": "Festival Yerba Loca",
@@ -1854,7 +1920,8 @@
    "k": "fam",
    "o": "Municipalidad de Lo Barnechea",
    "u": "https://lobarnechea.cl/eventos/",
-   "tp": "Festival"
+   "tp": "Festival",
+   "id": "ee5969eff0"
   },
   {
    "t": "Lanzamiento del libro infantil «Mis aventuras en Onzac»",
@@ -1867,7 +1934,8 @@
    "tp": "Feria de libros",
    "o": "Corporación Cultural de Lo Barnechea",
    "u": "https://www.instagram.com/p/DgiAj20kd_P/",
-   "n": "Entrada liberada."
+   "n": "Entrada liberada.",
+   "id": "60b6973031"
   },
   {
    "t": "Parque de Juegos de Navidad",
@@ -1880,7 +1948,8 @@
    "k": "fam",
    "o": "Municipalidad de Maipú",
    "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
-   "tp": "Evento de temporada"
+   "tp": "Evento de temporada",
+   "id": "ec12f42da2"
   },
   {
    "t": "Teatro: El Principito",
@@ -1892,7 +1961,34 @@
    "k": "fam",
    "o": "Municipalidad de Peñalolén",
    "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
-   "tp": "Teatro"
+   "tp": "Teatro",
+   "id": "18606e0d9f"
+  },
+  {
+   "t": "Big Band: fusión de jazz, swing y gospel",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "19:30",
+   "l": "Centro Cultural Montecarmelo",
+   "g": false,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "e75c9c1e23"
+  },
+  {
+   "t": "Cata de cola de mono",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "18:00",
+   "l": "Centro Cultural Montecarmelo",
+   "g": false,
+   "k": "food",
+   "tp": "Evento gastronómico",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "725e0a8e13"
   },
   {
    "t": "Creador Local",
@@ -1905,31 +2001,21 @@
    "tp": "Feria de diseño",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-13"
+   "d2": "2026-12-13",
+   "id": "c3db38a04c"
   },
   {
-   "t": "Patitas al parque",
+   "t": "Encuentro mágico con el Viejito Pascuero y sus duendes",
    "c": "Providencia",
    "d": "2026-12-12",
-   "h": "11:00–20:00",
-   "l": "Parque Inés de Suárez",
-   "g": true,
+   "h": "16:00",
+   "l": "Centro Cultural Montecarmelo",
+   "g": false,
    "k": "fam",
+   "tp": "Actividad infantil",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Mascotas"
-  },
-  {
-   "t": "Festival del Libro Infantil Zig-Zag",
-   "c": "Providencia",
-   "d": "2026-12-12",
-   "h": "12:00",
-   "l": "Café Literario Parque Bustamante, Av. General Bustamante altura 50",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Feria de libros"
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "2f6147c172"
   },
   {
    "t": "Feria «Navidad hecha a mano»",
@@ -1941,32 +2027,34 @@
    "k": "food",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Feria"
+   "tp": "Feria",
+   "id": "be75766119"
   },
   {
-   "t": "Ruta Navideña Barrio Italia",
+   "t": "Festival del Libro Infantil Zig-Zag",
    "c": "Providencia",
    "d": "2026-12-12",
-   "h": "13:00–22:00",
-   "l": "Barrio Italia",
+   "h": "12:00",
+   "l": "Café Literario Parque Bustamante, Av. General Bustamante altura 50",
    "g": true,
-   "k": "food",
+   "k": "fam",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Feria"
+   "tp": "Feria de libros",
+   "id": "40b6210618"
   },
   {
-   "t": "Torneo relámpago juvenil de tenis de mesa y ajedrez",
+   "t": "Patitas al parque",
    "c": "Providencia",
    "d": "2026-12-12",
-   "h": "10:00–14:00",
-   "l": "Centro Deportivo El Aguilucho",
+   "h": "11:00–20:00",
+   "l": "Parque Inés de Suárez",
    "g": true,
-   "k": "out",
-   "tp": "Deporte",
-   "o": "Deportes Providencia",
-   "u": "https://www.instagram.com/p/DgfgneivH0K/",
-   "n": "Para jóvenes de 12 a 17 años, con inscripción previa."
+   "k": "fam",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Mascotas",
+   "id": "3bf609198f"
   },
   {
    "t": "Provikids navideño",
@@ -1979,43 +2067,35 @@
    "tp": "Actividad infantil",
    "o": "Municipalidad de Providencia",
    "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
-   "n": "Se repite el sábado 19 de diciembre a las 12:00 en el Parque Inés de Suárez."
+   "n": "Se repite el sábado 19 de diciembre a las 12:00 en el Parque Inés de Suárez.",
+   "id": "36ddfbe8af"
   },
   {
-   "t": "Encuentro mágico con el Viejito Pascuero y sus duendes",
+   "t": "Ruta Navideña Barrio Italia",
    "c": "Providencia",
    "d": "2026-12-12",
-   "h": "16:00",
-   "l": "Centro Cultural Montecarmelo",
-   "g": false,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/"
-  },
-  {
-   "t": "Cata de cola de mono",
-   "c": "Providencia",
-   "d": "2026-12-12",
-   "h": "18:00",
-   "l": "Centro Cultural Montecarmelo",
-   "g": false,
+   "h": "13:00–22:00",
+   "l": "Barrio Italia",
+   "g": true,
    "k": "food",
-   "tp": "Evento gastronómico",
    "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "tp": "Feria",
+   "id": "b0c03fd1d5"
   },
   {
-   "t": "Big Band: fusión de jazz, swing y gospel",
+   "t": "Torneo relámpago juvenil de tenis de mesa y ajedrez",
    "c": "Providencia",
    "d": "2026-12-12",
-   "h": "19:30",
-   "l": "Centro Cultural Montecarmelo",
-   "g": false,
-   "k": "cul",
-   "tp": "Música en vivo",
-   "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/"
+   "h": "10:00–14:00",
+   "l": "Centro Deportivo El Aguilucho",
+   "g": true,
+   "k": "out",
+   "tp": "Deporte",
+   "o": "Deportes Providencia",
+   "u": "https://www.instagram.com/p/DgfgneivH0K/",
+   "n": "Para jóvenes de 12 a 17 años, con inscripción previa.",
+   "id": "52046a396b"
   },
   {
    "t": "Concierto del Coro del Teatro Municipal",
@@ -2027,7 +2107,8 @@
    "k": "cul",
    "o": "Municipalidad de Santiago",
    "u": "https://www.munistgo.cl/navidad2026/",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "30ee48927e"
   },
   {
    "t": "Bci SportFest Vitacura 2026",
@@ -2040,7 +2121,8 @@
    "o": "Municipalidad de Vitacura",
    "u": "https://vitacura.cl/actividades",
    "n": "Entradas pagadas; descuento con Tarjeta Mi Vita.",
-   "tp": "Concierto"
+   "tp": "Concierto",
+   "id": "0b50ae1aa5"
   },
   {
    "t": "Cuentacuentos: «Lita y la llave esponjosa»",
@@ -2052,43 +2134,8 @@
    "k": "fam",
    "o": "Corporación Cultural de Vitacura",
    "u": "https://vitacuracultura.cl/",
-   "tp": "Actividad infantil"
-  },
-  {
-   "t": "Gala Formativa de Talleres deportivos",
-   "c": "Ñuñoa",
-   "d": "2026-12-12",
-   "h": "10:00–12:00",
-   "l": "Polideportivo de Ñuñoa",
-   "g": true,
-   "k": "fam",
-   "tp": "Deporte",
-   "o": "Corporación de Deportes de Ñuñoa",
-   "u": "https://nunoadeportes.cl/"
-  },
-  {
-   "t": "Ñuñoa Piensa: política y espiritualidad, con Daniel Ramírez y Jaime Hales",
-   "c": "Ñuñoa",
-   "d": "2026-12-12",
-   "h": "17:00",
-   "l": "Café Literario de Ñuñoa",
-   "g": true,
-   "k": "cul",
-   "tp": "Actividad municipal",
-   "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
-  },
-  {
-   "t": "Cuentacuentos: Los tres cerditos",
-   "c": "Ñuñoa",
-   "d": "2026-12-12",
-   "h": "18:30",
-   "l": "Anfiteatro Griego (Parque Juan XXIII)",
-   "g": true,
-   "k": "fam",
    "tp": "Actividad infantil",
-   "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+   "id": "6d65415e6b"
   },
   {
    "t": "Coro navideño Ciudadano CEINA",
@@ -2100,7 +2147,47 @@
    "k": "cul",
    "tp": "Concierto",
    "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "id": "2720abf231"
+  },
+  {
+   "t": "Cuentacuentos: Los tres cerditos",
+   "c": "Ñuñoa",
+   "d": "2026-12-12",
+   "h": "18:30",
+   "l": "Anfiteatro Griego (Parque Juan XXIII)",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "id": "6cbe9667fd"
+  },
+  {
+   "t": "Gala Formativa de Talleres deportivos",
+   "c": "Ñuñoa",
+   "d": "2026-12-12",
+   "h": "10:00–12:00",
+   "l": "Polideportivo de Ñuñoa",
+   "g": true,
+   "k": "fam",
+   "tp": "Deporte",
+   "o": "Corporación de Deportes de Ñuñoa",
+   "u": "https://nunoadeportes.cl/",
+   "id": "bc188407c6"
+  },
+  {
+   "t": "Ñuñoa Piensa: política y espiritualidad, con Daniel Ramírez y Jaime Hales",
+   "c": "Ñuñoa",
+   "d": "2026-12-12",
+   "h": "17:00",
+   "l": "Café Literario de Ñuñoa",
+   "g": true,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "id": "d7d8d6291f"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -2112,19 +2199,8 @@
    "k": "fam",
    "o": "Municipalidad de Peñalolén",
    "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
-   "tp": "Evento de temporada"
-  },
-  {
-   "t": "Cuentacuentos navideño con Nico Toro",
-   "c": "Ñuñoa",
-   "d": "2026-12-13",
-   "h": "12:00",
-   "l": "Café Literario de Ñuñoa",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/"
+   "tp": "Evento de temporada",
+   "id": "5939f8b602"
   },
   {
    "t": "Cascanueces Late en Ñuñoa: ballet al aire libre",
@@ -2137,7 +2213,21 @@
    "tp": "Teatro",
    "o": "Corporación Cultural de Ñuñoa",
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
-   "n": "Compañía Neolírica y Academia de Danza Ítalo Jorquera."
+   "n": "Compañía Neolírica y Academia de Danza Ítalo Jorquera.",
+   "id": "b8b028dddb"
+  },
+  {
+   "t": "Cuentacuentos navideño con Nico Toro",
+   "c": "Ñuñoa",
+   "d": "2026-12-13",
+   "h": "12:00",
+   "l": "Café Literario de Ñuñoa",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "id": "7d54304f6c"
   },
   {
    "t": "Mercado Encantado",
@@ -2150,7 +2240,8 @@
    "tp": "Feria de emprendimiento",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-18"
+   "d2": "2026-12-18",
+   "id": "8a7361a470"
   },
   {
    "t": "Cuentacuentos «Beto y Bella llegan a Chile»",
@@ -2163,7 +2254,8 @@
    "tp": "Actividad infantil",
    "o": "Bibliotecas de Providencia",
    "u": "https://www.instagram.com/p/DgfNAE1RHjg/",
-   "n": "Para niñas y niños de 3 a 8 años. Gratis con inscripción previa (link en @biblioprovi)."
+   "n": "Para niñas y niños de 3 a 8 años. Gratis con inscripción previa (link en @biblioprovi).",
+   "id": "f02b500853"
   },
   {
    "t": "Exposición «Tesoros de Monte Albán»",
@@ -2176,7 +2268,8 @@
    "tp": "Exposición",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-31"
+   "d2": "2026-12-31",
+   "id": "35ec6f518a"
   },
   {
    "t": "Feria Navideña de San Miguel",
@@ -2190,20 +2283,8 @@
    "o": "Municipalidad de San Miguel",
    "u": "https://web.sanmiguel.cl/ya-tenemos-a-los-seleccionados-para-la-feria-navidena-2026/",
    "d2": "2026-12-23",
-   "n": "210 puestos de emprendedores y organizaciones sociales."
-  },
-  {
-   "t": "Navidad en los barrios: ferias navideñas",
-   "c": "Ñuñoa",
-   "d": "2026-12-16",
-   "h": "12:00–21:00",
-   "l": "Plazas Guillermo Franke, Augusto D'Halmar, Eusebio Lillo, Pedro Montt, Parque Ramón Cruz y Parque Pucará",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria de emprendimiento",
-   "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
-   "d2": "2026-12-23"
+   "n": "210 puestos de emprendedores y organizaciones sociales.",
+   "id": "b8dc97957a"
   },
   {
    "t": "Expo Navidad Plaza Ñuñoa",
@@ -2216,7 +2297,22 @@
    "tp": "Feria de emprendimiento",
    "o": "Municipalidad de Ñuñoa",
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
-   "d2": "2026-12-23"
+   "d2": "2026-12-23",
+   "id": "5e3bbb8577"
+  },
+  {
+   "t": "Navidad en los barrios: ferias navideñas",
+   "c": "Ñuñoa",
+   "d": "2026-12-16",
+   "h": "12:00–21:00",
+   "l": "Plazas Guillermo Franke, Augusto D'Halmar, Eusebio Lillo, Pedro Montt, Parque Ramón Cruz y Parque Pucará",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "d2": "2026-12-23",
+   "id": "44388a6c74"
   },
   {
    "t": "Villancicos con el coro Chile Gospel",
@@ -2228,7 +2324,8 @@
    "k": "fam",
    "tp": "Concierto",
    "o": "Corporación Cultural de Ñuñoa",
-   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/"
+   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/",
+   "id": "e4a738a172"
   },
   {
    "t": "Caravana navideña por los barrios",
@@ -2241,7 +2338,8 @@
    "k": "fam",
    "tp": "Evento de temporada",
    "o": "Municipalidad de La Florida",
-   "u": "https://www.instagram.com/p/DgU4OQum2d4/"
+   "u": "https://www.instagram.com/p/DgU4OQum2d4/",
+   "id": "5c46847ad9"
   },
   {
    "t": "IX Festival Bandas en Navidad",
@@ -2253,7 +2351,8 @@
    "k": "fam",
    "tp": "Concierto",
    "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "id": "d9a9f8d007"
   },
   {
    "t": "Concierto anual de Navidad de coros y orquestas",
@@ -2266,7 +2365,21 @@
    "k": "cul",
    "tp": "Concierto",
    "o": "Municipalidad de La Florida",
-   "u": "https://www.instagram.com/p/DgU4OQum2d4/"
+   "u": "https://www.instagram.com/p/DgU4OQum2d4/",
+   "id": "56a65c64ac"
+  },
+  {
+   "t": "Navidad comunal y Coro Comunal de Providencia",
+   "c": "Providencia",
+   "d": "2026-12-18",
+   "h": "8:30–21:00 (coro 19:00)",
+   "l": "Frontis del Palacio Falabella",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "id": "1f7e0b937c"
   },
   {
    "t": "Regala Local",
@@ -2279,19 +2392,8 @@
    "tp": "Feria de emprendimiento",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-20"
-  },
-  {
-   "t": "Navidad comunal y Coro Comunal de Providencia",
-   "c": "Providencia",
-   "d": "2026-12-18",
-   "h": "8:30–21:00 (coro 19:00)",
-   "l": "Frontis del Palacio Falabella",
-   "g": true,
-   "k": "fam",
-   "tp": "Evento de temporada",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "d2": "2026-12-20",
+   "id": "af812446ad"
   },
   {
    "t": "12ª Expo Artesanía de Ñuñoa",
@@ -2305,7 +2407,8 @@
    "o": "Corporación Cultural de Ñuñoa",
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
    "d2": "2026-12-23",
-   "n": "Inaugura el viernes 18 con concierto de Andrea Tessa y Chile Gospel."
+   "n": "Inaugura el viernes 18 con concierto de Andrea Tessa y Chile Gospel.",
+   "id": "7f9718090c"
   },
   {
    "t": "Concierto de Navidad: Andrea Tessa y Chile Gospel",
@@ -2317,20 +2420,8 @@
    "k": "fam",
    "tp": "Concierto",
    "o": "Corporación Cultural de Ñuñoa",
-   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/"
-  },
-  {
-   "t": "Fiesta intercultural «Un mundo que nos une»",
-   "c": "Providencia",
-   "d": "2026-12-19",
-   "h": "10:00–14:00",
-   "l": "Centro Cultural Montecarmelo",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad municipal",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "n": "Con inscripción."
+   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/",
+   "id": "24dcde1ec5"
   },
   {
    "t": "Dinamización Barrio Triana",
@@ -2344,19 +2435,8 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "d2": "2026-12-20",
-   "n": "Actividades en el barrio patrimonial, a pasos del Metro Salvador."
-  },
-  {
-   "t": "Milonga callejera",
-   "c": "Providencia",
-   "d": "2026-12-19",
-   "h": "15:30",
-   "l": "Parque Bustamante",
-   "g": true,
-   "k": "cul",
-   "tp": "Música en vivo",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+   "n": "Actividades en el barrio patrimonial, a pasos del Metro Salvador.",
+   "id": "eef2a73ac4"
   },
   {
    "t": "Encuentro de tradiciones navideñas",
@@ -2368,7 +2448,8 @@
    "k": "cul",
    "tp": "Evento de temporada",
    "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/"
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "7aa4e1d269"
   },
   {
    "t": "Exposición de pesebres",
@@ -2380,7 +2461,35 @@
    "k": "cul",
    "tp": "Exposición",
    "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/"
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "fc4aeb4db4"
+  },
+  {
+   "t": "Fiesta intercultural «Un mundo que nos une»",
+   "c": "Providencia",
+   "d": "2026-12-19",
+   "h": "10:00–14:00",
+   "l": "Centro Cultural Montecarmelo",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción.",
+   "id": "28f1b73f9c"
+  },
+  {
+   "t": "Milonga callejera",
+   "c": "Providencia",
+   "d": "2026-12-19",
+   "h": "15:30",
+   "l": "Parque Bustamante",
+   "g": true,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "id": "cf0c5badb3"
   },
   {
    "t": "Encendido de luces y Concierto de Navidad con la Orquesta Sinfónica Juvenil",
@@ -2393,7 +2502,8 @@
    "tp": "Concierto",
    "o": "Municipalidad de Puente Alto",
    "u": "https://www.instagram.com/p/DgitH1ZPCzm/",
-   "n": "Fecha reprogramada. Entrada liberada, todo público."
+   "n": "Fecha reprogramada. Entrada liberada, todo público.",
+   "id": "1da7d88b0a"
   },
   {
    "t": "Caravana navideña por los barrios",
@@ -2407,7 +2517,8 @@
    "tp": "Evento de temporada",
    "o": "Municipalidad de Quinta Normal",
    "u": "https://www.instagram.com/p/DggZTilkYM4/",
-   "n": "El recorrido de cada noche está en el afiche de @muniquintanormal."
+   "n": "El recorrido de cada noche está en el afiche de @muniquintanormal.",
+   "id": "56f5c0bdd6"
   },
   {
    "t": "Circuito de villancicos en plazas",
@@ -2419,7 +2530,8 @@
    "k": "fam",
    "tp": "Concierto",
    "o": "Corporación Cultural de Ñuñoa",
-   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/"
+   "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/",
+   "id": "f36e10e450"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -2432,7 +2544,8 @@
    "tp": "Evento de temporada",
    "o": "Municipalidad de Ñuñoa",
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
-   "n": "El recorrido y horario pueden cambiar."
+   "n": "El recorrido y horario pueden cambiar.",
+   "id": "fd9d748060"
   },
   {
    "t": "Caravana Coca-Cola",
@@ -2444,7 +2557,8 @@
    "k": "top",
    "tp": "Evento de temporada",
    "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/"
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "d3d109409a"
   },
   {
    "t": "Presentación navideña del Coro Comunal",
@@ -2456,7 +2570,8 @@
    "k": "cul",
    "tp": "Concierto",
    "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/"
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "820678b815"
   },
   {
    "t": "Transmisión del ballet «El Cascanueces»",
@@ -2469,7 +2584,8 @@
    "k": "cul",
    "tp": "Teatro",
    "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/"
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "f31ab295c4"
   }
  ]
 }

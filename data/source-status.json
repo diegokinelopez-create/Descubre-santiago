@@ -1,0 +1,1670 @@
+{
+ "sources": {
+  "web:municipalidadelbosque.cl/cartelera-de-eventos": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de El Bosque",
+   "comuna": "El Bosque",
+   "url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
+    "title": "Cartelera de Eventos archivos - Ilustre Municipalidad de El Bosque",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:somosrenca.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Renca",
+   "comuna": "Renca",
+   "url": "https://somosrenca.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://somosrenca.cl",
+    "title": "Talleres y Actividades",
+    "mentions_comuna": false,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:vitacuracultura.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Vitacura",
+   "comuna": "Vitacura",
+   "url": "https://vitacuracultura.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://vitacuracultura.cl/",
+    "title": "Vitacura - Corporación Cultural",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:culturallascondes.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de Las Condes",
+   "comuna": "Las Condes",
+   "url": "https://www.culturallascondes.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:munistgo.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Santiago",
+   "comuna": "Santiago",
+   "url": "https://www.munistgo.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.munistgo.cl",
+    "title": "Ilustre Municipalidad de Santiago – Ilustre Municipalidad de Santiago",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:providencia.cl/provi/site/edic/base/port/actividades.html": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Providencia",
+   "comuna": "Providencia",
+   "url": "https://providencia.cl/provi/site/edic/base/port/actividades.html",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://providencia.cl/provi/site/edic/base/port/actividades.html",
+    "title": "Providencia",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:disfrutanunoa.cl/panoramas": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Ñuñoa",
+   "comuna": "Ñuñoa",
+   "url": "https://disfrutanunoa.cl/panoramas",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://disfrutanunoa.cl/panoramas",
+    "title": "Panoramas y Eventos en Ñuñoa | Cartelera Cultural y Actividades | Disfruta Ñuñoa",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:culturalareina.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de La Reina",
+   "comuna": "La Reina",
+   "url": "http://www.culturalareina.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://culturalareina.cl/",
+    "title": "Inicio 2026 - Corporación Cultural de La Reina",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:recoleta.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de Recoleta",
+   "comuna": "Recoleta",
+   "url": "https://www.recoleta.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "HTTP 403",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:lobarnechea.cl/eventos": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Lo Barnechea",
+   "comuna": "Lo Barnechea",
+   "url": "https://lobarnechea.cl/eventos/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://lobarnechea.cl/eventos/",
+    "title": "Eventos - Lo Barnechea",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:penalolen.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Peñalolén",
+   "comuna": "Peñalolén",
+   "url": "https://www.penalolen.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.penalolen.cl",
+    "title": "Inicio Municipal - Municipalidad de Peñalolén",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:mpuentealto.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Puente Alto",
+   "comuna": "Puente Alto",
+   "url": "https://www.mpuentealto.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.mpuentealto.cl",
+    "title": "MUNICIPALIDAD DE PUENTE ALTO – Provincia Cordillera",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:municipalidadmaipu.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Maipú",
+   "comuna": "Maipú",
+   "url": "https://www.municipalidadmaipu.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.municipalidadmaipu.cl",
+    "title": "Ilustre Municipalidad de Maipú.",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:quintanormal.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Quinta Normal",
+   "comuna": "Quinta Normal",
+   "url": "https://www.quintanormal.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.quintanormal.cl",
+    "title": "Quinta Normal",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:ecentral.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Estación Central",
+   "comuna": "Estación Central",
+   "url": "https://www.ecentral.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.ecentral.cl",
+    "title": "Ilustre Municipalidad de Estación Central",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:huechuraba.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Huechuraba",
+   "comuna": "Huechuraba",
+   "url": "https://www.huechuraba.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://huechuraba.cl/",
+    "title": "Municipalidad de Huechuraba",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:munimacul.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Macul",
+   "comuna": "Macul",
+   "url": "https://www.munimacul.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.munimacul.cl/portalnv/",
+    "title": "",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:laflorida.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de La Florida",
+   "comuna": "La Florida",
+   "url": "https://www.laflorida.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "URLError: <urlopen error timed out>",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:sanbernardo.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de San Bernardo",
+   "comuna": "San Bernardo",
+   "url": "https://www.sanbernardo.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "HTTP 403",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:pintana.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de La Pintana",
+   "comuna": "La Pintana",
+   "url": "https://www.pintana.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://pintana.cl/",
+    "title": "pintana.cl",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:independencia.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Independencia",
+   "comuna": "Independencia",
+   "url": "https://www.independencia.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.independencia.cl",
+    "title": "Municipalidad de Independencia",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:quilicura.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de Quilicura",
+   "comuna": "Quilicura",
+   "url": "https://www.quilicura.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:conchali.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Conchalí",
+   "comuna": "Conchalí",
+   "url": "https://www.conchali.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://conchali.cl/",
+    "title": "Municipalidad De Conchalí – Municipalidad Conchalí",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:pudahuel.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Pudahuel",
+   "comuna": "Pudahuel",
+   "url": "https://www.pudahuel.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.pudahuel.cl",
+    "title": "Pudahuel | La Radio de Chile",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:sanmiguel.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de San Miguel",
+   "comuna": "San Miguel",
+   "url": "https://www.sanmiguel.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.sanmiguel.cl",
+    "title": "Documento sin título",
+    "mentions_comuna": false,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:cisterna.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de La Cisterna",
+   "comuna": "La Cisterna",
+   "url": "https://www.cisterna.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.cisterna.cl/",
+    "title": "Ilustre Municipalidad de La Cisterna",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:sanjoaquin.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de San Joaquín",
+   "comuna": "San Joaquín",
+   "url": "https://www.sanjoaquin.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "HTTP 403",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:cerronavia.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de Cerro Navia",
+   "comuna": "Cerro Navia",
+   "url": "https://www.cerronavia.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "URLError: <urlopen error timed out>",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:loprado.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de Lo Prado",
+   "comuna": "Lo Prado",
+   "url": "https://www.loprado.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:loespejo.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Lo Espejo",
+   "comuna": "Lo Espejo",
+   "url": "https://www.loespejo.cl",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.loespejo.cl",
+    "title": "Home - Municipalidad Lo Espejo",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:mcerrillos.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Cerrillos",
+   "comuna": "Cerrillos",
+   "url": "https://mcerrillos.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://mcerrillos.cl/",
+    "title": "Municipalidad de Cerrillos",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:munipedroaguirrecerda.gob.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Pedro Aguirre Cerda",
+   "comuna": "Pedro Aguirre Cerda",
+   "url": "https://munipedroaguirrecerda.gob.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://munipedroaguirrecerda.gob.cl/",
+    "title": "Inicio - PAC",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:municipalidadsanramon.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de San Ramón",
+   "comuna": "San Ramón",
+   "url": "https://municipalidadsanramon.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://municipalidadsanramon.cl/",
+    "title": "Ilustre Municipalidad de San Ramón",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:municipalidadlagranja.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de La Granja",
+   "comuna": "La Granja",
+   "url": "https://www.municipalidadlagranja.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "HTTP 403",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:pirque.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Pirque",
+   "comuna": "Pirque",
+   "url": "https://www.pirque.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.pirque.cl/",
+    "title": "Municipalidad de Pirque",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:sanjosedemaipo.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de San José de Maipo",
+   "comuna": "San José de Maipo",
+   "url": "https://www.sanjosedemaipo.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.sanjosedemaipo.cl/",
+    "title": "Home - Ilustre Municipalidad de San José de Maipo",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:santiagocultura.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Santiago",
+   "comuna": "Santiago",
+   "url": "https://www.santiagocultura.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.santiagocultura.cl/",
+    "title": "Santiago Cultura – Ilustre Municipalidad de Santiago",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:renca.cl/cultura": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Renca",
+   "comuna": "Renca",
+   "url": "https://renca.cl/cultura/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://renca.cl/cultura/",
+    "title": "Cultura – Ilustre Municipalidad de Renca",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:corporaciondehuechuraba.cl/cultura": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Huechuraba",
+   "comuna": "Huechuraba",
+   "url": "https://corporaciondehuechuraba.cl/cultura/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://corporaciondehuechuraba.cl/cultura/",
+    "title": "Cultura – Corporación Huechuraba",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:cmsm.cl/direccion-cultura": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de San Miguel",
+   "comuna": "San Miguel",
+   "url": "https://cmsm.cl/direccion-cultura/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://cmsm.cl/direccion-cultura/",
+    "title": "Dirección Cultura – Corporación Municipal",
+    "mentions_comuna": true,
+    "structured": [
+     "tribe_api"
+    ]
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:espaciomatta.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de La Granja",
+   "comuna": "La Granja",
+   "url": "https://www.espaciomatta.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.espaciomatta.cl/web/",
+    "title": "espaciomatta",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:culturapuentealto.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Puente Alto",
+   "comuna": "Puente Alto",
+   "url": "https://www.culturapuentealto.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.culturapuentealto.cl/",
+    "title": "Corporación Cultural de Puente Alto",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:colinacultura.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Colina",
+   "comuna": "Colina",
+   "url": "https://colinacultura.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://colinacultura.cl/",
+    "title": "Inicio - Corporación de Artes y Cultura de Colina",
+    "mentions_comuna": true,
+    "structured": [
+     "tribe_api"
+    ]
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:centroculturaldepaine.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Paine",
+   "comuna": "Paine",
+   "url": "https://centroculturaldepaine.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://centroculturaldepaine.cl/",
+    "title": "Centro Cultural Paine",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:culturatalagante.cl/cartelera": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Talagante",
+   "comuna": "Talagante",
+   "url": "https://culturatalagante.cl/cartelera/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://culturatalagante.cl/cartelera/",
+    "title": "Cartelera – Corporación Cultural Talagante",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:melipilla.cl/cultura": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web cultural de Melipilla",
+   "comuna": "Melipilla",
+   "url": "https://melipilla.cl/cultura/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "HTTP 403",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:sanbernardo.cl/cultura-y-turismo": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web cultural de San Bernardo",
+   "comuna": "San Bernardo",
+   "url": "https://www.sanbernardo.cl/cultura-y-turismo/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "HTTP 403",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:penaflor.cl/espacio-penaflor": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Peñaflor",
+   "comuna": "Peñaflor",
+   "url": "https://penaflor.cl/espacio-penaflor/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://penaflor.cl/espacio-penaflor/",
+    "title": "Espacio Peñaflor – Municipalidad de Peñaflor",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:munisanpedro.cl/cultura": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de San Pedro",
+   "comuna": "San Pedro",
+   "url": "https://www.munisanpedro.cl/cultura/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.munisanpedro.cl/cultura/",
+    "title": "Cultura – Ilustre Municipalidad de San Pedro de Melipilla",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:municipalidadalhue.cl/portal/category/cultura": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web cultural de Alhué",
+   "comuna": "Alhué",
+   "url": "https://municipalidadalhue.cl/portal/category/cultura/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.municipalidadalhue.cl/",
+    "title": "Ilustre Municipalidad de Alhué - Sitio Oficial",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-05T21:05-03:00"
+  },
+  "web:corporacion.cerronavia.cl/redes-sociales": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web cultural de Cerro Navia",
+   "comuna": "Cerro Navia",
+   "url": "https://corporacion.cerronavia.cl/redes-sociales/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "URLError: <urlopen error timed out>",
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:lampa.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Lampa",
+   "comuna": "Lampa",
+   "url": "https://www.lampa.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://lampa.cl/",
+    "title": "Municipalidad de Lampa – Espacio para todos",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:mph.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Padre Hurtado",
+   "comuna": "Padre Hurtado",
+   "url": "http://www.mph.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://portal.mph.cl/",
+    "title": "Municipalidad de Padre Hurtado — #PadreHurtadoSomosTodos",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:munielmonte.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de El Monte",
+   "comuna": "El Monte",
+   "url": "https://munielmonte.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://munielmonte.cl/",
+    "title": "Municipalidad de El Monte",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:islademaipo.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Isla de Maipo",
+   "comuna": "Isla de Maipo",
+   "url": "https://www.islademaipo.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.islademaipo.cl/",
+    "title": "Municipalidad de Isla de MaipoMunicipalidad de Isla de Maipo | Isla de Maipo",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:municipalidadcuracavi.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Curacaví",
+   "comuna": "Curacaví",
+   "url": "https://municipalidadcuracavi.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://municipalidadcuracavi.cl/",
+    "title": "Municipalidad de Curacaví",
+    "mentions_comuna": true,
+    "structured": [
+     "tribe_api"
+    ]
+   },
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:mpinto.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de María Pinto",
+   "comuna": "María Pinto",
+   "url": "http://www.mpinto.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.mpinto.cl/",
+    "title": "Ilustre Municipalidad de María Pinto",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "web:buin.cl": {
+   "consecutive_failures": 1,
+   "events_found": 0,
+   "name": "Web municipal de Buin",
+   "comuna": "Buin",
+   "url": "https://www.buin.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "error",
+   "last_error": "URLError: <urlopen error timed out>",
+   "next_check": "2026-12-06T15:05-03:00"
+  },
+  "web:caleradetango.cl": {
+   "consecutive_failures": 0,
+   "events_found": 0,
+   "name": "Web municipal de Calera de Tango",
+   "comuna": "Calera de Tango",
+   "url": "https://www.caleradetango.cl/",
+   "last_check": "2026-12-05T15:05-03:00",
+   "status": "active",
+   "last_success": "2026-12-05T15:05-03:00",
+   "last_error": null,
+   "info": {
+    "http": 200,
+    "final_url": "https://www.caleradetango.cl/",
+    "title": "Sitio Oficial Municipalidad Calera de Tango",
+    "mentions_comuna": true,
+    "structured": []
+   },
+   "next_check": "2026-12-06T03:05-03:00"
+  },
+  "ig:munistgo": {
+   "name": "Municipalidad de Santiago",
+   "comuna": "Santiago",
+   "url": "https://www.instagram.com/munistgo/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muniprovi": {
+   "name": "Municipalidad de Providencia",
+   "comuna": "Providencia",
+   "url": "https://www.instagram.com/muniprovi/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muninunoa": {
+   "name": "Municipalidad de Ñuñoa",
+   "comuna": "Ñuñoa",
+   "url": "https://www.instagram.com/muninunoa/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munilascondes": {
+   "name": "Municipalidad de Las Condes",
+   "comuna": "Las Condes",
+   "url": "https://www.instagram.com/munilascondes/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:vitacura_": {
+   "name": "Municipalidad de Vitacura",
+   "comuna": "Vitacura",
+   "url": "https://www.instagram.com/vitacura_/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:mlobarnechea": {
+   "name": "Municipalidad de Lo Barnechea",
+   "comuna": "Lo Barnechea",
+   "url": "https://www.instagram.com/mlobarnechea/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munilareina": {
+   "name": "Municipalidad de La Reina",
+   "comuna": "La Reina",
+   "url": "https://www.instagram.com/munilareina/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:penalolen": {
+   "name": "Municipalidad de Peñalolén",
+   "comuna": "Peñalolén",
+   "url": "https://www.instagram.com/penalolen/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:mpuentealto": {
+   "name": "Municipalidad de Puente Alto",
+   "comuna": "Puente Alto",
+   "url": "https://www.instagram.com/mpuentealto/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muni_macul": {
+   "name": "Municipalidad de Macul",
+   "comuna": "Macul",
+   "url": "https://www.instagram.com/muni_macul/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munihuechuraba": {
+   "name": "Municipalidad de Huechuraba",
+   "comuna": "Huechuraba",
+   "url": "https://www.instagram.com/munihuechuraba/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muni_independencia": {
+   "name": "Municipalidad de Independencia",
+   "comuna": "Independencia",
+   "url": "https://www.instagram.com/muni_independencia/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muniecentral": {
+   "name": "Municipalidad de Estación Central",
+   "comuna": "Estación Central",
+   "url": "https://www.instagram.com/muniecentral/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:sanmiguel_cl": {
+   "name": "Municipalidad de San Miguel",
+   "comuna": "San Miguel",
+   "url": "https://www.instagram.com/sanmiguel_cl/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muni_renca": {
+   "name": "Municipalidad de Renca",
+   "comuna": "Renca",
+   "url": "https://www.instagram.com/muni_renca/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:municipalidadconchali": {
+   "name": "Municipalidad de Conchalí",
+   "comuna": "Conchalí",
+   "url": "https://www.instagram.com/municipalidadconchali/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munielbosque": {
+   "name": "Municipalidad de El Bosque",
+   "comuna": "El Bosque",
+   "url": "https://www.instagram.com/munielbosque/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munilapintana": {
+   "name": "Municipalidad de La Pintana",
+   "comuna": "La Pintana",
+   "url": "https://www.instagram.com/munilapintana/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muniloespejo": {
+   "name": "Municipalidad de Lo Espejo",
+   "comuna": "Lo Espejo",
+   "url": "https://www.instagram.com/muniloespejo/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munilaflorida_": {
+   "name": "Municipalidad de La Florida",
+   "comuna": "La Florida",
+   "url": "https://www.instagram.com/munilaflorida_/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muni_maipu": {
+   "name": "Municipalidad de Maipú",
+   "comuna": "Maipú",
+   "url": "https://www.instagram.com/muni_maipu/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:municipalidadrecoleta": {
+   "name": "Municipalidad de Recoleta",
+   "comuna": "Recoleta",
+   "url": "https://www.instagram.com/municipalidadrecoleta/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muniquilicura": {
+   "name": "Municipalidad de Quilicura",
+   "comuna": "Quilicura",
+   "url": "https://www.instagram.com/muniquilicura/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:mpudahuel": {
+   "name": "Municipalidad de Pudahuel",
+   "comuna": "Pudahuel",
+   "url": "https://www.instagram.com/mpudahuel/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:sanbernardocl": {
+   "name": "Municipalidad de San Bernardo",
+   "comuna": "San Bernardo",
+   "url": "https://www.instagram.com/sanbernardocl/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munisanjoaquin": {
+   "name": "Municipalidad de San Joaquín",
+   "comuna": "San Joaquín",
+   "url": "https://www.instagram.com/munisanjoaquin/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muniquintanormal": {
+   "name": "Municipalidad de Quinta Normal",
+   "comuna": "Quinta Normal",
+   "url": "https://www.instagram.com/muniquintanormal/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:cerronaviacl": {
+   "name": "Municipalidad de Cerro Navia",
+   "comuna": "Cerro Navia",
+   "url": "https://www.instagram.com/cerronaviacl/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muniloprado": {
+   "name": "Municipalidad de Lo Prado",
+   "comuna": "Lo Prado",
+   "url": "https://www.instagram.com/muniloprado/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muni.lacisterna": {
+   "name": "Municipalidad de La Cisterna",
+   "comuna": "La Cisterna",
+   "url": "https://www.instagram.com/muni.lacisterna/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muni_cerrillos": {
+   "name": "Municipalidad de Cerrillos",
+   "comuna": "Cerrillos",
+   "url": "https://www.instagram.com/muni_cerrillos/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:pacmunicipio": {
+   "name": "Municipalidad de Pedro Aguirre Cerda",
+   "comuna": "Pedro Aguirre Cerda",
+   "url": "https://www.instagram.com/pacmunicipio/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:municipalidadsanramon": {
+   "name": "Municipalidad de San Ramón",
+   "comuna": "San Ramón",
+   "url": "https://www.instagram.com/municipalidadsanramon/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:muni_lagranja": {
+   "name": "Municipalidad de La Granja",
+   "comuna": "La Granja",
+   "url": "https://www.instagram.com/muni_lagranja/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munipirque": {
+   "name": "Municipalidad de Pirque",
+   "comuna": "Pirque",
+   "url": "https://www.instagram.com/munipirque/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munisanjosedemaipo": {
+   "name": "Municipalidad de San José de Maipo",
+   "comuna": "San José de Maipo",
+   "url": "https://www.instagram.com/munisanjosedemaipo/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:didecoprovi": {
+   "name": "Dideco Providencia",
+   "comuna": "Providencia",
+   "url": "https://www.instagram.com/didecoprovi/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturalestacioncentral": {
+   "name": "Cultura Estación Central",
+   "comuna": "Estación Central",
+   "url": "https://www.instagram.com/culturalestacioncentral/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:maipu_cultura": {
+   "name": "Cultura Maipú",
+   "comuna": "Maipú",
+   "url": "https://www.instagram.com/maipu_cultura/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:cultura.cerronavia": {
+   "name": "Cultura Cerro Navia",
+   "comuna": "Cerro Navia",
+   "url": "https://www.instagram.com/cultura.cerronavia/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:stgoculturapatrimonio": {
+   "name": "Subdirección de Cultura y Patrimonio, Municipalidad de Santiago",
+   "comuna": "Santiago",
+   "url": "https://www.instagram.com/stgoculturapatrimonio/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:stgomuseos": {
+   "name": "Santiago es mi museo – Museos de la Municipalidad de Santiago",
+   "comuna": "Santiago",
+   "url": "https://www.instagram.com/stgomuseos/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturaprovidencia": {
+   "name": "Fundación Cultural Providencia",
+   "comuna": "Providencia",
+   "url": "https://www.instagram.com/culturaprovidencia/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deportesprovi": {
+   "name": "Deportes Providencia",
+   "comuna": "Providencia",
+   "url": "https://www.instagram.com/deportesprovi/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturanunoa": {
+   "name": "Corporación Cultural de Ñuñoa",
+   "comuna": "Ñuñoa",
+   "url": "https://www.instagram.com/culturanunoa/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:nunoadeportes": {
+   "name": "Corporación de Deportes de Ñuñoa",
+   "comuna": "Ñuñoa",
+   "url": "https://www.instagram.com/nunoadeportes/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturallascondes": {
+   "name": "Corporación Cultural Las Condes",
+   "comuna": "Las Condes",
+   "url": "https://www.instagram.com/culturallascondes/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:vitacuracultura": {
+   "name": "Corporación Cultural Vitacura",
+   "comuna": "Vitacura",
+   "url": "https://www.instagram.com/vitacuracultura/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deportesvitacura": {
+   "name": "Deportes Vitacura – Corporación del Deporte",
+   "comuna": "Vitacura",
+   "url": "https://www.instagram.com/deportesvitacura/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturalareina": {
+   "name": "Corporación Cultural de La Reina",
+   "comuna": "La Reina",
+   "url": "https://www.instagram.com/culturalareina/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deporteslareina": {
+   "name": "Corporación de Deportes y Recreación de La Reina",
+   "comuna": "La Reina",
+   "url": "https://www.instagram.com/deporteslareina/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:corporacionculturallb": {
+   "name": "Corporación Cultural de Lo Barnechea",
+   "comuna": "Lo Barnechea",
+   "url": "https://www.instagram.com/corporacionculturallb/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deporteslobarnechea": {
+   "name": "Deportes Lo Barnechea",
+   "comuna": "Lo Barnechea",
+   "url": "https://www.instagram.com/deporteslobarnechea/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:cultura_chimkowe": {
+   "name": "cultura_chimkowe",
+   "comuna": "Peñalolén",
+   "url": "https://www.instagram.com/cultura_chimkowe/",
+   "status": "unavailable",
+   "last_error": "La cuenta no existe."
+  },
+  "ig:culturalaflorida": {
+   "name": "Corporación de Cultura de La Florida",
+   "comuna": "La Florida",
+   "url": "https://www.instagram.com/culturalaflorida/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deporteslaflorida": {
+   "name": "Deportes La Florida – Corporación del Deporte",
+   "comuna": "La Florida",
+   "url": "https://www.instagram.com/deporteslaflorida/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deportes_cerrillos": {
+   "name": "deportes_cerrillos",
+   "comuna": "Cerrillos",
+   "url": "https://www.instagram.com/deportes_cerrillos/",
+   "status": "unavailable",
+   "last_error": "La cuenta no existe."
+  },
+  "ig:estaciondeportes": {
+   "name": "Estación Deporte Estación Central",
+   "comuna": "Estación Central",
+   "url": "https://www.instagram.com/estaciondeportes/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:pudahuelcultura": {
+   "name": "Departamento de Cultura de Pudahuel",
+   "comuna": "Pudahuel",
+   "url": "https://www.instagram.com/pudahuelcultura/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deportespudahuel": {
+   "name": "Departamento de Deporte y Recreación de Pudahuel",
+   "comuna": "Pudahuel",
+   "url": "https://www.instagram.com/deportespudahuel/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deportes.cerronavia": {
+   "name": "Dirección de Deportes Cerro Navia",
+   "comuna": "Cerro Navia",
+   "url": "https://www.instagram.com/deportes.cerronavia/",
+   "status": "inactive",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:ludoteca.cerronavia": {
+   "name": "Ludoteca Municipal Cerro Navia",
+   "comuna": "Cerro Navia",
+   "url": "https://www.instagram.com/ludoteca.cerronavia/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:fccloprado": {
+   "name": "Fundación Cultural Lo Prado",
+   "comuna": "Lo Prado",
+   "url": "https://www.instagram.com/fccloprado/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deportesloprado_oficial": {
+   "name": "Deportes Lo Prado",
+   "comuna": "Lo Prado",
+   "url": "https://www.instagram.com/deportesloprado_oficial/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:quintanormaldeportes": {
+   "name": "Quinta Normal Deportes – Corporación",
+   "comuna": "Quinta Normal",
+   "url": "https://www.instagram.com/quintanormaldeportes/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturarecoleta": {
+   "name": "Corporación de Cultura y Deporte de Recoleta",
+   "comuna": "Recoleta",
+   "url": "https://www.instagram.com/culturarecoleta/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturaindepe": {
+   "name": "Corporación de Cultura de Independencia",
+   "comuna": "Independencia",
+   "url": "https://www.instagram.com/culturaindepe/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:biblioindepe": {
+   "name": "Biblioteca Pública de Independencia",
+   "comuna": "Independencia",
+   "url": "https://www.instagram.com/biblioindepe/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:conchalienmovimiento": {
+   "name": "Conchalí En Movimiento – Corporación Municipal",
+   "comuna": "Conchalí",
+   "url": "https://www.instagram.com/conchalienmovimiento/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:corpo_quilicura": {
+   "name": "Corporación Cultural Municipal de Quilicura",
+   "comuna": "Quilicura",
+   "url": "https://www.instagram.com/corpo_quilicura/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturarenca": {
+   "name": "Departamento de Cultura de Renca",
+   "comuna": "Renca",
+   "url": "https://www.instagram.com/culturarenca/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturasanjoaquin": {
+   "name": "Teatro y Centro Cultural San Joaquín",
+   "comuna": "San Joaquín",
+   "url": "https://www.instagram.com/culturasanjoaquin/",
+   "status": "inactive",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturaloespejo": {
+   "name": "Departamento de Cultura de Lo Espejo",
+   "comuna": "Lo Espejo",
+   "url": "https://www.instagram.com/culturaloespejo/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturaenlacisterna": {
+   "name": "Casa de la Cultura Víctor Jara, La Cisterna",
+   "comuna": "La Cisterna",
+   "url": "https://www.instagram.com/culturaenlacisterna/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:deportes_cisterna": {
+   "name": "deportes_cisterna",
+   "comuna": "La Cisterna",
+   "url": "https://www.instagram.com/deportes_cisterna/",
+   "status": "unavailable",
+   "last_error": "La cuenta no existe."
+  },
+  "ig:deportessanramon": {
+   "name": "Oficina de Deportes San Ramón",
+   "comuna": "San Ramón",
+   "url": "https://www.instagram.com/deportessanramon/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturalapintana": {
+   "name": "Cultura La Pintana",
+   "comuna": "La Pintana",
+   "url": "https://www.instagram.com/culturalapintana/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:cultura_puentealto": {
+   "name": "Corporación Municipal de Cultura de Puente Alto",
+   "comuna": "Puente Alto",
+   "url": "https://www.instagram.com/cultura_puentealto/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:colinacultura": {
+   "name": "Colina Cultura",
+   "comuna": "Colina",
+   "url": "https://www.instagram.com/colinacultura/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:centroculturaltiltil": {
+   "name": "Centro Cultural de Tiltil",
+   "comuna": "Tiltil",
+   "url": "https://www.instagram.com/centroculturaltiltil/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturasanbernardo": {
+   "name": "Cultura y Turismo San Bernardo",
+   "comuna": "San Bernardo",
+   "url": "https://www.instagram.com/culturasanbernardo/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:centroculturalpaine": {
+   "name": "Centro Cultural de Paine",
+   "comuna": "Paine",
+   "url": "https://www.instagram.com/centroculturalpaine/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:culturatalagante": {
+   "name": "Corporación Municipal del Arte y la Cultura de Talagante",
+   "comuna": "Talagante",
+   "url": "https://www.instagram.com/culturatalagante/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:melipillacultura": {
+   "name": "Departamento de Cultura Melipilla",
+   "comuna": "Melipilla",
+   "url": "https://www.instagram.com/melipillacultura/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  },
+  "ig:munimelipilladeportes": {
+   "name": "Oficina de Deportes y Juventud, Municipalidad de Melipilla",
+   "comuna": "Melipilla",
+   "url": "https://www.instagram.com/munimelipilladeportes/",
+   "status": "restricted",
+   "last_error": "Instagram no permite extracción automática; revisión manual con el navegador."
+  }
+ },
+ "runs": [
+  {
+   "fecha": "2026-12-05T15:05-03:00",
+   "fuentes_consultadas": 59,
+   "fuentes_ok": 46,
+   "eventos_nuevos": 0,
+   "archivados": 6,
+   "eventos_activos": 188
+  }
+ ],
+ "last_run": "2026-12-05T15:05-03:00",
+ "last_summary": {
+  "fecha": "2026-12-05T15:05-03:00",
+  "fuentes_consultadas": 59,
+  "fuentes_ok": 46,
+  "fuentes_con_datos_estructurados": 3,
+  "eventos_encontrados": 0,
+  "eventos_nuevos": 0,
+  "duplicados_unidos": 0,
+  "archivados": 6,
+  "rechazados": 0,
+  "conflictos": [],
+  "eventos_activos": 188,
+  "comunas_con_eventos": 32,
+  "comunas_sin_eventos": [
+   "Cerrillos",
+   "Pudahuel",
+   "Pedro Aguirre Cerda",
+   "La Cisterna",
+   "La Pintana",
+   "San José de Maipo",
+   "Tiltil",
+   "Buin",
+   "Paine",
+   "Calera de Tango",
+   "Talagante",
+   "Peñaflor",
+   "Padre Hurtado",
+   "El Monte",
+   "Isla de Maipo",
+   "Melipilla",
+   "Curacaví",
+   "María Pinto",
+   "San Pedro",
+   "Alhué"
+  ]
+ },
+ "rejected": []
+}
