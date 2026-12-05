@@ -24,7 +24,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,6 +41,7 @@ jobs:
             git fetch -q origin main
             git reset -q --hard origin/main
             python3 scripts/update_agenda.py $FORCE || { echo "La actualización falló: se conserva la agenda anterior."; exit 1; }
+            python3 scripts/geocode.py || echo "Coordenadas: error, se conserva el mapa anterior."
             git add events.json sw.js data/
             if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
             git commit -q -m "Agenda: actualización automática $(TZ=America/Santiago date '+%d-%m-%Y %H:%M')"
