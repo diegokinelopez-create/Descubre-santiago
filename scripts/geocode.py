@@ -77,6 +77,19 @@ def variants(place, comuna):
     return [f"{v}, {comuna}" for v in out[:3]]
 
 
+def name_variants(name, comuna):
+    n = re.sub(r"\s+", " ", name).strip()
+    inner = re.findall(r"\(([^)]*)\)", n)
+    base = re.sub(r"\([^)]*\)", "", n).strip()
+    parts = [base] + re.split(r"\s*[·/]\s*|\s+y\s+", base) + inner
+    out = []
+    for v in parts:
+        v = v.strip(" ,.")
+        if len(v) > 3 and v not in out:
+            out.append(v)
+    return [f"{v}, {comuna}" for v in out[:4]] + [out[0]] if out else []
+
+
 def load_js_array(html, name):
     m = re.search(r"const " + name + r"=(\[.*?\]);\n", html, re.S)
     return json.loads(m.group(1)) if m else []
@@ -88,6 +101,10 @@ def main():
         geo = json.load(open(GEO, encoding="utf-8"))
     today = date.today()
     meta = geo.setdefault("_fallidos", {})
+    if geo.get("_version") != 2:          # nueva forma de buscar nombres: reintentar lugares fallidos
+        for k in [k for k in meta if k[:2] in ("P|", "X|")]:
+            meta.pop(k)
+        geo["_version"] = 2
     html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
     comunas = json.loads(re.search(r"const COMUNAS=(\[.*?\]);", html).group(1))
     P = load_js_array(html, "P")
@@ -119,9 +136,9 @@ def main():
             solve("C|" + c, [f"{c}, Región Metropolitana", f"Municipalidad de {c}"])
         cen = lambda c: (geo.get("C|" + c) or [None])[0] is not None and tuple(geo["C|" + c][:2])
         for p in P:                                          # 2) lugares imperdibles
-            solve("P|" + p[0], [f"{p[0]}, {p[1]}", p[0]], cen(p[1]) or None)
+            solve("P|" + p[0], name_variants(p[0], p[1]), cen(p[1]) or None)
         for x in X:                                          # 3) escapadas (pueden estar fuera de la RM)
-            solve("X|" + x[0], [f"{x[0]}, {x[2]}", x[0]], None, WIDE)
+            solve("X|" + x[0], name_variants(x[0], x[2]), None, WIDE)
         seen = set()
         for e in sorted(events, key=lambda e: e.get("d", "")):   # 4) lugares de actividades, las más próximas primero
             key = f"L|{e.get('l','')}|{e.get('c','')}"
