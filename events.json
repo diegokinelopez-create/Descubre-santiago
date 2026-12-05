@@ -247,6 +247,19 @@
    "tp": "Teatro"
   },
   {
+   "t": "Cuentos en pañales",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "10:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
    "t": "Tenencia responsable de perros y gatos",
    "c": "Vitacura",
    "d": "2026-12-05",
@@ -333,6 +346,110 @@
    "tp": "Concierto"
   },
   {
+   "t": "Cuentonautas",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Bebés y títeres",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Taller infantil: barriletes tradicionales",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Historias para tocar: arte y libros para la primera infancia",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Taller de fanzines para adolescentes",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Laboratorio de conservación y narrativas fotográficas",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Memorias a través de la imagen: cine documental autobiográfico",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00",
+   "l": "Biblioteca Municipal (Manuel Montt 101)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "1ª Feria Comunal de la Niñez",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "11:00–14:00",
+   "l": "Plaza A la Alcaldesa (Francisco Bilbao con Los Leones)",
+   "g": false,
+   "k": "fam",
+   "tp": "Panorama familiar",
+   "o": "Dideco Providencia",
+   "u": "https://providencia.cl/provi/explora/noticias/municipalidad/primera-feria-comunal-de-la-ninez",
+   "n": "Show de magia y títeres, globos y pintacaritas, juegos inflables, atriles para pintar, clínica veterinaria de juego, Orfeón de Carabineros y stands de fundaciones. Consultas: @didecoprovi."
+  },
+  {
    "t": "Safari colectivo: feria de artes gráficas",
    "c": "Providencia",
    "d": "2026-12-05",
@@ -394,6 +511,18 @@
    "tp": "Actividad infantil",
    "o": "Corporación Cultural de La Reina",
    "u": "https://culturalareina.cl/2026/12/03/cierres-talleres-2026/"
+  },
+  {
+   "t": "Presentación del libro «Yo soy grande, yo soy pequeña»",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "12:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
   },
   {
    "t": "Sábado en tu plaza: La Navidad de los juguetes",
@@ -459,6 +588,109 @@
    "tp": "Fiesta de barrio"
   },
   {
+   "t": "Presentación del libro «La revolución de las viejas pascueras»",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+  },
+  {
+   "t": "Mi primer libro ilustrado",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Taller familiar: diseñemos códices mesoamericanos",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Taller Ghanawi: canto oriental",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Conversatorio LDP Magazine «Ruido interior»",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Biblioteca Municipal (Manuel Montt 101)",
+   "g": true,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Mi historia en colores: taller de narrativa visual",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Cuentacuentos musicales",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Se repite el viernes 11 a las 16:00. Con inscripción."
+  },
+  {
+   "t": "Taller de libro ilustrado pop-up",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "16:00",
+   "l": "Biblioteca Municipal (Manuel Montt 101)",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
    "t": "Water Lantern Festival",
    "c": "La Reina",
    "d": "2026-12-05",
@@ -482,6 +714,18 @@
    "o": "Municipalidad de Santiago",
    "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
    "tp": "Concierto"
+  },
+  {
+   "t": "Viva los 70, 80 y 90",
+   "c": "Providencia",
+   "d": "2026-12-05",
+   "h": "19:30",
+   "l": "Club Providencia",
+   "g": false,
+   "k": "fam",
+   "tp": "Fiesta y vida nocturna",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
   },
   {
    "t": "II Encuentro de Coros",
@@ -611,6 +855,19 @@
    "tp": "Teatro"
   },
   {
+   "t": "La magia de lo cotidiano: narración, creatividad e ilusionismo",
+   "c": "Providencia",
+   "d": "2026-12-07",
+   "h": "17:00",
+   "l": "Biblioteca Bellavista (Constitución 85)",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
    "t": "Mercado a un metro",
    "c": "Providencia",
    "d": "2026-12-07",
@@ -661,6 +918,32 @@
    "tp": "Evento de temporada"
   },
   {
+   "t": "Fauna chilena en origami",
+   "c": "Providencia",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Crea tu corona navideña",
+   "c": "Providencia",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
    "t": "Bazar de Navidad",
    "c": "Vitacura",
    "d": "2026-12-09",
@@ -683,6 +966,19 @@
    "o": "Municipalidad de Vitacura",
    "u": "https://vitacura.cl/actividades",
    "tp": "Actividad infantil"
+  },
+  {
+   "t": "Entrega de la Distinción Letras de Chile 2026",
+   "c": "Providencia",
+   "d": "2026-12-09",
+   "h": "18:30",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
   },
   {
    "t": "Ñuñoa Piensa: actualidad internacional con Alberto Rojas",
@@ -774,6 +1070,32 @@
    "tp": "Evento de temporada"
   },
   {
+   "t": "Taller «Crea tu propia locita»",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "15:00",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Taller de tapicería: miniatura textil",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "15:00",
+   "l": "Centro Cultural Montecarmelo (Bellavista 0594)",
+   "g": true,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
    "t": "Taller abierto: muestra de artes visuales y manualidades",
    "c": "La Reina",
    "d": "2026-12-10",
@@ -787,6 +1109,32 @@
    "d2": "2026-12-11"
   },
   {
+   "t": "Cuento «El dragón furioso», sobre terremotos y maremotos",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "16:00",
+   "l": "Punto de lectura Los Misioneros",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Amigas literarias: historias navideñas",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "16:00",
+   "l": "Biblioteca Bellavista (Constitución 85)",
+   "g": true,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
    "t": "Teatro: El Principito",
    "c": "Peñalolén",
    "d": "2026-12-10",
@@ -797,6 +1145,19 @@
    "o": "Municipalidad de Peñalolén",
    "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
    "tp": "Teatro"
+  },
+  {
+   "t": "Presentación del libro «Encordado a la vida»",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "18:30",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
   },
   {
    "t": "Villancicos de la Orquesta del Teatro Municipal",
@@ -861,6 +1222,18 @@
    "d2": "2026-12-19"
   },
   {
+   "t": "Bingo disco fiesta",
+   "c": "Providencia",
+   "d": "2026-12-10",
+   "h": "19:30",
+   "l": "Club Providencia",
+   "g": false,
+   "k": "fam",
+   "tp": "Fiesta y vida nocturna",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Renca",
    "d": "2026-12-10",
@@ -899,6 +1272,32 @@
    "d2": "2026-12-12"
   },
   {
+   "t": "Juegos de poeta",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "h": "16:00",
+   "l": "Café Literario Parque Bustamante",
+   "g": true,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
+   "t": "Cuentos mágicos y maravillosos",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "h": "17:00",
+   "l": "Café Literario Santa Isabel",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "n": "Con inscripción."
+  },
+  {
    "t": "Caminata patrimonial Barrio Bellavista",
    "c": "Providencia",
    "d": "2026-12-11",
@@ -910,6 +1309,18 @@
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "n": "Requiere inscripción.",
    "tp": "Recorrido patrimonial"
+  },
+  {
+   "t": "Presentación del libro «Volver al mar»",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "h": "18:30",
+   "l": "Café Literario Parque Balmaceda",
+   "g": true,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
   },
   {
    "t": "Lanzamiento del libro «Charchazo»",
