@@ -2763,12 +2763,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.centroculturalmaipo.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.centroculturalmaipo.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Inicio - Centro Cultural Maipo') y menciona la comuna."
   },
   {
    "source_id": "web:arteyculturabuin.cl",
