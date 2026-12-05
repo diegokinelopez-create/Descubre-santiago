@@ -121,6 +121,19 @@
    "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
   },
   {
+   "t": "Festival Fermenta: fermentos, degustaciones y talleres",
+   "c": "Las Condes",
+   "d": "2026-12-04",
+   "d2": "2026-12-06",
+   "h": "Vie 16:00–21:00 · Sáb y Dom 10:00–21:00",
+   "l": "MUT, piso 3 (Av. Apoquindo 2730, Metro Tobalaba)",
+   "g": true,
+   "k": "food",
+   "o": "MUT",
+   "u": "https://www.centralweb.cl/festival-fermenta-llega-por-primera-vez-a-mut-para-celebrar-la-cultura-de-lo-vivo/",
+   "n": "Primera edición: 25 stands, charlas y talleres. Entrada liberada."
+  },
+  {
    "t": "Ángel Parra Trío",
    "c": "Las Condes",
    "d": "2026-12-05",
@@ -352,6 +365,31 @@
    "u": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-mejores-panoramas-eventos-y-actividades-para-disfrutar-durante-diciembre/"
   },
   {
+   "t": "«The Party»: instalación de Manuel Santelices",
+   "c": "Las Condes",
+   "d": "2026-12-05",
+   "d2": "2026-12-13",
+   "h": "Horario del MUT (abierta hasta el 28 de febrero)",
+   "l": "MUT (Av. Apoquindo 2730, Metro Tobalaba)",
+   "g": true,
+   "k": "cul",
+   "o": "MUT",
+   "u": "https://www.elmostrador.cl/cultura/agenda/2026/12/02/instalacion-de-manuel-santelices-en-mercado-urbano-tobalaba/",
+   "n": "Mural y obras del ilustrador chileno; en diciembre habrá tres pop-up shops."
+  },
+  {
+   "t": "Feria Format edición Navidad: arte, diseño y oficios",
+   "c": "Las Condes",
+   "d": "2026-12-05",
+   "d2": "2026-12-06",
+   "h": "Sáb y Dom",
+   "l": "Casona patrimonial en Barrio Vaticano Chico",
+   "g": false,
+   "k": "shop",
+   "o": "",
+   "u": "https://www.santiagoadicto.cl/agenda-cultural"
+  },
+  {
    "t": "Teatro: Manual para arruinar la Navidad",
    "c": "Peñalolén",
    "d": "2026-12-06",
@@ -546,6 +584,18 @@
    "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/"
   },
   {
+   "t": "ULTRA-MAPOCHO: cine en vivo y fiesta electrónica",
+   "c": "Las Condes",
+   "d": "2026-12-11",
+   "h": "Desde las 20:00",
+   "l": "MUT (Av. Apoquindo 2730, Metro Tobalaba)",
+   "g": false,
+   "k": "cul",
+   "o": "MUT",
+   "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/ultra-mapocho-llega-al-mut-concierto-visual-y-fiesta-electronica-reviviran-la-historia-del-rio-mapocho_20261202/",
+   "n": "Colectivo CEIS8 y el trío MKRNI. Revisa entradas en la fuente."
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "San Joaquín",
    "d": "2026-12-11",
@@ -658,6 +708,17 @@
    "k": "cul",
    "o": "Municipalidad de Santiago",
    "u": "https://www.munistgo.cl/navidad2026/"
+  },
+  {
+   "t": "Mercado de Verano del MUT",
+   "c": "Las Condes",
+   "d": "2026-12-12",
+   "h": "Desde las 11:00 (todos los sábados)",
+   "l": "MUT (Av. Apoquindo 2730, Metro Tobalaba)",
+   "g": true,
+   "k": "shop",
+   "o": "MUT",
+   "u": "https://mut.cl/es/"
   },
   {
    "t": "Caravana navideña Coca-Cola",
