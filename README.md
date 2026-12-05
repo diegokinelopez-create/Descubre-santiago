@@ -1,4 +1,7 @@
-# Descubre Santiago (website)
+# Descubre Santiago
+
+## 👉 [Abrir la app: diegokinelopez-create.github.io/Descubre-santiago](https://diegokinelopez-create.github.io/Descubre-santiago/)
+
 
 Static website: no server or database needed. It installs on phones like an app (own icon, full screen) and works offline.
 
