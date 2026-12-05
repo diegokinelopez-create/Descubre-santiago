@@ -227,6 +227,7 @@ def tribe_events(origin, src, today):
     except json.JSONDecodeError:
         return None
     out = []
+    tribe_events.raw = len(data.get("events", []))
     for x in data.get("events", []):
         v = x.get("venue") or {}
         out.append(build(x.get("title"), x.get("start_date"), x.get("end_date"),
@@ -301,6 +302,8 @@ def check_source(src, today):
             events += [e for e in tr if e]
     info = {"http": code, "final_url": final, "title": title, "mentions_comuna": mentions,
             "structured": methods}
+    if "tribe_api" in methods:
+        info["tribe_raw"] = getattr(tribe_events, "raw", None)
     return "active", "", events, info
 
 

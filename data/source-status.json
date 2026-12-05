@@ -397,44 +397,6 @@
    },
    "next_check": "2026-12-05T21:05-03:00"
   },
-  "web:pudahuel.cl": {
-   "consecutive_failures": 0,
-   "events_found": 0,
-   "name": "Web municipal de Pudahuel",
-   "comuna": "Pudahuel",
-   "url": "https://www.pudahuel.cl",
-   "last_check": "2026-12-05T15:05-03:00",
-   "status": "active",
-   "last_success": "2026-12-05T15:05-03:00",
-   "last_error": null,
-   "info": {
-    "http": 200,
-    "final_url": "https://www.pudahuel.cl",
-    "title": "Pudahuel | La Radio de Chile",
-    "mentions_comuna": true,
-    "structured": []
-   },
-   "next_check": "2026-12-05T21:05-03:00"
-  },
-  "web:sanmiguel.cl": {
-   "consecutive_failures": 0,
-   "events_found": 0,
-   "name": "Web municipal de San Miguel",
-   "comuna": "San Miguel",
-   "url": "https://www.sanmiguel.cl",
-   "last_check": "2026-12-05T15:05-03:00",
-   "status": "active",
-   "last_success": "2026-12-05T15:05-03:00",
-   "last_error": null,
-   "info": {
-    "http": 200,
-    "final_url": "https://www.sanmiguel.cl",
-    "title": "Documento sin título",
-    "mentions_comuna": false,
-    "structured": []
-   },
-   "next_check": "2026-12-05T21:05-03:00"
-  },
   "web:cisterna.cl": {
    "consecutive_failures": 0,
    "events_found": 0,

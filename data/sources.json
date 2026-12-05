@@ -416,34 +416,34 @@
    "notes": null
   },
   {
-   "source_id": "web:pudahuel.cl",
+   "source_id": "web:mpudahuel.cl",
    "name": "Web municipal de Pudahuel",
    "comuna": "Pudahuel",
    "province": "Santiago",
    "category": "municipalidad",
    "type": "web",
-   "url": "https://www.pudahuel.cl",
+   "url": "https://www.mpudahuel.cl/",
    "official_status": "verified",
    "verification_url": "https://www.pudahuel.cl",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": null
+   "notes": "pudahuel.cl es una radio, no la municipalidad (detectado en la prueba del 5 dic 2026)."
   },
   {
-   "source_id": "web:sanmiguel.cl",
+   "source_id": "web:web.sanmiguel.cl",
    "name": "Web municipal de San Miguel",
    "comuna": "San Miguel",
    "province": "Santiago",
    "category": "municipalidad",
    "type": "web",
-   "url": "https://www.sanmiguel.cl",
+   "url": "https://web.sanmiguel.cl/",
    "official_status": "verified",
    "verification_url": "https://www.sanmiguel.cl",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": null
+   "notes": "sanmiguel.cl muestra una página sin contenido; el sitio municipal está en web.sanmiguel.cl."
   },
   {
    "source_id": "web:cisterna.cl",
@@ -2063,12 +2063,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.santiagocultura.cl/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:renca.cl/cultura",
@@ -2078,12 +2078,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://renca.cl/cultura/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:corporaciondehuechuraba.cl/cultura",
@@ -2093,12 +2093,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://corporaciondehuechuraba.cl/cultura/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:cmsm.cl/direccion-cultura",
@@ -2108,12 +2108,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://cmsm.cl/direccion-cultura/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:espaciomatta.cl",
@@ -2123,12 +2123,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.espaciomatta.cl/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:culturapuentealto.cl",
@@ -2138,12 +2138,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.culturapuentealto.cl/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:colinacultura.cl",
@@ -2153,12 +2153,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://colinacultura.cl/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:centroculturaldepaine.cl",
@@ -2168,12 +2168,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://centroculturaldepaine.cl/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:culturatalagante.cl/cartelera",
@@ -2183,12 +2183,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://culturatalagante.cl/cartelera/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:melipilla.cl/cultura",
@@ -2203,7 +2203,7 @@
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. No respondió a la prueba automática (HTTP 403); la revisa la tarea diaria de Claude."
   },
   {
    "source_id": "web:sanbernardo.cl/cultura-y-turismo",
@@ -2218,7 +2218,7 @@
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. No respondió a la prueba automática (HTTP 403); la revisa la tarea diaria de Claude."
   },
   {
    "source_id": "web:penaflor.cl/espacio-penaflor",
@@ -2228,12 +2228,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://penaflor.cl/espacio-penaflor/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:munisanpedro.cl/cultura",
@@ -2243,12 +2243,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.munisanpedro.cl/cultura/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:municipalidadalhue.cl/portal/category/cultura",
@@ -2258,12 +2258,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://municipalidadalhue.cl/portal/category/cultura/",
-   "official_status": "pending",
+   "official_status": "verified",
    "verification_url": null,
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. Verificada en la prueba automática del 5 dic 2026 (responde y menciona la comuna)."
   },
   {
    "source_id": "web:corporacion.cerronavia.cl/redes-sociales",
@@ -2278,7 +2278,7 @@
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario; validación automática en GitHub Actions."
+   "notes": "Del listado del usuario; validación automática en GitHub Actions. No respondió a la prueba automática (URLError: <urlopen error timed out>); la revisa la tarea diaria de Claude."
   },
   {
    "source_id": "web:lampa.cl",
@@ -2383,7 +2383,7 @@
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 12,
-   "notes": "Candidata no confirmada; la prueba automática revisa si el sitio corresponde a la municipalidad."
+   "notes": "Candidata no confirmada: el sitio no respondió (tiempo agotado) en la prueba del 5 dic 2026."
   },
   {
    "source_id": "web:caleradetango.cl",
@@ -2393,12 +2393,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.caleradetango.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.caleradetango.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 12,
-   "notes": "Candidata no confirmada; la prueba automática revisa si el sitio corresponde a la municipalidad."
+   "notes": "Verificado en la prueba automática: el título es 'Sitio Oficial Municipalidad Calera de Tango'."
   }
  ]
 }
