@@ -967,7 +967,7 @@ function renderMap(){
   Promise.all([loadGeo(),needLeaflet()]).then(()=>{
     const LF=window.L;$("mapMsg").textContent="";
     if(!MAP){MAP=LF.map("map",{zoomControl:true,scrollWheelZoom:false}).setView([-33.45,-70.64],11);
-      LF.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>'}).addTo(MAP);
+      LF.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(MAP);
       MLAYER=LF.layerGroup().addTo(MAP)}
     setTimeout(()=>MAP.invalidateSize(),60);
     MLAYER.clearLayers();
@@ -975,7 +975,8 @@ function renderMap(){
     out.forEach(m=>{const mk=LF.marker([m.lat,m.lng],{icon:LF.divIcon({className:"",html:`<div class="pin ${m.cls}"><span>${m.emo}</span></div>`,iconSize:[34,34],iconAnchor:[17,34],popupAnchor:[0,-30]})}).bindPopup(m.html,{maxWidth:260});MLAYER.addLayer(mk);pts.push([m.lat,m.lng])});
     if(st.me){MLAYER.addLayer(LF.marker([st.me.lat,st.me.lng],{icon:LF.divIcon({className:"",html:'<div class="me-dot"></div>',iconSize:[18,18],iconAnchor:[9,9]})}).bindPopup(T("Estás aquí","You are here")));pts.push([st.me.lat,st.me.lng])}
     if(st.me&&st.near)MAP.setView([st.me.lat,st.me.lng],14);
-    else if(pts.length>1)MAP.fitBounds(pts,{padding:[30,30],maxZoom:15});
+    else if(st.com==="all")MAP.setView([-33.44,-70.62],12);
+    else if(pts.length>1){const c=comC(st.com),near=c?pts.filter(p=>kmTo(c[0],c[1],p[0],p[1])<20):pts;MAP.fitBounds(near.length?near:pts,{padding:[30,30],maxZoom:15})}
     else if(pts.length===1)MAP.setView(pts[0],14);
     else{const c=st.com!=="all"&&comC(st.com);c?MAP.setView(c,13):MAP.setView([-33.45,-70.64],11)}
     st.near=false;
