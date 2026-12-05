@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Descubre Santiago</title>
 <meta name="description" content="Zonas imprescindibles, actividades municipales de la semana, lugares, vino, nieve y naturaleza en Santiago de Chile.">
 <meta name="theme-color" content="#263f8f">
@@ -192,6 +192,8 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
 .meta{display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;align-items:baseline;margin-bottom:14px}
 .meta h2{font-size:26px}.meta small{color:var(--soft);font-size:13px}
 .lead{margin:0 0 18px;color:var(--soft);max-width:66ch}
+.hl{display:grid;gap:4px;margin:0 0 20px;padding:18px 20px;border-radius:16px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#d7263d,#b0185f 55%,#263f8f);box-shadow:0 16px 30px -18px rgb(120 20 60 / .7);transition:transform .25s ease}
+.hl:hover{transform:translateY(-2px)}.hl b{font-size:clamp(20px,3vw,26px);line-height:1.15}.hl span{font-size:15px;opacity:.92}.hl .hlk{font-size:13px;font-weight:700;opacity:.85}.hl .hlgo{font-weight:700;opacity:1;margin-top:4px}
 .zones{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .zone{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .zh{display:flex;gap:14px;align-items:center;padding:16px 16px 12px;background:linear-gradient(135deg,var(--indbg),#3c55b0);color:#fff}
@@ -225,11 +227,16 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
 .tg{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--chip)}
 .tg.free{background:var(--grn);color:var(--bg);font-weight:600}
 .tg.top{background:var(--red);color:#fff;font-weight:600}
-.award{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:linear-gradient(90deg,#d7263d,#b0185f);color:#fff}
+.award{align-self:flex-start;font-size:12px;letter-spacing:.01em;font-weight:700;padding:3px 10px;border-radius:999px;background:linear-gradient(90deg,#d7263d,#b0185f);color:#fff}
 .maps{display:flex;flex-wrap:wrap;gap:0 14px}
 .map{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:600;color:var(--ind);text-decoration:none}
 .map:hover{text-decoration:underline}
-.addsel{margin-top:auto;width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--chip);font-weight:600;font-size:15px;padding:6px 10px;cursor:pointer}
+.addw{margin-top:auto;padding-top:4px}
+.addb{min-height:40px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ind);font-weight:700;font-size:14px;cursor:pointer;transition:background-color .2s ease,color .2s ease,transform .15s ease}
+.addb:hover{background:var(--chip)}.addb.on{background:var(--ind);color:var(--bg);border-color:var(--ind)}.addb:active{transform:scale(.96)}
+.picker{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;animation:rise .25s ease both}.picker .chip{min-height:36px;font-size:14px;padding:4px 12px}
+.clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.more{align-self:flex-start;border:0;background:none;padding:0;min-height:32px;color:var(--ind);font-weight:600;font-size:14px;cursor:pointer}
 .explore{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:28px}
 .xl{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
 .xl:hover{background:var(--ind);color:var(--bg)}
@@ -253,6 +260,7 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
       <section id="v-inicio" data-view>
         <div class="meta"><h2>Zonas imprescindibles de Santiago</h2></div>
         <p class="lead">Si llegas a conocer Santiago, empieza por aquí. Cada zona se recorre a pie en medio día y tiene su ruta lista en Google Maps.</p>
+        <div id="hl"></div>
         <div class="zones" id="zones"></div>
       </section>
 
@@ -326,8 +334,15 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
 
 <style>
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+.bnav{display:none}
+@media(max-width:700px){.tabs{display:none}
+.bnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.bnav a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;font-size:11px;font-weight:600;color:var(--soft);text-decoration:none;transition:color .2s ease}
+.bnav a[aria-current=page]{color:var(--ind)}.bnav a[aria-current=page] svg{transform:translateY(-1px)}
+body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}}
 footer .wrap{padding-top:18px;padding-bottom:28px}
 </style>
+<nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Semana</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Lugares</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span>Escapadas</span></a><a href="#turistas" data-v="turistas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/></svg><span>Turistas</span></a></nav>
 <footer><div class="wrap">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir.</div></footer>
 
 <script>
@@ -414,13 +429,13 @@ const Z=[
 const XG=[["vino","Vino","El Valle del Maipo, a unos 45 minutos del centro, es la zona de vino más tradicional de Chile y la tierra del Cabernet Sauvignon. Los tours parten en torno a $20.500 e incluyen viñedos, bodegas y degustación. Reserva antes y no manejes si vas a degustar. Las premiadas van primero; las de Colchagua, Aconcagua y Millahue son para un día completo o más. En noviembre de 2026 Santiago fue sede, por primera vez, de The 50 Best Vineyards."],["nieve","Nieve","La temporada de ski va de junio a septiembre u octubre, según la nieve. En invierno revisa los horarios de subida y bajada del camino a Farellones y si se exigen cadenas. En verano, Valle Nevado abre su góndola y andarivel para ver la cordillera."],["nat","Naturaleza","Montañas, ríos, termas y glaciares a una o dos horas. Lleva agua, protector solar y abrigo: en la cordillera el clima cambia rápido. Si vas en bus al Cajón del Maipo, los buses de regreso a Santiago funcionan hasta las 20:00 o 21:00."]];
 const X=[
  ["Viña Don Melchor","vino","Pirque","Casona en Pirque con una experiencia de lujo: degustación, bodega de guarda y almuerzo. Su Cabernet Sauvignon de Puente Alto 2021 fue elegido Vino del Año 2024 por Wine Spectator, y la cosecha 2018 obtuvo 100 puntos de James Suckling. En 2026 fue sede de la gala de The 50 Best Vineyards.","Experiencia exclusiva; reserva con anticipación.","Vino del Año 2024 · Wine Spectator"],
- ["Viña Concha y Toro","vino","Pirque","Casona del siglo XIX en la entrada de Pirque, donde se cuenta la leyenda del Casillero del Diablo y se recorren las cavas. Debutó en el puesto 23 de The 50 Best Vineyards 2026 y fue elegida mejor viña turística de Sudamérica en los World Travel Awards 2026.","El tour más clásico; reserva con anticipación.","Puesto 23 · The 50 Best Vineyards 2026"],
- ["Viña Almaviva","vino","Puente Alto","Viña ícono de Puente Alto, con una bodega premiada por su arquitectura que dialoga con el paisaje. Almaviva Puente Alto 2017 obtuvo 100 puntos de James Suckling.","Visitas solo con reserva previa.","100 puntos · James Suckling"],
- ["Viña Errázuriz","vino","Panquehue","Casa de la familia Chadwick en el Valle de Aconcagua, al norte de Santiago. En la Cata de Berlín de 2004, sus vinos Viñedo Chadwick 2000 y Seña 2001 quedaron primero y segundo, por sobre Château Lafite y Château Margaux.","Día completo hacia el norte; reserva antes.","1.º y 2.º lugar · Cata de Berlín 2004"],
- ["Clos Apalta","vino","Santa Cruz","Viña del Valle de Colchagua con bodega de seis pisos bajo tierra. Su Clos Apalta 2005 es el único vino sudamericano que ha sido n.º 1 del Top 100 de Wine Spectator (2008).","A unos 161 km de Santiago; visitas con reserva.","N.º 1 del mundo · Wine Spectator 2008"],
- ["Viña Montes","vino","Santa Cruz","Viña del Valle de Colchagua, 3.ª en The 50 Best Vineyards 2026 y elegida la mejor de Sudamérica en ese ranking.","Ideal para una escapada con noche en Santa Cruz.","3.º del mundo · The 50 Best Vineyards 2026"],
- ["Viña VIK","vino","Millahue","Viña del valle de Millahue con hotel, galería de arte y arquitectura de autor. Fue elegida la mejor viña del mundo en The World's 50 Best Vineyards 2025 y desde 2026 integra su Salón de la Fama.","Escapada de uno o dos días; reserva con mucha anticipación.","Mejor viña del mundo 2025 · 50 Best Vineyards"],
- ["Viña Viu Manent","vino","Valle de Colchagua","Viña familiar del Valle de Colchagua que alcanzó su mejor posición, el puesto 19, en The 50 Best Vineyards 2026.","Combínala con Montes o Clos Apalta el mismo día.","Puesto 19 · The 50 Best Vineyards 2026"],
+ ["Viña Concha y Toro","vino","Pirque","Casona del siglo XIX en la entrada de Pirque, donde se cuenta la leyenda del Casillero del Diablo y se recorren las cavas. Debutó en el puesto 23 de The 50 Best Vineyards 2026 y fue elegida mejor viña turística de Sudamérica en los World Travel Awards 2026.","El tour más clásico; reserva con anticipación.","N.º 23 · 50 Best Vineyards 2026"],
+ ["Viña Almaviva","vino","Puente Alto","Viña ícono de Puente Alto, con una bodega premiada por su arquitectura que dialoga con el paisaje. Almaviva Puente Alto 2017 obtuvo 100 puntos de James Suckling.","Visitas solo con reserva previa.","100 puntos Suckling"],
+ ["Viña Errázuriz","vino","Panquehue","Casa de la familia Chadwick en el Valle de Aconcagua, al norte de Santiago. En la Cata de Berlín de 2004, sus vinos Viñedo Chadwick 2000 y Seña 2001 quedaron primero y segundo, por sobre Château Lafite y Château Margaux.","Día completo hacia el norte; reserva antes.","1.º en la Cata de Berlín 2004"],
+ ["Clos Apalta","vino","Santa Cruz","Viña del Valle de Colchagua con bodega de seis pisos bajo tierra. Su Clos Apalta 2005 es el único vino sudamericano que ha sido n.º 1 del Top 100 de Wine Spectator (2008).","A unos 161 km de Santiago; visitas con reserva.","N.º 1 · Wine Spectator 2008"],
+ ["Viña Montes","vino","Santa Cruz","Viña del Valle de Colchagua, 3.ª en The 50 Best Vineyards 2026 y elegida la mejor de Sudamérica en ese ranking.","Ideal para una escapada con noche en Santa Cruz.","N.º 3 del mundo · 50 Best 2026"],
+ ["Viña VIK","vino","Millahue","Viña del valle de Millahue con hotel, galería de arte y arquitectura de autor. Fue elegida la mejor viña del mundo en The World's 50 Best Vineyards 2025 y desde 2026 integra su Salón de la Fama.","Escapada de uno o dos días; reserva con mucha anticipación.","Mejor viña del mundo 2025"],
+ ["Viña Viu Manent","vino","Valle de Colchagua","Viña familiar del Valle de Colchagua que alcanzó su mejor posición, el puesto 19, en The 50 Best Vineyards 2026.","Combínala con Montes o Clos Apalta el mismo día.","N.º 19 · 50 Best Vineyards 2026"],
  ["Viña Santa Rita","vino","Buin (Alto Jahuel)","Viña histórica del Valle del Maipo con tours por la bodega, los jardines y su casona.","Combínala con almuerzo en la misma viña."],
  ["Viña Cousiño Macul","vino","Peñalolén","Viña dentro de la ciudad, con viñedos, bodega centenaria, museo y tours con degustación.","La más cerca del centro: ideal si tienes poco tiempo."],
  ["Viña Undurraga","vino","Talagante","Viña tradicional del Valle del Maipo con recorridos por viñedos, parque y bodega.","Queda hacia el poniente; ve en auto o con tour."],
@@ -451,6 +466,7 @@ const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const DIAS=["dom","lun","mar","mié","jue","vie","sáb"],DIASL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 const today=new Date();today.setHours(0,0,0,0);
 const WEEK=[...Array(7)].map((_,i)=>{const d=new Date(today);d.setDate(d.getDate()+i);return{iso:iso(d),date:d,label:i===0?"Hoy":i===1?"Mañana":`${DIASL[d.getDay()]} ${d.getDate()}`}});
+const desc=t=>t.length>170?`<p class="clamp">${esc(t)}</p><button type="button" class="more">Leer más</button>`:`<p>${esc(t)}</p>`;
 const gm=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
 const gd=q=>"https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(q);
 const route=(stops,mode)=>{if(!stops.length)return"";const dest=stops[stops.length-1],w=stops.slice(0,-1);
@@ -468,15 +484,22 @@ const itemInfo=id=>{const n=+id.slice(1);
   if(id[0]==="z"){const z=Z[n];return z?{t:"Zona: "+z[0],c:z[1],a:z[4]}:null}
   const e=EV[n];return e?{t:e.t,c:e.c,a:`${e.l||e.t}, ${e.c}, Chile`}:null};
 const addSel=(id,from,to)=>{const opts=WEEK.filter(w=>(!from||w.iso>=from)&&(!to||w.iso<=to));
-  if(!opts.length)return"";
-  return `<label class="sr" for="s-${id}">Agregar a mi semana</label><select class="addsel" id="s-${id}" data-add="${id}"><option value="">+ Agregar a mi semana…</option>${opts.map(w=>`<option value="${w.iso}">${(plan[w.iso]||[]).includes(id)?"✓ ":""}${esc(w.label)}</option>`).join("")}</select>`};
+  if(!opts.length)return"";const on=opts.some(w=>(plan[w.iso]||[]).includes(id));
+  return `<div class="addw"><button type="button" class="addb${on?" on":""}" data-pick="${id}" aria-expanded="false">${on?"✓ En mi semana":"+ Mi semana"}</button><div class="picker" hidden>${opts.map(w=>{const has=(plan[w.iso]||[]).includes(id);return `<button type="button" class="chip pk" data-addday="${w.iso}" data-i="${id}" aria-pressed="${has}">${has?"✓ ":""}${esc(w.label)}</button>`}).join("")}</div></div>`};
 
 function comunas(){return[...new Set([...P.map(p=>p[1]),...EV.map(e=>e.c)])].filter(Boolean).sort((a,b)=>a.localeCompare(b,"es"))}
 function fillComunas(){const cs=comunas();if(st.com!=="all"&&!cs.includes(st.com))st.com="all";
   $("comuna").innerHTML='<option value="all">Todas las comunas</option>'+cs.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");$("comuna").value=st.com}
 $("cats").innerHTML=CATS.map(([k,l])=>`<button type="button" class="chip" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
 
-function renderZones(){
+function renderHL(){
+  const c=EV.map((e,i)=>({e,i})).filter(({e})=>pd(e.d2||e.d)>=today&&e.o&&e.g===true).sort((a,b)=>pd(a.e.d)-pd(b.e.d)||(a.e.d2?1:0)-(b.e.d2?1:0));
+  const pick=c.find(({e})=>!e.d2)||c[0];
+  if(!pick){$("hl").innerHTML="";return}
+  const e=pick.e,d=pd(e.d),when=d.getTime()===today.getTime()?"Hoy":`${DIASL[d.getDay()]} ${d.getDate()} de ${MES[d.getMonth()]}`;
+  $("hl").innerHTML=`<a class="hl" href="#semana"><span class="hlk">Destacado esta semana · gratis</span><b>${esc(e.t)}</b><span>${esc(when)}${e.h?" · "+esc(e.h):""} · ${esc(e.c)}</span><span class="hlgo">Ver la agenda de la semana →</span></a>`;
+}
+function renderZones(){renderHL();
   $("zones").innerHTML=Z.map((z,i)=>`<article class="zone" id="c-z${i}"><div class="zh"><div class="zn">${i+1}</div><div><h3>${esc(z[0])}</h3><small>${esc(z[1])}</small></div></div>
    <div class="zb"><p>${esc(z[2])}</p><div class="k">Qué ver</div><ul>${z[3].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
    <div class="zbtn"><a class="btn pri" href="${esc(route(z[4],i===7?"driving":"walking"))}" target="_blank" rel="noopener">${i===7?"Ruta en auto":"Ruta a pie"} en Google Maps ↗</a><a class="btn" href="${esc(gm(z[4][0]))}" target="_blank" rel="noopener">Ver zona ↗</a></div>
@@ -485,7 +508,7 @@ function renderZones(){
 function renderX(){
   $("xTabs").innerHTML=XG.map(([k,l])=>`<button type="button" class="chip" data-xg="${k}" aria-pressed="${st.xg===k}">${l}</button>`).join("");
   $("xNote").textContent=(XG.find(g=>g[0]===st.xg)||XG[0])[2];
-  $("xgrid").innerHTML=X.map((x,i)=>[x,i]).filter(([x])=>x[1]===st.xg).map(([x,i])=>`<article class="card" id="c-x${i}"><div class="where">${esc(x[2])}</div>${x[5]?`<div class="award">${esc(x[5])}</div>`:""}<h3>${esc(x[0])}</h3><p>${esc(x[3])}</p><div class="tip">Dato: ${esc(x[4])}</div>${mapA(x[0]+", "+x[2]+", Chile")}${addSel("x"+i)}</article>`).join("");
+  $("xgrid").innerHTML=X.map((x,i)=>[x,i]).filter(([x])=>x[1]===st.xg).map(([x,i])=>`<article class="card" id="c-x${i}"><div class="where">${esc(x[2])}</div>${x[5]?`<div class="award">${esc(x[5])}</div>`:""}<h3>${esc(x[0])}</h3>${desc(x[3])}<div class="tip">Dato: ${esc(x[4])}</div>${mapA(x[0]+", "+x[2]+", Chile")}${addSel("x"+i)}</article>`).join("");
 }
 function renderItin(){
   $("itin").innerHTML=IT.map(([t,...days])=>`<div class="it"><h3>${esc(t)}</h3>${days.map((zs,di)=>`<div class="k" style="font-weight:600;margin-top:6px">${days.length>1?"Día "+(di+1):""}</div><ol>${zs.map(n=>`<li>${esc(Z[n][0])} <small>· ${esc(Z[n][1])}</small></li>`).join("")}</ol><div class="zbtn" style="margin-bottom:8px"><a class="btn pri" href="${esc(route(zs.flatMap(n=>Z[n][4]).slice(0,10),zs.includes(7)?"driving":"transit"))}" target="_blank" rel="noopener">Abrir ${days.length>1?"día "+(di+1):"recorrido"} en Google Maps ↗</a><button type="button" class="btn" data-itadd="${zs.join(",")}" data-off="${di}">Agregar a mi semana</button></div>`).join("")}</div>`).join("");
@@ -525,7 +548,7 @@ function renderPlaces(){
   const L=plList();$("count").textContent=L.length===1?"1 lugar":L.length+" lugares";
   $("grid").innerHTML=L.length?L.map(({p,i})=>{const id="p"+i;
     return `<article class="card${st.hi===id?" hi":""}" id="c-${id}"><div class="where">${esc(p[1])}${p[3]?" · bajo techo":" · al aire libre"}</div>
-      <h3>${esc(p[0])}</h3><p>${esc(p[4])}</p><div class="tip">Dato: ${esc(p[5])}</div>
+      <h3>${esc(p[0])}</h3>${desc(p[4])}<div class="tip">Dato: ${esc(p[5])}</div>
       <div class="tags">${p[2].map(c=>`<span class="tg${c==="free"?" free":c==="top"?" top":""}">${label(c)}</span>`).join("")}</div>
       ${mapA(p[0]+", "+p[1]+", Chile")}${addSel(id)}</article>`}).join("")
    :`<div class="empty">No hay lugares con estos filtros.<br><button type="button" class="chip" id="reset" style="margin-top:10px">Limpiar filtros</button></div>`;
@@ -543,7 +566,7 @@ function render(){
   const v=st.view;
   if(v!==lastView){lastView=v;const m=document.querySelector("main");m.classList.add("anim");clearTimeout(render.t);render.t=setTimeout(()=>m.classList.remove("anim"),1000)}
   document.querySelectorAll("[data-view]").forEach(s=>s.hidden=s.id!=="v-"+v);
-  document.querySelectorAll(".tabs a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  document.querySelectorAll(".tabs a,.bnav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   $("bar").hidden=!(v==="semana"||v==="lugares");$("wxRow").hidden=v!=="lugares";
   const place=st.com==="all"?"Santiago":st.com;
   $("h1").innerHTML=v==="semana"?`¿Qué hacer esta semana en <span class="tag">${esc(place)}</span>?`:v==="lugares"?`Lugares para conocer en <span class="tag">${esc(place)}</span>`:"Descubre Santiago";
@@ -561,6 +584,9 @@ document.querySelector(".wx").addEventListener("click",e=>{const b=e.target.clos
 const addTo=(day,id)=>{const l=plan[day]||[];plan[day]=l.includes(id)?l.filter(x=>x!==id):[...l,id];if(!plan[day].length)delete plan[day];save("fs-plan3",plan)};
 document.addEventListener("change",e=>{const s=e.target.closest("[data-add]");if(!s||!s.value)return;addTo(s.value,s.dataset.add);$("ok").textContent="Agregado a tu semana.";render()});
 document.addEventListener("click",e=>{
+  const pk=e.target.closest("[data-pick]");if(pk){const p=pk.nextElementSibling;p.hidden=!p.hidden;pk.setAttribute("aria-expanded",!p.hidden);return}
+  const ad=e.target.closest("[data-addday]");if(ad){addTo(ad.dataset.addday,ad.dataset.i);$("ok").textContent="Agregado a tu semana.";render();return}
+  const mo=e.target.closest(".more");if(mo){const p=mo.previousElementSibling;const open=p.classList.toggle("clamp");mo.textContent=open?"Leer más":"Leer menos";return}
   const dy=e.target.closest("[data-day]");if(dy){st.day=dy.dataset.day;render();return}
   const xg=e.target.closest("[data-xg]");if(xg){st.xg=xg.dataset.xg;render();return}
   const r=e.target.closest("[data-r]");if(r){addTo(r.dataset.r,r.dataset.i);render();return}
