@@ -111,8 +111,12 @@ def main():
     X = load_js_array(html, "X")
     events = json.load(open(os.path.join(ROOT, "events.json"), encoding="utf-8"))["eventos"]
 
+    manual = {}
+    if os.path.exists(os.path.join(ROOT, "data", "geo-manual.json")):
+        manual = json.load(open(os.path.join(ROOT, "data", "geo-manual.json"), encoding="utf-8"))
+
     def due(key):
-        if key in geo and geo[key]:
+        if key in manual or (key in geo and geo[key]):
             return False
         last = meta.get(key)
         return not last or date.fromisoformat(last) <= today - timedelta(days=RETRY_DAYS)
@@ -149,6 +153,12 @@ def main():
     except TimeoutError as ex:
         print("Fin parcial:", ex)
 
+    man_path = os.path.join(ROOT, "data", "geo-manual.json")   # correcciones hechas a mano: siempre ganan
+    if os.path.exists(man_path):
+        for k, v in json.load(open(man_path, encoding="utf-8")).items():
+            if not k.startswith("_") and v:
+                geo[k] = v
+                meta.pop(k, None)
     geo["_actualizado"] = today.isoformat()
     tmp = GEO + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:

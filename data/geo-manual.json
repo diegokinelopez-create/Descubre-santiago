@@ -1,0 +1,298 @@
+{
+ "_nota": "Coordenadas puestas a mano para lugares que OpenStreetMap no encontró. 'aprox' = punto aproximado; corrígelas si conoces la ubicación exacta.",
+ "P|Museo Chileno de Arte Precolombino": [
+  -33.4387,
+  -70.6522,
+  "exacto"
+ ],
+ "P|Parque Aguas de Ramón": [
+  -33.4357,
+  -70.5232,
+  "exacto"
+ ],
+ "P|Centro Nacional de Arte Contemporáneo": [
+  -33.493,
+  -70.709,
+  "exacto"
+ ],
+ "P|Embalse El Yeso": [
+  -33.676,
+  -70.088,
+  "exacto"
+ ],
+ "P|Persa Biobío": [
+  -33.4745,
+  -70.6448,
+  "exacto"
+ ],
+ "P|Lo Matta Cultura": [
+  -33.388,
+  -70.563,
+  "exacto"
+ ],
+ "X|Viña Viu Manent": [
+  -34.639,
+  -71.337,
+  "exacto"
+ ],
+ "X|Centro de Montaña Farellones": [
+  -33.354,
+  -70.315,
+  "exacto"
+ ],
+ "X|Termas Valle de Colina": [
+  -33.851,
+  -69.997,
+  "exacto"
+ ],
+ "X|Rafting en el río Maipo": [
+  -33.642,
+  -70.342,
+  "aprox"
+ ],
+ "L|Parroquia María Madre Misericordia|Lo Barnechea": [
+  -33.354,
+  -70.52,
+  "aprox"
+ ],
+ "L|Plaza Ñuñoa Norte y Barrio Italia, entre Caupolicán y Sucre|Ñuñoa": [
+  -33.4525,
+  -70.6,
+  "aprox"
+ ],
+ "L|Centro Cultural de Buin|Buin": [
+  -33.732,
+  -70.743,
+  "aprox"
+ ],
+ "L|Boulevard Los Ingleses y Parque Laguna Santa Elena (Chicureo)|Colina": [
+  -33.287,
+  -70.656,
+  "aprox"
+ ],
+ "L|Casona Roja de la Dirección de Desarrollo Comunitario|El Monte": [
+  -33.68,
+  -71.017,
+  "aprox"
+ ],
+ "L|Casona patrimonial en Barrio Vaticano Chico|Las Condes": [
+  -33.417,
+  -70.565,
+  "aprox"
+ ],
+ "L|MUT (Av. Apoquindo 2730, Metro Tobalaba)|Las Condes": [
+  -33.4155,
+  -70.602,
+  "exacto"
+ ],
+ "L|Parroquia María Madre de Misericordia|Lo Barnechea": [
+  -33.354,
+  -70.52,
+  "aprox"
+ ],
+ "L|Av. Las Torres con San Pablo|Lo Prado": [
+  -33.442,
+  -70.73,
+  "aprox"
+ ],
+ "L|Av. Maratón, altura 2600|Macul": [
+  -33.479,
+  -70.608,
+  "aprox"
+ ],
+ "L|Plaza A la Alcaldesa (Francisco Bilbao con Los Leones)|Providencia": [
+  -33.433,
+  -70.6,
+  "aprox"
+ ],
+ "L|Espacio Mayor Diego de Almagro|Providencia": [
+  -33.441,
+  -70.605,
+  "aprox"
+ ],
+ "L|Plaza de la Aviación|Providencia": [
+  -33.423,
+  -70.606,
+  "aprox"
+ ],
+ "L|Plaza Jacarandá|Providencia": [
+  -33.43,
+  -70.615,
+  "aprox"
+ ],
+ "L|Calle Pintor Casanova|Providencia": [
+  -33.436,
+  -70.615,
+  "aprox"
+ ],
+ "L|Parque Inés de Suárez y Parque Balmaceda|Providencia": [
+  -33.439,
+  -70.6,
+  "exacto"
+ ],
+ "L|Plaza de Armas de Quilicura|Quilicura": [
+  -33.36,
+  -70.73,
+  "aprox"
+ ],
+ "L|Sala de Artes Escénicas Matí Palacios, Ayuntamiento 1650|Quinta Normal": [
+  -33.431,
+  -70.69,
+  "aprox"
+ ],
+ "L|Explanada Pío Nono 66, Barrio Bellavista|Recoleta": [
+  -33.433,
+  -70.6355,
+  "exacto"
+ ],
+ "L|Frontis de la Municipalidad de San Pedro|San Pedro": [
+  -33.895,
+  -71.46,
+  "aprox"
+ ],
+ "L|Librería FCE Gonzalo Rojas, Paseo Bulnes 152|Santiago": [
+  -33.444,
+  -70.653,
+  "exacto"
+ ],
+ "L|Av. Bicentenario con Los Abedules|Vitacura": [
+  -33.4,
+  -70.596,
+  "aprox"
+ ],
+ "L|Estación Baquedano|Providencia": [
+  -33.437,
+  -70.6345,
+  "exacto"
+ ],
+ "L|Soberanía con Gamero|Independencia": [
+  -33.418,
+  -70.662,
+  "aprox"
+ ],
+ "L|Explanada de la Plaza de Maipú|Maipú": [
+  -33.51,
+  -70.757,
+  "exacto"
+ ],
+ "L|Espacio Cultural CCEC, Mall Plaza Alameda (Alameda 3470, 4.º piso)|Estación Central": [
+  -33.454,
+  -70.693,
+  "exacto"
+ ],
+ "L|Punto de lectura Los Misioneros|Providencia": [
+  -33.425,
+  -70.615,
+  "aprox"
+ ],
+ "L|Plaza A La Alcaldesa|Providencia": [
+  -33.433,
+  -70.6,
+  "aprox"
+ ],
+ "L|10 dic Plaza A la Alcaldesa · 11 Parroquia Sagrada Familia · 16 Parroquia La Anunciación · 17 Plaza Uruguay · 18 Parque Augusto Errázuriz · 19 Parque Inés de Suárez|Providencia": [
+  -33.433,
+  -70.6,
+  "aprox"
+ ],
+ "L|Parte en la Plaza Mayor de Renca y sigue por Balmaceda, Arturo Prat, J. M. Infante, Vicuña Mackenna y Av. Brasil|Renca": [
+  -33.406,
+  -70.728,
+  "aprox"
+ ],
+ "L|Basílica de Los Sacramentinos|Santiago": [
+  -33.456,
+  -70.652,
+  "exacto"
+ ],
+ "L|Parque Balneario Municipal|La Florida": [
+  -33.533,
+  -70.571,
+  "aprox"
+ ],
+ "L|Edificio Consistorial, Av. Grecia 8735|Peñalolén": [
+  -33.458,
+  -70.544,
+  "exacto"
+ ],
+ "L|Explanada Plaza Italia y Paseo Las Bellotas|Providencia": [
+  -33.437,
+  -70.634,
+  "aprox"
+ ],
+ "L|Vereda Los Leones|Providencia": [
+  -33.422,
+  -70.608,
+  "aprox"
+ ],
+ "L|Cuatro Vientos 13553|Lo Barnechea": [
+  -33.36,
+  -70.515,
+  "aprox"
+ ],
+ "L|Anfiteatro Griego (Parque Juan XXIII)|Ñuñoa": [
+  -33.443,
+  -70.603,
+  "exacto"
+ ],
+ "L|Sale del Centro Cultural Chimkowe, Av. Grecia 8787|Peñalolén": [
+  -33.458,
+  -70.543,
+  "exacto"
+ ],
+ "L|Frente a la Municipalidad de Providencia|Providencia": [
+  -33.429,
+  -70.617,
+  "exacto"
+ ],
+ "L|Plaza Ñuñoa Sur|Ñuñoa": [
+  -33.457,
+  -70.5975,
+  "exacto"
+ ],
+ "L|Plazas Guillermo Franke, Augusto D'Halmar, Eusebio Lillo, Pedro Montt, Parque Ramón Cruz y Parque Pucará|Ñuñoa": [
+  -33.46,
+  -70.605,
+  "aprox"
+ ],
+ "L|Las Encinas con Los Tres Antonios|Ñuñoa": [
+  -33.46,
+  -70.584,
+  "aprox"
+ ],
+ "L|Frontis del Palacio Falabella|Providencia": [
+  -33.429,
+  -70.615,
+  "aprox"
+ ],
+ "L|Calle Jorge Washington, junto a Plaza Ñuñoa|Ñuñoa": [
+  -33.455,
+  -70.5985,
+  "exacto"
+ ],
+ "L|Calle Triana|Providencia": [
+  -33.432,
+  -70.618,
+  "aprox"
+ ],
+ "L|Av. Pedro de Valdivia con Ladislao Errázuriz|Providencia": [
+  -33.435,
+  -70.6065,
+  "aprox"
+ ],
+ "L|Frontis del Departamento de Personas Mayores|Providencia": [
+  -33.429,
+  -70.617,
+  "aprox"
+ ],
+ "L|Plazas Augusto D'Halmar, Lillo, Guillermo Franke, Zañartu, Parque Ramón Cruz y San Eugenio|Ñuñoa": [
+  -33.46,
+  -70.605,
+  "aprox"
+ ],
+ "L|Sale de la Municipalidad de Ñuñoa y llega al Estadio Nacional|Ñuñoa": [
+  -33.4545,
+  -70.596,
+  "aprox"
+ ]
+}
