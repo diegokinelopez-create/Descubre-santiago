@@ -193,7 +193,12 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
 .meta h2{font-size:26px}.meta small{color:var(--soft);font-size:13px}
 .lead{margin:0 0 18px;color:var(--soft);max-width:66ch}
 .hl{display:grid;gap:4px;margin:0 0 20px;padding:18px 20px;border-radius:16px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#d7263d,#b0185f 55%,#263f8f);box-shadow:0 16px 30px -18px rgb(120 20 60 / .7);transition:transform .25s ease}
-.hl:hover{transform:translateY(-2px)}.hl b{font-size:clamp(20px,3vw,26px);line-height:1.15}.hl span{font-size:15px;opacity:.92}.hl .hlk{font-size:13px;font-weight:700;opacity:.85}.hl .hlgo{font-weight:700;opacity:1;margin-top:4px}
+.hl:hover{transform:translateY(-2px)}.hl.swap>*{animation:rise .5s ease both}
+#hl{margin-bottom:20px}#hl .hl{margin:0}
+.dots{display:flex;justify-content:center;gap:4px;margin-top:8px}
+.dot{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line);transition:background-color .2s ease,width .2s ease}
+.dot[aria-pressed=true]::before{width:22px;border-radius:999px;background:var(--red)}.hl b{font-size:clamp(20px,3vw,26px);line-height:1.15}.hl span{font-size:15px;opacity:.92}.hl .hlk{font-size:13px;font-weight:700;opacity:.85}.hl .hlgo{font-weight:700;opacity:1;margin-top:4px}
 .zones{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .zone{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .zh{display:flex;gap:14px;align-items:center;padding:16px 16px 12px;background:linear-gradient(135deg,var(--indbg),#3c55b0);color:#fff}
@@ -343,7 +348,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}}
 footer .wrap{padding-top:18px;padding-bottom:28px}
 </style>
 <nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Semana</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Lugares</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span>Escapadas</span></a><a href="#turistas" data-v="turistas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/></svg><span>Turistas</span></a></nav>
-<footer><div class="wrap">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir.</div></footer>
+<footer><div class="wrap">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. <span id="ver">Versión 5 dic 2026, 23:10</span></div></footer>
 
 <script>
 {
@@ -492,12 +497,25 @@ function fillComunas(){const cs=comunas();if(st.com!=="all"&&!cs.includes(st.com
   $("comuna").innerHTML='<option value="all">Todas las comunas</option>'+cs.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");$("comuna").value=st.com}
 $("cats").innerHTML=CATS.map(([k,l])=>`<button type="button" class="chip" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
 
+let HL=[],hlI=0,hlT=null;
+function startH(e){const m=/(\d{1,2}):(\d{2})/.exec(e.h||"");return m?+m[1]*60+ +m[2]:null}
 function renderHL(){
-  const c=EV.map((e,i)=>({e,i})).filter(({e})=>pd(e.d2||e.d)>=today&&e.o&&e.g===true).sort((a,b)=>pd(a.e.d)-pd(b.e.d)||(a.e.d2?1:0)-(b.e.d2?1:0));
-  const pick=c.find(({e})=>!e.d2)||c[0];
-  if(!pick){$("hl").innerHTML="";return}
-  const e=pick.e,d=pd(e.d),when=d.getTime()===today.getTime()?"Hoy":`${DIASL[d.getDay()]} ${d.getDate()} de ${MES[d.getMonth()]}`;
-  $("hl").innerHTML=`<a class="hl" href="#semana"><span class="hlk">Destacado esta semana · gratis</span><b>${esc(e.t)}</b><span>${esc(when)}${e.h?" · "+esc(e.h):""} · ${esc(e.c)}</span><span class="hlgo">Ver la agenda de la semana →</span></a>`;
+  const now=new Date(),mins=now.getHours()*60+now.getMinutes();
+  HL=EV.map((e,i)=>({e,i})).filter(({e})=>{
+    if(!e.o||e.g!==true||e.d2)return false;
+    const d=pd(e.d);if(d<today)return false;
+    if(d.getTime()===today.getTime()){const h=startH(e);if(h!==null&&h<mins)return false}
+    return true}).sort((a,b)=>pd(a.e.d)-pd(b.e.d)||(startH(a.e)??0)-(startH(b.e)??0)).slice(0,8);
+  if(hlI>=HL.length)hlI=0;
+  drawHL();
+  if(!hlT&&HL.length>1&&!matchMedia("(prefers-reduced-motion: reduce)").matches)hlT=setInterval(()=>{if(document.hidden||$("hl").matches(":hover"))return;hlI=(hlI+1)%HL.length;drawHL(true)},5000);
+}
+function drawHL(anim){
+  const box=$("hl");if(!box)return;
+  if(!HL.length){box.innerHTML="";return}
+  const e=HL[hlI].e,d=pd(e.d),dd=Math.round((d-today)/864e5);
+  const when=dd===0?"Hoy":dd===1?"Mañana":`${DIASL[d.getDay()]} ${d.getDate()} de ${MES[d.getMonth()]}`;
+  box.innerHTML=`<a class="hl${anim?" swap":""}" href="#semana"><span class="hlk">Destacado de la semana · gratis · ${hlI+1} de ${HL.length}</span><b>${esc(e.t)}</b><span>${esc(when)}${e.h?" · "+esc(e.h):""} · ${esc(e.c)}</span><span class="hlgo">Ver la agenda de la semana →</span></a>${HL.length>1?`<div class="dots" role="group" aria-label="Elegir destacado">${HL.map((_,i)=>`<button type="button" class="dot" data-hl="${i}" aria-label="Destacado ${i+1}" aria-pressed="${i===hlI}"></button>`).join("")}</div>`:""}`;
 }
 function renderZones(){renderHL();
   $("zones").innerHTML=Z.map((z,i)=>`<article class="zone" id="c-z${i}"><div class="zh"><div class="zn">${i+1}</div><div><h3>${esc(z[0])}</h3><small>${esc(z[1])}</small></div></div>
@@ -584,6 +602,7 @@ document.querySelector(".wx").addEventListener("click",e=>{const b=e.target.clos
 const addTo=(day,id)=>{const l=plan[day]||[];plan[day]=l.includes(id)?l.filter(x=>x!==id):[...l,id];if(!plan[day].length)delete plan[day];save("fs-plan3",plan)};
 document.addEventListener("change",e=>{const s=e.target.closest("[data-add]");if(!s||!s.value)return;addTo(s.value,s.dataset.add);$("ok").textContent="Agregado a tu semana.";render()});
 document.addEventListener("click",e=>{
+  const hb=e.target.closest("[data-hl]");if(hb){hlI=+hb.dataset.hl;drawHL(true);return}
   const pk=e.target.closest("[data-pick]");if(pk){const p=pk.nextElementSibling;p.hidden=!p.hidden;pk.setAttribute("aria-expanded",!p.hidden);return}
   const ad=e.target.closest("[data-addday]");if(ad){addTo(ad.dataset.addday,ad.dataset.i);$("ok").textContent="Agregado a tu semana.";render();return}
   const mo=e.target.closest(".more");if(mo){const p=mo.previousElementSibling;const open=p.classList.toggle("clamp");mo.textContent=open?"Leer más":"Leer menos";return}
