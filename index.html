@@ -54,6 +54,10 @@ a,button,.chip,.card,.zone,.evi,.sh{-webkit-tap-highlight-color:transparent;touc
 .evk{display:inline-block;margin:2px 0 4px;background:var(--chip);color:var(--ind)}
 #ev>.evi,#shl>.sh,#grid>.card,#xgrid>.card,#mugrid>.card{content-visibility:auto;contain-intrinsic-size:auto 460px}
 html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
+.surbox{margin:0 0 18px;padding:12px;border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--red) 14%,var(--card)),var(--card));border:2px solid var(--red);animation:popIn .4s cubic-bezier(.2,.8,.2,1.2) both}
+.surh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 2px 10px}.surh b{font-size:17px}.surh span{display:flex;gap:6px}.surh .chip{min-height:36px}
+.surbox>.card,.surbox>.evi{margin:0;box-shadow:none}
+@keyframes popIn{from{opacity:0;transform:scale(.96) translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -457,7 +461,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}}
 footer .wrap{padding-top:18px;padding-bottom:28px}
 </style>
 <nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span class="es">Inicio</span><span class="en">Home</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="es">Semana</span><span class="en">Week</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="es">Lugares</span><span class="en">Places</span></a><a href="#museos" data-v="museos"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/></svg><span class="es">Museos</span><span class="en">Museums</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span class="es">Escapadas</span><span class="en">Escapes</span></a><a href="#tips" data-v="tips"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><span>Tips</span></a><a href="#shows" data-v="shows"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Shows</span></a></nav>
-<footer><div class="wrap"><span class="es">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales, y los conciertos dos veces por semana; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. Fotos: Wikipedia / Wikimedia Commons.</span><span class="en">Descubre Santiago · The agenda is updated every week with activities published by the municipalities and local media, and concerts twice a week; each item links to its source, which is usually in Spanish. Times, prices and capacity can change: check before you go. Photos: Wikipedia / Wikimedia Commons.</span> <span id="ver">v. 5 dic 2026, 01:50</span></div></footer>
+<footer><div class="wrap"><span class="es">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales, y los conciertos dos veces por semana; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. Fotos: Wikipedia / Wikimedia Commons.</span><span class="en">Descubre Santiago · The agenda is updated every week with activities published by the municipalities and local media, and concerts twice a week; each item links to its source, which is usually in Spanish. Times, prices and capacity can change: check before you go. Photos: Wikipedia / Wikimedia Commons.</span> <span id="ver">v. 5 dic 2026, 02:00</span></div></footer>
 
 <script>
 {
@@ -750,7 +754,7 @@ const CONTACT="";   // correo para recibir sugerencias, p. ej. "hola@descubresan
 const GOATCOUNTER="descubresantiago"; // código de GoatCounter para estadísticas anónimas, p. ej. "descubresantiago"
 const EXP=[["Atracciones turísticas","atracciones turísticas"],["Restaurantes","restaurantes"],["Cafeterías","cafeterías"],["Cerros y miradores","cerros y miradores"],["Parques","parques"],["Centros culturales","centros culturales"],["Museos","museos"]];
 
-const st={more:false,view:"inicio",xg:"vino",lv:"all",shf:"all",com:load("fs-com","all"),cats:new Set(),wx:"any",q:"",day:"all",hi:""};
+const st={more:false,view:"inicio",xg:"vino",lv:"all",shf:"all",com:load("fs-com","all"),cats:new Set(),wx:"any",q:"",day:"all",hi:"",sur:""};
 let SH=[],SHM={},EV=[],META={},plan=load("fs-plan3",{});
 for(const k of Object.keys(plan))if(pd(k)<today||!Array.isArray(plan[k]))delete plan[k];
 
@@ -899,6 +903,7 @@ function render(){
   $("h1").innerHTML=v==="shows"?T("Conciertos y festivales","Concerts and festivals"):v==="semana"?T(`¿Qué hacer esta semana en <span class="tag">${esc(place)}</span>?`,`What to do this week in <span class="tag">${esc(place)}</span>`):v==="lugares"?T(`Lugares para conocer en <span class="tag">${esc(place)}</span>`,`Places to discover in <span class="tag">${esc(place)}</span>`):v==="escapadas"?T("Vino, nieve y naturaleza","Wine, snow and nature"):v==="tips"?T("Tips y ayuda","Tips and help"):"Descubre Santiago";
   if(v==="inicio")renderZones();if(v==="semana")renderWeek();if(v==="lugares")renderPlaces();if(v==="tips")renderTips();if(v==="shows")renderShows();if(v==="escapadas")renderX();if(v==="museos")renderMuseos();if(v==="museos")$("h1").innerHTML=T("Museos de Santiago","Santiago\u2019s museums");
   renderPlan();
+  if(st.sur&&(v==="semana"||v==="lugares")&&st.sur[0]===(v==="semana"?"e":"p"))showSurprise(false);else document.querySelectorAll(".surbox").forEach(b=>b.remove());
 }
 const VIEWS=["inicio","semana","lugares","museos","escapadas","tips","shows"];
 const fromHash=()=>{let h=location.hash.slice(1);if(h==="turistas")h="tips";if(h.startsWith("t-")){st.view="tips";render();const el=$(h);if(el)el.scrollIntoView();return}st.view=VIEWS.includes(h)?h:"inicio";render()};
@@ -926,9 +931,19 @@ document.addEventListener("click",e=>{
   if(e.target.id==="reset"){st.cats.clear();st.wx="any";st.q="";$("q").value="";document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed","false"));document.querySelectorAll(".wx button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.w==="any"));render()}
 });
 $("lupa").addEventListener("click",()=>{const q=$("q"),open=q.hidden;q.hidden=!open;$("lupa").setAttribute("aria-expanded",open);if(open)q.focus();else if(st.q){st.q="";q.value="";render()}});
-$("surprise").addEventListener("click",()=>{
-  let L=st.view==="semana"?evList().map(x=>"e"+x.i):plList().map(x=>"p"+x.i);if(!L.length)return;
-  st.hi=L[Math.floor(Math.random()*L.length)];render();const el=$("c-"+st.hi);if(el)el.scrollIntoView({behavior:"smooth",block:"center"})});
+function surprise(){
+  const sem=st.view==="semana";let L=sem?evList().map(x=>"e"+x.i):plList().map(x=>"p"+x.i);if(!L.length)return;
+  if(L.length>1)L=L.filter(x=>x!==st.sur);st.sur=L[Math.floor(Math.random()*L.length)];
+  if(!sem)st.more=true;st.hi="";render();showSurprise(true)}
+function showSurprise(scroll){document.querySelectorAll(".surbox").forEach(b=>b.remove());if(!st.sur)return;
+  const sem=st.view==="semana",list=$(sem?"ev":"grid"),src=$("c-"+st.sur);if(!list||!src)return;
+  const box=document.createElement("div");box.className="surbox";
+  box.innerHTML=`<div class="surh"><b>🎲 ${T("Tu sorpresa","Your surprise")}</b><span><button type="button" class="chip" data-sur="again">${T("Otra","Another")}</button><button type="button" class="chip" data-sur="close" aria-label="${T("Cerrar","Close")}">✕</button></span></div>`;
+  const c=src.cloneNode(true);c.removeAttribute("id");c.classList.remove("hi");c.style.contentVisibility="visible";box.appendChild(c);
+  list.parentNode.insertBefore(box,list);
+  if(scroll){const y=box.getBoundingClientRect().top+scrollY-70;scrollTo({top:Math.max(0,y),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}}
+$("surprise").addEventListener("click",surprise);
+document.addEventListener("click",e=>{const b=e.target.closest("[data-sur]");if(!b)return;if(b.dataset.sur==="again")surprise();else{st.sur="";showSurprise(false)}});
 $("clear").addEventListener("click",()=>{plan={};save("fs-plan3",plan);render();$("ok").textContent=T("Plan borrado.","Plan cleared.")});
 $("copy").addEventListener("click",async()=>{
   const ds=WEEK.filter(w=>(plan[w.iso]||[]).length);
