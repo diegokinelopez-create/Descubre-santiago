@@ -26,6 +26,18 @@
    "d2": "2026-12-06"
   },
   {
+   "t": "Cumbre Sin Gluten: la previa navideña",
+   "c": "Puente Alto",
+   "d": "2026-12-04",
+   "d2": "2026-12-06",
+   "h": "11:00–20:00",
+   "l": "Vivo Los Toros (cerca de Metro Elisa Correa)",
+   "g": true,
+   "k": "food",
+   "o": "",
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+  },
+  {
    "t": "Exposición «Ciudad Imaginada» de Álvaro Bindis",
    "c": "Vitacura",
    "d": "2026-12-04",
@@ -60,6 +72,17 @@
    "u": "https://vitacura.cl/actividades"
   },
   {
+   "t": "LaLa Renca Navideño: villancicos de artistas locales",
+   "c": "Renca",
+   "d": "2026-12-04",
+   "h": "19:00",
+   "l": "Parque Las Palmeras",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Renca",
+   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/"
+  },
+  {
    "t": "Encendido del árbol de Navidad con Luis Jara",
    "c": "Providencia",
    "d": "2026-12-04",
@@ -69,6 +92,19 @@
    "k": "fam",
    "o": "Municipalidad de Providencia",
    "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/luis-jara-concierto-gratis-navidad-providencia-2026_20261201/"
+  },
+  {
+   "t": "«La Carmela»: homenaje a la Virgen del Carmen",
+   "c": "Lo Barnechea",
+   "d": "2026-12-04",
+   "d2": "2026-12-07",
+   "h": "20:00",
+   "l": "Parroquia María Madre Misericordia",
+   "g": true,
+   "k": "cul",
+   "o": "",
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/",
+   "n": "Inscripción gratuita."
   },
   {
    "t": "Encendido del gran árbol de Navidad",
@@ -213,6 +249,17 @@
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
   },
   {
+   "t": "Mercado Circular especial Navidad",
+   "c": "Colina",
+   "d": "2026-12-05",
+   "h": "10:00–16:00 y 12:00–18:00",
+   "l": "Boulevard Los Ingleses y Parque Laguna Santa Elena (Chicureo)",
+   "g": false,
+   "k": "shop",
+   "o": "",
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+  },
+  {
    "t": "Maratón de yoga",
    "c": "Santiago",
    "d": "2026-12-05",
@@ -306,6 +353,17 @@
    "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
   },
   {
+   "t": "Vive Av. Central",
+   "c": "Maipú",
+   "d": "2026-12-05",
+   "h": "13:00–22:00",
+   "l": "Av. Central, entre José Miguel Ramírez y Primera Transversal",
+   "g": false,
+   "k": "fam",
+   "o": "",
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+  },
+  {
    "t": "Water Lantern Festival",
    "c": "La Reina",
    "d": "2026-12-05",
@@ -327,6 +385,17 @@
    "k": "cul",
    "o": "Municipalidad de Santiago",
    "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html"
+  },
+  {
+   "t": "II Encuentro de Coros",
+   "c": "Lampa",
+   "d": "2026-12-05",
+   "h": "20:00",
+   "l": "Plaza de Armas de Lampa",
+   "g": false,
+   "k": "cul",
+   "o": "",
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
   },
   {
    "t": "Le Marché",
@@ -365,6 +434,29 @@
    "u": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-mejores-panoramas-eventos-y-actividades-para-disfrutar-durante-diciembre/"
   },
   {
+   "t": "Quilicura se Ilumina: encendido del árbol de Navidad",
+   "c": "Quilicura",
+   "d": "2026-12-05",
+   "h": "Desde las 16:00",
+   "l": "Plaza de Armas de Quilicura",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Quilicura",
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
+  },
+  {
+   "t": "Fiesta de Navidad: encendido del árbol, El Cascanueces y música en vivo",
+   "c": "El Bosque",
+   "d": "2026-12-05",
+   "h": "Desde las 18:00",
+   "l": "Plaza Lo Lillo (junto a la Municipalidad de El Bosque)",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de El Bosque",
+   "u": "https://www.municipalidadelbosque.cl/cartelera-de-eventos/el-bosque-celebrara-la-fiesta-de-navidad-2026-en-plaza-lo-lillo-con-el-tradicional-encendido-del-arbol-y-musica-en-vivo",
+   "n": "Caravana de personajes, teatro y cierre bailable con La Gran Magia Tropical."
+  },
+  {
    "t": "«The Party»: instalación de Manuel Santelices",
    "c": "Las Condes",
    "d": "2026-12-05",
@@ -388,6 +480,17 @@
    "k": "shop",
    "o": "",
    "u": "https://www.santiagoadicto.cl/agenda-cultural"
+  },
+  {
+   "t": "15ª Fiesta del Barrio Matta",
+   "c": "Santiago",
+   "d": "2026-12-05",
+   "h": "Sábado",
+   "l": "Centro Comunitario Michelle Bachelet (Ventura Lavalle 470)",
+   "g": false,
+   "k": "fam",
+   "o": "",
+   "u": "https://www.chicureohoy.cl/panoramas/sin-planes-para-el-fin-de-semana-revisa-los-panoramas-en-distintas-comunas-de-la-rm/"
   },
   {
    "t": "Teatro: Manual para arruinar la Navidad",
@@ -492,6 +595,30 @@
    "n": "Cupos limitados; entradas por Ticketmaster o boletería."
   },
   {
+   "t": "Ciclo «Tarde de cuerdas»",
+   "c": "Vitacura",
+   "d": "2026-12-09",
+   "h": "20:00",
+   "l": "Parroquia San Juan Apóstol (Jacques Cazotte 5600)",
+   "g": true,
+   "k": "cul",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/"
+  },
+  {
+   "t": "Navidad Hecha a Mano en el Pueblito Los Dominicos",
+   "c": "Las Condes",
+   "d": "2026-12-09",
+   "d2": "2026-12-13",
+   "h": "Desde el 9 con el encendido del árbol (sigue hasta el 20)",
+   "l": "Centro Artesanal Los Dominicos (Apoquindo 9085)",
+   "g": true,
+   "k": "fam",
+   "o": "Corporación Cultural de Las Condes",
+   "u": "https://www.culturallascondes.cl/2026/12/02/navidad-hecha-a-mano/",
+   "n": "Cuentacuentos, villancicos, conciertos, talleres y concurso de Nacimientos Chilenos."
+  },
+  {
    "t": "Caravanas «Sueños de Navidad» por los barrios",
    "c": "Maipú",
    "d": "2026-12-09",
@@ -526,6 +653,18 @@
    "u": "https://www.munistgo.cl/navidad2026/"
   },
   {
+   "t": "Ferias Navideñas Barriales",
+   "c": "Renca",
+   "d": "2026-12-10",
+   "d2": "2026-12-13",
+   "h": "19:00–23:00 (siguen hasta el 24)",
+   "l": "Distintos barrios (ubicaciones en somosrenca.cl)",
+   "g": true,
+   "k": "shop",
+   "o": "Municipalidad de Renca",
+   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/"
+  },
+  {
    "t": "Provillancicos",
    "c": "Providencia",
    "d": "2026-12-10",
@@ -540,13 +679,12 @@
    "t": "Caravana navideña Coca-Cola",
    "c": "Renca",
    "d": "2026-12-10",
-   "h": "Noche (ruta y hora en coca-cola.com/cl)",
-   "l": "Recorrido por calles de Renca",
+   "h": "20:00",
+   "l": "Parte en la Plaza Mayor de Renca y sigue por Balmaceda, Arturo Prat, J. M. Infante, Vicuña Mackenna y Av. Brasil",
    "g": true,
    "k": "fam",
-   "o": "",
-   "u": "https://meganoticias.cl/tendencias/537057-caravana-navidena-coca-cola-primera-comuna-en-recibirla-fechas-recorrido-23-11-2026.html",
-   "n": "La ruta exacta se publica unos días antes; puede cambiar."
+   "o": "Municipalidad de Renca",
+   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/"
   },
   {
    "t": "Caminata patrimonial Barrio Bellavista",
@@ -664,6 +802,17 @@
    "k": "fam",
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre"
+  },
+  {
+   "t": "Cuentacuentos: «Lita y la llave esponjosa»",
+   "c": "Vitacura",
+   "d": "2026-12-12",
+   "h": "12:00",
+   "l": "Biblioteca de Vitacura (Av. San Josemaría Escrivá de Balaguer 6420)",
+   "g": true,
+   "k": "fam",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/"
   },
   {
    "t": "Feria «Navidad hecha a mano»",
