@@ -2748,12 +2748,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://culturalampa.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://culturalampa.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Cultura Lampa') y menciona la comuna."
   },
   {
    "source_id": "web:deportelampa.cl",
@@ -2763,12 +2763,12 @@
    "category": "deportes",
    "type": "web",
    "url": "https://www.deportelampa.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.deportelampa.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Deporte Lampa') y menciona la comuna."
   },
   {
    "source_id": "web:dideco.buin.cl",
@@ -2808,12 +2808,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.arteyculturabuin.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.arteyculturabuin.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Cultura Inclusiva en Buin: Talleres, Cartelera y Exposicione') y menciona la comuna."
   },
   {
    "source_id": "web:caleradetango.cl/oficina-de-deportes",
@@ -2823,12 +2823,12 @@
    "category": "deportes",
    "type": "web",
    "url": "https://www.caleradetango.cl/oficina-de-deportes",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.caleradetango.cl/oficina-de-deportes",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Oficina de Deportes | Calera de Tango') y menciona la comuna."
   },
   {
    "source_id": "web:corporacioncaleradetango.cl",
@@ -2838,12 +2838,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.corporacioncaleradetango.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.corporacioncaleradetango.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Corporación Municipal de Desarrollo Social de Calera de Tang') y menciona la comuna."
   },
   {
    "source_id": "web:penaflor.cl",
@@ -2853,12 +2853,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://penaflor.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://penaflor.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Municipalidad de Peñaflor – Calle Alcalde Luis Araya Cereced') y menciona la comuna."
   },
   {
    "source_id": "web:corporaciondeportes.penaflor.cl",
@@ -2868,12 +2868,12 @@
    "category": "deportes",
    "type": "web",
    "url": "https://corporaciondeportes.penaflor.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://corporaciondeportes.penaflor.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Bienvenidos - Corporación de Deportes Peñaflor') y menciona la comuna."
   },
   {
    "source_id": "web:portal.mph.cl",
@@ -2883,12 +2883,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://portal.mph.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://portal.mph.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Municipalidad de Padre Hurtado — #PadreHurtadoSomosTodos') y menciona la comuna."
   },
   {
    "source_id": "web:cmdpadrehurtado.cl",
@@ -2898,12 +2898,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.cmdpadrehurtado.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.cmdpadrehurtado.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Deportes de Padre Hurtado') y menciona la comuna."
   },
   {
    "source_id": "web:mpinto.cl",
@@ -2913,12 +2913,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.mpinto.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.mpinto.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Ilustre Municipalidad de María Pinto') y menciona la comuna."
   },
   {
    "source_id": "web:munisanpedro.gob.cl",
@@ -2928,12 +2928,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.munisanpedro.gob.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.munisanpedro.gob.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Ilustre Municipalidad de San Pedro de Melipilla – Optimizado') y menciona la comuna."
   },
   {
    "source_id": "web:munisanpedro.cl/turismo",
@@ -2943,12 +2943,12 @@
    "category": "turismo",
    "type": "web",
    "url": "https://www.munisanpedro.cl/turismo/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.munisanpedro.cl/turismo/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Turismo – Ilustre Municipalidad de San Pedro de Melipilla') y menciona la comuna."
   },
   {
    "source_id": "web:municipalidadalhue.cl",
@@ -2958,12 +2958,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.municipalidadalhue.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.municipalidadalhue.cl/",
    "access_method": "auto_structured",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna."
+   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Ilustre Municipalidad de Alhué - Sitio Oficial') y menciona la comuna."
   }
  ],
  "priority_topics": [
