@@ -19,9 +19,9 @@
    "h": "21:00",
    "l": "Estadio Bicentenario de La Florida",
    "c": "La Florida",
-   "p": "",
-   "n": "",
-   "u": "https://concerts50.com/es/chile"
+   "p": "Desde $66.700",
+   "n": "Venta solo por Ticketmaster.",
+   "u": "https://www.theclinic.cl/2026/02/27/gorillaz-vuelve-a-chile-con-the-mountain-tour-2026-cuando-y-donde-comprar-las-entradas/"
   },
   {
    "t": "Maná: Vivir Sin Aire Tour",
@@ -33,17 +33,6 @@
    "p": "$46.000 a $276.000",
    "n": "",
    "u": "https://www.ex-ante.cl/cultura/panoramas-diciembre-2026-santiago/"
-  },
-  {
-   "t": "Cristóbal Briceño",
-   "k": "concierto",
-   "d": "2026-12-05",
-   "h": "",
-   "l": "Teatro Coliseo",
-   "c": "Santiago",
-   "p": "",
-   "n": "",
-   "u": "https://www.concertarchives.org/locations/santiago-chile"
   },
   {
    "t": "Feria Pulsar 2026",
@@ -69,37 +58,15 @@
    "u": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-mejores-panoramas-eventos-y-actividades-para-disfrutar-durante-diciembre/"
   },
   {
-   "t": "Deep Purple",
-   "k": "concierto",
-   "d": "2026-12-08",
-   "h": "20:00",
-   "l": "Santander Arena (ex Movistar Arena)",
-   "c": "Santiago",
-   "p": "",
-   "n": "",
-   "u": "https://concerts50.com/es/chile"
-  },
-  {
-   "t": "Youth Of Today",
-   "k": "concierto",
-   "d": "2026-12-09",
-   "h": "",
-   "l": "Sala Metrónomo",
-   "c": "",
-   "p": "",
-   "n": "",
-   "u": "https://www.concertarchives.org/locations/santiago-chile"
-  },
-  {
    "t": "Daniel Caesar",
    "k": "concierto",
    "d": "2026-12-10",
-   "h": "",
+   "h": "21:00",
    "l": "Santander Arena (ex Movistar Arena)",
    "c": "Santiago",
    "p": "",
    "n": "",
-   "u": "https://www.ticketle.cl/santiago"
+   "u": "https://www.puntoticket.com/daniel-caesar-son-of-spergy-tour-2026-scl"
   },
   {
    "t": "Los Vásquez: El Último Movistar Arena",
@@ -116,24 +83,13 @@
    "t": "Anuel AA",
    "k": "concierto",
    "d": "2026-12-13",
-   "h": "",
+   "h": "21:00",
    "l": "Santander Arena (ex Movistar Arena)",
    "c": "Santiago",
    "p": "",
    "n": "Funciones el 13, 14, 18 y 19 de diciembre.",
-   "u": "https://www.ticketle.cl/santiago",
+   "u": "https://www.puntoticket.com/anuel-aa-world-tour",
    "d2": "2026-12-19"
-  },
-  {
-   "t": "EXO: EXO PLANET #6 – EXhOrizon",
-   "k": "concierto",
-   "d": "2026-12-19",
-   "h": "",
-   "l": "Santander Arena (ex Movistar Arena)",
-   "c": "Santiago",
-   "p": "",
-   "n": "",
-   "u": "https://www.concertarchives.org/locations/santiago-chile"
   },
   {
    "t": "Festival Teatro a Mil 2027",
@@ -151,23 +107,24 @@
    "t": "Rush",
    "k": "concierto",
    "d": "2027-01-17",
-   "h": "19:00",
+   "h": "",
    "l": "Estadio Bicentenario de La Florida",
    "c": "La Florida",
-   "p": "",
-   "n": "",
-   "u": "https://concerts50.com/es/chile"
+   "p": "Desde $99.875",
+   "n": "Dos fechas: 17 y 19 de enero. Gira Fifty Something.",
+   "u": "https://www.24horas.cl/tendencias/espectaculos/rush-segundo-concierto-chile-",
+   "d2": "2027-01-19"
   },
   {
    "t": "Karol G: Viajando por el Mundo TropiTour",
    "k": "concierto",
    "d": "2027-01-28",
-   "h": "",
+   "h": "21:00",
    "l": "Estadio Nacional",
    "c": "Ñuñoa",
-   "p": "",
+   "p": "Desde $69.000",
    "n": "Cuatro fechas, del 28 al 31 de enero.",
-   "u": "https://www.ticketle.cl/santiago",
+   "u": "https://www.puntoticket.com/karol-g",
    "d2": "2027-01-31"
   },
   {
@@ -198,12 +155,12 @@
    "t": "Louis Tomlinson",
    "k": "concierto",
    "d": "2027-03-31",
-   "h": "",
+   "h": "21:00",
    "l": "Santander Arena (ex Movistar Arena)",
    "c": "Santiago",
    "p": "",
    "n": "",
-   "u": "https://concerts50.com/es/chile"
+   "u": "https://www.cnnchile.com/cultura/louis-tomlinson-vuelve-a-chile-con-nuevo-disco-y-show-en-el-movistar-arena-fecha-y-venta-de-entradas-para-el-concierto/"
   },
   {
    "t": "Jungle",
@@ -213,8 +170,19 @@
    "l": "Santander Arena (ex Movistar Arena)",
    "c": "Santiago",
    "p": "",
-   "n": "",
-   "u": "https://concerts50.com/es/chile"
+   "n": "Venta por Puntoticket.",
+   "u": "https://www.cnnchile.com/cultura/jungle-en-chile-cuando-es-el-concierto-donde-sera-y-cual-sera-el-precio-de-las-entradas/"
+  },
+  {
+   "t": "Deep Purple",
+   "k": "concierto",
+   "d": "2027-04-15",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "Reprogramado desde el 8 de diciembre de 2026; las entradas compradas siguen válidas.",
+   "u": "https://www.meganoticias.cl/tendencias/537232-deep-purple-confirma-nueva-fecha-chile-santander-arena-entradas-25-11-2026.html"
   },
   {
    "t": "Slipknot",
@@ -224,8 +192,8 @@
    "l": "Estadio Nacional",
    "c": "Ñuñoa",
    "p": "",
-   "n": "",
-   "u": "https://concerts50.com/es/chile"
+   "n": "Con Marilyn Manson, Hatebreed y los chilenos Mawiza.",
+   "u": "https://www.t13.cl/noticia/espectaculos/slipknot-regresa-chile-junto-marilyn-manson-hatebreed-entradas-28-9-2026"
   }
  ]
 }
