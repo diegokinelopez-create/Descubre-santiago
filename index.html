@@ -86,7 +86,7 @@ html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
 .top h1{font-size:clamp(32px,5vw,48px)}
 .top p{margin:6px 0 0;color:#cfd7ff;max-width:62ch}
 .top .tag{color:#ffd1d7}
-.hills{display:block;width:100%;height:clamp(170px,24vw,300px)}
+.hills{display:block;width:100%;height:clamp(110px,13vw,190px)}
 #hero .cl{animation:drift var(--d) linear var(--o) infinite}
 @keyframes drift{from{transform:translate(-120px,var(--y))}to{transform:translate(1320px,var(--y))}}
 #hero .bd{animation:fly var(--d) linear var(--o) infinite}
@@ -97,7 +97,7 @@ html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
 #hero .lights rect:nth-child(3n){animation:tw 5s ease-in-out infinite}#hero .lights rect:nth-child(4n){animation:tw 7s ease-in-out -2s infinite}
 @keyframes tw{50%{opacity:.3}}
 #hero .par{will-change:transform}
-@media(max-width:600px){.hills{height:auto;aspect-ratio:3/1}}
+@media(max-width:600px){.hills{height:auto;aspect-ratio:4/1}}
 .tabs{background:var(--indbg);border-top:1px solid #ffffff22}
 .tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:6px;padding-bottom:0}
 .tabs a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 16px;color:#cfd7ff;text-decoration:none;font-weight:600;border-radius:10px 10px 0 0}
@@ -107,7 +107,7 @@ html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
   <div class="wrap">
     <button type="button" class="lang" id="lang" aria-label="Cambiar idioma / Change language"><span class="es">EN</span><span class="en">ES</span></button>
     <h1 id="h1">Descubre Santiago</h1>
-    <p id="sub"><span class="es">Las zonas que tienes que conocer, las actividades de las municipalidades esta semana y los mejores lugares por comuna. Para vecinos y para quienes llegan a conocer la ciudad.</span><span class="en">The areas you have to see, this week's free municipal activities, concerts and the best places in every district. For locals and for everyone visiting the city.</span></p>
+    <p id="sub"><span class="es">Qué hacer hoy y este finde en las 52 comunas: actividades, lugares y naturaleza.</span><span class="en">What to do today and this weekend across Santiago's 52 districts: events, places and nature.</span></p>
   </div>
   <svg class="hills" id="hero" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Santiago: la cordillera nevada con un andarivel, el Cerro San Cristóbal con su teleférico, la ciudad con la Torre Costanera, el río Mapocho, parques y viñedos">
     <defs>
@@ -234,7 +234,7 @@ html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
 </nav>
 
 <style>
-main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;padding-top:24px;padding-bottom:48px}
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-top:24px;padding-bottom:48px}
 @media(max-width:900px){main .wrap{grid-template-columns:minmax(0,1fr)}}
 .meta{display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;align-items:baseline;margin-bottom:14px}
 .meta h2{font-size:26px}.meta small{color:var(--soft);font-size:13px}
@@ -463,8 +463,13 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
     </div>
 
     <style>
-    .plan{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;align-self:start;position:sticky;top:20px}
-    @media(max-width:900px){.plan{position:static}}
+    .plan{background:var(--card);border-left:1px solid var(--line);padding:20px 18px calc(24px + env(safe-area-inset-bottom));position:fixed;top:0;right:0;bottom:0;width:min(370px,92vw);overflow:auto;z-index:70;transform:translateX(105%);transition:transform .3s ease;box-shadow:-20px 0 40px -20px rgb(0 0 0 / .35)}
+    .plan.open{transform:none}
+    .plan .pclose{position:absolute;top:12px;right:12px;min-width:40px;min-height:40px;border:0;border-radius:999px;background:var(--chip);cursor:pointer;font-size:16px}
+    #planBg{position:fixed;inset:0;background:rgb(10 15 40 / .35);z-index:65}
+    #planBtn{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;border:0;border-radius:999px;padding:12px 18px;background:var(--ind);color:var(--bg);font:inherit;font-weight:700;box-shadow:0 10px 24px -10px rgb(20 30 90 / .6);cursor:pointer}
+    #planBtn.bump{animation:bump .5s ease}@keyframes bump{40%{transform:scale(1.15)}}
+    @media(min-width:900px){#planBtn{bottom:24px}}
     .plan h2{font-size:22px;margin-bottom:4px}
     .day{margin-top:14px}
     .day h3{font-size:16px;color:var(--ind);margin-bottom:6px}
@@ -479,13 +484,16 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;paddi
     .acts button{flex:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-weight:600}
     .ok{font-size:13px;color:var(--grn);min-height:1.2em;margin-top:6px}
     </style>
-    <aside class="plan" aria-label="Mi semana">
+    <aside class="plan" id="planBox" aria-label="Mi semana" aria-hidden="true">
+      <button type="button" class="pclose" id="planX" aria-label="Cerrar">✕</button>
       <h2><span class="es">Mi semana</span><span class="en">My week</span></h2>
       <p class="none" id="planHint"><span class="es">Agrega zonas, actividades o lugares a cualquier día de los próximos 7. Tu plan queda guardado en este navegador.</span><span class="en">Add areas, activities or places to any of the next 7 days. Your plan is saved in this browser.</span></p>
       <div id="planDays"></div>
       <div class="acts"><button type="button" id="copy"><span class="es">Copiar plan</span><span class="en">Copy plan</span></button><button type="button" id="clear"><span class="es">Borrar</span><span class="en">Clear</span></button></div>
       <div class="ok" id="ok"></div>
     </aside>
+    <div id="planBg" hidden></div>
+    <button type="button" id="planBtn" hidden></button>
   </div>
 </main>
 
@@ -501,7 +509,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}}
 footer .wrap{padding-top:18px;padding-bottom:28px}
 </style>
 <nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span class="es">Inicio</span><span class="en">Home</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="es">Semana</span><span class="en">Week</span></a><a href="#mapa" data-v="mapa"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg><span class="es">Mapa</span><span class="en">Map</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="es">Lugares</span><span class="en">Places</span></a><a href="#museos" data-v="museos"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/></svg><span class="es">Museos</span><span class="en">Museums</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span class="es">Escapadas</span><span class="en">Escapes</span></a><a href="#tips" data-v="tips"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><span>Tips</span></a><a href="#shows" data-v="shows"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Shows</span></a></nav>
-<footer><div class="wrap"><span class="es">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales, y los conciertos dos veces por semana; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. Fotos: Wikipedia / Wikimedia Commons.</span><span class="en">Descubre Santiago · The agenda is updated every week with activities published by the municipalities and local media, and concerts twice a week; each item links to its source, which is usually in Spanish. Times, prices and capacity can change: check before you go. Photos: Wikipedia / Wikimedia Commons.</span> <span id="ver">v. 5 dic 2026, 19:30</span></div></footer>
+<footer><div class="wrap"><span class="es">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales, y los conciertos dos veces por semana; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. Fotos: Wikipedia / Wikimedia Commons.</span><span class="en">Descubre Santiago · The agenda is updated every week with activities published by the municipalities and local media, and concerts twice a week; each item links to its source, which is usually in Spanish. Times, prices and capacity can change: check before you go. Photos: Wikipedia / Wikimedia Commons.</span> <span id="ver">v. 5 dic 2026, 20:15</span></div></footer>
 
 <script>
 {
@@ -948,8 +956,11 @@ function renderPlaces(){
       ${mapA(p[0]+", "+p[1]+", Chile")}${addSel(id)}</article>`}).join("")+(L0.length>L.length?`<button type="button" class="btn pri" id="more" style="grid-column:1/-1;justify-self:center">${T("Ver todos los lugares","See all places")} (${L0.length})</button>`:"")
    :`<div class="empty">${T("No hay lugares con estos filtros.","No places match these filters.")}<br><button type="button" class="chip" id="reset" style="margin-top:10px">${T("Limpiar filtros","Clear filters")}</button></div>`;
 }
+function openPlan(o){$("planBox").classList.toggle("open",o);$("planBox").setAttribute("aria-hidden",String(!o));$("planBg").hidden=!o;if(o)$("planX").focus()}
+let planN=-1;
 function renderPlan(){
   const ds=WEEK.filter(w=>(plan[w.iso]||[]).length);
+  {const n=ds.reduce((a,w)=>a+plan[w.iso].length,0),b=$("planBtn");b.hidden=!n;b.textContent=`🗓️ ${T("Mi semana","My week")} · ${n}`;if(planN>=0&&n>planN){b.classList.remove("bump");void b.offsetWidth;b.classList.add("bump")}planN=n;if(!n&&$("planBox").classList.contains("open"))openPlan(false)}
   $("planHint").hidden=ds.length>0;
   $("planDays").innerHTML=ds.map(w=>{const items=plan[w.iso].map(id=>[id,itemInfo(id)]).filter(x=>x[1]);
     const stops=items.flatMap(([,n])=>Array.isArray(n.a)?n.a:[n.a]).slice(0,10);
@@ -1061,6 +1072,7 @@ $("q").addEventListener("input",e=>{st.q=e.target.value;render()});
 $("cats").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;st.more=false;const c=b.dataset.c;st.cats.has(c)?st.cats.delete(c):st.cats.add(c);b.setAttribute("aria-pressed",st.cats.has(c));render()});
 document.querySelector(".wx").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(!b)return;st.wx=b.dataset.w;document.querySelectorAll(".wx button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
 const addTo=(day,id)=>{const l=plan[day]||[];plan[day]=l.includes(id)?l.filter(x=>x!==id):[...l,id];if(!plan[day].length)delete plan[day];save("fs-plan3",plan)};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("planBox").classList.contains("open"))openPlan(false)});
 document.addEventListener("change",e=>{const s=e.target.closest("[data-add]");if(!s||!s.value)return;addTo(s.value,s.dataset.add);$("ok").textContent=T("Agregado a tu semana.","Added to your week.");render()});
 document.addEventListener("click",e=>{
   const qa=e.target.closest("[data-qa]");if(qa){e.preventDefault();const k=qa.dataset.qa,syncC=()=>document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed",String(st.cats.has(b.dataset.c))));
@@ -1073,6 +1085,7 @@ document.addEventListener("click",e=>{
   const hg=e.target.closest("[data-hlgo]");if(hg){e.preventDefault();const i=+hg.dataset.hlgo,ev=EV[i];if(ev){st.com=comunas().includes(ev.c)?ev.c:"all";$("comuna").value=st.com;st.day="all";st.cats.clear();st.q="";$("q").value="";document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed","false"));st.hi="e"+i;location.hash="semana";setTimeout(()=>{const el=$("c-e"+i);if(el)el.scrollIntoView({behavior:"smooth",block:"center"})},350)}return}
   const hb=e.target.closest("[data-hl]");if(hb){hlI=+hb.dataset.hl;drawHL(true);return}
   const pk=e.target.closest("[data-pick]");if(pk){const p=pk.nextElementSibling;p.hidden=!p.hidden;pk.setAttribute("aria-expanded",!p.hidden);return}
+  if(e.target.closest("#planBtn")){openPlan(true);return}if(e.target.closest("#planX")||e.target.id==="planBg"){openPlan(false);return}
   const ad=e.target.closest("[data-addday]");if(ad){addTo(ad.dataset.addday,ad.dataset.i);$("ok").textContent=T("Agregado a tu semana.","Added to your week.");render();return}
   const mo=e.target.closest(".more");if(mo){const p=mo.previousElementSibling;const open=p.classList.toggle("clamp");mo.textContent=open?T("Leer más","Read more"):T("Leer menos","Read less");return}
   const dy=e.target.closest("[data-day]");if(dy){st.day=dy.dataset.day;render();return}
