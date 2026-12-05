@@ -135,6 +135,21 @@
    "id": "1162a29cd1"
   },
   {
+   "t": "Aldea de Navidad: carta al Viejito Pascuero",
+   "c": "Buin",
+   "d": "2026-12-05",
+   "h": "18:00–22:00",
+   "l": "Centro Cultural de Buin",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Buin",
+   "u": "https://www.instagram.com/p/DgiKHewqb-M/",
+   "n": "Abierta de lunes a domingo de 18:00 a 22:00; fecha de cierre por confirmar. Para pintar, sacarse fotos y dejar la carta en el buzón.",
+   "v": "partial",
+   "id": "7d6ef237eb"
+  },
+  {
    "t": "Mercado Circular especial Navidad",
    "c": "Colina",
    "d": "2026-12-05",
@@ -174,6 +189,22 @@
    "n": "Caravana de personajes, teatro y cierre bailable con La Gran Magia Tropical.",
    "tp": "Concierto",
    "id": "b6c8ad8558"
+  },
+  {
+   "t": "Casa del Viejito Pascuero",
+   "c": "El Monte",
+   "d": "2026-12-05",
+   "d2": "2026-12-12",
+   "h": "Horario por confirmar",
+   "l": "Casona Roja de la Dirección de Desarrollo Comunitario",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de El Monte",
+   "u": "https://www.instagram.com/p/DgdtJwkuJI8/",
+   "n": "Abierta del 2 al 12 de diciembre.",
+   "v": "partial",
+   "id": "21b0b399f6"
   },
   {
    "t": "Huechuraba Fest 2026",
@@ -825,6 +856,21 @@
    "id": "6ee8d24072"
   },
   {
+   "t": "Encendido del árbol de Navidad de San Pedro",
+   "c": "San Pedro",
+   "d": "2026-12-05",
+   "h": "20:00",
+   "l": "Frontis de la Municipalidad de San Pedro",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de San Pedro",
+   "u": "https://www.instagram.com/p/DghxqAdiMgB/",
+   "n": "Sorpresas para niños y niñas.",
+   "v": "verified",
+   "id": "0b71898caa"
+  },
+  {
    "t": "15ª Fiesta del Barrio Matta",
    "c": "Santiago",
    "d": "2026-12-05",
@@ -972,6 +1018,21 @@
    "o": "Corporación Cultural de Ñuñoa",
    "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/",
    "id": "bb7035545d"
+  },
+  {
+   "t": "Jornada de música y danza de Curacaví",
+   "c": "Curacaví",
+   "d": "2026-12-06",
+   "h": "Desde las 11:00",
+   "l": "Centro de Eventos Municipal Joaquín Blaya (Jorge Montt 1575)",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Curacaví",
+   "u": "https://www.instagram.com/p/DgivI6Fkb3Y/",
+   "n": "Ballet Municipal, Coro Polifónico, Orquesta Filarmónica Municipal, Taller Popular Merkén y Duratierra. Entrada liberada.",
+   "v": "verified",
+   "id": "8d3f8c16b5"
   },
   {
    "t": "Celebración del Día de las Personas Migrantes",
@@ -1165,6 +1226,21 @@
    "o": "Municipalidad de Quinta Normal",
    "u": "https://www.instagram.com/p/DgiXot7mNe5/",
    "id": "8a653fd152"
+  },
+  {
+   "t": "Gala de la Escuela de Formación Artística y Cultural (EFAC)",
+   "c": "Buin",
+   "d": "2026-12-09",
+   "h": "18:00",
+   "l": "Lugar por confirmar (EFAC Buin)",
+   "g": false,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "Corporación Buin",
+   "u": "https://www.instagram.com/p/DgiG-3-pelj/",
+   "n": "Lugar por confirmar en @munibuin2028.",
+   "v": "partial",
+   "id": "855b60a6c7"
   },
   {
    "t": "Día de los Derechos Humanos: conmemoración en el Gimnasio Municipal",
@@ -2353,6 +2429,21 @@
    "o": "Municipalidad de Providencia",
    "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
    "id": "d9a9f8d007"
+  },
+  {
+   "t": "Ballet «Sueño de una noche de verano»",
+   "c": "El Monte",
+   "d": "2026-12-18",
+   "h": "19:00",
+   "l": "Teatro Carrera, El Monte",
+   "g": true,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Corporación Cultural San Francisco de El Monte",
+   "u": "https://www.instagram.com/p/Dgibsjehfbc/",
+   "n": "Ticket gratuito: retirar en la Corporación Cultural San Francisco de El Monte desde el miércoles 9 de diciembre.",
+   "v": "verified",
+   "id": "f98f3742c5"
   },
   {
    "t": "Concierto anual de Navidad de coros y orquestas",

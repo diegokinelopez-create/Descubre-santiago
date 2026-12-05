@@ -2296,21 +2296,6 @@
    "notes": "Dominio lampa.cl aloja documentos oficiales de la Municipalidad de Lampa."
   },
   {
-   "source_id": "web:mph.cl",
-   "name": "Web municipal de Padre Hurtado",
-   "comuna": "Padre Hurtado",
-   "province": "Talagante",
-   "category": "municipalidad",
-   "type": "web",
-   "url": "http://www.mph.cl/",
-   "official_status": "verified",
-   "verification_url": null,
-   "access_method": "auto_structured",
-   "enabled": true,
-   "freq_hours": 6,
-   "notes": "Sitio web registrado de la I. Municipalidad de Padre Hurtado (registro de contribuyente)."
-  },
-  {
    "source_id": "web:munielmonte.cl",
    "name": "Web municipal de El Monte",
    "comuna": "El Monte",
@@ -2354,21 +2339,6 @@
    "enabled": true,
    "freq_hours": 6,
    "notes": "municipalidadcuracavi.cl publica bases y documentos de la I. Municipalidad de Curacaví."
-  },
-  {
-   "source_id": "web:mpinto.cl",
-   "name": "Web municipal de María Pinto",
-   "comuna": "María Pinto",
-   "province": "Melipilla",
-   "category": "municipalidad",
-   "type": "web",
-   "url": "http://www.mpinto.cl/",
-   "official_status": "verified",
-   "verification_url": null,
-   "access_method": "auto_structured",
-   "enabled": true,
-   "freq_hours": 6,
-   "notes": "www.mpinto.cl figura en documentos oficiales de la I. Municipalidad de María Pinto."
   },
   {
    "source_id": "web:buin.cl",
@@ -2904,21 +2874,6 @@
    "enabled": true,
    "freq_hours": 6,
    "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Deportes de Padre Hurtado') y menciona la comuna."
-  },
-  {
-   "source_id": "web:mpinto.cl",
-   "name": "Web municipalidad de María Pinto",
-   "comuna": "María Pinto",
-   "province": "Melipilla",
-   "category": "municipalidad",
-   "type": "web",
-   "url": "https://www.mpinto.cl/",
-   "official_status": "verified",
-   "verification_url": "https://www.mpinto.cl/",
-   "access_method": "auto_structured",
-   "enabled": true,
-   "freq_hours": 6,
-   "notes": "Del listado del usuario (5 dic 2026); se activa como verificada cuando la prueba automática confirma que responde y menciona la comuna. Verificada automáticamente el 2026-12-05: responde ('Ilustre Municipalidad de María Pinto') y menciona la comuna."
   },
   {
    "source_id": "web:munisanpedro.gob.cl",
