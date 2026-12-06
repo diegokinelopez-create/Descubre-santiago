@@ -4859,6 +4859,14 @@
  },
  "runs": [
   {
+   "fecha": "2026-12-06T18:51-03:00",
+   "fuentes_consultadas": 0,
+   "fuentes_ok": 0,
+   "eventos_nuevos": 0,
+   "archivados": 0,
+   "eventos_activos": 296
+  },
+  {
    "fecha": "2026-12-06T15:36-03:00",
    "fuentes_consultadas": 215,
    "fuentes_ok": 178,
@@ -4955,179 +4963,18 @@
    "eventos_activos": 188
   }
  ],
- "last_run": "2026-12-06T15:36-03:00",
+ "last_run": "2026-12-06T18:51-03:00",
  "last_summary": {
-  "fecha": "2026-12-06T15:36-03:00",
-  "fuentes_consultadas": 215,
-  "fuentes_ok": 178,
-  "fuentes_con_datos_estructurados": 18,
-  "eventos_encontrados": 156,
-  "eventos_nuevos": 126,
-  "duplicados_unidos": 152,
+  "fecha": "2026-12-06T18:51-03:00",
+  "fuentes_consultadas": 0,
+  "fuentes_ok": 0,
+  "fuentes_con_datos_estructurados": 0,
+  "eventos_encontrados": 0,
+  "eventos_nuevos": 0,
+  "duplicados_unidos": 0,
   "archivados": 0,
   "rechazados": 0,
-  "conflictos": [
-   {
-    "evento": "La Omision de la Familia Coleman",
-    "campo": "l",
-    "valores": [
-     "Teatro Municipal de Las Condes, Avenida Apoquindo, 3384, Las Condes",
-     "Teatro Municipal de Las Condes, Av. Apoquindo 3300, Las Condes"
-    ]
-   },
-   {
-    "evento": "Robot: ECOS Neurodivergentes",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "El CALA",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "Chaika",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Sala Ana González"
-    ]
-   },
-   {
-    "evento": "Dog",
-    "campo": "h",
-    "valores": [
-     "17:00",
-     "20:00"
-    ]
-   },
-   {
-    "evento": "Dog",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "Chaika",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Sala Ana González"
-    ]
-   },
-   {
-    "evento": "Dog",
-    "campo": "h",
-    "valores": [
-     "17:00",
-     "20:00"
-    ]
-   },
-   {
-    "evento": "Dog",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "Dog",
-    "campo": "h",
-    "valores": [
-     "17:00",
-     "20:00"
-    ]
-   },
-   {
-    "evento": "Dog",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "Chaika",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Sala Ana González"
-    ]
-   },
-   {
-    "evento": "El CALA",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "El CALA",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "Robot: ECOS Neurodivergentes",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "Robot: ECOS Neurodivergentes",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "Robot: ECOS Neurodivergentes",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "El CALA",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Eugenio Dittborn"
-    ]
-   },
-   {
-    "evento": "Chaika",
-    "campo": "l",
-    "valores": [
-     "Teatro UC, Jorge Washington, 26, Ñuñoa",
-     "Sala Ana González"
-    ]
-   },
-   {
-    "evento": "Dog",
-    "campo": "h",
-    "valores": [
-     "17:00",
-     "20:00"
-    ]
-   }
-  ],
+  "conflictos": [],
   "eventos_activos": 296,
   "comunas_con_eventos": 31,
   "comunas_sin_eventos": [
