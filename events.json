@@ -83,6 +83,27 @@
    "or": "pub"
   },
   {
+   "t": "Podcast La Hora del Museo del Museo Histórico Nacional",
+   "c": "Santiago",
+   "d": "2026-01-02",
+   "d2": "2026-12-31",
+   "h": "12:00",
+   "l": "Lugar por confirmar",
+   "g": false,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Museo Histórico Nacional",
+   "u": "https://www.mhn.gob.cl/cartelera/podcast-la-hora-del-museo-del-museo-historico-nacional",
+   "v": "partial",
+   "n": "Falta confirmar lugar en la fuente oficial.",
+   "or": "pub",
+   "src": [
+    "web:mhn.gob.cl"
+   ],
+   "chk": "2026-12-06",
+   "id": "dda9e39da3"
+  },
+  {
    "t": "Me lo contó un pajarito",
    "c": "Santiago",
    "d": "2026-05-14",
@@ -101,6 +122,26 @@
    "chk": "2026-12-06",
    "id": "d3c99f5076",
    "or": "pub"
+  },
+  {
+   "t": "Muestra “Vertebrados, Anatomía–Evolución–Extinción” en el Museo Nacional de Historia Natural",
+   "c": "Quinta Normal",
+   "d": "2026-06-16",
+   "d2": "2026-12-31",
+   "h": "10:00",
+   "l": "Museo Nacional de Historia Natural, Parque Quinta Normal, Santiago, Región Metropolitana",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Disfruta Santiago",
+   "u": "https://disfrutasantiago.cl/events/muestra-vertebrados-anatomia-evolucion-extincion/",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:disfrutasantiago.cl"
+   ],
+   "chk": "2026-12-06",
+   "id": "d7eb989f15"
   },
   {
    "t": "Luis Vargas Rosas. Un museo al ritmo de lo contemporáneo (1946 - 1970)",
@@ -4997,6 +5038,44 @@
    "chk": "2026-12-06",
    "id": "5e5a720da6",
    "or": "show"
+  },
+  {
+   "t": "Charlie Zaa en Teatro Caupolicán",
+   "c": "Santiago",
+   "d": "2027-03-05",
+   "h": "20:30",
+   "l": "Teatro Caupolicán, San Diego 850, Santiago Centro",
+   "g": false,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/charlie-zaa-teatro-caupolican-marzo-2027?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-06",
+   "id": "f73b1b0f09"
+  },
+  {
+   "t": "Salsa Fest Golden en Centro de Eventos Basel",
+   "c": "Independencia",
+   "d": "2027-03-06",
+   "h": "20:00",
+   "l": "Centro de Eventos Basel, Av independencia 565, Independencia",
+   "g": false,
+   "k": "top",
+   "tp": "Festival",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/salsa-fest-golden-centro-de-eventos-basel-mar-2027?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-06",
+   "id": "ef4d739abb"
   },
   {
    "t": "Piazzolla Eterno",
