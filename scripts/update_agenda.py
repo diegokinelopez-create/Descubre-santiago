@@ -347,7 +347,9 @@ def build(title, start, end, venue, addr, price, url, desc, src, today, cancelle
         e["n"] = "Falta confirmar " + " y ".join(missing) + " en la fuente oficial."
     if cancelled or CANCEL_RE.search(t):
         e["st"] = "cancelado"
-    e["or"] = "priv" if src.get("province") == "Región Metropolitana" else "muni"   # municipal vs privado/otros
+    # origen: municipal / espectáculo con entrada (va a la pestaña Espectáculos) / otra institución pública o cultural
+    e["or"] = ("muni" if src.get("province") != "Región Metropolitana"
+               else "show" if src.get("category") in ("ticketera", "teatro", "musica", "comedia", "cartelera") else "pub")
     e["src"] = [src["source_id"]]
     e["chk"] = today.isoformat()
     e["id"] = event_id(e)
