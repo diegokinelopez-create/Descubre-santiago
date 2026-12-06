@@ -138,8 +138,17 @@ for it in SRC:
         "n": nm, "k": k, "c": c, "a": tc(addr)[:140] if addr else "", "h": re.sub(r"\s+", " ", hours or "")[:160].capitalize() if hours else "",
         "w": it["website"] or "", "ig": ig, "r": it["reservation"] or "", "u": it["url"],
         "top": rank or ("1" if "toprestoranes" in cats else ""), "kids": "NIÑOS" in cats and k != "ninos" or None}.items() if v})
+# Restaurantes agregados a mano (nota 4,2+ en Google Maps al momento de agregarlos): data/restaurantes.json
+_extra = os.path.join(ROOT, "data", "restaurantes.json")
+if os.path.exists(_extra):
+    for it in json.load(open(_extra, encoding="utf-8"))["items"]:
+        key = norm(it["n"])
+        if key in seen or any(key.startswith(h) and len(h) > 5 for h in seen):
+            continue
+        seen.add(key)
+        items.append(it)
 items.sort(key=lambda x: (x["k"], x.get("c", ""), x["n"]))
-json.dump({"fuente": "Santiago Adicto (santiagoadicto.cl)", "items": items},
+json.dump({"fuente": "Santiago Adicto (santiagoadicto.cl) y selección propia de restaurantes bien evaluados en Google Maps", "items": items},
           open(os.path.join(ROOT, "guia.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 from collections import Counter
 print(len(items), Counter(i["k"] for i in items))
