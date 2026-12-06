@@ -973,7 +973,10 @@ function wxCard(){if(!WXD)return"";const cur=WXD.current||{},td=wxDay(iso(today)
 function renderQuick(){const box=$("quick");if(!box)return;if(!WXD)loadWx().then(d=>{if(d&&st.view==="inicio")renderQuick();if(d&&st.view==="semana")renderWeek()});
   const QA=[["finde","🎉",T("Este finde","This weekend")],["rest","🍽️",T("Restaurantes","Restaurants")],["cafe","☕",T("Cafeterías","Cafés")],["places","🏛️",T("Lugares","Places")],["near","📍",T("Cerca de mí","Near me")],["mus","🖼️",T("Museos","Museums")],["nat","🥾",T("Cerros y trekking","Hikes")]];
   const F=EV.map((e,i)=>({e,i})).filter(({e})=>!(e.d>FINDE[1]||(e.d2||e.d)<FINDE[0])&&pd(e.d2||e.d)>=today);
-  const W=F.sort((a,b)=>(b.e.g===true)-(a.e.g===true)||(!!b.e.h)-(!!a.e.h)||(a.e.d2?1:0)-(b.e.d2?1:0)||pd(a.e.d)-pd(b.e.d)).slice(0,12).sort((a,b)=>pd(a.e.d)-pd(b.e.d));
+  const TOPC=["Providencia","Santiago","Ñuñoa","Vitacura"],cnt={};F.forEach(({e})=>cnt[e.c]=(cnt[e.c]||0)+1);
+  const rk=c=>{const i=TOPC.indexOf(c);return i>=0?i:10+1/(cnt[c]||1)};
+  const byC={};[...F].sort((a,b)=>(!!b.e.h)-(!!a.e.h)||(a.e.d2?1:0)-(b.e.d2?1:0)||pd(a.e.d)-pd(b.e.d)).forEach(x=>(byC[x.e.c]=byC[x.e.c]||[]).push(x));
+  const W=Object.keys(byC).sort((x,y)=>rk(x)-rk(y)||cnt[y]-cnt[x]).flatMap(c=>byC[c].slice(0,TOPC.includes(c)?3:2)).slice(0,16);
   const fa=pd(FINDE[0]),fb=pd(FINDE[1]),rng=`${DIAS[fa.getDay()]} ${fa.getDate()} – ${DIAS[fb.getDay()]} ${fb.getDate()} ${MES[fb.getMonth()]}`;
   const S=SH.filter(e=>pd(e.d2||e.d)>=today).sort((a,b)=>pd(a.d)-pd(b.d)).slice(0,6);
   const ws=[FINDE[0],FINDE[1]].map(d=>[d,wxDay(d)]).filter(x=>x[1]);
