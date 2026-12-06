@@ -17,7 +17,9 @@
    "website": "https://99restaurante.com/",
    "instagram": "https://www.instagram.com/99_restaurante",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALONSO DE CÓRDOVA 4355, DENTRO DE CV GALERÍA, VITACURA. WEB: WWW.99RESTAURANTE.COM INSTAGRAM: @99_RESTAURANTE HORARIO: ABIERTO DE MARTES A SÁBADO, CON UN ÚNICO SERVICIO DE CENA. RESERVAS: RESERVAS A TRAVÉS DE SU SITIO WEB OFICIAL. DATO DE INTERÉS: LA EXPERIENCIA DE 99 COMIENZA EN EL BAR CONTIGUO, PRIMA BAR, PROPIEDAD DEL CHEF KURT SCHMIDT. EL MENÚ DE DEGUSTACIÓN CAMBIA CADA SEIS MESES, ENFOCÁNDOSE EN DIFERENTES VALLES Y PRODUCTOS CHILENOS. FOTOGRAFÍAS: CAROLINA VARGAS."
   },
   {
    "slug": "ac-kitchen-equilibrio-y-precision",
@@ -35,7 +37,9 @@
    "website": "https://www.marriott.com/es/dining/restaurant-bar/sclac-ac-hotel-santiago-cenco-costanera/6636311-ac-kitchen.mi",
    "instagram": "https://www.instagram.com/acstgocencocostanera?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA VITACURA 130, PROVIDENCIA. NOMBRE EN EL HOTEL : AC KITCHEN SANTIAGO WEB: AC KITCHEN SANTIAGO INSTAGRAM: @ACSANTIAGOCENCOCOSTANERA"
   },
   {
    "slug": "ambrosia-restaurante-bistro-dos-versiones-de-un-gran-concepto",
@@ -53,7 +57,9 @@
    "website": "http://www.ambrosia.cl/",
    "instagram": "https://www.instagram.com/AMBROSIA_REST",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "RESTAURANTE AMBROSÍA DIRECCIÓN: PAMPLONA 78, VITACURA HORARIO: ALMUERZO: LUNES A DOMINGO, 13:00–15:30 HRS. CENA: LUNES A SÁBADO, 18:30–22:30 HRS. AMBROSÍA BISTRÓ DIRECCIÓN: MERCADO URBANO TOBALABA (MUT), AV. APOQUINDO 2730, PISO 4, LAS CONDES HORARIO: LUNES A SÁBADO, 12:30–23:00 HRS. . DOMINGO, 12:30–16:30 HRS. COMÚN A AMBOS SITIO WEB : WWW.AMBROSIA.CL REDES SOCIALES : @AMBROSIA_REST RESERVAS : ALTAMENTE RECOMENDABLES PARA EL RESTAURANTE PRINCIPAL EN VITACURA. DATO DE INTERÉS: LA CHEF CAROLINA B"
   },
   {
    "slug": "anfiteatro-del-instituto-de-anatomia-monumento-nacional-y-cuna-de-la-anatomia-medica-en-chile",
@@ -68,7 +74,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @ANATOMIA_MEDLEGAL_UCHILE UBICACIÓN : AV. PROFESOR ZAÑARTU 1130, INDEPENDENCIA, SANTIAGO CRÉDITOS : AGRADECEMOS AL DEPARTAMENTO DE ANATOMÍA Y MEDICINA LEGAL DE LA FACULTAD DE MEDICINA DE LA UNIVERSIDAD DE CHILE POR EL USO DE LAS IMÁGENES"
   },
   {
    "slug": "anima",
@@ -85,7 +93,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : CONSTITUCIÓN 172, PROVIDENCIA. INSTAGRAM : @ANIMA.COCKTAILLAB HORARIO : MARTES A SÁBADO, DE 18:30 A 03:00 HRS. DATO DE INTERÉS : LA CARTA INCLUYE CÓCTELES QUE EVOCAN LA TIERRA DESPUÉS DE LA LLUVIA, PAN DE PASCUA, SANDÍA CON HARINA TOSTADA Y UN ESPRESSO MARTINI CON QUESO AZUL. FOTOGRAFÍAS : @SIBEKAY"
   },
   {
    "slug": "aninat-galeria-casi-30-anos-proyectando-el-arte-chileno-al-mundo",
@@ -100,7 +110,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : ANINATGALERIA.ORG INSTAGRAM : @ANINATGALERIA DIRECCIÓN : ALONSO DE CÓRDOVA 4355, VITACURA"
   },
   {
    "slug": "anitta-brett",
@@ -115,7 +127,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB : WWW.ANITTABRETT.COM INSTAGRAM : @ANITTABRETTSHOP DIRECCIÓN: PARIS 830, SANTIAGO CENTRO HORARIO: VIERNES DE 9:00 A 20:00 HRS. / SÁBADOS DE 9:00 A 16:00 HRS. PRODUCTOS: POSTALES, SOUVENIRS Y CORRESPONDENCIA ILUSTRADA"
   },
   {
    "slug": "arca-sabores-del-mundo-reunidos-en-vitacura",
@@ -132,7 +146,9 @@
    "website": "https://gour.media/grupo-arca/",
    "instagram": "https://www.instagram.com/arca_cl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: NUEVA COSTANERA 3986, VITACURA, SANTIAGO. WEB: WWW.GRUPOARCA.CL INSTAGRAM: @ARCABAR HORARIO: LUNES 18:00 A 23:30 HRS. MARTES A SÁBADO 13:00 A 01:30 HRS. DOMINGO DE 13:00 A 17:30 HRS. RESERVAS: A TRAVÉS DE LA PLATAFORMA RESY. DATO DE INTERÉS: IDEAL PARA QUIENES BUSCAN UN AMBIENTE RELAJADO Y COCTELERÍA DE AUTOR. SU CONCEPTO FUSIONA EL BAR CON LA ALTA COCINA DE MANERA INFORMAL."
   },
   {
    "slug": "artemisa",
@@ -149,7 +165,9 @@
    "website": "https://artemisa-bar.cl/",
    "instagram": "https://www.instagram.com/artemisa_cocktailbar?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: TAJAMAR 287, LAS CONDES, REGIÓN METROPOLITANA, SANTIAGO. WEB: WWW.ARTEMISA-BAR.CL INSTAGRAM: @ARTEMISA_COCKTAILBAR HORARIO: MARTES A SÁBADO: 11:00 – 01:00 HRS. (COFFEE BAR Y COCKTAIL BAR) DOMINGO: 14:00 – 20:00 HRS. RESERVAS: A TRAVÉS DE SU SITIO WEB OFICIAL. DATO DE INTERÉS: EL BAR COMBINA UNA CAFETERÍA DE ESPECIALIDAD Y UN BAR DE ALTA COCTELERÍA, OFRECIENDO UNA EXPERIENCIA DISTINTA SEGÚN LA HORA DEL DÍA."
   },
   {
    "slug": "artemisa-coffee-cocktail-bar-barismo-de-alta-gama-y-tecnica-de-vanguardia",
@@ -164,7 +182,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : TAJAMAR 287, LAS CONDES. INSTAGRAM : @ARTEMISA_COCKTAILBAR HORARIO : CAFETERÍA 11:00 A 17:00 / COCTELERÍA 17:00 A 01:30 HRS. DOMINGOS 13:00 A 20:00 HRS. DATO DE INTERÉS : OCUPÓ EL PUESTO 77 EN EL RANKING THE SOUTH AMERICA’S 100 BEST COFFEE SHOPS 2025, SIENDO EL ESTABLECIMIENTO MEJOR POSICIONADO DE SANTIAGO EN DICHA LISTA."
   },
   {
    "slug": "asilo-de-ancianos-de-la-congregacion-de-las-hermanitas-de-los-pobres",
@@ -179,7 +199,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : CALLE CARMEN 1200 (ESQUINA VENTURA LAVALLE), SANTIAGO. AÑO DE CONSTRUCCIÓN Y ARQUITECTO : 1898, EUGENIO JOANNON CROZIER. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (2012) E INMUEBLE DE CONSERVACIÓN HISTÓRICA. CÓMO LLEGAR : METRO MATTA (LÍNEA 3). HORARIOS Y ACCESO : LOS JARDINES Y SERVICIOS MUNICIPALES (BIBLIOTECA Y BOTICA) FUNCIONAN EN HORARIO DE OFICINA Y FINES DE SEMANA SEGÚN CARTELERA. ACCESO LIBERADO. FOTOGRAFÍAS : GENTILEZA DEL CONSEJO DE MONUMENTOS NACIONALES (CMN)."
   },
   {
    "slug": "aszu-cafe",
@@ -194,7 +216,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: POCURO 3091, PROVIDENCIA (CASI ESQUINA TOBALABA) HORARIO: MARTES A VIERNES DESDE LAS 08:00 HORAS; MIÉRCOLES A SÁBADO HASTA LAS 20:00 HORAS; DOMINGOS CON ACTIVIDADES"
   },
   {
    "slug": "bar-enigma",
@@ -211,7 +235,9 @@
    "website": "http://www.barenigma.cl/",
    "instagram": "https://www.instagram.com/barenigmachile",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: CONSTITUCIÓN 182, PROVIDENCIA, SANTIAGO. WEB: WWW.BARENIGMA.CL INSTAGRAM: @BARENIGMACHILE HORARIO: MARTES A JUEVES: 18:00–1:00 HRS. VIERNES Y SÁBADO: 18:00–2:00 HRS. RESERVAS : RECOMENDADAS CON ANTICIPACIÓN, PREFERENTEMENTE VÍA INSTAGRAM O WEB. DATO DE INTERÉS : LA CARTA DE TRAGOS SE REVELA A TRAVÉS DE UN ACERTIJO QUE LOS CLIENTES DEBEN RESOLVER PARA ACCEDER A LAS OPCIONES"
   },
   {
    "slug": "bar-la-providencia",
@@ -229,7 +255,9 @@
    "website": "http://www.barlaprovidencia.cl/",
    "instagram": "https://www.instagram.com/barlaprovidencia?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ISABEL LA CATÓLICA 3145, LAS CONDES, SANTIAGO. WEB: WWW.BARLAPROVIDENCIA.CL INSTAGRAM: @BARLAPROVIDENCIA HORARIO: LUNES DESDE 18 HRS. MARTES A JUEVES: 13:30 A 00:30 HRS. VIERNES Y SÁBADOS: 13:30 A 1:30 HRS. RESERVAS: A TRAVÉS DE SU SITIO WEB O REDES SOCIALES. DATO DE INTERÉS: DENTRO DEL BAR SE ESCONDE “EL SPEAKEASY”, UN BAR SECRETO QUE COMPLETA LA EXPERIENCIA CON UN AIRE DE MISTERIO Y EXCLUSIVIDAD."
   },
   {
    "slug": "barbazul-terrazas-san-cristobal",
@@ -246,7 +274,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @BARBAZULCHILE DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: ORIENTADO A GRUPOS, CELEBRACIONES Y LA ANTESALA DE LA VIDA NOCTURNA EN BELLAVISTA."
   },
   {
    "slug": "bardot",
@@ -263,7 +293,9 @@
    "website": "https://www.bardot.cl/",
    "instagram": "https://www.instagram.com/bardoteatanddance?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: COSTANERA SUR 2730, PARQUE TITANIUM, LAS CONDES. WEB: WWW.BARDOT.CL INSTAGRAM: @BARDOT.SANTIAGO HORARIO: ALMUERZO: LUNES A VIERNES A PARTIR DE LAS 12:30 HRS. AFTER OFFICE: MARTES A SÁBADO DE 18:00 A 01:00 HRD. FIESTA: MIÉRCOLES Y JUEVES DE 23:00 A 03:30 HRS.. VIERNES Y SÁBADO DE 23:00 A 04:30 HRS. RESERVAS: A TRAVÉS DE SU CUENTA DE INSTAGRAM @BARDOT.SANTIAGO DATO DE INTERÉS: LA DECORACIÓN Y EL CONCEPTO DEL LUGAR ESTÁN INSPIRADOS EN LA ICÓNICA SALA DE BAILE PARISINA LE BALAJO, CONOCIDA"
   },
   {
    "slug": "barra-b-en-102-panaderia-experimentacion-tecnica-y-oficio-de-barrio-en-maipu",
@@ -278,7 +310,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. LOS PAJARITOS 4810, MAIPÚ. INSTAGRAM : @BARRAB.MAIPU / @102PANADERIA HORARIO : MARTES A SÁBADO, 09:00 A 20:00. DOMINGO, 09:00 A 14:00 HRS. DATO DE INTERÉS : SU DISEÑO DE BARRA ABIERTA PERMITE OBSERVAR TODO EL PROCESO DE EXTRACCIÓN Y TEXTURIZADO, ELIMINANDO LA DISTANCIA TRADICIONAL ENTRE EL CLIENTE Y EL BARISTA."
   },
   {
    "slug": "barrio-alonso-de-cordova-gastronomia-y-comercio-exclusivo",
@@ -294,7 +328,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALONSO DE CÓRDOVA, ENTRE LAS AVENIDAS AMÉRICO VESPUCIO Y BICENTENARIO. FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAÉREAS Y @SANTIAGOADICTO"
   },
   {
    "slug": "barrio-bellavista-bohemia-y-cultura",
@@ -310,7 +346,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: RIBERA NORTE DEL RÍO MAPOCHO, A LOS PIES DEL CERRO SAN CRISTÓBAL. FOTOGRAFÍAS: DISFRUTA SANTIAGO"
   },
   {
    "slug": "barrio-el-golf-sanhattan",
@@ -326,7 +364,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/FOTOSA",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALREDEDORES DEL METRO EL GOLF. INSTAGRAM: @BARRIOELGOLF.CL FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAÉREAS Y @SANTIAGOADICTO"
   },
   {
    "slug": "barrio-infante-identidad-en-formacion",
@@ -342,7 +382,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ MANUEL INFANTE HACIA EL SUR."
   },
   {
    "slug": "barrio-italia-migracion-italiana",
@@ -358,7 +400,9 @@
    "website": "https://BARRIOITALIACHILE.CL",
    "instagram": "https://www.instagram.com/BARRIOITALIA.CHILE",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: TERRITORIO EXTENSO ENTRE LAS COMUNAS DE PROVIDENCIA Y ÑUÑOA, EN TORNO A LAS CALLES SANTA ISABEL Y AVENIDA ITALIA. WEB: BARRIOITALIACHILE.CL INSTAGRAM: @BARRIOITALIA.CHILE FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAÉREAS"
   },
   {
    "slug": "barrio-paris-londres",
@@ -373,7 +417,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "CALLES PARÍS Y LONDRES, BARRIO PARÍS-LONDRES, SANTIAGO CENTRO ZONA TÍPICA DESDE 1982, DECRETO SUPREMO N° 1.679 LONDRES 38: MONUMENTO HISTÓRICO DESDE 2005 A PASOS DE METRO BAQUEDANO Y UNIVERSIDAD DE CHILE ACCESO LIBRE SITIO DE MEMORIA LONDRES 38: WWW.LONDRES38.CL"
   },
   {
    "slug": "barrio-paris-londres-influencias-europeas",
@@ -390,7 +436,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/BARRIO.PARISLONDRES",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA LIBERTADOR BERNARDO O’HIGGINS, A UN COSTADO DE LA IGLESIA Y CONVENTO DE SAN FRANCISCO. INSTAGRAM: @BARRIO.PARISLONDRES FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "barrio-republica",
@@ -405,7 +453,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": ""
   },
   {
    "slug": "barrio-san-diego-un-clasico-al-sur-de-la-alameda",
@@ -421,7 +471,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": ""
   },
   {
    "slug": "barrio-yungay-raices-de-la-republica",
@@ -437,7 +489,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/BARRIO_YUNGAY",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: SECTOR NORPONIENTE DE SANTIAGO, ENTRE LAS CALLES MATUCANA Y RICARDO CUMMING. INSTAGRAM: @BARRIO_YUNGAY"
   },
   {
    "slug": "bartolo",
@@ -454,7 +508,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @BARTOLOBAR.CL DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: CASUAL, CONFORTABLE Y VERSÁTIL, APTO PARA ALMUERZOS DIARIOS O ENCUENTROS GRUPALES."
   },
   {
    "slug": "basilica-del-salvador",
@@ -469,7 +525,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : HUÉRFANOS 1764 (ESQUINA ALMIRANTE BARROSO), SANTIAGO. AÑO DE CONSTRUCCIÓN Y ARQUITECTOS : 1874 A 1892 (TEODORO BURCHARD). REMODELACIÓN Y OBRAS POSTERIORES: 1928 A 1945 (JOSUÉ SMITH SOLAR). CATEGORÍA : MONUMENTO HISTÓRICO (1977). CÓMO LLEGAR : METRO SANTA ANA (LÍNEAS 2 Y 5) O METRO CUMMING (LÍNEA 5). HORARIOS Y ACCESO DEBIDO A SU CONDICIÓN DE OBRA RUINOSA Y A LOS PROCESOS DE ESTABILIZACIÓN ESTRUCTURAL, EL ACCESO AL INTERIOR ESTÁ PROHIBIDO AL PÚBLICO POR RAZONES DE SEGURIDAD. SU EXTERI"
   },
   {
    "slug": "bassotto-cafe-un-cafe-de-especialidad-pet-friendly-como-punto-de-encuentro-en-las-condes",
@@ -484,7 +542,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. PRESIDENTE RIESCO 6007, LOCALES 8 Y 9, LAS CONDES. INSTAGRAM : @BASSOTTOCAFE HORARIOS : LUNES A VIERNES 08:00 A 20:00 HRS. SÁBADO Y DOMINGO 09:00 A 20:00 HRS."
   },
   {
    "slug": "beasty-butchers-fuente-carnicera-contemporanea",
@@ -501,7 +561,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : WWW.BEASTY.CL INSTAGRAM : @BEASTYBUTCHERS DIRECCIÓN : AV. VITACURA 3456, LOCAL 8, VITACURA HORARIO : MARTES A SÁBADO 13:00 A 23:00 HRS. / DOMINGO 13:00 A 22:00 HRS. / LUNES CERRADO RESERVAS : POR ORDEN DE LLEGADA / A TRAVÉS DE SU SITIO WEB DATO DE INTERÉS : BEASTY BUTCHERS FUNCIONA COMO UNA FUENTE CARNICERA QUE REVALORIZA EL ANIMAL COMPLETO Y SUS DISTINTOS CORTES, INTEGRANDO TÉCNICAS CARNICERAS Y DE CHARCUTERÍA EN PREPARACIONES CASUALES Y ACCESIBLES"
   },
   {
    "slug": "bellas-artes-lastarria-cultura-y-gastronomia-para-recorrer",
@@ -517,7 +579,9 @@
    "website": "https://BARRIOBELLASARTES.CL",
    "instagram": "https://www.instagram.com/BARRIOBELLASARTES.CL",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB: BARRIOBELLASARTES.CL INSTAGRAM: @BARRIOBELLASARTES.CL FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAÉREAS Y @SANTIAGOADICTO"
   },
   {
    "slug": "bene-bene-bakery-coffee-herencia-italo-americana-y-manufactura-diaria-en-el-centro-civico",
@@ -532,7 +596,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @BENEBENE.CL DIRECCIÓN : AGUSTINAS 1173, SANTIAGO CENTRO HORARIO : LUNES A VIERNES DE 07:30 A 17:30 / SÁBADO DE 09:00 A 14:00 HRS. (DOMINGO CERRADO) DATO DE INTERÉS : TODA SU PANADERÍA Y PASTELERÍA SE HORNEA CADA MAÑANA EN SU PROPIA COCINA; DESTACA SU PROMOCIÓN \"EXTRA BENE\" PARA EL ALMUERZO CRÉDITOS FOTOGRAFÍA : CAMILA GATTAMELATI"
   },
   {
    "slug": "biblioteca-nacional-de-chile",
@@ -547,7 +613,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA LIBERTADOR BERNARDO O’HIGGINS 651, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO: 1913 A 1925 / GUSTAVO GARCÍA DEL POSTIGO. CATEGORÍA DE MONUMENTO: MONUMENTO HISTÓRICO (1976). CÓMO LLEGAR: METRO SANTA LUCÍA (LÍNEA 1). HORARIOS / ACCESO: ABIERTO DE LUNES A JUEVES, DE 09:00 A 17:00 HRS., Y VIERNES, DE 09:00 A 16:00 HRS. EL ACCESO A LOS SALONES DE LECTURA REQUIERE REGISTRO CON CÉDULA DE IDENTIDAD. LAS EXPOSICIONES EN EL HALL PRINCIPAL Y EL SECTOR DE PERIÓDICOS SON DE LIBRE ACCESO. F"
   },
   {
    "slug": "biblioteca-nacional-joya-santiaguina",
@@ -563,7 +631,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALAMEDA 651 SANTIAGO. WEB : WWW.BIBLIOTECANACIONAL.GOB.CL INSTAGRAM : @BNCHILE HORARIOS: LUNES A JUEVES: 9:15 A 18:00 HRS. VIERNES: 9:15 A 17:00 HRS."
   },
   {
    "slug": "black-mamba-cultura-cafetera-de-melbourne-en-el-corazon-de-providencia",
@@ -578,7 +648,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : ELIODORO YÁÑEZ 1228, LOCAL 104, PROVIDENCIA. INSTAGRAM : @CAFEBLACKMAMBA HORARIO : LUNES A VIERNES, DE 08:30 A 20:00. SÁBADOS Y DOMINGOS, DE 09:00 A 20:00 HRS. DATO DE INTERÉS : EL LOCAL FUE DISEÑADO POR ESTUDIO BRAVO Y EN 2025 FUE RECONOCIDO DENTRO DE LAS 100 MEJORES CAFETERÍAS DE SUDAMÉRICA."
   },
   {
    "slug": "bloclab",
@@ -593,7 +665,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.BLOCLAB.CL INSTAGRAM: @BLOCLAB_CLIMBING DIRECCIÓN: PEDRO DE VALDIVIA 1985, PROVIDENCIA"
   },
   {
    "slug": "bloody-mary-kitchen-bar",
@@ -610,7 +684,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : ALONSO DE CÓRDOVA 3854, VITACURA (EX RESTAURANT OTAKI). WEB : WWW.GOUR.MEDIA/BLOODY-MARY INSTAGRAM : @BLOODYMARY_CL HORARIOS MARTES A MIÉRCOLES: 18:00 A 01:30 HRS. JUEVES A SÁBADO: 18:00 A 02:00 HRS. DOMINGO: 13:00 A 22:00 HRS. RESERVAS : COVERMANAGER. DATO DE INTERÉS LA CARTA INCLUYE 12 VERSIONES DE BLOODY MARY, INSPIRADAS EN EL ICÓNICO LIBRO DEL HOTEL ST. REGIS, QUE REÚNE MÁS DE 46 RECETAS ALREDEDOR DEL MUNDO. DE ESE UNIVERSO SE SELECCIONARON DOCE INTERPRETACIONES, TRABAJADAS CON P"
   },
   {
    "slug": "blue-bird-diseno-vinilo-y-cultura-cafetera",
@@ -627,7 +703,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIONES : VITACURA : AV. BICENTENARIO 3883, VITACURA. PROVIDENCIA : PÉREZ VALENZUELA 1371, PROVIDENCIA. INSTAGRAM : @BLUEBIRDCAFETERIA DATO DE INTERÉS : CADA MES CUENTAN CON UNA TOSTADURÍA INVITADA, ADEMÁS DE CAMPEONATOS Y ENCUENTROS LIGADOS A LA CULTURA DEL CAFÉ Y LA MÚSICA EN VINILO."
   },
   {
    "slug": "blue-jar-nunca-decepciona",
@@ -644,7 +722,9 @@
    "website": "https://www.bluejar.cl/",
    "instagram": "https://www.instagram.com/bluejar_restaurant",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PROFESORA AMANDA LABARCA 102, SANTIAGO. WEB: WWW.BLUEJAR.CL INSTAGRAM: @BLUE_RESTAURANT HORARIO: MARTES A SÁBADO 17:00 A 24:00 HRS. RESERVAS: SE RECOMIENDA CONSULTAR DIRECTAMENTE. DATO DE INTERÉS: ES UN LUGAR HABITUAL PARA FIGURAS POLÍTICAS Y EMPRESARIALES, DADA SU PROXIMIDAD AL CENTRO DE GOBIERNO."
   },
   {
    "slug": "bocanariz-la-vitrina-del-vino-chileno",
@@ -661,7 +741,9 @@
    "website": "http://www.bocanariz.cl/",
    "instagram": "https://www.instagram.com/bocanariz_lastarria",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ VICTORINO LASTARRIA 276, SANTIAGO. WEB: WWW.BOCANARIZ.CL INSTAGRAM: @BOCANARIZ_LASTARRIA HORARIO: LUNES A MIÉRCOLES: 12:00 – 22:30 HRS. JUEVES Y VIERNES: 12:00 – 23:30 HRS. SÁBADO: 12:30 – 23:30 HRS. DOMINGO: 17:30 – 22:30 HRS. RESERVAS: ALTAMENTE RECOMENDABLE, ESPECIALMENTE PARA CENAS. DATO DE INTERÉS: BOCANARIZ OFRECE VUELOS DE VINO, UNA EXPERIENCIA DE CATA QUE PERMITE PROBAR TRES VARIEDADES DIFERENTES EN UNA SOLA DEGUSTACIÓN."
   },
   {
    "slug": "bolsa-de-comercio-de-santiago",
@@ -676,7 +758,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : LA BOLSA 84, INTERSECCIÓN DE BANDERA Y MONEDA, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1913 A 1917 / EMILIO JÉQUIER. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1981). CÓMO LLEGAR : METRO UNIVERSIDAD DE CHILE (LÍNEA 1). HORARIOS / ACCESO : EL PASEO LA BOLSA ES DE LIBRE TRÁNSITO PERMANENTE. EL INTERIOR DEL EDIFICIO ES VISITABLE PRINCIPALMENTE PARA FINES OPERATIVOS FINANCIEROS, DE LUNES A VIERNES, DE 09:00 A 17:30 HRS. EL ACCESO A LA SALA DE RUEDA Y A SALONES PATRIMONIALES SUELE"
   },
   {
    "slug": "borago-un-viaje-a-la-esencia-de-chile",
@@ -694,7 +778,9 @@
    "website": "https://www.borago.cl/",
    "instagram": "https://www.instagram.com/boragoscl/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: COSTANERA SUR S.J.E. DE BALAGUER 5970, VITACURA. WEB: WWW.BORAGO.CL INSTAGRAM: @BORAGOSCL HORARIO: MARTES A SÁBADO, SOLO CENA. RESERVAS: OBLIGATORIAS A TRAVÉS DEL SITIO WEB, CON GARANTÍA MEDIANTE TARJETA DE CRÉDITO (CARGO DE USD 100 POR PERSONA EN CASO DE NO PRESENTARSE). DATO DE INTERÉS: LA COCINA DE BORAGÓ SE NUTRE DE UN BANCO DE INGREDIENTES ENDÉMICOS RECOLECTADOS Y PRESERVADOS DURANTE TODO EL AÑO, ASEGURANDO SU DISPONIBILIDAD EN CUALQUIER TEMPORADA."
   },
   {
    "slug": "brussels-heart-of-chocolate",
@@ -709,7 +795,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.BRUSSELSHEARTOFCHOCOLATE.COM INSTAGRAM: @BRUSSELSCHOCOLATES DIRECCIONES: PROVIDENCIA: SANTA MAGDALENA 187 LAS CONDES: LINNEO 6575 LASTARRIA: PADRE LUIS DE VALDIVIA 327, GALERÍA LASTARRIA, SANTIAGO FACTORÍA ITALIA: AV. ITALIA 870, SANTIAGO MALL PLAZA OESTE: SECTOR LAGUNA, CERRILLOS HORARIO: LUNES A VIERNES DE 8:00 A 23:00 HRS. SÁBADO, DOMINGO Y FERIADOS DE 9:00 A 23:00 HRS."
   },
   {
    "slug": "bucarest-art-and-antiques-cada-pieza-se-convierte-en-una-caricia-del-pasado",
@@ -725,7 +813,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: BUCAREST 034, PROVIDENCIA (A PASOS DEL METRO LOS LEONES). SITIO WEB: WWW.BUCARESTART.CL TIENDAS: GALERÍA LOS PÁJAROS: LOCALES 26 Y 55, PROVIDENCIA (A PASOS DEL METRO LOS LEONES). LO BARNECHEA 900, LO BARNECHEA."
   },
   {
    "slug": "buin-zoo-mas-que-un-zoo-un-bio-parque",
@@ -742,7 +832,9 @@
    "website": "https://BUINZOO.CL",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB: WWW.BUINZOO.CL"
   },
   {
    "slug": "cafe-bistrot-de-la-barra",
@@ -759,7 +851,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CAFEDELABARRA DIRECCIÓN: JOSÉ MIGUEL DE LA BARRA 455, SANTIAGO CENTRO. ENTRE BELLAS ARTES Y LASTARRIA. HORARIO: LUNES A VIERNES DE 8:30 A 18:00 HRS. / SÁBADO DE 9:30 A 17:00 HRS. / DOMINGO DE 9:30 A 17:30 HRS."
   },
   {
    "slug": "cafe-calderon-una-experiencia-gastronomica-contemporanea-en-el-corazon-de-providencia",
@@ -774,7 +868,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : DIEGO DE VELÁSQUEZ 2087, PROVIDENCIA, SANTIAGO. INSTAGRAM : @CAFE.CALDERON HORARIOS : LUNES : 09:00 A 20:00 HRS. MARTES A VIERNES : 09:00 A 22:00 HRS. SÁBADO : 10:00 A 22:00 HRS. DOMINGO : 10:00 A 16:00 HRS. DATO DE INTERÉS : EL CAFÉ OFRECE PROMOCIONES ESPECIALES DE COCTELERÍA, COMO MOJITOS 2X1 EN HORARIOS SELECCIONADOS DURANTE LA SEMANA, ADEMÁS DE UN MENÚ EJECUTIVO DISPONIBLE ENTRE LAS 13:00 Y LAS 16:00. SU TERRAZA SE ADAPTA A LAS DISTINTAS ESTACIONES DEL AÑO Y TAMBIÉN PUEDE UTILIZA"
   },
   {
    "slug": "cafe-cite-conexion-entre-lo-patrimonial-y-lo-contemporaneo",
@@ -789,7 +885,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : COMPAÑÍA DE JESÚS 2820, BARRIO YUNGAY, SANTIAGO. INSTAGRAM : @CITE.SCL HORARIO : LUNES A VIERNES, DE 08:30 A 21:00. SÁBADOS, DOMINGOS Y FESTIVOS, DE 09:30 A 19:30 HRS. EMAIL : CITE@CASONACOMPANIA.CL DATO DE INTERÉS : LA CASONA DATA DE 1912 Y FUE DECLARADA INMUEBLE DE CONSERVACIÓN HISTÓRICA EN 2008. SU RESTAURACIÓN FUE ELEGIDA ENTRE LOS 100 MEJORES PROYECTOS DEL MUNDO POR ARCHDAILY EN 2022."
   },
   {
    "slug": "cafe-cortaderas",
@@ -804,7 +902,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CAFECORTADERAS UBICACIÓN: POCURO 2869, PROVIDENCIA (FRENTE AL CLUB PROVIDENCIA) HORARIO: LUNES A VIERNES DE 08:00 A 21:00 HORAS; SÁBADO, DOMINGO Y FESTIVOS DE 09:30 A 21:00 HORAS CONTACTO: CAFECORTADERAS@GMAIL.COM"
   },
   {
    "slug": "cafe-de-la-santa",
@@ -819,7 +919,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CAFEDELASANTA DIRECCIÓN: SANTA MAGDALENA, PROVIDENCIA HORARIO: LUNES A SÁBADO DE 09:30 A 22:30 HORAS; DOMINGO DE 10:00 A 20:30 HORAS"
   },
   {
    "slug": "cafe-green-book-cafe-e-intercambio-de-libros",
@@ -834,7 +936,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : HUÉRFANOS 669, LOCAL 12, SANTIAGO, A PASOS DEL METRO BELLAS ARTES Y SANTA LUCÍA. INSTAGRAM : @CAFE_GREENBOOK HORARIOS : LUNES A VIERNES : 07:30 A 19:30 HRS. SÁBADO : 10:00 A 14:00 HRS. DOMINGO : CERRADO."
   },
   {
    "slug": "cafe-magnolio-un-refugio-contemporaneo-en-una-casa-historica-de-providencia",
@@ -849,7 +953,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : LUIS THAYER OJEDA 1872, PROVIDENCIA. INSTAGRAM : @CAFEMAGNOLIO.CL"
   },
   {
    "slug": "cafe-marelli",
@@ -866,7 +972,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CAFE.MARELLI DIRECCIÓN: PLAZA FERROVIARIA ÁNGEL GUARELLO, SAN BERNARDO, SANTIAGO, CHILE HORARIO: LUNES A VIERNES DE 9:00 A 20:00 HRS. / SÁBADO Y DOMINGO DE 11:30 A 20:00 HRS."
   },
   {
    "slug": "cafe-meche-el-tercer-espacio-entre-la-casa-y-el-trabajo",
@@ -881,7 +989,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @CAFEMECHE DIRECCIÓN : RICARDO LYON 1483, PROVIDENCIA HORARIO : MARTES A VIERNES 10:00 A 20:00 (DESAYUNO SIN HORARIO) / SÁBADOS Y DOMINGOS: BRUNCH EXCLUSIVO 10:00 A 15:00 HRS AMBIENTE : PET FRIENDLY | TERRAZA | WIFI | TERCER ESPACIO ESPECIAL : TALLERES - MERCADITO | DESCUENTOS PARA VECINOS DEL SECTOR"
   },
   {
    "slug": "cafe-nuk-cafeteria-de-barrio-de-especialidad-y-al-paso-en-providencia",
@@ -896,7 +1006,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @CAFENUK DIRECCIÓN : LAS URBINAS 31, PROVIDENCIA (A PASOS DEL DRUGSTORE) HORARIO : LUNES A VIERNES 09:00-19:30 / SÁBADO 10:00-16:00 / DOMINGO 09:30-14:00"
   },
   {
    "slug": "cafe-prensa",
@@ -911,7 +1023,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.CAFEPRENSA.CL INSTAGRAM: @CAFE.PRENSA UBICACIÓN: TRIANA 847, PROVIDENCIA HORARIO: 10:00 A 19:30 HORAS"
   },
   {
    "slug": "cafe-recolector",
@@ -926,7 +1040,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CAFERECOLECTOR DIRECCIÓN: GALVARINO GALLARDO 1540, PROVIDENCIA HORARIOS: LUNES A VIERNES: 8:00 A 20:00 · SÁBADOS: 9:00 A 15:00"
   },
   {
    "slug": "cafe-rita-roux-biodiversidad-memoria-y-gastronomia",
@@ -941,7 +1057,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : JUAN BAUTISTA PASTENE 2827, VITACURA. INSTAGRAM : @RITAROUXCAFE HORARIO : MARTES A VIERNES, DE 09:30 A 19:30 HRS. SÁBADO, DE 09:30 A 17:30. HRS. DOMINGO (BRUNCH), CONSULTAR HORARIO. DATO DE INTERÉS : EL CAFÉ CUENTA CON CERTIFICACIÓN DE BIODIVERSIDAD DE VITACURA GRACIAS A SUS COPIHUES Y ESPECIES DE MÁS DE SEIS DÉCADAS DE ANTIGÜEDAD."
   },
   {
    "slug": "cafe-triciclo-del-oficio-movil-al-tueste-de-origen-en-bellas-artes",
@@ -956,7 +1074,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : SANTO DOMINGO 598, SANTIAGO, BARRIO BELLAS ARTES. INSTAGRAM : @CAFETRCICLO HORARIO : LUNES A VIERNES, 08:00 A 20:00 HRS. SÁBADO, 09:00 A 19:00 HRS. DOMINGO, 09:00 A 14:00 HRS. DATO DE INTERÉS : LOS FINES DE SEMANA POR LA TARDE SUELE ACTIVARSE EL POP UP DE PIZZAS “MALDADOSO”, CAMBIANDO EL FORMATO DE CAFETERÍA POR UNO DE SERVICIO A LA MESA Y COCINA NAPOLITANA."
   },
   {
    "slug": "caffe-letelier-el-cafe-de-la-vecindad",
@@ -973,7 +1093,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : LOS CONQUISTADORES 2242, PLAZA PADRE LETELIER, PROVIDENCIA INSTAGRAM : @CAFFELETELIER HORARIO : LUNES A VIERNES 08:00 A 20:00 HRS. SÁBADO 09:00 A 20:00 HRS. DOMINGO 09:00 A 18:00 HRS. DATO DE INTERÉS : LA PLAZA PADRE LETELIER SE TRANSFORMA EN SU SALÓN: PUEDES INSTALAR MANTAS QUE EL MISMO LOCAL PROVEE, JUNTO A TU BANDEJA, PARA DISFRUTAR DE UN VERDADERO PICNIC."
   },
   {
    "slug": "calle-vina-del-mar-providencia",
@@ -988,7 +1110,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "Calle Viña del Mar, entre Av. Vicuña Mackenna y calle José Arrieta, Providencia Zona Típica desde 1997, Decreto N° 1043, Ministerio de Educación Conjunto de 18 viviendas, promotor Efraín Band, circa 1911-1920 Metro Baquedano o Irarrázaval, luego caminata breve Acceso libre al espacio público"
   },
   {
    "slug": "campus-antumapu-de-la-universidad-de-chile-uno-de-los-espacios-mas-extraordinarios-de-santiago",
@@ -1003,7 +1127,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA SANTA ROSA 11315, LA PINTANA, SANTIAGO"
   },
   {
    "slug": "caos",
@@ -1020,7 +1146,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/caos_comedor_cafe",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: SANTA BEATRIZ 223, PROVIDENCIA. INSTAGRAM: @CAOS_COMEDOR_CAFE HORARIO: MARTES A VIERNES 10 A 20 HRS. SABADO 10 A 16 HRS. RESERVAS: ACEPTAN RESERVAS A TRAVÉS DE SU CUENTA DE INSTAGRAM. DATO DE INTERÉS: CAOS ES UN ESPACIO DE COCINA ABIERTA QUE FUSIONA EL ARTE CULINARIO CON UN BAR DE CAFÉ DE ESPECIALIDAD, OFRECIENDO UNA EXPERIENCIA COMPLETA QUE VA DESDE EL BRUNCH HASTA EL ALMUERZO DE AUTOR."
   },
   {
    "slug": "capogrossi-tradicion-con-innovacion",
@@ -1037,7 +1165,9 @@
    "website": "http://www.capogrossi.cl/",
    "instagram": "https://www.instagram.com/capogrossi_chile/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALONSO DE CÓRDOVA 4225, VITACURA, SANTIAGO DE CHILE. WEB: WWW.CAPOGROSSI.CL INSTAGRAM: @CAPOGROSSI_CHILE HORARIO: MARTES A SÁBADO DE 13:00 A 15:00 HRS. Y DE 18:30 A 22:00 HRS. LOS DOMINGOS ABREN SOLO PARA EL ALMUERZO, DE 13:00 A 15:00 HRS. RESERVAS: SE RECOMIENDA REALIZAR CON ANTICIPACIÓN A TRAVÉS DE SU SITIO WEB, YA QUE LAS RESERVAS EN LÍNEA SE AGOTAN RÁPIDAMENTE. DATO DE INTERÉS: SUS CREADORES, ANDREA BERNARDI Y FERNANDA FUENTES, FUERON GALARDONADOS CON UNA ESTRELLA MICHELIN POR SU "
   },
   {
    "slug": "caracol-coffee-house",
@@ -1052,7 +1182,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : SANCHO DE LA HOZ 3471, VITACURA. WEB : WWW.CARACOLCOFFEEHOUSE.CL INSTAGRAM : @CARACOL.COFFEEHOUSE"
   },
   {
    "slug": "carloto",
@@ -1069,7 +1201,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CARLOTO_OFICIAL UBICACIÓN: AV. ITALIA 1402, PROVIDENCIA"
   },
   {
    "slug": "carmine-casacostanera",
@@ -1086,7 +1220,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.GOUR.MEDIA/CARMINE/CASACOSTANERA INSTAGRAM: @CARMINE.CUCINA.ITALIANA DIRECCIÓN: NUEVA COSTANERA 3900, ROOF CASA COSTANERA, NIVEL 4, VITACURA, SANTIAGO DE CHILE HORARIO: LUNES A SÁBADO DE 12:30 A 16:00 HRS. Y DE 19:00 A 23:00 HRS. DOMINGO DE 13:00 A 16:00 HRS. RESERVAS: DISPONIBLES ONLINE A TRAVÉS DE SU SITIO Y SISTEMA DE RESERVAS. DATO DE INTERÉS: SU RELATO DE MARCA CONECTA EL PROYECTO CON RAÍCES CALABRESAS Y CON UNA COCINA QUE PONE EN EL CENTRO LA PASTA FRESCA, LA TRADICIÓN FAMIL"
   },
   {
    "slug": "carrer-nou-la-honesta-esquina-catalana",
@@ -1103,7 +1239,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : CARRERNOU.CL INSTAGRAM : @CARRERNOU DIRECCIÓN : MIGUEL CLARO 1802, PROVIDENCIA HORARIO : LUNES-MARTES 13:00 A 23:00 / MIÉRCOLES-JUEVES-SÁBADO 13:00 A 23:45 / VIERNES 13:00 A 24:15 / DOMINGO 12:30 A 16:30 DATO DE INTERÉS : TAMBIÉN ABIERTO LOS DOMINGOS EN HORARIO DE ALMUERZO; FUNCIONA EN LA MISMA ESQUINA DE PROVIDENCIA DESDE EL 28 DE JULIO DE 2011"
   },
   {
    "slug": "casa-asa-el-arte-de-la-parrilla-y-el-precio-justo",
@@ -1120,7 +1258,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : CASAASA.CL INSTAGRAM : @CASA.ASA.CL DIRECCIÓN : AV. APOQUINDO 2730, MERCADO URBANO TOBALABA (MUT), TERCER PISO, LAS CONDES HORARIO : LUNES A SÁBADO DE 12:30 A 22:00. DOMINGO DE 12:30 A 17:00 RESERVAS : POR ORDEN DE LLEGADA / A TRAVÉS DE SU SISTEMA DE RESERVAS DATO DE INTERÉS : LA CARTA SE DIVIDE SEGÚN EL MOMENTO DEL DÍA: UN MENÚ ÁGIL DE PROTEÍNAS Y ACOMPAÑAMIENTOS AL ALMUERZO, Y PLATOS PARA COMPARTIR AL CENTRO DE LA MESA POR LA NOCHE. SU CARTA DE VINOS OFRECE OPCIONES DE PEQUEÑOS AGR"
   },
   {
    "slug": "casa-cien-cafe",
@@ -1135,7 +1275,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CASACIENCAFE DIRECCIÓN: SAN IGNACIO 89, SANTIAGO HORARIO: LUNES A VIERNES DE 8:00 A 17:00 HRS."
   },
   {
    "slug": "casa-colorada-museo-de-santiago",
@@ -1150,7 +1292,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : MERCED 860, SANTIAGO CENTRO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1769 A 1779 / JOSEPH DE LA VEGA. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1977). CÓMO LLEGAR : METRO PLAZA DE ARMAS (LÍNEAS 3 Y 5). HORARIOS / ACCESO : ABIERTO DE MARTES A VIERNES, DE 10:00 A 18:00 HRS. SÁBADOS, DE 10:00 A 14:00 HRS. EL INGRESO TIENE UN COSTO DIFERENCIADO PARA ADULTOS Y TURISTAS, MIENTRAS QUE ESTUDIANTES RESIDENTES, PERSONAS MAYORES Y MENORES DE 18 AÑOS ESTÁN EXENTOS DE PAGO. FOTOGRAFÍAS : GENTILEZA"
   },
   {
    "slug": "casa-d-agostino-la-pausa-antes-de-subir-o-bajar-el-cerro-san-cristobal",
@@ -1165,7 +1309,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PEDRO DE VALDIVIA NORTE 0653, PROVIDENCIA. INSTAGRAM : @CASADAGOSTINO.CL WEB : WWW.CASADAGOSTINO.CL HORARIO : LUNES A DOMINGO DE 09:00 A 21:00 HRS. TELÉFONO : +56 9 5611 2696"
   },
   {
    "slug": "casa-de-la-cultura-de-nunoa-palacio-ossa",
@@ -1180,7 +1326,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA IRARRÁZAVAL 4055, ÑUÑOA. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1860 APROX. / MANUEL ALDUNATE. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1973). CÓMO LLEGAR : METRO CHILE ESPAÑA O VILLA FREI (LÍNEA 3). HORARIOS / ACCESO : ACCESO LIBRE AL PARQUE Y BIBLIOTECA, DE LUNES A SÁBADO. LOS HORARIOS DE LAS SALAS DE EXPOSICIÓN DEPENDEN DE LA CARTELERA CULTURAL. FOTOGRAFÍAS : GENTILEZA DE CONSEJO DE MONUMENTOS NACIONALES (CMN)"
   },
   {
    "slug": "casa-de-las-gargolas",
@@ -1195,7 +1343,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "Av. Vicuña Mackenna 84, Providencia Sede del Consejo de Monumentos Nacionales Monumento Histórico desde 2001 Diseñado por Eduardo Costabal Zegers, 1929 www.monumentos.gob.cl Metro Baquedano o Irarrázaval, luego caminata breve"
   },
   {
    "slug": "casa-don-melchor",
@@ -1210,7 +1360,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB : WWW.DONMELCHOR.COM/EXPERIENCE INSTAGRAM : @DONMELCHORWINE DIRECCIÓN : AVENIDA VIRGINIA SUBERCASEAUX 210, PIRQUE HORARIOS : LUNES A SÁBADO: 10:00 A 15:00 HRS (SOLO CON RESERVA CONFIRMADA). CERRADO DOMINGO Y FESTIVOS."
   },
   {
    "slug": "casa-ignacio-domeyko",
@@ -1225,7 +1377,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "Cueto 572, Barrio Yungay, Santiago Monumento Histórico desde 2016, Decreto N° 0255 Siglo XIX En proceso de conversión a museo con apoyo de Polonia y Universidad de Chile Metro Baquedano, luego caminata por Av. Matta, o Metro República IG y web: pendientes de apertura del museo"
   },
   {
    "slug": "casa-las-cujas-deleite-marino",
@@ -1243,7 +1397,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : ALONSO DE CÓRDOVA 2467, VITACURA. WEB : WWW.LASCUJAS.COM INSTAGRAM : @CASALASCUJAS HORARIO : LUNES A MIÉRCOLES: 13:00 A 00:00 HRS. JUEVES A SÁBADO: 13:00 A 01:00 HRS. DOMINGO: 13:00 A 18:00 HRS. RESERVAS : A TRAVÉS DEL SITIO WEB O WHATSAPP +56937342439 ."
   },
   {
    "slug": "casa-lastarria-nobleza-arquitectonica",
@@ -1260,7 +1416,9 @@
    "website": "http://www.casalastarria.cl/",
    "instagram": "https://www.instagram.com/casa_lastarria",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ VICTORINO LASTARRIA 70, SANTIAGO, REGIÓN METROPOLITANA. WEB: WWW.CASALASTARRIA.CL INSTAGRAM: @CASA_LASTARRIA HORARIO: LUNES Y MARTES DE 13:00 A 21:00 HRS. MIÉRCOLES Y JUEVES DE 13:00 A 22:00 HRS. VIERNES Y SÁBADO DE 13.00 A 23.00 HRS. DOMINGO DE 12:00 A 17:00 HRS. RESERVAS: DISPONIBLES A TRAVÉS DE SU PÁGINA OFICIAL Y PLATAFORMAS COMO OPENTABLE. DATO DE INTERÉS: LA CASONA QUE ALBERGA EL RESTAURANTE FUE DISEÑADA POR EL ARQUITECTO LUCIANO KULCZEWSKI, UNA DE LAS FIGURAS MÁS INFLUYENT"
   },
   {
    "slug": "casa-lo-contador-facultad-de-arquitectura-diseno-y-estudios-urbanos-universidad-catolica",
@@ -1275,7 +1433,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "El Comendador 1916, Providencia Campus Lo Contador, Pontificia Universidad Católica de Chile Siglo XVIII Monumento Histórico desde 1974, decreto Consejo de Monumentos Nacionales Metro Baquedano o Pedro de Valdivia, luego caminata por Av. Providencia Acceso según horarios del campus universitario"
   },
   {
    "slug": "casa-matriz-del-banco-de-chile",
@@ -1290,7 +1450,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PASEO AHUMADA 251, ENTRE HUÉRFANOS Y AGUSTINAS, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1921 A 1926 / ALBERTO SIEGEL LÜBBE. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (2016). CÓMO LLEGAR : METRO UNIVERSIDAD DE CHILE (LÍNEA 1). HORARIOS / ACCESO : ABIERTO PARA SERVICIOS BANCARIOS, DE LUNES A VIERNES, DE 09:00 A 14:00 HRS. EL PRIMER NIVEL Y LOS SUBTERRÁNEOS SUELEN ABRIRSE DE FORMA EXTRAORDINARIA, CON RECORRIDOS GUIADOS, DURANTE EL DÍA DE LOS PATRIMONIOS. FOTOGRAFÍAS : GENTILEZA "
   },
   {
    "slug": "casa-mo-bistrot-cafe",
@@ -1305,7 +1467,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CASAMO.KITCHEN DIRECCIÓN: VITACURA 3396, CASA 7, LOCAL 1"
   },
   {
    "slug": "casa-sanz-gastronomia-de-alta-vibracion",
@@ -1322,7 +1486,9 @@
    "website": "http://www.hotelbidasoa.cl/",
    "instagram": "https://www.instagram.com/casasanzb",
    "reservation": null,
-   "phone": "tel:+56991651370"
+   "phone": "tel:+56991651370",
+   "locations": [],
+   "info": "DIRECCIÓN: AV. VITACURA 4873, DENTRO DEL HOTEL BIDASOA. WEB: WWW.HOTELBIDASOA.CL INSTAGRAM: @CASASANZB HORARIO: LUNES A SÁBADO DE 18:00 A 00:00 HRS. RESERVAS: A TRAVÉS DEL SITIO WEB, WHATSAPP O LLAMANDO AL +56991651370 DATO DE INTERÉS: ES UN PUNTO DE ENCUENTRO FAVORITO ENTRE LOS LOCALES Y UN DESTINO MUY VALORADO POR LOS TURISTAS."
   },
   {
    "slug": "casaluz-una-brillante-luz-en-barrio-italia",
@@ -1339,7 +1505,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA ITALIA 805. WEB : WWW.CASALUZRESTAURANT.CL INSTAGRAM : @CASALUZRESTAURANT HORARIO : LUNES A SÁBADO: 12:30 A 23:00 HRS. DOMINGO: 12:30 A 17:00 HRS. RESERVAS : POR INSTAGRAM Y PÁGINA WEB."
   },
   {
    "slug": "casona-rauli-el-oficio-de-la-madera",
@@ -1356,7 +1524,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @CASONARAULI UBICACIÓN : RAULÍ 570, SANTIAGO CENTRO, A CUADRAS DE METRO SANTA ISABEL."
   },
   {
    "slug": "cassis-alma-de-refugio",
@@ -1374,7 +1544,9 @@
    "website": "http://www.cassiscafe.com/",
    "instagram": "https://www.instagram.com/cassiscafe/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ISIDORA GOYENECHEA 2880, LAS CONDES. WEB: WWW.CASSISCAFE.COM INSTAGRAM: @CASSISCAFE HORARIO: LUNES A SÁBADO DE 8:30 A 22:00 HRS. DOMINGO DE 9:00 A 22.00 HRS. RESERVAS: ATENCIÓN POR ORDEN DE LLEGADA. DATO DE INTERÉS: FUNDADO EN PUCÓN EN 2003, CASSIS HA LOGRADO EXPANDIRSE MANTENIENDO INTACTA SU ESENCIA Y AUTENTICIDAD."
   },
   {
    "slug": "catedral-metropolitana-de-santiago",
@@ -1389,7 +1561,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PLAZA DE ARMAS 444, ESQUINA CALLE CATEDRAL, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTOS PRINCIPALES : 1748 A 1800, JOAQUÍN TOESCA / 1898 A 1906, IGNACIO CREMONESI. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1951). CÓMO LLEGAR : METRO PLAZA DE ARMAS (LÍNEAS 3 Y 5). HORARIOS / ACCESO TEMPLO : LUNES A VIERNES, DE 10:00 A 19:00 HRS. SÁBADOS, DE 10:00 A 14:30 HRS. DOMINGOS, DE 09:00 A 13:30 HRS. MISAS : LUNES A VIERNES, 12:30 Y 18:00. SÁBADOS, 12:30. DOMINGOS, 09:45 Y 12:00 HRS. MIRADO"
   },
   {
    "slug": "ceiba-roof-top",
@@ -1407,7 +1581,9 @@
    "website": "https://ceibastgo.cl/",
    "instagram": "https://www.instagram.com/ceibastgo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ ALCALDE DÉLANO 10425, LOCAL 25, TERCER PISO, LA DEHESA, SANTIAGO. WEB: WWW.CEIBASTGO.CL INSTAGRAM: @CEIBASTGO HORARIO: MARTES A SÁBADO - 19:00 A 1:30 HRS. RESERVAS: RECOMENDADAS A TRAVÉS DEL SITIO WEB. DATO DE INTERÉS: EL RESTAURANTE OPERA BAJO UN MODELO DE CERO DESPERDICIOS, REUTILIZANDO INGREDIENTES POCO COMUNES, COMO LA CÁSCARA DE PLÁTANO, PARA CREAR NUEVAS PREPARACIONES."
   },
   {
    "slug": "ceina-de-catacumbas-a-gran-espacio-cultural",
@@ -1423,7 +1599,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ARTURO PRAT 33. HORARIOS: LUNES A VIERNES: 8:00 A 22:00 HRS. SÁBADOS Y DOMINGOS: 9:00 A 22:00 HRS."
   },
   {
    "slug": "cementerio-general-multiples-capas-de-historia",
@@ -1439,7 +1617,9 @@
    "website": "https://CEMENTERIOGENERAL.CL",
    "instagram": "https://www.instagram.com/CEMENTERIOGRAL",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA LA PAZ 1037, RECOLETA, WEB: CEMENTERIOGENERAL.CL INSTAGRAM: @CEMENTERIOGRAL HORARIO : LUNES A VIERNES DE 9:00 A 17:00 HRS. SÁBADOS, DOMINGOS Y FESTIVOS DE 9:00 A 14:00 HRS. (INGRESO PEATONAL DESDE 8:45). FOTOGRAFÍAS: @FOTOSAEREAS"
   },
   {
    "slug": "centro-cultural-casona-nemesio-antunez-la-reina-restauro-la-casona-y-hoy-brilla",
@@ -1455,7 +1635,9 @@
    "website": "http://www.culturalareina.cl/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: CARLOS OSSANDÓN 11, LA REINA WEB: WWW.CULTURALAREINA.CL HORARIOS : MARTES A SÁBADO, DE 9:30 A 18:30 HRS."
   },
   {
    "slug": "centro-cultural-el-tranque-lo-barnechea-se-la-juega-por-la-cultura",
@@ -1471,7 +1653,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. EL TRANQUE 10300, LO BARNECHEA. HORARIOS : MARTES A DOMINGO, DE 9:00 A 19:00 HRS. ENTRADA, GRATIS."
   },
   {
    "slug": "centro-cultural-estacion-mapocho",
@@ -1486,7 +1670,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PLAZA DE LA CULTURA S/N (BANDERA 1050), SANTIAGO. AÑO DE INAUGURACIÓN / ARQUITECTO : 1912 / EMILIO JÉQUIER. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1976). CÓMO LLEGAR : METRO PUENTE CAL Y CANTO (LÍNEAS 2 Y 3). AGENDA Y EVENTOS SEDE OFICIAL DE ART STGO (GENERALMENTE EN AGOSTO) Y DE LA FERIA INTERNACIONAL DEL LIBRO DE SANTIAGO (FILSA). EL CALENDARIO ES DINÁMICO : SE RECOMIENDA REVISAR SU SITIO WEB O SU INSTAGRAM PARA CONOCER FERIAS DE ARTE Y DISEÑO VIGENTES. ENTORNO CONECTA DIREC"
   },
   {
    "slug": "centro-cultural-estacion-mapocho-una-joya-de-la-arquitectura-neoclasica",
@@ -1501,7 +1687,9 @@
    "website": "https://www.estacionmapocho.cl/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PLAZA DE LA CULTURA S/N, EX ESTACIÓN DE TRENES METRO, PUENTE CAL Y CANTO WEB: WWW.ESTACIONMAPOCHO.CL"
   },
   {
    "slug": "centro-cultural-gabriela-mistral-gam-el-centro-cultural-mas-visitado",
@@ -1516,7 +1704,9 @@
    "website": "https://gam.cl/",
    "instagram": "https://www.instagram.com/centrogam/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA LIBERTADOR BERNARDO O’HIGGINS 227, SANTIAGO. WEB: WWW.GAM.CL INSTAGRAM: @CENTROGAM HORARIOS : VARÍAN POR SALAS Y ESPACIOS EXPOSITIVOS. VAN DESDE LAS 09:00 A 22:00 HRS. FOTOGRAFÍAS: CENTRO GAM"
   },
   {
    "slug": "centro-cultural-la-moneda-acceso-democratico-al-arte",
@@ -1532,7 +1722,9 @@
    "website": "https://www.cclm.cl/",
    "instagram": "https://www.instagram.com/CCPLM/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PLAZA DE LA CIUDADANÍA 26, SANTIAGO. WEB: WWW.CCLM.CL INSTAGRAM: @CCPLM HORARIOS: EXPOSICIONES Y CINE DE MARTES A DOMINGO. TIENDAS Y RESTAURANTES DE LUNES A DOMINGO DE 10:00 A 19:00 HRS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "centro-de-innovacion-anacleto-angelini-catalizador-de-nuevas-ideas",
@@ -1548,7 +1740,9 @@
    "website": "https://UC.CL",
    "instagram": "https://www.instagram.com/CENTROINNOVAUC",
    "reservation": null,
-   "phone": "tel:+56955044000"
+   "phone": "tel:+56955044000",
+   "locations": [],
+   "info": "DIRECCIÓN: VICUÑA MACKENNA 4860, MACUL. WEB: UC.CL INSTAGRAM: @CENTROINNOVAUC TELÉFONO: +56955044000 FOTOGRAFÍAS: @SANTIAGOADICTO + WWW.DISENOARQUITECTURA.CL"
   },
   {
    "slug": "centro-del-vino-concha-y-toro",
@@ -1565,7 +1759,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB : WWW.ENOTURISMO.CONCHAYTORO.COM/ES INSTAGRAM : @CONCHAYTOROCENTRODELVINO DIRECCIÓN : AVENIDA VIRGINIA SUBERCASEAUX 210, PIRQUE, REGIÓN METROPOLITANA. DURACIÓN VISITA GUIADA : 120 MINUTOS IDIOMAS : ESPAÑOL, INGLÉS Y PORTUGUÉS. HORARIOS : MARTES A SÁBADO: 09:00 A 23:00 HRS. DOMINGO Y LUNES: 09:00 A 19:00 HRS."
   },
   {
    "slug": "centro-nacional-de-arte-contemporaneo",
@@ -1581,7 +1777,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PEDRO AGUIRRE CERDA #6100, CERRILLOS. WEB: WWW.CENTRONACIONALDEARTE.CULTURA.GOB.CL TELÉFONOS: +56225391810 / +56225391811"
   },
   {
    "slug": "centro-nave-la-residencia-de-la-danza",
@@ -1598,7 +1796,9 @@
    "website": "https://nave.io/",
    "instagram": "https://www.instagram.com/CENTRO_NAVE",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CENTRO_NAVE UBICACIÓN: LIBERTAD 430, SANTIAGO PROPUESTA: CENTRO DE CREACIÓN Y RESIDENCIA ARTÍSTICA DEDICADO A LA DANZA Y LA EXPERIMENTACIÓN ESCÉNICA ARQUITECTURA: RESTAURACIÓN A CARGO DE SMILJAN RADIC, FINALIZADA EN 2015"
   },
   {
    "slug": "centros-de-esqui-la-blanca-montana",
@@ -1614,7 +1814,9 @@
    "website": "https://VALLENEVADO.COM",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB: WWWW.VALLENEVADO.COM FOTOGRAFÍAS: GUY WENBORNE Y SERNATUR PARA IMAGEN PAÍS"
   },
   {
    "slug": "cerro-calan-observar-la-urbe-y-los-cielos",
@@ -1630,7 +1832,9 @@
    "website": "https://www.parquecerrocalan.cl/",
    "instagram": "https://www.instagram.com/parquecerrocalan/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: CAMINO EL OBSERVATORIO 1515, LAS CONDES. WEB: PARQUECERROCALAN.CL INSTAGRAM: @PARQUECERROCALAN HORARIOS: ABIERTO TODOS LOS DÍAS ENTRE LAS 7:30 A 20:00 HRS. EMAIL: CONTACTO@OUTLIFE.CL FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "cerro-carbon-el-atardecer-desde-las-alturas",
@@ -1646,7 +1850,9 @@
    "website": "https://PARQUEMET.CL",
    "instagram": null,
    "reservation": null,
-   "phone": "tel:+56226259124"
+   "phone": "tel:+56226259124",
+   "locations": [],
+   "info": "DIRECCIÓN: CAMINO LA PIRÁMIDE 6000, SANTIAGO. WEB: PARQUEMET.CL HORARIOS: DE APERTURA Y CIERRE: MARTES A DOMINGO: 10:00 A 16:00 HRS. TELÉFONO: +56226259124 FOTOGRAFÍAS: JOSE ANTONIO MENA"
   },
   {
    "slug": "cerro-pochoco-paisajes-montanosos",
@@ -1662,7 +1868,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: CAMINO EL ALTO 18390, LO BARNECHEA."
   },
   {
    "slug": "cerro-renca-hito-natural-y-cultural",
@@ -1678,7 +1886,9 @@
    "website": "https://RENCA.CL",
    "instagram": "https://www.instagram.com/PARQUECERROSDERENCA",
    "reservation": null,
-   "phone": "tel:+56226856600"
+   "phone": "tel:+56226856600",
+   "locations": [],
+   "info": "DIRECCIÓN: CAMINO EL CERRO 1555 Y CAMINO LO BOZA 5407, RENCA. WEB: RENCA.CL INSTAGRAM: @PARQUECERROSDERENCA HORARIOS: LUNES A VIERNES: 08:30 A 19:00 HRS. SÁBADO, DOMINGO Y FESTIVOS: 09:00 A 19:00 HRS. TELÉFONO: +56226856600 FOTOGRAFÍAS: @FOTOSAEREAS"
   },
   {
    "slug": "cerro-santa-lucia-testigo-de-la-evolucion-de-santiago",
@@ -1694,7 +1904,9 @@
    "website": "http://santiagoturismo.cl/cerro-santa-lucia/",
    "instagram": null,
    "reservation": null,
-   "phone": "tel:+56223867185"
+   "phone": "tel:+56223867185",
+   "locations": [],
+   "info": "DIRECCIÓN: MERCED CON SANTA LUCÍA, SANTIAGO. WEB: SANTIAGOTURISMO.CL/CERRO-SANTA-LUCIA HORARIOS : LUNES A DOMINGO DE 08:00 A 20:00 HRS. EN CASO DE LLUVIA, EL PARQUE PERMANECE CERRADO. FOTOGRAFÍAS: GUY WENBORNE PARA IMAGEN PAIS, GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "chat-noir-bistronomie-el-nuevo-panorama-culinario-de-franck-dieudonne-en-lo-barnechea",
@@ -1711,7 +1923,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : WWW.CHATNOIR.CL INSTAGRAM : @CHATNOIR.BISTRONOMIE DIRECCIÓN : COMANDANTE MALBEC 12851, LO BARNECHEA, SANTIAGO RESERVAS : +56 9 2739 2460 LINKEDIN : CHAT NOIR BISTRONOMIE"
   },
   {
    "slug": "chiuso-ristorante",
@@ -1728,7 +1942,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.CHIUSO.CL INSTAGRAM: @CHIUSO_RISTORANTE DIRECCIÓN: NUEVA COSTANERA 3835, VITACURA HORARIO: ALMUERZO: LUNES A SÁBADO DE 13:00 A 16:00 HRS. CENA: LUNES A SÁBADO DE 19:00 A 23:00 HRS. RESERVAS: A TRAVÉS DE INSTAGRAM Y LA WEB."
   },
   {
    "slug": "ciao-fiorentina-memoria-familiar-y-laboratorio-de-sabores-en-una-casona-de-1942",
@@ -1743,7 +1959,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. POCURO 3015, PROVIDENCIA. INSTAGRAM : @CIAOFIORENTINA HORARIO : LUNES A SÁBADO, DE 10:00 A 20:30 HRS. DOMINGOS, DE 10:00 A 20:00 HRS. DATO DE INTERÉS : EL NOMBRE Y EL LOGO SON UN HOMENAJE A LA MADRE DE LA FUNDADORA, BUSCANDO HONRAR SU LEGADO EN VIDA DENTRO DE UNA CASONA PATRIMONIAL CONSTRUIDA EN LA DÉCADA DE 1940."
   },
   {
    "slug": "citadelle",
@@ -1760,7 +1978,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/barcitadelle?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. TOBALABA 1199, PROVIDENCIA, SANTIAGO. INSTAGRAM: @BARCITADELLE HORARIO: MARTES A JUEVES: 17:00 – 00:00 HRS. VIERNES Y SÁBADO: 17:00 – 02:00 HRS. RESERVAS: SE RECOMIENDA VERIFICAR DISPONIBILIDAD A TRAVÉS DE SUS REDES SOCIALES. DATO DE INTERÉS: LA VISIÓN DEL BAR ES SER UN “BAR DE BARRIO” QUE HONRA LA TRADICIÓN CULINARIA CHILENA MIENTRAS LA REVITALIZA CON CREATIVIDAD Y TÉCNICA."
   },
   {
    "slug": "civico-la-moneda-cultura-y-gastronomia-en-pleno-centro",
@@ -1777,7 +1997,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : WWW.CIVICOCHILE.CL/CIVICO INSTAGRAM : @CIVICO_LAMONEDA DIRECCIÓN : PLAZA DE LA CIUDADANÍA 26, CENTRO CULTURAL LA MONEDA, SANTIAGO HORARIO : LUNES A VIERNES DE 8:30 A 19:30 HRS. / DOMINGO 10:30 A 16:30 HRS. DATO DE INTERÉS : EL RESTAURANTE COMPLETO —PISO, CIELO, MOBILIARIO Y TRATAMIENTO DEL HORMIGÓN— FUE DISEÑADO POR CRISTIÁN VALDÉS, PREMIO NACIONAL DE ARQUITECTURA 2008"
   },
   {
    "slug": "civico-las-condes-el-ritmo-de-rosario-norte",
@@ -1794,7 +2016,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : WWW.CIVICOCHILE.CL/CIVICO-LAS-CONDES INSTAGRAM : @CIVICO_LASCONDES DIRECCIÓN : PRESIDENTE RIESCO 5685, PISO -1, LAS CONDES HORARIO : LUNES A VIERNES 12:00 A 22:30 HRS. DATO DE INTERÉS : EL RESTAURANTE TIENE CAPACIDAD PARA 180 PERSONAS, IDEAL PARA EVENTOS, Y CUENTA CON COMEDOR, BARRA Y TERRAZA"
   },
   {
    "slug": "club-de-la-union",
@@ -1809,7 +2033,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA LIBERTADOR BERNARDO O’HIGGINS 1091, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1917 A 1925 / ALBERTO CRUZ MONTT. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1981) Y ZONA TÍPICA. CÓMO LLEGAR : METRO UNIVERSIDAD DE CHILE (LÍNEA 1). HORARIOS / ACCESO EL CLUB DE LA UNIÓN ES UNA INSTITUCIÓN PRIVADA. EL ACCESO A SUS SALONES PRINCIPALES Y COMEDORES ESTÁ RESERVADO PARA SOCIOS E INVITADOS. NO OBSTANTE, EL RECINTO ABRE SUS PUERTAS AL PÚBLICO GENERAL DURANTE EL DÍA DE LOS PATRIMONIO"
   },
   {
    "slug": "cobalto-coffee-colab",
@@ -1824,7 +2050,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @COBALTO_CAFE DIRECCIÓN: MARCHANT PEREIRA 3360, ÑUÑOA HORARIO: LUNES A VIERNES DE 9:00 A 15:00 HRS. Y DE 16:30 A 20:00 HRS. / SÁBADOS DE 10:00 A 14:00 HRS. / DOMINGOS CERRADO"
   },
   {
    "slug": "coco-cafe-arraigo-patrimonial-y-desarrollo-familiar-en-la-zona-sur-de-santiago",
@@ -1839,7 +2067,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : COCOCAFE.CL INSTAGRAM : @COCOCAFECL DIRECCIONES : SAN IGNACIO 2992 (EL LLANO), SAN MIGUEL. ALMIRANTE LYNCH 1185 (CASA MATRIZ), SAN MIGUEL. SEXTA AVENIDA 1197, SAN MIGUEL. HORARIO : LUNES A SÁBADO, DE 09:00 A 22:00 HORAS. DOMINGOS Y FESTIVOS, DE 16:00 A 22:00 HORAS. DATO DE INTERÉS : SUS LOCALES RECONVIERTEN CASONAS RESIDENCIALES DE ÉPOCA EN SAN MIGUEL, INTEGRÁNDOSE A UNA RED QUE CUENTA CON TOSTADURÍA Y CENTRO DE PASTELERÍA PROPIOS."
   },
   {
    "slug": "coffee-culture-coffee-roasters-cccr-pioneros-del-tueste-y-cultura-colaborativa-en-maipu",
@@ -1854,7 +2084,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : GENERAL ORDÓÑEZ 199, MAIPÚ. INSTAGRAM : @COFFEECULTURE_CR HORARIO : LUNES A VIERNES, DE 10:30 A 22:00. SÁBADO, DE 16:00 A 22:00 HRS. DATO DE INTERÉS : UTILIZAN EL CHAFF, DESECHO ORGÁNICO DEL TUESTE, PARA ELABORAR KOKEDAMAS JUNTO A PROYECTOS LOCALES, CERRANDO UN CICLO DE PRODUCCIÓN SOSTENIBLE."
   },
   {
    "slug": "complejo-universitario-vicuna-mackenna-20-la-cultura-de-la-u",
@@ -1869,7 +2101,9 @@
    "website": "http://www.ceacuchile.cl/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: VICUÑA MACKENNA 20 WEB: WWW.CEACUCHILE.CL"
   },
   {
    "slug": "conjunto-alcantara-una-nueva-propuesta-de-vivienda",
@@ -1885,7 +2119,9 @@
    "website": "https://IZQUIERDOLEHMANN.COM",
    "instagram": "https://www.instagram.com/SANTIAGOADICTO",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALCÁNTARA 360, LAS CONDES. WEB: IZQUIERDOLEHMANN.COM INSTAGRAM: @SANTIAGOADICTO FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "conserbar",
@@ -1902,7 +2138,9 @@
    "website": "http://www.conserbar.cl/",
    "instagram": "https://www.instagram.com/ConserBar/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. CONDELL 1189, PROVIDENCIA, SANTIAGO. WEB: WWW.CONSERBAR.CL INSTAGRAM: @CONSERBAR HORARIO: MARTES A JUEVES: 18:00 – 00:00 HRS . VIERNES Y SÁBADO: 18:00 – 02:00 HRS. RESERVAS: A TRAVÉS DE SU SITIO WEB. DATO DE INTERÉS: LA RESTAURACIÓN DE LA CASONA SE CENTRÓ EN LA SIMPLICIDAD Y LA REUTILIZACIÓN DE MATERIALES, RESCATANDO EL VALOR DEL PATRIMONIO Y LO HECHO A MANO."
   },
   {
    "slug": "copper-room-y-gran-cafe-hotel-debaines-homenajes-necesarios",
@@ -1919,7 +2157,9 @@
    "website": "http://www.debaines.com/",
    "instagram": "https://www.instagram.com/debainessantiago/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AGUSTINAS 720, SANTIAGO. WEB: WWW.DEBAINES.COM INSTAGRAM: @DEBAINESSANTIAGO HORARIO: COPPER ROOM ABIERTO DE 13:00 A 16:00 HRS. LUNES A VIERNES. GRAN CAFÉ ABIERTO DE 07:00 A 23:00 HRS. RESERVAS: A TRAVÉS DEL SITIO WEB. DATO DE INTERÉS: EL HOTEL ESTÁ ASOCIADO A LA PRESTIGIOSA RED DE HOTELES DE LUJO SMALL LUXURY HOTELS OF THE WORLD."
   },
   {
    "slug": "cora-bistro-oda-a-la-cocina-chilena",
@@ -1936,7 +2176,9 @@
    "website": "http://corabistro.cl/",
    "instagram": "https://www.instagram.com/cora.bistro/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: MONSEÑOR FÉLIX CABRERA 14, PROVIDENCIA, SANTIAGO INSTAGRAM: @CORA.BISTRO HORARIO: MARTES A SÁBADO DESDE LAS 19:00HRS. RESERVAS: ESENCIALES Y ALTAMENTE RECOMENDADAS DEBIDO AL REDUCIDO TAMAÑO DEL LOCAL. SE PUEDEN REALIZAR A TRAVÉS DE PLATAFORMAS EN LÍNEA ESPECIALIZADAS. DATO DE INTERÉS: LA COCINA DEL CHEF BALMACEDA BUSCA RECUPERAR Y REINTERPRETAR LOS SABORES Y PRODUCTOS TRADICIONALES CHILENOS, INSPIRÁNDOSE EN LA MEMORIA DE SU INFANCIA Y EN EL TRABAJO CONJUNTO CON PEQUEÑOS PRODUCTORES LO"
   },
   {
    "slug": "cosenza-casacostanera",
@@ -1953,7 +2195,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.GOUR.MEDIA/COSENZA INSTAGRAM: @COSENZA.PIZZA.BIRRERIA DIRECCIÓN: NUEVA COSTANERA 3900, ROOF CASA COSTANERA, NIVEL 4, VITACURA, SANTIAGO DE CHILE HORARIO: LUNES A JUEVES DE 12:30 A 16:00 HRS. Y DE 19:00 A 23:00 HRS. VIERNES Y SÁBADO DE 12:30 A 00:00 HRS. DOMINGO DE 13:00 A 16:00 HRS. RESERVAS: DISPONIBLES DESDE SU SITIO OFICIAL. DATO DE INTERÉS: SU HORNO DE LADRILLOS Y PIEDRA FUE ENSAMBLADO EN ITALIA POR STEFANO FERRARA, UN DETALLE QUE REFUERZA LA AUTENTICIDAD DE SU PROPUESTA PIZZE"
   },
   {
    "slug": "cuerovaca-una-casona-patagonica-en-vitacura",
@@ -1970,7 +2214,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : WWW.CUEROVACA.COM INSTAGRAM : @CUEROVACARESTAURANT DIRECCIÓN : PASEO PEATONAL EL MAÑÍO 1659, VITACURA HORARIO : LUNES A SÁBADO DE 13:00 A 00:00 HRS. (COCINA HASTA LAS 23:00 HRS.) / DOMINGOS DE 13:00 A 17:00 HRS. RESERVAS : A TRAVÉS DE SU SITIO WEB, WWW.CUEROVACA.COM DATO DE INTERÉS : ENTRE SUS HITOS ESTÁ EL HABER CONTRIBUIDO A POSICIONAR LAS CARNES PREMIUM, ENTRAÑA Y WAGYU DENTRO DE LA CULTURA GASTRONÓMICA CHILENA"
   },
   {
    "slug": "de-calle-cocina-asiatica-de-barrio",
@@ -1988,7 +2234,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @DECALLE_RESTAURANTE UBICACIÓN PROVIDENCIA: PEDRO DE VALDIVIA 55, PROVIDENCIA UBICACIÓN ÑUÑOA: PLAZA EGAÑA 24, ÑUÑOA (A PASOS DEL METRO PLAZA EGAÑA)."
   },
   {
    "slug": "demencia-un-espectaculo-gastronomico",
@@ -2006,7 +2254,9 @@
    "website": "http://www.demencia.cl/",
    "instagram": "https://www.instagram.com/demenciastgo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56932170696"
+   "phone": "tel:+56932170696",
+   "locations": [],
+   "info": "DIRECCIÓN: AV. VITACURA 3520, VITACURA, SANTIAGO. WEB: WWW.DEMENCIA.CL INSTAGRAM: @DEMENCIASTGO HORARIO: LUNES A MIÉRCOLES DE 19:00 A 01:00 HRS. JUEVES A SÁBADO DE 19:00 A 02:00 HRS. RESERVAS: A TRAVÉS DE SU SITIO WEB OFICIAL. TELÉFONOS: +56932170696 DATO DE INTERÉS: DEMENCIA MANTIENE UNA NUTRIDA AGENDA DE EVENTOS, ENTRE ELLOS LAS NOCHES CIRCENSES, CON ESPECTÁCULOS EN VIVO, Y LAS CENAS INTERNACIONALES, QUE REÚNEN A CHEFS INVITADOS DE DIVERSAS PARTES DEL MUNDO."
   },
   {
    "slug": "demo-magnolia-honestidad-refrescante",
@@ -2024,7 +2274,9 @@
    "website": "http://www.hotelmagnolia.cl/DEMO/",
    "instagram": "https://www.instagram.com/hotelmagnoliacl/",
    "reservation": null,
-   "phone": "tel:+56942729053"
+   "phone": "tel:+56942729053",
+   "locations": [],
+   "info": "DIRECCIÓN: HUÉRFANOS 539, SANTIAGO, REGIÓN METROPOLITANA. WEB: WWW.HOTELMAGNOLIA.CL INSTAGRAM: @DEMO.MAGNOLIA HORARIO: EXISTE UNA DISCREPANCIA ENTRE LAS FUENTES, QUE INDICAN LUNES A VIERNES DE 18:30 A 21:30 HRS O MARTES A SÁBADO, EN TURNOS DE 19:00, 20:00 Y 21:00 HRS. SE RECOMIENDA CONFIRMAR DIRECTAMENTE CON EL RESTAURANTE. RESERVAS: DEBIDO A SU AFORO LIMITADO A 15 COMENSALES, ES INDISPENSABLE RESERVAR CON ANTELACIÓN.1PUEDE CONTACTAR AL WHATSAPP +56942729053 O AL CORREO ELECTRÓNICO CONTACTO@DEMO"
   },
   {
    "slug": "diablo-vino-y-fuego-pacto-entre-expertos",
@@ -2041,7 +2293,9 @@
    "website": "http://www.diablorestaurant.com/",
    "instagram": "https://www.instagram.com/diablo.restaurant",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: MERCADO URBANO TOBALABA (MUT), AV. APOQUINDO 5757, PISO 5, LOCAL 501, LAS CONDES, SANTIAGO. WEB: WWW.DIABLORESTAURANT.COM INSTAGRAM: @DIABLO.RESTAURANT HORARIO: LUNES A SÁBADO 12:30 HRS. A 22:30 HRS. DOMINGO 13:00 HRS. A 17:30 HRS. RESERVAS: ALTAMENTE RECOMENDADAS A TRAVÉS DE SU SITIO WEB. DATO DE INTERÉS: PRIMER RESTAURANTE CONCEPTUAL DE LA RECONOCIDA MARCA DE VINOS CASILLERO DEL DIABLO. SU INNOVADORA INCORPORACIÓN DE WINE DISPENSERS PERMITE PROBAR HASTA 24 VINOS DIFERENTES POR COPA,"
   },
   {
    "slug": "divertimento-chileno-treinta-anos-cocinando-identidad",
@@ -2058,7 +2312,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : WWW.DIVERTIMENTO.CL INSTAGRAM : @RDIVERTIMENTO DIRECCIÓN : AV. EL CERRO 722, PROVIDENCIA, REGIÓN METROPOLITANA HORARIO : LUNES A MIÉRCOLES 13:00 A 20:00 HRS (ÚLTIMA MESA 18:00 HRS) JUEVES A SÁBADO 13:00 A 23:30 HRS (ÚLTIMA MESA 22:00, CIERRE 23:30 HRS) DOMINGO 13:00 A 18:00 HRS (ÚLTIMA MESA 16:30 HRS) DATO DE INTERÉS : EN 2009 FUE RECONOCIDO POR EL CÍRCULO DE CRONISTAS GASTRONÓMICOS DE CHILE COMO EL MEJOR RESTAURANTE DE COCINA CHILENA DEL PAÍS"
   },
   {
    "slug": "dolce-salato",
@@ -2076,7 +2332,9 @@
    "website": "https://dolceysalato.cl/",
    "instagram": "https://www.instagram.com/dolceysalato",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ELIODORO YÁÑEZ 2820, PROVIDENCIA. FRENTE A PLAZA LAS LILAS Y EL PARQUE LORETO COUSIÑO. WEB: WWW.DOLCEYSALATO.CL INSTAGRAM: @DOLCEYSALATO HORARIO: LUNES A DOMINGO DE 9 A 21 HRS . INCLUIDO LOS FERIADOS. RESERVAS: WHATSAPP +56994333863 EMAIL: INFO@DOLCEYSALATO.CL DATO DE INTERÉS: LA CASONA QUE ALBERGA EL RESTAURANTE FUE LA ANTIGUA RESIDENCIA DE RICARDO LYON Y LORETO COUSIÑO."
   },
   {
    "slug": "dona-paula-experiencia-enoturistica",
@@ -2094,7 +2352,9 @@
    "website": "http://www.santarita.cl/",
    "instagram": "https://www.instagram.com/santaritawines?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56223622590"
+   "phone": "tel:+56223622590",
+   "locations": [],
+   "info": "DIRECCIÓN: CAMINO PADRE HURTADO 0695, ALTO JAHUEL, BUIN, REGIÓN METROPOLITANA, CHILE. WEB: WWW.SANTARITA.CL INSTAGRAM: @SANTARITAWINES HORARIO: MARTES A DOMINGO, SERVICIO DE ALMUERZO. RESERVAS: ALTAMENTE RECOMENDABLE RESERVAR CON ANTICIPACIÓN. CONTACTO: RESTAURANT@SANTARITA.CL O AL TELÉFONO +56223622590 DATO DE INTERÉS: LA CASONA COLONIAL QUE ALBERGA EL RESTAURANTE ESTÁ DECLARADA MONUMENTO HISTÓRICO. FOTOGRAFÍAS: MAX DONOSO."
   },
   {
    "slug": "dosis-coffee-maximalismo-curado-y-diseno-nacional",
@@ -2109,7 +2369,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIONES : GENERAL SALVO : GENERAL SALVO 20, PROVIDENCIA. CONDELL : CONDELL 494, PROVIDENCIA. INSTAGRAM : @DOSISCOFFEELAB HORARIO : LUNES A VIERNES, DE 08:30 A 20:00. SÁBADO, DE 10:00 A 20:00 HRS. DATO DE INTERÉS : PARTICIPAN FRECUENTEMENTE COMO POP UP EN DIVERSAS FERIAS Y ENCUENTROS DE ARTE Y DISEÑO, LLEVANDO SU PROPUESTA FUERA DEL LOCAL ESTABLECIDO."
   },
   {
    "slug": "dr-martens-el-valor-de-un-diseno-hecho-para-durar",
@@ -2126,7 +2388,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : DRMARTENS.CL INSTAGRAM : @DRMARTENSLATAM TIENDAS EN SANTIAGO : CENCO COSTANERA, PARQUE ARAUCO Y GALERÍA DRUGSTORE. BENEFICIOS : 2 AÑOS DE GARANTÍA. HASTA 12 CUOTAS SIN INTERÉS EN TIENDAS Y SITIO WEB. ENVÍOS A TODO CHILE."
   },
   {
    "slug": "drops-moda-y-accesorios-con-fina-curatoria",
@@ -2141,7 +2405,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : MERCADO URBANO TOBALABA (MUT), AV. APOQUINDO 2730, LAS CONDES. WEB : WWW.MOREDROPS.CL INSTAGRAM : @DROPSCHILE HORARIOS : LUNES A SÁBADO: 10:00 A 20:00 HRS. DOMINGOS Y FESTIVOS: 10:00 A 19:00 HRS. NOTA : EN DICIEMBRE RIGE EL HORARIO EXTENDIDO DE MUT, HASTA LAS 21:00 HRS."
   },
   {
    "slug": "drugstore-un-clasico-de-providencia",
@@ -2157,7 +2423,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": ""
   },
   {
    "slug": "edificio-banco-de-chile-casi-100-anos-de-arquitectura-patrimonial",
@@ -2173,7 +2441,9 @@
    "website": "https://BANCOCHILE.CL",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: DIRECCIÓN: AHUMADA 251 WEB: BANCOCHILE.CL"
   },
   {
    "slug": "edificio-ccu-integrado-al-entorno",
@@ -2189,7 +2459,9 @@
    "website": "https://EDIFICIOCCU.CL",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA VITACURA 2670, LAS CONDES WEB: EDIFICIOCCU.CL"
   },
   {
    "slug": "edificio-cepal-la-obra-de-arquitectura-moderna-mas-importante-de-chile",
@@ -2205,7 +2477,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA DAG HAMMARSKJÖLD 3477, VITACURA."
   },
   {
    "slug": "edificio-comercial-edwards",
@@ -2220,7 +2494,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : ESTADO 387, ESQUINA MERCED, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1892 / EUGENIO JOANNON. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1972 Y 2013) Y ZONA TÍPICA. CÓMO LLEGAR : METRO PLAZA DE ARMAS (LÍNEAS 3 Y 5). HORARIOS / ACCESO EL PRIMER NIVEL FUNCIONA COMO LOCALES COMERCIALES ABIERTOS AL PÚBLICO EN HORARIO DE COMERCIO GENERAL, HABITUALMENTE DE LUNES A VIERNES DE 10:00 A 19:00 HRS., Y SÁBADOS DE 10:00 A 14:00 HRS. LOS PISOS SUPERIORES NO SE ENCUENTRAN HABILITADOS PARA EL "
   },
   {
    "slug": "edificio-consorcio-pionero-en-sustentabilidad",
@@ -2236,7 +2512,9 @@
    "website": "https://CONSORCIO.CL",
    "instagram": "https://www.instagram.com/CONSORCIO.CL",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: EL BOSQUE CENTRAL 180, LAS CONDES. WEB: CONSORCIO.CL INSTAGRAM: @CONSORCIO.CL FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "edificio-de-la-ex-caja-de-credito-hipotecario-tribunal-constitucional",
@@ -2251,7 +2529,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : HUÉRFANOS 1234, ENTRE TEATINOS Y MORANDÉ, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1915 A 1920 / RICARDO LARRAÍN BRAVO. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (2018). CÓMO LLEGAR : METRO PLAZA DE ARMAS (LÍNEAS 3 Y 5) O METRO MONEDA (LÍNEA 1). HORARIOS / ACCESO : AL SER LA SEDE DEL TRIBUNAL CONSTITUCIONAL, EL ACCESO ESTÁ RESTRINGIDO A FUNCIONES JUDICIALES Y ADMINISTRATIVAS, DE LUNES A VIERNES, DE 09:00 A 14:00 HRS. SIN EMBARGO, EL EDIFICIO SUELE ABRIR SUS PUERTAS PARA RECORR"
   },
   {
    "slug": "edificio-de-la-ex-dae-biblioteca-de-santiago-y-archivo-nacional",
@@ -2266,7 +2546,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA MATUCANA 151, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1928 A 1945 / RAÚL SIERRALTA. CATEGORÍA : MONUMENTO HISTÓRICO (2001). CÓMO LLEGAR : METRO QUINTA NORMAL (LÍNEA 5). HORARIOS Y ACCESO BIBLIOTECA DE SANTIAGO: MARTES A VIERNES DE 11:00 A 19:15 HRS; SÁBADOS Y DOMINGOS DE 11:30 A 17:00 HRS. ACCESO GRATUITO. GASTRONOMÍA : DENTRO DEL RECINTO SE ENCUENTRA PUENTE CAFETERÍA, IDEAL PARA COMPLEMENTAR LA VISITA CULTURAL. ARCHIVO NACIONAL (ARNAD) : EL INMUEBLE INTEGRA DEPENDENCIAS"
   },
   {
    "slug": "edificio-de-la-gobernacion-regional-ex-diario-ilustrado",
@@ -2281,7 +2563,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : MORANDÉ 93, ESQUINA MONEDA, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO: 1914 A 1916 / MANUEL CIFUENTES GÓMEZ. CATEGORÍA : MONUMENTO HISTÓRICO (1976 Y 2013). CÓMO LLEGAR: METRO MONEDA (LÍNEA 1) O METRO UNIVERSIDAD DE CHILE (LÍNEA 1). HORARIOS / ACCESO FUNCIONA COMO SEDE ADMINISTRATIVA DE LA GOBERNACIÓN REGIONAL METROPOLITANA, DE LUNES A VIERNES DE 09:00 A 17:30 HRS. EL ACCESO A PÚBLICO GENERAL SUELE LIMITARSE A TRÁMITES ESPECÍFICOS. SUS SALONES PRINCIPALES, LA BIBLIOTECA Y LOS VITRALE"
   },
   {
    "slug": "edificio-del-correo-central",
@@ -2296,7 +2580,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PLAZA DE ARMAS 989, ESQUINA PUENTE, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTOS : 1882 (RICARDO BROWN) / 1908 (RAMÓN FEHERMAN). CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1976 Y 2013). CÓMO LLEGAR : METRO PLAZA DE ARMAS (LÍNEAS 3 Y 5). HORARIOS / ACCESO ATENCIÓN DE PÚBLICO : LUNES A VIERNES DE 08:30 A 19:00 HRS. SÁBADOS DE 09:00 A 13:00 HRS. MUSEO POSTAL Y TELEGRÁFICO : UBICADO EN LA PLANTA BAJA, DE LIBRE ACCESO EN LOS MISMOS HORARIOS DE ATENCIÓN DE LA SUCURSAL. ZONAS RESTRINGIDAS"
   },
   {
    "slug": "edificio-del-ex-hotel-mundial",
@@ -2311,7 +2597,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : LA BOLSA 87, ESQUINA MONEDA Y BANDERA, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTOS : 1920 A 1923 / ALBERTO SHADE Y RODULFO OYARZÚN PHILIPPI. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1981) Y ZONA TÍPICA (1989). CÓMO LLEGAR : METRO UNIVERSIDAD DE CHILE (LÍNEA 1). HORARIOS / ACCESO AL FUNCIONAR ACTUALMENTE COMO SUCURSAL BANCARIA, EL ACCESO A SU PRIMER NIVEL Y ZÓCALO ESTÁ HABILITADO PARA PÚBLICO GENERAL EN HORARIO DE OFICINA, DE LUNES A VIERNES, DE 09:00 A 14:00 HRS. LOS NIVELES SUP"
   },
   {
    "slug": "edificio-tanica-eficiencia-y-diseno",
@@ -2327,7 +2615,9 @@
    "website": "https://TANICAINMOBILIARIA.COM",
    "instagram": "https://www.instagram.com/TANICAINMOBILIARIA",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: SANTA MARÍA 5888, VITACURA. WEB: TANICAINMOBILIARIA.COM INSTAGRAM: @TANICAINMOBILIARIA FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "edificio-y-parque-del-instituto-cultural-de-las-condes",
@@ -2342,7 +2632,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA APOQUINDO 6570, LAS CONDES. AÑO DE CONSTRUCCIÓN / PROPIETARIO ORIGINAL : MEDIADOS DEL SIGLO XIX / FAMILIA VARAS SOLAR. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1981). CÓMO LLEGAR : METRO HERNANDO DE MAGALLANES (LÍNEA 1). HORARIOS / ACCESO ABIERTO AL PÚBLICO DE MARTES A DOMINGO. ACCESO GRATUITO A PARQUES Y SALAS DE EXPOSICIÓN. TALLERES Y EVENTOS ESPECÍFICOS PUEDEN REQUERIR INSCRIPCIÓN O PAGO. FOTOGRAFÍAS : GENTILEZA DEL CONSEJO DE MONUMENTOS NACIONALES (CMN)."
   },
   {
    "slug": "el-huerto-pionero-de-lo-organico-y-saludable",
@@ -2359,7 +2651,9 @@
    "website": "http://www.elhuerto.cl/",
    "instagram": "https://www.instagram.com/elhuerto.cl/",
    "reservation": null,
-   "phone": "tel:+56973810442"
+   "phone": "tel:+56973810442",
+   "locations": [],
+   "info": "DIRECCIÓN: ORREGO LUCO 054, PROVIDENCIA, SANTIAGO. WEB: WWW.ELHUERTO.CL INSTAGRAM: @ELHUERTO.CL HORARIO: LUNES A SÁBADO: 9:00 – 23:00 HRS. DOMINGO: 9:00 – 16:00 HRS. RESERVAS: NO SE ESPECIFICA SISTEMA DE RESERVAS EN LÍNEA, PERO SE PUEDE CONTACTAR AL TELÉFONO +56973810442 DATO DE INTERÉS: ES UNO DE LOS RESTAURANTES VEGETARIANOS MÁS ANTIGUOS DE CHILE, CON MÁS DE 40 AÑOS DE TRAYECTORIA, RECONOCIDO POR SU COMPROMISO CON LO ORGÁNICO Y LA VIDA SALUDABLE."
   },
   {
    "slug": "el-rey-fuente-de-soda-chilena-con-toques-de-bistro-frances",
@@ -2376,7 +2670,9 @@
    "website": "http://www.el-rey.cl/",
    "instagram": "https://www.instagram.com/elrey_cl/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: NUEVA DE LYON 99, PROVIDENCIA, SANTIAGO. WEB: WWW.EL-REY.CL INSTAGRAM: @ELREY_CL HORARIO: LUNES. A MIÉRCOLES. DE 8 AM. HASTA LAS 22 HRS. VIERNES. Y SÁBADOS. HASTA LAS 00 HRS. DOMINGOS. DE 9 AM. HASTA LAS 19 HRS. RESERVAS: A TRAVÉS DE SU CUENTA DE INSTAGRAM, MEDIANTE MENSAJE DIRECTO. DATO DE INTERÉS: EL RESTAURANTE CELEBRA LA “HORA DEL REY” , UNA DINÁMICA EN LA QUE LOS COMENSALES LANZAN UN DADO EN LA MESA PARA ACCEDER A PROMOCIONES ESPECIALES, APORTANDO UN TOQUE LÚDICO Y ÚNICO A LA EXP"
   },
   {
    "slug": "elementor-15596",
@@ -2392,7 +2688,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: VIÑA SANTA RITA – CAMINO PADRE HURTADO 0695, ALTO JAHUEL, BUIN. WEB : WWW.MUSEOANDINO.CL HORARIO: MARTES A DOMINGO, DE 10:30 A 17:00 HRS. ENTRADA GRATUITA"
   },
   {
    "slug": "elementor-17486",
@@ -2409,7 +2707,9 @@
    "website": "http://www.tonilautaro.com/",
    "instagram": "https://www.instagram.com/toni_lautaro?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. APOQUINDO 2730, PISO 4, MUT, LAS CONDES, SANTIAGO. WEB: WWW.TONILAUTARO.COM INSTAGRAM: @TONI_LAUTARO HORARIO: LU/SAB 12:30 A 22:30 HRS BRUNCH SAB/DOM 10:00 A 12:00 HRS DOM 12:30 A 17:30 HRS. RESERVAS: A TRAVÉS DE COVERMANAGER O DE SU SITIO WEB. DATO DE INTERÉS: LA COCINA UTILIZA PRODUCTOS 100% NACIONALES, DESDE LA HARINA HASTA LOS QUESOS COMO LA STRACCIATELLA Y LA BURRATA."
   },
   {
    "slug": "espacio-matta-el-centro-cultural-que-homenajea-el-mural-de-matta",
@@ -2424,7 +2724,9 @@
    "website": "https://www.espaciomatta.cl/web/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. SANTA ROSA 9014 ENTRADA GRATIS WEB: WWW.ESPACIOMATTA.CL"
   },
   {
    "slug": "estacion-de-ferrocarriles-del-estado-de-san-bernardo",
@@ -2439,7 +2741,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA ARTURO PRAT (100 METROS AL ORIENTE DE COVADONGA CON BARROS ARANA), SAN BERNARDO. AÑO DE CONSTRUCCIÓN : 1857. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1981). CÓMO LLEGAR : TREN NOS - ESTACIÓN CENTRAL (ESTACIÓN SAN BERNARDO). SITUACIÓN ACTUAL : OPERATIVA PARA SERVICIOS DE PASAJEROS EN ANDENES MODERNOS; EDIFICIO HISTÓRICO EN PROCESO DE RESTAURACIÓN (NO HABILITADO PARA INGRESO DE PÚBLICO). FOTOGRAFÍAS : GENTILEZA DEL CONSEJO DE MONUMENTOS NACIONALES (CMN)."
   },
   {
    "slug": "estadio-nacional-deporte-entretencion-y-memoria",
@@ -2455,7 +2759,9 @@
    "website": "https://MEMORIAESTADIONACIONAL.CL",
    "instagram": "https://www.instagram.com/ENMN.CL",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA GRECIA 2001, ÑUÑOA. WEB: MEMORIAESTADIONACIONAL.CL INSTAGRAM: @ENMN.CL HORARIO: SÁBADOS DE 9:00 A 17:00. HRS. DOMINGOS DE 9:00 A 14:00 HRS. (PARQUE ESTADIO NACIONAL) EMAIL: ADMINISTRACION@ENMN.CL FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS, CRISTIAN MIRANDA PARA IMAGEN PAÍS"
   },
   {
    "slug": "factoria-franklin-zona-de-emprendimiento-innovador",
@@ -2471,7 +2777,9 @@
    "website": "https://FACTORIA-FRANKLIN.CL",
    "instagram": "https://www.instagram.com/FACTORIA_FRANKLIN",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: FRANKLIN 741, SANTIAGO. WEB: FACTORIA-FRANKLIN.CL INSTAGRAM: @FACTORIA_FRANKLIN HORARIOS: LUNES A DOMINGO, FESTIVOS, DE 10:00 A 20:00 HRS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "fantasilandia-el-parque-de-atracciones-de-santiago",
@@ -2488,7 +2796,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCION : AV. BEAUCHEFF 938, SANTIAGO, CHILE WEB : WWW.FANTASILANDIA.CL INSTAGRAM : @FANTASILANDIA.OFICIAL TELÉFONO : +56 2 2598 0660 WHATSAPP : +569 8969 9528 CORREO ELECTRONICO : CONTACTO@FANTASILANDIA.CL"
   },
   {
    "slug": "felix-cafe-cultura-cafetera-gastronomia-y-comunidad",
@@ -2503,7 +2813,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : COYANCURA 2223, LOCAL 2, PROVIDENCIA. INSTAGRAM : @FELIXCAFE.CL HORARIO : LUNES A VIERNES, DE 07:30 A 19:00. SÁBADOS Y DOMINGOS, DE 09:00 A 13:30 HRS. EMAIL : FELIXCAFE.CL@GMAIL.COM DATO DE INTERÉS : EL LOCAL CONSERVA LA ESTRUCTURA DE UNA ANTIGUA LAVANDERÍA Y CUENTA CON UNA IDENTIDAD VISUAL INTEGRAL DESARROLLADA POR EL ARTISTA SIMÓN SEPÚLVEDA."
   },
   {
    "slug": "fiero-revalorizacion-del-producto-y-memoria-gastronomica",
@@ -2520,7 +2832,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : FIERO.CL INSTAGRAM : @FIERORESTORAN DIRECCIÓN : CANDELARIA GOYENECHEA 3820, PISO 3, AZOTEA PONIENTE (PLAZA LO CASTILLO), VITACURA. HORARIO : MARTES A SÁBADO DE 13:00 A 01:20 HRS (COCINA CIERRA A LAS 23:30 HRS). DOMINGO DE 13:00 A 22:00 HRS. DATO DE INTERÉS : SU NOMBRE SE INSPIRA EN EL HABLA CAMPERA DE LA REGIÓN DE AYSÉN, DONDE SE UTILIZA LA PALABRA \"FIERO\" PARA DESCRIBIR EL CLIMA INDOMABLE, LAS TORMENTAS Y A LOS ANIMALES SILVESTRES QUE SE RESISTEN A SER DOMESTICADOS"
   },
   {
    "slug": "figo-cafe",
@@ -2535,7 +2849,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @FIGOCAFEYPANADERIA DIRECCIÓN: ESPOZ 4171, VITACURA HORARIO: LUNES: CERRADO MARTES A SÁBADO DE 9:00 A 17:00 HRS. DOMINGO DE 9:00 A 15:30 HRS."
   },
   {
    "slug": "filomena-cafe-cafe-de-especialidad-cocina-casera-y-un-espacio-familiar-que-invita-a-quedarse",
@@ -2552,7 +2868,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @FILOMENACAFE UBICACIÓN : MIGUEL CLARO 2109, PROVIDENCIA HORARIOS : LUNES A VIERNES DE 10:00 A 20:00 HRS. FINES DE SEMANA Y FESTIVOS DESDE LAS 11:00 HASTA LAS 20:00 HRS."
   },
   {
    "slug": "flama",
@@ -2570,7 +2888,9 @@
    "website": "https://linktr.ee/barflama?fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnQEOLSDSP_jvr2qWObgW-TeOERIaqT0gCWbfflv4TgZROay-utumr761qweQ_aem_Hwwm63YvlzEmTO8gV0wkVQ",
    "instagram": "https://www.instagram.com/barflama/?hl=es",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: LASTARRIA: MERCED 346, LOCAL 28, SANTIAGO. PROVIDENCIA: MARDOQUEO FERNÁNDEZ 15, SANTIAGO. WEB: WWW.FLAMA.CL INSTAGRAM: @BARFLAMA HORARIO: (VARIABLE SEGÚN LOCAL) PROVIDENCIA: LUNES A SÁBADO, 13:00 – 23:00 HRS. LASTARRIA: LUNES A SÁBADO, 13:00 – 23:00 HRS. DOMINGO, 13:00 – 21:00 HRS. RESERVAS: ACEPTAN RESERVAS A TRAVÉS DE REDES SOCIALES, SU SITIO WEB Y PLATAFORMAS ASOCIADAS. DATO DE INTERÉS: LA MASA DE SUS PIZZAS FERMENTA DURANTE 36 HORAS, ALCANZANDO UNA TEXTURA ÚNICA Y UNA DIGESTIÓN MÁ"
   },
   {
    "slug": "fukasawa-esencia-japonesa",
@@ -2588,7 +2908,9 @@
    "website": "https://fukasawa.cl/",
    "instagram": "https://www.instagram.com/fukasawa_chile",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. NUEVA COSTANERA 3900, 4° PISO, VITACURA, REGIÓN METROPOLITANA. WEB: WWW.FUKASAWA.CL INSTAGRAM: @FUKASAWA_CHILE HORARIO: LUNES A SÁBADO DE 13:00 A 23:30 HRS. RESERVAS: IMPRESCINDIBLE RESERVAR CON ANTELACIÓN. DATO DE INTERÉS : EL NOMBRE DEL RESTAURANTE RINDE HOMENAJE AL MAESTRO JAPONÉS DE MARCOS BAEZA, NAOKI FUKASAWA, QUIEN INSPIRÓ SU FILOSOFÍA CULINARIA BASADA EN EL RESPETO Y LA PUREZA DEL SABOR."
   },
   {
    "slug": "galgo-cafe-tostaduria-propia-y-la-primera-cava-de-cafe-de-santiago",
@@ -2603,7 +2925,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. PROVIDENCIA 2035, PROVIDENCIA. INSTAGRAM : @GALGOCAFE HORARIO : LUNES A VIERNES, DE 08:00 A 20:00. SÁBADO Y DOMINGO, DE 09:00 A 19:00 HRS. DATO DE INTERÉS : ES LA PRIMERA CAFETERÍA EN CHILE EN CONTAR CON UNA CAVA CLIMATIZADA PARA LA CONSERVACIÓN DE GRANOS DE CAFÉ DE ALTA ESPECIALIDAD."
   },
   {
    "slug": "gino-lautaro-la-trattoria-de-pastas-frescas-que-corona-la-familia-lautaro-en-barrio-italia",
@@ -2620,7 +2944,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @GINOLAUTARO DIRECCIÓN: AV. ITALIA 846, LOCAL 109, FACTORÍA ITALIA, BARRIO ITALIA, PROVIDENCIA"
   },
   {
    "slug": "giratorio-una-experiencia-gastronomica-en-360",
@@ -2637,7 +2963,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : NUEVA PROVIDENCIA 2250, PISO 16, PROVIDENCIA. SITIO WEB : WWW.GIRATORIO.CL INSTAGRAM : @GIRATORIORESTAURANT HORARIO : LUNES A JUEVES DE 12:30 A 21:30 HRS. VIERNES Y SÁBADO DE 12:30 A 22:30 HRS. DOMINGO CERRADO. RESERVAS : A TRAVÉS DE SU SITIO WEB OFICIAL. SE ADMITEN VISITAS SIN RESERVA SUJETAS A DISPONIBILIDAD. DATO DE INTERÉS : ES EL ÚNICO RESTAURANTE GIRATORIO DE CHILE. CUENTA ADEMÁS CON COMEDOR PRIVADO PARA EVENTOS Y OPCIÓN DE GIFT CARDS."
   },
   {
    "slug": "gueros",
@@ -2654,7 +2982,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @GUEROSTERRAZAS DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: COLORIDO, FESTIVO Y TRADICIONAL, ORIENTADO A ENCUENTROS FAMILIARES Y EN GRUPO."
   },
   {
    "slug": "happening-santiago",
@@ -2671,7 +3001,9 @@
    "website": "https://happening.cl",
    "instagram": "https://www.instagram.com/happening_scl",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA APOQUINDO 3090, LAS CONDES, SANTIAGO. WEB: WWW.HAPPENING.CL INSTAGRAM: @HAPPENING_SCL HORARIO: NO ESPECIFICADO; SE RECOMIENDA CONFIRMAR AL MOMENTO DE RESERVAR. RESERVAS: RESERVAS EN LA WEB; ALTA DEMANDA, RECOMENDABLE RESERVAR. DATO DE INTERÉS: ÚNICO RESTAURANTE CON CONCEPTO ARGENTINO QUE NO UTILIZA CARNE DE ESE PAÍS."
   },
   {
    "slug": "hotel-boutique-la-casona-de-vina-matetic-una-experiencia-unica-que-une-vino-y-naturaleza-en-el-valle-del-rosario",
@@ -2687,7 +3019,9 @@
    "website": "https://turismo.matetic.com/",
    "instagram": "https://www.instagram.com/MATETICTURISMO",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: FUNDO EL ROSARIO S/N, PROVINCIA DE SAN ANTONIO. WEB: WWW.TURISMO.MATETIC.COM INSTAGRAM: @MATETICTURISMO HORARIOS: DEPENDEN DE CADA EXPERIENCIA."
   },
   {
    "slug": "iglesia-de-los-sacramentinos-icono-neogotico",
@@ -2703,7 +3037,9 @@
    "website": "https://SACRAMENTINOS.CL",
    "instagram": "https://www.instagram.com/sacramentinos.cl/",
    "reservation": null,
-   "phone": "tel:+56226383189"
+   "phone": "tel:+56226383189",
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA SANTA ISABEL 1127, SANTIAGO. WEB: SACRAMENTINOS.CL INSTAGRAM: @SACRAMENTINOS.CL HORARIO: LUNES A VIERNES 11:00 A 13:30 Y 15:30 A 19:00 (OFICINA). HORARIO MISAS: LUNES A VIERNES 19:30, DOMINGO 10:00 Y 12:00 TELÉLEFONO: +56226383189 EMAIL: P.SACRAMENTINOS@GMAIL.COM FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "inti-mapu-cafe-de-especialidad-que-rescata-los-sabores-ancestrales-de-chile",
@@ -2718,7 +3054,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : GENERAL MACKENNA 1235, CASCO HISTÓRICO DE SANTIAGO. INSTAGRAM : @INTIMAPU_PANADERIAPASTELERIA"
   },
   {
    "slug": "isabel-croxatto-galeria",
@@ -2733,7 +3071,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.ISABELCROXATTOGALERIA.COM INSTAGRAM: @ISABELCROXATTOGALERIA DIRECCIÓN: NAPOLEÓN 3242, LAS CONDES, SANTIAGO ARTSY: DISPONIBLE EN ARTSY"
   },
   {
    "slug": "izipizi-casa-costanera",
@@ -2748,7 +3088,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.VISIONARY.CL INSTAGRAM: @VISIONARY_CHILE UBICACIÓN: SEGUNDO NIVEL, CASA COSTANERA, VITACURA"
   },
   {
    "slug": "jardin-japones-del-parque-metropolitano-un-refugio-de-calma-y-contemplacion-en-medio-de-santiago",
@@ -2764,7 +3106,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @PARQUEMETMINVU UBICACIÓN: JARDÍN JAPONÉS, PARQUE METROPOLITANO, CERRO SAN CRISTÓBAL, SANTIAGO"
   },
   {
    "slug": "jeronimo-cocina-del-mundo",
@@ -2781,7 +3125,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : WWW.JERONIMOCHILE.COM INSTAGRAM : @JERONIMOSTGO DIRECCIÓN : ALONSO DE CÓRDOVA 4355, LOCAL 305, EDIFICIO CV GALERÍA, VITACURA, SANTIAGO TELÉFONO : +56 9 9591 6630"
   },
   {
    "slug": "jose-jose-un-refugio-de-barrio-entre-la-historia-y-la-bohemia-de-lastarria",
@@ -2796,7 +3142,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : MERCED 349, LOCAL 08, BARRIO LASTARRIA, SANTIAGO. INSTAGRAM : @JOSEYJOSE.CAFE HORARIO : LUNES A SÁBADO, DE 08:30 A 20:00 HRS.. DOMINGO, DE 10:00 A 20:00 HRS. DATO DE INTERÉS : EL NOMBRE DEL CAFÉ ES UN HOMENAJE A JOSÉ VICTORINO LASTARRIA Y AL PERSONAJE CALLEJERO “EL DIVINO ANTICRISTO”, ÍCONOS DEL BARRIO."
   },
   {
    "slug": "jose-ramon-277-oda-a-lo-mas-sabroso-de-chile",
@@ -2813,7 +3161,9 @@
    "website": "http://www.joseramon277.cl/",
    "instagram": "https://www.instagram.com/joseramon_277",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ RAMÓN GUTIÉRREZ 277, BARRIO LASTARRIA, SANTIAGO. WEB: WWW.JOSERAMON277.CL INSTAGRAM: @JOSERAMON_277 HORARIO: LUNES A SÁBADO, DE 13:00 A 23:00 HRS. RESERVAS: NO SE ACEPTAN RESERVAS. DATO DE INTERÉS: LA MARRAQUETA UTILIZADA ES HORNEADA EN EL PROPIO RESTAURANTE, GARANTIZANDO FRESCURA Y SABOR ARTESANAL EN CADA BOCADO."
   },
   {
    "slug": "justicia-cafe-barismo-de-barrio-en-el-corazon-de-la-biblioteca-nacional",
@@ -2828,7 +3178,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. LIBERTADOR BERNARDO O’HIGGINS 651 (BIBLIOTECA NACIONAL), SANTIAGO. INSTAGRAM: @JUSTICIACAFE HORARIO: LUNES A JUEVES, DE 09:30 A 17:30. VIERNES, DE 09:30 A 16:30. SÁBADO, DE 09:15 A 13:30 HRS. FERIADOS: CERRADO. DATO DE INTERÉS: EL DISEÑO INTERIOR RECUPERÓ UN ANTIGUO MESÓN DE LA BIBLIOTECA PARA TRANSFORMARLO EN LA BARRA PRINCIPAL, INTEGRANDO MATERIALES NATIVOS EN UNA ESTRUCTURA PROTEGIDA."
   },
   {
    "slug": "karai-el-sello-del-mejor-del-mundo",
@@ -2846,7 +3198,9 @@
    "website": "https://www.marriott.com/es/dining/restaurant-bar/sclwh-w-santiago/5971410-karai.mi",
    "instagram": "https://www.instagram.com/marriottbonvoy/",
    "reservation": null,
-   "phone": "tel:+56227700082"
+   "phone": "tel:+56227700082",
+   "locations": [],
+   "info": "UBICACIÓN: 4.° PISO, W SANTIAGO - ISIDORA GOYENECHEA 3000, LAS CONDES, SANTIAGO. HORARIO DE ATENCIÓN: MARTES A VIERNES: 12:30 A 23:00 H SÁBADO: 12:30 A 22:00 H RESERVAS: KARAI@WHOTELS.COM / +56 9 6779 7978 ENLACE DE COVERMANAGER: COVERMANAGER INSTAGRAM: RESTAURANTE: @KARAIWSANTIAGO CHEF MITSUHARU TSUMURA: @MITSUHARU_MAIDO W SANTIAGO: @WSANTIAGO"
   },
   {
    "slug": "kato-experiencia-asiatica-con-actitud",
@@ -2863,7 +3217,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : HTTPS://KATOTASTYCAOS.CL/ INSTAGRAM : @KATOTASTYCAOS DIRECCIÓN : ISIDORA GOYENECHEA 3275, LOCAL 2, LAS CONDES, SANTIAGO CELULAR : +56 9 7663 1330"
   },
   {
    "slug": "kechua",
@@ -2880,7 +3236,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @KECHUATERRAZAS DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: ELEVADO, SABROSO Y DE ENFOQUE PATRIMONIAL, APTO PARA CITAS O ENCUENTROS DE FIN DE SEMANA."
   },
   {
    "slug": "kilu-casa-de-carnes",
@@ -2897,7 +3255,9 @@
    "website": "http://www.kilucasadecarnes.cl/",
    "instagram": "https://www.instagram.com/kilucasadecarnes?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ MANUEL INFANTE 28, PROVIDENCIA, SANTIAGO. WEB: WWWW.KILUCASADECARNES.CL INSTAGRAM: @KILUCASADECARNES HORARIO: LUNES A JUEVES: 13:00 – 00:00 HRS. VIERNES Y SÁBADO: 13:00 – 01:00 HRS. RESERVAS: MUY RECOMENDADAS, YA QUE EL ESPACIO ES REDUCIDO. SE PUEDEN REALIZAR A TRAVÉS DEL SITIO WEB O POR CORREO ELECTRÓNICO RESERVAS@KILUCASADECARNES.CL DATO DE INTERÉS: EL RESTAURANTE SE UBICA EN UNA CASA CON VALOR HISTÓRICO, DISEÑADA POR EL CÉLEBRE ARQUITECTO CHILENO LUCIANO KULCZEWSKY, QUE EN EL "
   },
   {
    "slug": "la-biferia",
@@ -2914,7 +3274,9 @@
    "website": "https://labiferia.cl",
    "instagram": "https://www.instagram.com/labiferiarestaurant",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. PEDRO DE VALDIVIA 065, PROVIDENCIA, SANTIAGO. WEB: WWW.LABIFERIA.CL INSTAGRAM: @LABIFERIARESTAURANT HORARIO: CONSULTAR EN EL SITIO WEB (SUELE VARIAR). RESERVAS: RECOMENDABLE A TRAVÉS DE SU SITIO WEB O PLATAFORMAS ASOCIADAS. DATO DE INTERÉS: COMPROMISO CON LA CALIDAD Y TRAZABILIDAD, TRABAJO CON PROVEEDORES DE PRIMER NIVEL."
   },
   {
    "slug": "la-cabrera-chile-mucho-mas-que-una-parrilla-argentina",
@@ -2932,7 +3294,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : LACABRERACHILE.CL INSTAGRAM : @LACABRERACHILE VITACURA : ALONSO DE CÓRDOVA 4263, VITACURA. TEL. +56 9 3236 1687 LAS CONDES : ISIDORA GOYENECHEA 3275, LAS CONDES. TEL. +56 9 3452 4440"
   },
   {
    "slug": "la-campina-francesa",
@@ -2949,7 +3313,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @LACAMPINACL UBICACIÓN: EL RODEO 13165, LO BARNECHEA"
   },
   {
    "slug": "la-chascona-la-casa-de-neruda-en-el-barrio-bellavista",
@@ -2964,7 +3330,9 @@
    "website": "https://fundacionneruda.org/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: FERNANDO MÁRQUEZ DE LA PLATA 0192, PROVIDENCIA. WEB: WWW.FUNDACIONNERUDA.ORG HORARIO: CONTINUO, INGRESO DE TURISTAS POR ORDEN DE LLEGADA Y SIN RESERVA PREVIA."
   },
   {
    "slug": "la-chimba",
@@ -2981,7 +3349,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @CANTINALACHIMBA DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: HISTÓRICO, POPULAR Y RECONFORTANTE, IDEAL PARA ALMUERZOS EXTENDIDOS O ENCUENTROS DE CARÁCTER FESTIVO."
   },
   {
    "slug": "la-compania-patrimonio-de-1936-y-dinamismo-cultural-en-providencia",
@@ -2996,7 +3366,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PEDRO LAUTARO FERRER 3460, PROVIDENCIA. INSTAGRAM : @LACOMPAÑIA_CL HORARIO : LUNES A VIERNES 09:00 A 20:00 HRS. SÁBADO 10:00 A 14:30 HRS. DATO DE INTERÉS : CUENTA CON SALAS CERRADAS ESPECIALMENTE ACONDICIONADAS PARA COWORK, LO QUE PERMITE TRABAJAR EN UN ENTORNO SILENCIOSO DENTRO DE UNA ESTRUCTURA PATRIMONIAL RESTAURADA."
   },
   {
    "slug": "la-dicha-refugio-del-goce-y-la-alegria",
@@ -3013,7 +3385,9 @@
    "website": "http://www.ladicha.cl/",
    "instagram": "https://www.instagram.com/ladicharestaurant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56228990031"
+   "phone": "tel:+56228990031",
+   "locations": [],
+   "info": "DIRECCIÓN: ALONSO DE CÓRDOVA 4355, LOCAL 202, VITACURA, SANTIAGO. WEB: WWW.LADICHA.CL INSTAGRAM: @LADICHARESTAURANT HORARIO: LUNES A SÁBADO: 12:30 – 00:00 HRS. DOMINGO: 12:30 – 17:00 HRS. RESERVAS: +56228990031 / +56974788996 DATO DE INTERÉS: FUNDADO POR UNA DE LAS DUPLAS DE BANQUETEROS MÁS RECONOCIDAS DE CHILE. SU NOMBRE, LA DICHA, REFLEJA LA FILOSOFÍA DEL LUGAR: OFRECER UNA EXPERIENCIA QUE CELEBRA EL PLACER, EL DISFRUTE Y LA ALEGRÍA DE COMPARTIR."
   },
   {
    "slug": "la-foresta-coffee-cakes-un-refugio-de-calma-y-reposteria-surena-en-providencia",
@@ -3028,7 +3402,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : DR. CARLOS CHARLÍN 1480, PROVIDENCIA. INSTAGRAM : @LAFORESTACOFFEE HORARIO : MARTES A VIERNES, DE 09:00 A 20:00 HRS. SÁBADO, DE 10:00 A 14:00 HRS. DATO DE INTERÉS : ES PET FRIENDLY Y OFRECE LA POSIBILIDAD DE RESERVAR SUS ESPACIOS PARA EVENTOS PRIVADOS O CELEBRACIONES DE EMPRESA, EN UN ENTORNO AISLADO DEL RUIDO URBANO."
   },
   {
    "slug": "la-huerfana-oficio-gastronomico-y-patrimonio-en-el-centro-de-santiago",
@@ -3043,7 +3419,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : HUÉRFANOS 1515 (PALACIO PEREIRA) Y SANTA ISABEL 598 (BARRIO ITALIA). INSTAGRAM : @LAHUERFANA.CAFETERIA HORARIO PALACIO PEREIRA : LUNES A VIERNES, DE 08:30 A 19:30 HRS. SÁBADO, DE 10:00 A 18:00 HRS. DOMINGOS Y FESTIVOS, CERRADO. HORARIO BARRIO ITALIA : MARTES A SÁBADO, DE 12:00 A 19:00 HRS. LUNES Y DOMINGO, CERRADO. DATO DE INTERÉS : SU LOCAL DEL CENTRO FUNCIONA AL INTERIOR DEL PALACIO PEREIRA, UN INMUEBLE DE CONSERVACIÓN HISTÓRICA QUE HOY ES SEDE DEL MINISTERIO DE LAS CULTURAS."
   },
   {
    "slug": "la-jungla-cafe-de-especialidad-gelato-y-diseno-botanico-en-barrio-italia",
@@ -3058,7 +3436,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. ITALIA 1187, LOCALES 3 Y 4, PROVIDENCIA, BARRIO ITALIA. WEB : WWW.LAJUNGLASTORE.CL INSTAGRAM : @LAJUNGLA_CL HORARIO : LUNES A DOMINGO, DE 11:00 A 20:00 HRS. DATO DE INTERÉS : EL ESPACIO COMBINA LA VENTA DE PLANTAS DE INTERIOR CON UNA GELATERÍA ARTESANAL Y CAFÉ DE ESPECIALIDAD, EN UN ENTORNO DE DISEÑO CONTEMPORÁNEO."
   },
   {
    "slug": "la-mesa-el-lugar-para-compartir",
@@ -3075,7 +3455,9 @@
    "website": "http://www.restaurantlamesa.com/",
    "instagram": "https://www.instagram.com/lamesa_chile?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALONSO DE CÓRDOVA 2767, VITACURA, SANTIAGO. WEB: RESTAURANTLAMESA.COM INSTAGRAM: @LAMESA_CHILE HORARIO: LUNES A SÁBADO DESDE 13:00 A 23:00 HRS. RESERVAS: A TRAVÉS DEL SITIO WEB O DE PLATAFORMAS COMO MESA 24/7 DATO DE INTERÉS: EL RESTAURANTE FUE CONSTRUIDO ALREDEDOR DE UN ROBLE EXISTENTE, SÍMBOLO DE SU COMPROMISO CON LA NATURALEZA Y LA SOSTENIBILIDAD."
   },
   {
    "slug": "la-pastora-cafe-con-identidad-de-barrio-en-santiago",
@@ -3090,7 +3472,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIONES: SUECIA 264, PROVIDENCIA. ANTONIO VARAS 1480, PROVIDENCIA. CONDELL 1479, BARRIO ITALIA, PROVIDENCIA. PRÓXIMAMENTE : RAMÓN CARNICER 67, PARQUE BUSTAMANTE. INSTAGRAM : @LAPASTORACOFFEE CONTACTO : LAPASTORACOFFEE@GMAIL.COM"
   },
   {
    "slug": "la-posada-del-corregidor-una-de-las-casas-mas-antiguas-de-santiago",
@@ -3106,7 +3490,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/posadadelcorregidor?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ESMERALDA 749, ENTRE SAN ANTONIO Y MAC IVER. INSTAGRAM: @POSADADELCORREGIDOR HORARIOS : MARTES A VIERNES: 10:00 A 13:00HRS. DE 14:00 A 17:00 HRS. SÁBADO: 10:00 A 13:00 HRS. ENTRADA GRATIS"
   },
   {
    "slug": "la-resistencia",
@@ -3123,7 +3509,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. PROVIDENCIA 2124, LOCAL I, GALERÍA DRUGSTORE, PRIMER PISO AL FONDO, PROVIDENCIA. INSTAGRAM : @LARESISTENCIACAFE HORARIOS LUNES A MIÉRCOLES: 09:00 A 21:30 HRS. JUEVES Y VIERNES: 09:00 A 22:00 HRS. SÁBADO: 09:30 A 20:00 HRS."
   },
   {
    "slug": "la-sociedad-zoco",
@@ -3140,7 +3528,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.GOUR.MEDIA/LA-SOCIEDAD/ZOCO INSTAGRAM: @LA.SOCIEDAD.CL DIRECCIÓN: AV. LA DEHESA 1500, LO BARNECHEA, SANTIAGO DE CHILE HORARIO: LUNES, MARTES, MIÉRCOLES Y JUEVES DE 09:00 A 22:00 HRS. VIERNES Y SÁBADO DE 09:00 A 22:00 HRS. DOMINGO DE 11:00 A 17:00 HRS. RESERVAS: SU PERFIL OFICIAL INDICA \"RESERVAS & CARTA\", Y SU CARTA DIGITAL APARECE EN GOURMEDIA. DATO DE INTERÉS: LA SOCIEDAD REÚNE BAJO UN MISMO TECHO LAS COCINAS DE MILLEFLEUR, CARMINE Y COSENZA, Y FUE PRESENTADA COMO UNA PROPUESTA "
   },
   {
    "slug": "la-vermuteria",
@@ -3157,7 +3547,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @LAVERMUTERIA.CL DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: ENÉRGICO, TRADICIONAL Y DE ALTA FACTURA TÉCNICA, IDÓNEO PARA APERITIVOS EXTENDIDOS Y REUNIONES CASUALES."
   },
   {
    "slug": "la-vinoteca-zoco-celebracion-del-vino",
@@ -3174,7 +3566,9 @@
    "website": "http://www.lavinoteca.cl/",
    "instagram": "https://www.instagram.com/lavinotecacl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56971097089"
+   "phone": "tel:+56971097089",
+   "locations": [],
+   "info": "DIRECCIÓN: AV. LA DEHESA 1500 LOCAL, 16B, LO BARNECHEA. WEB: WWW.LAVINOTECA.CL INSTAGRAM: @LAVINOTECA_CHILE HORARIO: LUNES A SÁBADO, DE 13:00 A 23:00 HRS RESERVAS: A TRAVÉS DE SU SITIO WEB O AL TELÉFONO +56224888800 DATO DE INTERÉS: LA VINOTECA DE ZOCO NO ES SOLO UN RESTAURANTE; SU CONCEPTO TAMBIÉN INCLUYE UNA TIENDA ESPECIALIZADA EN VINOS, QUESOS, EMBUTIDOS Y OTROS PRODUCTOS GOURMET."
   },
   {
    "slug": "las-majadas-de-pirque",
@@ -3190,7 +3584,9 @@
    "website": "https://www.lasmajadas.cl/",
    "instagram": "https://www.instagram.com/LASMAJADASHOTEL",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ JULIO NIETO S/N, LOTEO PARQUE LAS MAJADAS, PIRQUE. WEB: WWW.LASMAJADAS.CL INSTAGRAM: @LASMAJADASHOTEL"
   },
   {
    "slug": "leonera-hotel-tradicion-naturaleza-y-experiencias-inolvidables-en-la-precordillera-de-codegua",
@@ -3206,7 +3602,9 @@
    "website": "https://leonerahotel.cl/",
    "instagram": "https://www.instagram.com/leonerahotel?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: A SOLO 80 MINUTOS DE SANTIAGO, A 1 HORA Y MEDIA DESDE SANTIAGO EN AUTO, ACTIVIDADES AL AIRE LIBRE, SPA, RESTAURANTE & BAR, NATURALEZA Y ENTRETENCIÓN. WEB: WWW.LEONERA.CL INSTAGRAM: @LEONERAHOTEL"
   },
   {
    "slug": "libertario-coffee-roasters-una-nueva-perspectiva-del-cafe",
@@ -3221,7 +3619,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : NUEVA COSTANERA 3766, VITACURA. WEB : WWW.LIBERTARIOCOFFEE.COM INSTAGRAM : @LIBERTARIOCOFFEE.CHILE HORARIO : LUNES A SÁBADO : 07:00 A 19:30 HRS. DOMINGOS Y FESTIVOS : 08:00 A 18:00 HRS. RESERVAS : DISPONIBLES PARA EXPERIENCIAS Y EVENTOS PRIVADOS A TRAVÉS DE INSTAGRAM. DATO DE INTERÉS : LIBERTARIO DESTINA UN PORCENTAJE DE SUS VENTAS A IMPULSAR PRÁCTICAS DE AGRICULTURA REGENERATIVA EN ORIGEN."
   },
   {
    "slug": "libreria-catalonia-un-punto-de-encuentro-para-lectores",
@@ -3237,7 +3637,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIONES : • LAS URBINAS 17, PROVIDENCIA, SANTIAGO. • SANTA ISABEL 1235, PROVIDENCIA, SANTIAGO. INSTAGRAM : @LIBCATALONIA WHATSAPP : +56947414180 HORARIOS: • LAS URBINAS: LUN A VIE, 10:00 A 19:00. SÁB, 11:00 A 18:00 HRS. • SANTA ISABEL: LUN A VIE, 10:00 A 19:00. SÁB, 10:00 A 15:00 HRS. TELÉFONOS : • LAS URBINAS: +56222341037 • SANTA ISABEL: +56227428556 DATO DE INTERÉS : CUENTAN CON UNA TIENDA EN LÍNEA CON OPCIÓN DE DESPACHO O RETIRO EN TIENDA: WWW.LIBRERIACATALONIA.CL"
   },
   {
    "slug": "liguria-lastarria-la-filosofia-cicali",
@@ -3254,7 +3656,9 @@
    "website": "http://www.liguria.cl/",
    "instagram": "https://www.instagram.com/bar_liguria?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: MERCED 298, ESQUINA JOSÉ VICTORINO LASTARRIA, SANTIAGO. WEB: WWW.LIGURIA.CL INSTAGRAM: @BAR_LIGURIA HORARIO: LUNES Y MARTES: 12:00 A 23:30 HRS. MIÉRCOLES A SÁBADO: 12:00 A 00:30 HRS. RESERVAS: A TRAVÉS DE SU SITIO WEB OFICIAL. DATO DE INTERÉS: EL RESTAURANTE FUNCIONA EN UNA CASA PATRIMONIAL DE 1906, Y CADA UNO DE SUS TRES PISOS PRESENTA UNA AMBIENTACIÓN Y EXPERIENCIA ÚNICAS."
   },
   {
    "slug": "liwen-coffee-identidad-neoancestral-en-el-cerro-santa-lucia",
@@ -3269,7 +3673,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : SANTA LUCÍA 299 (ENTRADA ALAMEDA), SANTIAGO CENTRO. INSTAGRAM : @LIWENCOFFEE HORARIO : MARTES A SÁBADO, DE 10:00 A 17:00 HRS. DATO DE INTERÉS : UTILIZAN INSUMOS CON DENOMINACIÓN DE ORIGEN, COMO EL MAQUI SILVESTRE DE FUTRONO, Y CAFÉ DE ESPECIALIDAD DE FINCAS INDÍGENAS."
   },
   {
    "slug": "lola-bar-cocteleria-botanica-cocina-y-una-nueva-forma-de-vivir-la-noche",
@@ -3286,7 +3692,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @LOLA.BAR.CL DIRECCIÓN : AV. FRANCISCO BILBAO 1315, PROVIDENCIA, SANTIAGO HORARIO : LUNES Y MARTES 17:30 A 00:30 HRS. / MIÉRCOLES A SÁBADO 13:00 A 02:00 HRS. / DOMINGO CERRADO"
   },
   {
    "slug": "lover-cafeteria-para-los-amantes-de-la-alta-pasteleria",
@@ -3301,7 +3709,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. APOQUINDO 4615, LAS CONDES (METRO ESCUELA MILITAR). INSTAGRAM : @LOVERCAFETERIA HORARIO : LUNES A VIERNES, DE 08:30 A 19:30 HRS. SÁBADO, DE 09:30 A 14:30 HRS. DOMINGOS, CERRADO. DATO DE INTERÉS : LA CHEF CAMILA ELIZALDE DESARROLLA PRODUCTOS TEMÁTICOS EXCLUSIVOS PARA FECHAS ESPECIALES COMO NAVIDAD O PASCUA, RESALTANDO LA VERSATILIDAD DE SU REPOSTERÍA."
   },
   {
    "slug": "lumiere-bistro-refugio-de-la-memoria-en-el-eje-apoquindo",
@@ -3318,7 +3728,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PUERTA DEL SOL 19, LAS CONDES. WEB : LUMIEREBISTRO.CL INSTAGRAM : @LUMIEREBISTRO.CL HORARIO: 12:30 A 23:30 HRS. RESERVAS : WHATSAPP +56 9 5451 7148. DATO DE INTERÉS : LA RECUPERACIÓN DE LA CASONA POR EL GRUPO VCH SE HA CONVERTIDO EN UN HITO PARA EL SECTOR, RESCATANDO UNA ESTRUCTURA PATRIMONIAL QUE HOY CONVIVE CON UNA PROPUESTA DE DJS EN VIVO Y COCTELERÍA DE AUTOR DURANTE LOS FINES DE SEMANA."
   },
   {
    "slug": "luna-bar",
@@ -3335,7 +3747,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA VITACURA 130, PROVIDENCIA. INSTAGRAM : @ACHSANTIAGOCENCOCOSTANERA"
   },
   {
    "slug": "make-make",
@@ -3350,7 +3764,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : SAN ANTONIO 65. SANTIAGO, REGIÓN METROPOLITANA. REDES SOCIALES: @MAKEMAKE.CL HORARIO : EL RESTAURANTE ABRE PARA EL DESAYUNO, ALMUERZO, HAPPY HOUR Y CENA. SE RECOMIENDA CONSULTAR LAS REDES SOCIALES PARA HORARIOS ESPECÍFICOS. RESERVAS : VER EN LA WEB WWW.RUTACRUZ.CL DATO DE INTERÉS : LA VISIÓN CULINARIA DE MAKE MAKE SE BASA EN COCINA CHILENA DE MAR A CORDILLERA CON IDENTIDAD DE PRODUCTOS LOCALES."
   },
   {
    "slug": "manquehue-simbolo-natural",
@@ -3366,7 +3782,9 @@
    "website": "https://OUTLIFE.CL",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ACCESO PRINCIPAL POR VÍA ROJA, VITACURA. WEB: WWW.OUTLIFE.CL/PARQUES/MANQUEHUE HORARIOS: LUNES A DOMINGO: 08:00 A 20:00 HRS. EMAIL: CONTACTO@OUTLIFE.CL FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "manquehuito-el-trekking-favorito",
@@ -3382,7 +3800,9 @@
    "website": "https://www.outlife.cl/parques/manquehue/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ACCESO PRINCIPAL POR VÍA ROJA, VITACURA HORARIO DE APERTURA Y CIERRE: LUNES A DOMINGO: 08:00 A 20:00 WEB: WWW.OUTLIFE.CL/PARQUES/MANQUEHUE EMAIL: CONTACTO@OUTLIFE.CL FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "maple-s-pet-cafe-cafe-perritos-y-mucho-amor",
@@ -3397,7 +3817,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. SUECIA 1245, PROVIDENCIA. INSTAGRAM : @MAPLESPETCAFE HORARIO : MARTES A DOMINGO, DE 11:00 A 20:00 HRS (INCLUYE FERIADOS). DATO DE INTERÉS : LA “JEFECITA” DEL CAFÉ ES MAPLE, UNA PERRITA GALESA QUE LLEGÓ A CHILE DESPUÉS DE VIVIR EN LONDRES, INSPIRANDO LA CREACIÓN DE ESTE JARDÍN CON PISCINA Y JUEGOS."
   },
   {
    "slug": "marina-mar-de-tapas-un-oasis-maritimo-en-santiago",
@@ -3414,7 +3836,9 @@
    "website": "https://www.marinamardetapas.cl/",
    "instagram": "https://www.instagram.com/marinamardetapas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: TEGUALDA 1375, PROVIDENCIA, SANTIAGO. WEB: WWW.MARINAMARDETAPAS.CL INSTAGRAM: @MARINAMARDETAPAS HORARIO: VARIABLE; SE RECOMIENDA CONSULTAR SUS REDES SOCIALES. GENERALMENTE, ABRE DESDE EL JUEVES POR LA TARDE Y LOS FINES DE SEMANA AL MEDIODÍA. RESERVAS: A TRAVÉS DE SU SITIO WEB. DATO DE INTERÉS: SU DISTINTIVA PISCINA DE AGUA DE MAR NO ES SOLO UN ADORNO, SINO EL CORAZÓN DE SU COCINA, GARANTIZANDO QUE LOS MARISCOS LLEGUEN DEL MAR A LA MESA EN SU ESTADO MÁS PURO."
   },
   {
    "slug": "mavi-arte-contemporaneo-en-el-corazon-de-lastarria",
@@ -3430,7 +3854,9 @@
    "website": "https://mavi.uc.cl/",
    "instagram": "https://www.instagram.com/mavichile/?hl=es-la",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ VICTORINO LASTARRIA 307, SANTIAGO. WEB: WWW.MAVI.UC.CL INSTAGRAM: @MAVICHILE HORARIOS : MARTES A DOMINGO DE 10:00 A 18:00 HRS."
   },
   {
    "slug": "mayan",
@@ -3447,7 +3873,9 @@
    "website": "NO POSEE SITIO OFICIAL; SU PRINCIPAL PLATAFORMA ES @MAYAN.BAR.",
    "instagram": "https://www.instagram.com/mayan.bar",
    "reservation": null,
-   "phone": "tel:+56954948813"
+   "phone": "tel:+56954948813",
+   "locations": [],
+   "info": "DIRECCIÓN: HOLANDA 148, PROVIDENCIA, SANTIAGO. INSTAGRAM: @MAYAN.BAR HORARIO: LUNES A VIERNES 12:30 A 01:30 HRS. SÁBADOS Y DOMINGO 10:30 A 01:30 HRS. RESERVAS: A TRAVÉS DE SUS REDES SOCIALES O AL +56954948813 DATO DE INTERÉS: EL NOMBRE \" MAYAN \" ES UN JUEGO DE PALABRAS QUE COMBINA LOS NOMBRES DE SUS FUNDADORES, MAURICIO Y ANDRÉS."
   },
   {
    "slug": "meli-melo",
@@ -3465,7 +3893,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @MELI MELO UBICACIÓN: MUT PISO 3, LAS CONDES, SANTIAGO"
   },
   {
    "slug": "mercado-drugstore-sostenible-y-basura-cero-en-la-comuna-de-providencia",
@@ -3481,7 +3911,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : ANDRÉS DE FUENZALIDA, ESQUINA AV. PROVIDENCIA (METRO LOS LEONES). INSTAGRAM : @MERCADODRUGSTORE HORARIO : TODOS LOS SÁBADOS DEL AÑO. DE 10:00 A 17:00 HRS. PRODUCE : DELI NATURAL PRODUCCIÓN."
   },
   {
    "slug": "mestizo-barrio-italia",
@@ -3498,7 +3930,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @MESTIZOSANTIAGO DIRECCIÓN: AV. ITALIA, BARRIO ITALIA, SANTIAGO"
   },
   {
    "slug": "metro-de-santiagocolumna-vertebral-del-transporte-urbano",
@@ -3514,7 +3948,9 @@
    "website": "https://METRO.CL",
    "instagram": "https://www.instagram.com/METRODESANTIAGO",
    "reservation": null,
-   "phone": "tel:6006009292"
+   "phone": "tel:6006009292",
+   "locations": [],
+   "info": "DIRECCIÓN: OFICINAS DE ATENCIÓN AL CLIENTE EN ESTACIONES ESPECÍFICAS. WEB: METRO.CL INSTAGRAM: @METRODESANTIAGO HORARIO : LUNES A VIERNES: 6:00 A 23:00 HRS. SÁBADO: 6:30 A 23:00 HRS. DOMINGO Y FESTIVOS: 7:30 A 23:00 HRS. TELÉFONO: 6006009292 FOTOGRAFÍAS: MARÍA JOSÉ PEDRAZA PARA IMAGEN PAÍS"
   },
   {
    "slug": "millefleur",
@@ -3529,7 +3965,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIONES: MALL CASACOSTANERA: NUEVA COSTANERA 3900, PRIMER NIVEL CENCO COSTANERA: AV. ANDRÉS BELLO 2425, QUINTO NIVEL INSTAGRAM: @MILLEFLEUR.BAKERY HORARIO: LUNES A SÁBADO DE 10:00 A 21:30 HRS. DOMINGO DE 10:00 A 21:00 HRS."
   },
   {
    "slug": "millefleur-casa-costanera",
@@ -3547,7 +3985,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "CARTA: WWW.GOUR.MEDIA/MILLEFLEUR/CASACOSTANERA INSTAGRAM: @MILLEFLEUR.CL DIRECCIÓN: AV. NUEVA COSTANERA 3900, VITACURA, REGIÓN METROPOLITANA HORARIO: LUNES A DOMINGO DE 09:00 A 21:00 HRS. DESAYUNO: DE 09:00 A 12:00 HRS. ALMUERZO Y COCINA: DE 12:00 A 20:30 HRS. RESERVAS: SOLO POR ORDEN DE LLEGADA. DATO DE INTERÉS: LA MARCA TOMA SU NOMBRE E IMAGINARIO DEL UNIVERSO FRANCÉS, Y SU PROPUESTA SE VINCULA CON EL ESPÍRITU DEL CAFÉ BISTRÓ Y LA TRADICIÓN DE HORNEAR A DIARIO."
   },
   {
    "slug": "mim-centro-interactivo-de-los-conocimientos",
@@ -3563,7 +4003,9 @@
    "website": "http://www.mim.cl/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA PUNTA ARENAS 6711, LA GRANJA. WEB: WWW.MIM.CL HORARIOS : MARTES: 9:30 A 13:30 HRS. MIÉRCOLES A VIERNES: 9:30 A 17:30 HRS. SÁBADOS, DOMINGOS Y FESTIVOS: 10:00 A 18:00 HRS."
   },
   {
    "slug": "mirador-pablo-neruda-santiago-desde-arriba-como-solo-la-piedra-sabe-mostrarla",
@@ -3578,7 +4020,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "UBICACIÓN : CUMBRE CERRO LOS GEMELOS, PARQUE METROPOLITANO, PROVIDENCIA"
   },
   {
    "slug": "mirai-food-lab",
@@ -3596,7 +4040,9 @@
    "website": "https://www.miraifoodlab.cl",
    "instagram": "https://www.instagram.com/mirai.foodlab",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "MIRAI FOOD LAB DIRECCIÓN: FACTORÍA FRANKLIN (FRANKLIN 741) Y MERCADO URBANO TOBALABA (APOQUINDO 2730) WEB: MIRAIFOODLAB.CL INSTAGRAM: @MIRAI.FOODLAB HORARIO: REVISA SUS REDES SOCIALES, YA QUE VARÍAN. DATO DE INTERÉS: NACIÓ COMO UN PROYECTO DE INVESTIGACIÓN SOBRE FERMENTOS Y SE HA CONSOLIDADO COMO UN REFERENTE DE LA ALTA COCINA. MERCADO URBANO TOBALABA (MUT) DIRECCIÓN: AV. APOQUINDO 2730, LAS CONDES. WEB: WWW.MUT.CL HORARIO: HORARIO EXTENDIDO PARA SUS MÚLTIPLES LOCALES. DATO DE INTERÉS: ES EL PRI"
   },
   {
    "slug": "mirlo-joyita-de-barrio",
@@ -3611,7 +4057,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : ELIODORO YÁÑEZ 961, PROVIDENCIA. INSTAGRAM : @MIRLO_SCL HORARIO : MARTES A VIERNES, DE 09:00 A 21:00 HRS. SÁBADO, DE 09:00 A 15:00 HRS. DATO DE INTERÉS : EL LOCAL UNIFICA UNA ANTIGUA CASONA DE PROVIDENCIA DONDE SE ELABORA TODA SU PANADERÍA Y REPOSTERÍA BAJO EL CONCEPTO DE “TODO HECHO DESDE CERO”."
   },
   {
    "slug": "monasterio-benedictino-de-la-santisima-trinidad-la-luz-como-elemento-central",
@@ -3627,7 +4075,9 @@
    "website": "https://BENEDICTINOS.CL",
    "instagram": "https://www.instagram.com/BENEDIC_TIENDA",
    "reservation": null,
-   "phone": "tel:56222417992"
+   "phone": "tel:56222417992",
+   "locations": [],
+   "info": "DIRECCIÓN: MONTECASSINO 960, COMUNA DE LAS CONDES. WEB: BENEDICTINOS.CL INSTAGRAM: @BENEDIC_TIENDA TELÉFONO: +56222417992 FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "montana-gelato",
@@ -3642,7 +4092,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.MONTANAGELATO.COM INSTAGRAM: @MONTANAGELATO DIRECCIONES: LASTARRIA: PADRE LUIS DE VALDIVIA 327, GALERÍA LASTARRIA, SANTIAGO FACTORÍA ITALIA: AV. ITALIA 870, SANTIAGO PROVIDENCIA: SANTA MAGDALENA 187 HORARIO: LUNES A DOMINGO Y FERIADOS DE 10:00 A 00:00 HRS."
   },
   {
    "slug": "museo-a-cielo-abierto-de-san-miguel-muralismo-y-encuentro-comunitario",
@@ -3659,7 +4111,9 @@
    "website": "https://www.museoacieloabiertoensanmiguel.cl/",
    "instagram": "https://www.instagram.com/museosanmiguel",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: CARLOS EDWARDS 1502, SAN MIGUEL. WEB: WWW.MUSEOACIELOABIERTOENSANMIGUEL.CL INSTAGRAM: @MUSEOSANMIGUEL ESPACIO ABIERTO SIN RESTRICCIÓN DE DÍAS U HORARIOS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "museo-artequin-arte-para-ninos-de-0-a-100-anos",
@@ -3676,7 +4130,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. PORTALES 3530, FRENTE A LA QUINTA NORMAL. HORARIOS : MARTES A VIERNES: 09:00 A 17:00 HRS. FINES DE SEMANA Y FESTIVOS: 11:00 A 18:00 HRS. ENTRADAS : ADULTOS: $3.000 ESTUDIANTES: $1.000 NIÑOS HASTA 3 AÑOS: GRATIS"
   },
   {
    "slug": "museo-benjamin-vicuna-mackenna-el-museo-ciudadano",
@@ -3692,7 +4148,9 @@
    "website": "https://www.museovicunamackenna.gob.cl/",
    "instagram": null,
    "reservation": null,
-   "phone": "tel:18311886"
+   "phone": "tel:18311886",
+   "locations": [],
+   "info": "DIRECCIÓN: VICUÑA MACKENNA 94 WEB: WWW.MUSEOVICUNAMACKENNA.GOB.CL HORARIO : MARTES A SÁBADO, DE 10:00 A 17:00 HRS. (A PARTIR DEL 3 DE MARZO DE 202) ENTRADA GRATIS."
   },
   {
    "slug": "museo-casa-colorada-un-espacio-patrimonial-de-250-anos-que-cuenta-la-historia-de-santiago",
@@ -3707,7 +4165,9 @@
    "website": "https://www.munistgo.cl/casacolorada/",
    "instagram": null,
    "reservation": null,
-   "phone": "tel:17691779"
+   "phone": "tel:17691779",
+   "locations": [],
+   "info": "DIRECCIÓN: MERCED 860, A PASOS DE LA PLAZA DE ARMAS. WEB: WWW.MUNISTGO.CL/CASACOLORADA HORARIOS: MARTES A VIERNES: 10:00 A 18:00 HRS. SÁBADOS: 10:00 A 14:00 HRS. TELÉFONO : +56223867627"
   },
   {
    "slug": "museo-de-arte-contemporaneo-mac-el-espacio-de-las-vanguardias",
@@ -3723,7 +4183,9 @@
    "website": "https://mac.uchile.cl/",
    "instagram": "https://www.instagram.com/museo_mac/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ISMAEL VALDÉS VERGARA 506, SANTIAGO. WEB: WWW.MAC.UCHILE.CL INSTAGRAM: @MUSEO_MAC HORARIOS : MARTES A DOMINGO DE 10:30 A 17:30 HRS. FOTOGRAFÍAS: GUY WENBORNE PARA IMAGEN PAÍS, SERNATUR PARA IMAGEN PAÍS"
   },
   {
    "slug": "museo-de-artes-decorativas-museo-historico-dominico-biblioteca-patrimonial-recoleta-dominica-centro-patrimonial-recoleta-dominica-3-en-1",
@@ -3739,7 +4201,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : RECOLETA 683. HORARIOS : MARTES A VIERNES: 10:00 A 17:00 HRS. SÁBADO: 10:00 A 14:00 HRS. ENTRADA Y ESTACIONAMIENTO GRATIS ."
   },
   {
    "slug": "museo-de-la-memoria-y-los-derechos-humanos-recordar-para-no-repetir",
@@ -3755,7 +4219,9 @@
    "website": "https://mmdh.cl/",
    "instagram": "https://www.instagram.com/museodelamemoria/?hl=es-la",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: MATUCANA 501, SANTIAGO. WEB: WWW.MMDH.CL INSTAGRAM: @MUSEODELAMEMORIA HORARIOS : MARTES A DOMINGO DE 10:00 A 18:00 HRS. FOTOGRAFÍAS: WWW.DISENOARQUITECTURA.CL"
   },
   {
    "slug": "museo-de-la-solidaridad-salvador-allende-mssa",
@@ -3772,7 +4238,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB: HTTPS://WWW.MSSA.CL/ INSATAGRAM : @MSSACHILE DIRECCIÓN: AVENIDA REPÚBLICA 475 TELÉFONO: +56 2 2689 8761 HORARIOS: MARTES A VIERNES: 10:00 A 18:00 HORAS SÁBADOS Y DOMINGOS: 11:00 A 18:00 HORAS ENTRADA: $ 1.000 CLP : PÚBLICO GENERAL $ 5.000 CLP : TURISTAS ENTRADA LIBERADA: ESTUDIANTES, TERCERA EDAD, VECINOS BARRIO REPÚBLICA, PERSONAS EN SITUACIÓN DE DISCAPACIDAD, MIEMBROS CIMAM DOMINGOS: ENTRADA LIBERADA"
   },
   {
    "slug": "museo-del-sonido-patrimonio-sonoro",
@@ -3787,7 +4255,9 @@
    "website": "https://www.museodelsonido.cl/",
    "instagram": "https://www.instagram.com/museodelsonido?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: HUÉRFANOS 2919, SANTIAGO. WEB: MUSEODELSONIDO.CL INSTAGRAM: @MUSEODELSONIDO HORARIOS : MARTES A DOMINGO DE 10:00 A 18:00 HRS."
   },
   {
    "slug": "museo-historico-nacional-mhn",
@@ -3804,7 +4274,9 @@
    "website": "https://www.mhn.gob.cl/",
    "instagram": "https://www.instagram.com/mhnchile/?hl=es-la",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PLAZA DE ARMAS 951, SANTIAGO. WEB: WWW.MHN.GOB.CL INSTAGRAM: @MHNCHILE HORARIOS : MARTES A DOMINGO DE 10:00 A 17:30 HRS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "museo-historico-y-militar-la-casa-que-acoge-el-monumento-al-general-baquedano",
@@ -3819,7 +4291,9 @@
    "website": "http://www.mhm.cl/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. ALMIRANTE BLANCO ENCALADA 1550. WEB: WWW.MHM.CL HORARIOS: MARTES A VIERNES: 9:30 A 16:30 HRS. SÁBADOS: 10:00 A 14:00 HRS. DOMINGO Y LUNES: CERRADO. ENTRADA GRATIS"
   },
   {
    "slug": "museo-jedimar",
@@ -3835,7 +4309,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: SAN FRANCISCO DE BORJA 1240, ESTACIÓN CENTRAL. SITIO WEB: WWW.MUSEOJEDIMAR.CL HORARIO: ABIERTO DE VIERNES A DOMINGO, DE 10:00 A 17:00 HRS. ENTRADAS: ADULTOS: $7.500 ESTUDIANTES Y TERCERA EDAD: $4.000 MENORES DE 16 AÑOS: GRATIS ."
   },
   {
    "slug": "museo-nacional-de-bellas-artes-mnba-un-recorrido-por-la-historia-del-arte-chileno",
@@ -3851,7 +4327,9 @@
    "website": "https://www.mnba.gob.cl/",
    "instagram": "https://www.instagram.com/mnbachile/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: JOSÉ MIGUEL DE LA BARRA 650, SANTIAGO. WEB: WWW.MNBA.GOB.CL INSTAGRAM: @MNBACHILE HORARIOS : MARTES A DOMINGO DE 10:00 A 18:30 HRS. FOTOGRAFÍAS: GUY WENBORNE PARA IMAGEN PAÍS, SERNATUR PARA IMAGEN PAÍS"
   },
   {
    "slug": "museo-nacional-de-historia-natural-mnhn-un-palacio-para-la-flora-y-la-fauna",
@@ -3867,7 +4345,9 @@
    "website": "https://www.mnhn.gob.cl/",
    "instagram": "https://www.instagram.com/mnhncl/?hl=es-la",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: INTERIOR PARQUE QUINTA NORMAL, SANTIAGO. WEB: WWW.MNHN.GOB.CL INSTAGRAM: @MNHNCL HORARIOS : MARTES A SÁBADO DE 10:00 A 17:30 HRS. DOMINGOS Y FESTIVOS DE 11:00 A 17:30 HRS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "museo-precolombino-rescate-ejemplar",
@@ -3883,7 +4363,9 @@
    "website": "https://museo.precolombino.cl/",
    "instagram": "https://www.instagram.com/museoprecolombino/?hl=en",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: BANDERA 361, SANTIAGO. WEB: WWW.MUSEO.PRECOLOMBINO.CL INSTAGRAM: @MUSEOPRECOLOMBINO HORARIO : MARTES A DOMINGO DE 10:00 A 18:00 HRS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "museo-ralli-santiago",
@@ -3898,7 +4380,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.MUSEORALLI.CL INSTAGRAM : @MUSEORALLISANTIAGO UBICACIÓN: ALONSO DE SOTOMAYOR 4110, VITACURA HORARIO: LUNES A SÁBADO, 10:30 A 17:00 HORAS ENTRADA: GRATUITA"
   },
   {
    "slug": "museo-san-francisco-una-de-las-mejores-colecciones-de-arte-virreinal-de-sudamerica",
@@ -3913,7 +4397,9 @@
    "website": "https://museosanfrancisco.com/",
    "instagram": "https://www.instagram.com/museosanfranciscochile?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALAMEDA LIBERTADOR BERNARDO O’HIGGINS 834. WEB: WWW.MUSEOSANFRANCISCO.COM INSTAGRAM: @MUSEOSANFRANCISCOCHILE HORARIOS: LUNES A VIERNES: 9:30 A 14:00 Y 15:00 A 17:00 HRS. SÁBADO: 9:30 A 14:00 HRS."
   },
   {
    "slug": "museo-taller-el-valor-del-oficio",
@@ -3929,7 +4415,9 @@
    "website": "https://museotaller.cl/",
    "instagram": "https://www.instagram.com/museotaller",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: COMPAÑÍA DE JESÚS 2784, SANTIAGO. WEB: WWW.MUSEOTALLER.CL INSTAGRAM: @MUSEOTALLER HORARIOS : MARTES A DOMINGO DE 10:00 A 18:00 HRS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "mut-la-renovacion-del-concepto-mercado",
@@ -3945,7 +4433,9 @@
    "website": "https://MUT.CL",
    "instagram": "https://www.instagram.com/MUT.CL",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA APOQUINDO 2730, LAS CONDES. WEB: MUT.CL INSTAGRAM: @MUT.CL HORARIOS: LUNES A SÁBADO DE 08:00 A 21:00 HRS. DOMINGOS DE 08:00 A 20:00 HRS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "nacion-cafe",
@@ -3962,7 +4452,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @NACIONCAFE.CL DIRECCIÓN : VICUÑA MACKENNA 1292, LOCAL 1, ÑUÑOA HORARIO : LUNES A VIERNES 07:30-20:00 / SÁBADO 09:00-18:00 / DOMINGO CERRADO"
   },
   {
    "slug": "naoki-entre-japon-y-la-costa-chilena",
@@ -3979,7 +4471,9 @@
    "website": "https://WWW.NAOKI.CL",
    "instagram": "https://www.instagram.com/naokichile",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. VITACURA 3875, VITACURA, SANTIAGO. WEB: WWW.NAOKI.CL INSTAGRAM: @NAOKI.CL HORARIO: LUNES A SÁBADO 12:30-16:30 HRS. 18:00-23:30 HRS. DOMINGO 12:30-16:30 HRS. RESERVAS: ALTAMENTE RECOMENDADAS, ESPECIALMENTE PARA CENAS Y FINES DE SEMANA. SE REALIZAN A TRAVÉS DEL SITIO WEB O PLATAFORMAS ESPECIALIZADAS. DATO DE INTERÉS: EL RESTAURANTE CUENTA CON UN SALÓN PRIVADO LLAMADO YAKITORI, IDEAL PARA EVENTOS CORPORATIVOS O CELEBRACIONES ÍNTIMAS, CON UN AMBIENTE EXCLUSIVO Y SOFISTICADO."
   },
   {
    "slug": "nolia-siempre-dan-ganas-de-volver",
@@ -3994,7 +4488,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @NOLIA_CL DIRECCIÓN : NILO AZUL 1737"
   },
   {
    "slug": "normandie-tradicion-francesa-y-mediterranea",
@@ -4011,7 +4507,9 @@
    "website": "https://www.normandie1234.cl/",
    "instagram": "https://www.instagram.com/normandie_restaurant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. PROVIDENCIA 1234, PROVIDENCIA, SANTIAGO. WEB: WWW.NORMANDIE1234.CL INSTAGRAM: @NORMANDIE_RESTAURANT HORARIO: LUNES A SÁBADO DE 13:00 A 16:00 Y DE 19:00 A 23:00 HRS. RESERVAS: SE RECOMIENDA RESERVAR A TRAVÉS DE SU SITIO WEB. DATO DE INTERÉS: EL RESTAURANTE FUE CONCEBIDO POR UN PARISINO Y UN CHILENO DECIDIDOS A TRAER A SANTIAGO LA ESENCIA DE UNA AUTÉNTICA BRASSERIE, CUIDANDO CADA DETALLE DEL DISEÑO PARA TRANSPORTAR AL COMENSAL AL CORAZÓN DE PARÍS"
   },
   {
    "slug": "ocean-pacifics-destino-gastronomico-patrimonial",
@@ -4029,7 +4527,9 @@
    "website": "https://www.oceanpacifics.cl/",
    "instagram": "https://www.instagram.com/oceanpacificsrestaurant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56968317281"
+   "phone": "tel:+56968317281",
+   "locations": [],
+   "info": "DIRECCIÓN: AGUSTINAS 2267, SANTIAGO (BUQUE INSIGNIA). SUCURSAL: AV. KENNEDY 5682, VITACURA (EL ESMERALDA). WEB: WWW.OCEANPACIFICS.CL INSTAGRAM: @OCEANPACIFICRESTAURANT HORARIO: LUNES A SÁBADO DE 13:00 A 23:00 HRS. DOMINGO Y FESTIVOS DE 13:00 A 17:00 HRS RESERVAS: RECOMENDADAS; SE PUEDEN REALIZAR VÍA WEB O TELÉFONO. DATO DE INTERÉS: LA EXPERIENCIA NO SOLO ES GASTRONÓMICA, SINO UN RECORRIDO POR LA HISTORIA MARÍTIMA, CON LA POSIBILIDAD DE EXPLORAR SU VASTA COLECCIÓN DE OBJETOS DE NAVEGACIÓN Y BUCEO"
   },
   {
    "slug": "old-barber-el-rescate-de-un-oficio-con-mirada-contemporanea",
@@ -4044,7 +4544,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : ALONSO DE CÓRDOVA 5320, LAS CONDES. INSTAGRAM : @OLDBARBER_CL SERVICIOS : BARBERÍA CLÁSICA, CORTE DE CABELLO, BARBA Y AFEITADO. HORARIOS : LUNES A VIERNES : 10:00 A 19:30 HRS. SÁBADO : 10:00 A 14:00 HRS."
   },
   {
    "slug": "palacio-bruna-camara-nacional-de-comercio",
@@ -4059,7 +4561,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : MERCED 230 (ESQUINA ESTADOS UNIDOS), SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTOS : 1916 A 1921 / JULIO BERTRAND VIDAL Y PEDRO PRADO. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1996). CÓMO LLEGAR : METRO BAQUEDANO (LÍNEAS 1 Y 5) O METRO BELLAS ARTES (LÍNEA 5). HORARIOS / ACCESO AL SER SEDE DE LA CÁMARA NACIONAL DE COMERCIO, FUNCIONA COMO OFICINA ADMINISTRATIVA DE LUNES A VIERNES. EL ACCESO AL INTERIOR SUELE ESTAR LIMITADO A EVENTOS CORPORATIVOS O GESTIONES GREMIALES, PERO ES UNO DE"
   },
   {
    "slug": "palacio-cousino-museo-de-la-belle-epoque",
@@ -4074,7 +4578,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : DIECIOCHO 438, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1870 A 1878 / PAUL LATHOUD. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1981). CÓMO LLEGAR : METRO TOESCA (LÍNEA 2). HORARIOS / ACCESO VISITAS MEDIANTE RECORRIDOS GUIADOS POR LOS SALONES DEL PRIMER Y SEGUNDO PISO. ATRACTIVOS : DESTACA LA PINACOTECA CON OBRAS DE MONVOISIN Y LA SALA DE ARMAS CON LA COLECCIÓN PERSONAL DE LUIS COUSIÑO. ENTORNO : UBICADO EN EL CORAZÓN DEL BARRIO DIECIOCHO, RODEADO DE OTROS PALACIOS HISTÓRICOS D"
   },
   {
    "slug": "palacio-cousinotestimonio-de-la-aristocracia",
@@ -4090,7 +4596,9 @@
    "website": "https://www.santiagocultura.cl/palacio-cousino/",
    "instagram": null,
    "reservation": null,
-   "phone": "tel:+56223867449"
+   "phone": "tel:+56223867449",
+   "locations": [],
+   "info": "DIRECCIÓN: DIECIOCHO 438, SANTIAGO, WEB: WWW.SANTIAGOCULTURA.CL HORARIO: VISITAS GUIADAS DE MARTES A VIERNES DE 9:30 A 16:30 HRS. SÁBADOS DE 10:00 A 13:00 HRS. DOMINGOS CERRADO. TELÉFONOS: +56223867449 / +56223867450 / +56223867451 / +56223867452 FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "palacio-de-la-moneda",
@@ -4105,7 +4613,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : MONEDA S/N (ENTRE MORANDÉ Y TEATINOS), SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTOS : 1784 A 1805 / JOAQUÍN TOESCA Y AGUSTÍN CABALLERO. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1951/2013). CÓMO LLEGAR : METRO MONEDA (LÍNEA 1). HORARIOS / ACCESO VISITAS GUIADAS : REQUIEREN INSCRIPCIÓN PREVIA CON SEMANAS DE ANTELACIÓN A TRAVÉS DE LA PÁGINA OFICIAL DE LA PRESIDENCIA. PATIOS : EN OCASIONES ESPECIALES O PERÍODOS DE BAJA ACTIVIDAD OFICIAL, SE PERMITE EL ACCESO CONTROLADO A LOS PATIOS P"
   },
   {
    "slug": "palacio-de-la-moneda-y-plazas-de-la-ciudadania-y-de-la-constitucion-el-corazon-politico-y-administrativo",
@@ -4121,7 +4631,9 @@
    "website": "https://visitaspatrimonio.presidencia.cl/",
    "instagram": null,
    "reservation": null,
-   "phone": "tel:+56226904000"
+   "phone": "tel:+56226904000",
+   "locations": [],
+   "info": "DIRECCIÓN: MANZANA COMPRENDIDA POR LAS CALLES MORANDÉ, MONEDA, TEATINOS Y AVDA. LIBERTADOR BERNARDO O’HIGGINS. WEB: VISITASPATRIMONIO.PRESIDENCIA.CL TELÉFONO: +56226904000 FOTOGRAFÍAS: GUY WENBORNE Y MARÍA JOSÉ PEDRAZA PARA IMAGEN PAÍS"
   },
   {
    "slug": "palacio-de-la-real-aduana-museo-chileno-de-arte-precolombino",
@@ -4136,7 +4648,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : BANDERA 361 (ESQUINA COMPAÑÍA), SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1805 A 1807 / JOAQUÍN TOESCA (PLANOS) Y JOSÉ MARÍA DE ATERO. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1969/2013). CÓMO LLEGAR : METRO PLAZA DE ARMAS (LÍNEAS 3 Y 5). HORARIOS / ACCESO ABIERTO DE MARTES A DOMINGO DE 10:00 A 18:00 HRS. EL ACCESO REQUIERE PAGO DE ENTRADA (CON TARIFAS DIFERENCIADAS PARA ESTUDIANTES Y TURISTAS). SUELE HABER GRATUIDAD PARA RESIDENTES LOS PRIMEROS DOMINGOS DE CADA MES. FOTOGRAF"
   },
   {
    "slug": "palacio-de-tribunales-de-justicia-la-ley-de-la-belleza",
@@ -4153,7 +4667,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : COMPAÑÍA DE JESÚS 1140, SANTIAGO."
   },
   {
    "slug": "palacio-del-congreso-nacional",
@@ -4170,7 +4686,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : CATEDRAL 1150, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTOS PRINCIPALES : 1857-1876 / CLAUDE-FRANÇOIS BRUNET DEBAINES, LUCIEN HÉNAULT Y EUSEBIO CHELLI. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1976/2013). CÓMO LLEGAR : METRO PLAZA DE ARMAS (LÍNEAS 3 Y 5) O METRO SANTA ANA (LÍNEAS 2 Y 5). HORARIOS / ACCESO AL SER UNA SEDE LEGISLATIVA ACTIVA Y DE ALTA SEGURIDAD, EL ACCESO GENERAL ESTÁ RESTRINGIDO A VISITAS GUIADAS PROGRAMADAS O EVENTOS ESPECÍFICOS. LOS JARDINES EXTERIORES SUELEN SE"
   },
   {
    "slug": "palacio-errazuriz-cuando-santiago-quiso-ser-paris",
@@ -4185,7 +4703,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. LIBERTADOR BERNARDO O'HIGGINS 1656, BARRIO DIECIOCHO"
   },
   {
    "slug": "palacio-falabella-el-edificio-consistorial-de-providencia",
@@ -4201,7 +4721,9 @@
    "website": "https://PROVIDENCIA.CL",
    "instagram": "https://www.instagram.com/muniprovi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56226543200"
+   "phone": "tel:+56226543200",
+   "locations": [],
+   "info": "DIRECCIÓN: PEDRO DE VALDIVIA 963, PROVIDENCIA. WEB : WWW.PROVIDENCIA.CL INSTAGRAM: @MUNIPROVI TELÉFONO: +56226543200 EMAIL: MUNICIPALIDAD@PROVIDENCIA.CL FOTOGRAFÍAS: GONZALO ZUÑIGA FOR @FOTOSAEREAS"
   },
   {
    "slug": "palacio-falabella-sede-municipal-de-providencia",
@@ -4216,7 +4738,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA PEDRO DE VALDIVIA 963, PROVIDENCIA. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1924-1930 / GUILLERMO MANCELLI (ARQUITECTURA) Y ARISTODEMO LATTANZI (MOSAICOS). CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO Y ZONA TÍPICA (1998). CÓMO LLEGAR : METRO PEDRO DE VALDIVIA (LÍNEA 1) O INÉS DE SUÁREZ (LÍNEA 6). HORARIOS / ACCESO LOS JARDINES Y LA PLAZA CENTENARIO SON DE LIBRE ACCESO PERMANENTE. EL INTERIOR DEL PALACIO FUNCIONA PRINCIPALMENTE PARA TRÁMITES MUNICIPALES DE LUNES A VIERNES (08:30 A"
   },
   {
    "slug": "palacio-larrain-el-titanic",
@@ -4232,7 +4756,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/PALACIOLARRAIN",
    "reservation": null,
-   "phone": "tel:+56978758709"
+   "phone": "tel:+56978758709",
+   "locations": [],
+   "info": "DIRECCIÓN: CALLE CIENFUEGOS 99, SANTIAGO, REGIÓN METROPOLITANA, CHILE. INSTAGRAM: @PALACIOLARRAIN HORARIO: SÁBADOS Y DOMINGOS DE 12:30 A 19:00 HRS. TELÉFONO: +56978758709"
   },
   {
    "slug": "palacio-matte",
@@ -4247,7 +4773,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : COMPAÑÍA DE JESÚS 1413 (ESQUINA AMUNÁTEGUI), SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTOS : 1876 (RAFAEL BARAZARTE) / 1910 (REMODELACIÓN DE HENRI GROSSIN). CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1995). CÓMO LLEGAR : METRO SANTA ANA (LÍNEAS 2 Y 5). HORARIOS / ACCESO DEBIDO A LOS DAÑOS ESTRUCTURALES DERIVADOS DEL TERREMOTO DE 2010 Y LOS PROCESOS DE RESTAURACIÓN EN CURSO, EL ACCESO AL INTERIOR SUELE ESTAR RESTRINGIDO. NO OBSTANTE, ES UNA PARADA OBLIGATORIA EN LAS RUTAS ARQUITECTÓN"
   },
   {
    "slug": "palacio-pereira-la-nueva-sede-del-mincap",
@@ -4263,7 +4791,9 @@
    "website": "https://PALACIOPEREIRA.CL",
    "instagram": "https://www.instagram.com/CULTURA.GOB.CL",
    "reservation": null,
-   "phone": "tel:+56229979475"
+   "phone": "tel:+56229979475",
+   "locations": [],
+   "info": "DIRECCIÓN: CALLE SAN MARTÍN ESQUINA HUÉRFANOS, SANTIAGO. WEB: .WWW.PALACIOPEREIRA.CL INSTAGRAM: @CULTURA.GOB.CL CENTRO DE EXTENSIÓN PALACIO PEREIRA: +56229979475 EMAIL: PALACIO.PEREIRA@CULTURA.GOB.CL FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "palacio-pereira-sede-del-ministerio-de-las-culturas",
@@ -4278,7 +4808,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : HUÉRFANOS 1515 (ESQUINA SAN MARTÍN), SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTOS : 1872 (LUCIEN HÉNAULT) / 2011-2021 (RESTAURACIÓN: CECILIA PUGA, PAULA VELASCO Y ALBERTO MOLETTO). CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1981). CÓMO LLEGAR : METRO SANTA ANA (LÍNEAS 2 Y 5). HORARIOS / ACCESO ESPACIOS PÚBLICOS : PRIMER PISO ABIERTO DE LUNES A VIERNES (09:00 A 18:00 HRS) Y SÁBADOS (10:00 A 15:00 HRS). GASTRONOMÍA : CAFETERÍA LA HUÉRFANA EN EL CORAZÓN DEL CRUCERO RESTAURADO. CULTURA"
   },
   {
    "slug": "pallozzi",
@@ -4295,7 +4827,9 @@
    "website": "https://www.pallozzi.cl/",
    "instagram": "https://www.instagram.com/pallozzi.cl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56965265138"
+   "phone": "tel:+56965265138",
+   "locations": [],
+   "info": "DIRECCIÓN: AV. LARRAÍN 5941, LA REINA, SANTIAGO. WEB: WWW.PALLOZZI.CL INSTAGRAM: @PALLOZZI.CL HORARIO: CONSULTAR HORARIOS ACTUALIZADOS EN SU SITIO WEB. RESERVAS: A TRAVÉS DEL SITIO WEB O AL +56965265138 DATO DE INTERÉS: LA CARTA DE CÓCTELES, DISEÑADA POR JAVIER RÍOS, ES UNA ODA AL VIAJE Y HA SIDO RECONOCIDA COMO UNA DE LAS MÁS CREATIVAS DEL PAÍS."
   },
   {
    "slug": "parque-araucano-areas-verdes-vivas-y-ejemplares",
@@ -4314,7 +4848,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/parquearaucano/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PRESIDENTE RIESCO 5877, LAS CONDES. INSTAGRAM: @PARQUEARAUCANO HORARIOS: LUNES A DOMINGO DE 06:00 A 21:00HRS. FOTOGRAFÍAS: AUGUSTO DOMINGUEZ PARA IMAGEN PAÍS"
   },
   {
    "slug": "parque-bicentenario-de-cerrillos-el-ex-aerodromo",
@@ -4332,7 +4868,9 @@
    "website": "https://PARQUEMET.CL",
    "instagram": "https://www.instagram.com/parquemetminvu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PEDRO AGUIRRE CERDA 6100. WEB: WWW.PARQUEMET.CL INSTAGRAM: @PARQUEMETMINVU HORARIOS: MARTES A DOMINGO Y FERIADOS, 6:00 A 20:30 HRS. FOTOGRAFÍAS: PARQUE METROPOLITANO."
   },
   {
    "slug": "parque-bicentenario-vitacura-paisajismo-de-excelencia",
@@ -4352,7 +4890,9 @@
    "website": "https://vitacura.cl/",
    "instagram": "https://www.instagram.com/parquebicentenario?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56222402200"
+   "phone": "tel:+56222402200",
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA BICENTENARIO 3236, VITACURA. WEB: WWW.VITACURA.CL INSTAGRAM: @PARQUEBICENTENARIO HORARIOS: LUNES A DOMINGO: 08:00 A 20:00 HRS. EMAIL: ATENCIONALVECINO@VITACURA.CL FOTOGRAFÍAS: JUAN ERNESTO JAEGER PARA IMAGEN PAÍS, SERNATUR PARA IMAGEN PAÍS, MARÍA JOSE PEDRAZA PARA IMAGEN PAÍS"
   },
   {
    "slug": "parque-de-la-familia-una-ribera-reaprovechada",
@@ -4370,7 +4910,9 @@
    "website": "https://parquemet.cl/",
    "instagram": "https://www.instagram.com/parquemetminvu/?hl=es",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: COSTANERA SUR N°3201, QUINTA NORMAL. INSTAGRAM: @PARQUEMETMINVU HORARIOS: MARTES A DOMINGO 6:00 A 19:00 HRS. (CERRADO LOS LUNES). FOTOGRAFÍAS: @FOTOSAEREAS"
   },
   {
    "slug": "parque-de-las-esculturas-un-espacio-que-fusiona-arte-y-paisaje",
@@ -4389,7 +4931,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA SANTA MARÍA, ENTRE PEDRO DE VALDIVIA Y NUEVA DE LYON, PROVIDENCIA, SANTIAGO. HORARIOS: ABIERTO TODOS LOS DÍAS INVIERNO: 08:00 A 19:00 HRS. VERANO: 08:00 A 20:00 HRS."
   },
   {
    "slug": "parque-guay-guay",
@@ -4405,7 +4949,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.PARQUEGUAYGUAY.CL INSTAGRAM: @PARQUEGUAYGUAY"
   },
   {
    "slug": "parque-la-hondonada-multifuncional-y-verde",
@@ -4421,7 +4967,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PRESIDENTE ADOLFO LÓPEZ MATEOS 1501, LO ESPEJO. HORARIO: MARTES A DOMINGO, DE 06:00 A 20:30 HRS. CÓMO LLEGAR: DESDE METRO EL PARRÓN (L2) Y CONEXIÓN CON BUS 329."
   },
   {
    "slug": "parque-mapocho-rio-la-integracion-del-rio-al-tejido-urbano",
@@ -4439,7 +4987,9 @@
    "website": "https://PARQUEMET.CL",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA COSTANERA SUR 2596, QUINTA NORMAL, DESDE METRO QUINTA NORMAL (L5). WEB: WWW.PARQUEMET.CL HORARIO: MARTES A DOMINGO DE 06:00 A 20:30 HRS. GRATUITO ."
   },
   {
    "slug": "parque-metropolitano-sur-cerro-chena-los-miradores-del-sur-que-democratizan-la-ciudad",
@@ -4454,7 +5004,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "UBICACIÓN : CERRO CHENA, SAN BERNARDO"
   },
   {
    "slug": "parque-ohiggins-la-sede-de-las-fiestas-patrias",
@@ -4472,7 +5024,9 @@
    "website": "https://MUNISTGO.CL",
    "instagram": "https://www.instagram.com/munistgo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56223867720"
+   "phone": "tel:+56223867720",
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA VIEL, ENTRE CALLES TUPPER Y RONDIZZONI, SANTIAGO. WEB: WWW.MUNISTGO.CL INSTAGRAM: @MUNISTGO.CL HORARIOS : MARTES A DOMINGO, 7:00 A 20:00 HRS. TELÉFONO: +56223867720 EMAIL: SANTIAGO@MUNISTGO.CL FOTOGRAFÍAS: GUY WENBORNE PARA IMAGEN PAÍS"
   },
   {
    "slug": "parque-penalolen-un-pulmon-para-la-comuna",
@@ -4488,7 +5042,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA JOSÉ ARRIETA 7659, PEÑALOLÉN. HORARIO: MARTES A DOMINGO, DE 06:00 A 20:30 HRS. CÓMO LLEGAR: DESDE METRO TOBALABA (L6) Y CONEXIÓN CON BUS 418."
   },
   {
    "slug": "parque-pier-dubois-de-vertedero-a-parque-urbano",
@@ -4504,7 +5060,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: CLOTARIO BLEST, ESQUINA PRESIDENTE SALVADOR ALLENDE, PEDRO AGUIRRE CERDA. HORARIO: MARTES A DOMINGO, DE 06:00 A 20:30. CÓMO LLEGAR: DESDE METRO ESTACIÓN PEDRO AGUIRRE CERDA (L6)."
   },
   {
    "slug": "parque-quinta-normal-concentracion-de-museos",
@@ -4522,7 +5080,9 @@
    "website": "https://www.santiagoturismo.cl/parque-quinta-normal/?utm_source=chatgpt.com",
    "instagram": "https://www.instagram.com/MUNISTGO",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. MATUCANA 520, SANTIAGO, REGIÓN METROPOLITANA WEB: WWW.SANTIAGOTURISMO.CL INSTAGRAM: @MUNISTGO​ HORARIO : MARTES A DOMINGO: 7:30–8:30 HRS. LUNES: CERRADO. FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS, MARÍA JOSÉ PEDRAZA PARA IMAGEN PAÍS"
   },
   {
    "slug": "parque-san-alberto-hurtado-escenario-de-grandes-eventos",
@@ -4543,7 +5103,9 @@
    "website": "https://PARQUESANALBERTOHURTADO.CL",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA FRANCISCO BILBAO 8105, LAS CONDES, LA REINA. WEB: WWW.PARQUESANALBERTOHURTADO.CL HORARIO: MARTES A DOMINGO Y FESTIVOS. DE 8:30 A 19:00 HRS. LUNES CERRADO. FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "parque-santa-monica-siete-hectareas-de-calma-en-el-corazon-de-recoleta",
@@ -4558,7 +5120,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : RECOLETA, SANTIAGO. CERCANO A METRO ZAPADORES, LÍNEA 2. HORARIO : MARTES A DOMINGO Y FESTIVOS, 06:00 A 19:00 HRS. ENTRADA : GRATUITA. ACCESIBILIDAD : ACCESO HABILITADO PARA SILLAS DE RUEDAS. MASCOTAS : BIENVENIDAS. SITIO WEB : WWW.PARQUEMET.CL"
   },
   {
    "slug": "parque-titanium-un-gran-jardin-urbano",
@@ -4576,7 +5140,9 @@
    "website": "https://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-1.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-2.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-3.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-4.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-5.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-6.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-7.webp",
    "instagram": null,
    "reservation": null,
-   "phone": "tel:27102730"
+   "phone": "tel:27102730",
+   "locations": [],
+   "info": "DIRECCIÓN: PARQUE TITANIUM, AV. COSTANERA SUR 2710-2730, LAS CONDES."
   },
   {
    "slug": "parque-violeta-parra-un-homenaje-vivo",
@@ -4592,7 +5158,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PRESIDENTE ADOLFO LÓPEZ MATEOS 1501, LO ESPEJO. HORARIO : MARTES A DOMINGO, DE 06:00 A 20:30 HRS.. CÓMO LLEGAR : DESDE METRO EL PARRÓN (L2) Y CONEXIÓN CON BUS 329."
   },
   {
    "slug": "parqueadero-bicentenario-de-la-infancia-dedicado-a-los-mas-pequenos",
@@ -4611,7 +5179,9 @@
    "website": "https://parquemet.cl/",
    "instagram": "https://www.instagram.com/parquemetminvu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PERÚ 1001, RECOLETA. WEB: WWW.PARQUEMET.CL INSTAGRAM: @PARQUEMETMINVU HORARIO: MARTES A DOMINGO, 6:00 A 19:00 HRS. FOTOGRAFÍAS: @FOTOSAEREAS"
   },
   {
    "slug": "parqueadero-inundable-victor-jara-humedal-artificial",
@@ -4629,7 +5199,9 @@
    "website": "https://parquevictorjara.cl/",
    "instagram": "https://www.instagram.com/FOTOSAEREAS",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : SIERRA BELLA Nº 2808, SAN JOAQUÍN. WEB: WWW.PARQUEVICTORJARA.CL HORARIOS: MARTES A DOMINGO DE 08:00 A 19:00 HRS. FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "parqueadero-metropolitano-un-versatil-pulmon-verde",
@@ -4645,7 +5217,9 @@
    "website": "https://PARQUEMET.CL",
    "instagram": "https://www.instagram.com/parquemetminvu/",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: PIO NONO 450, RECOLETA. WEB: PARQUEMET.CL INSTAGRAM: @PARQUEMETMINVU PEATONES: LUNES A DOMINGO Y FESTIVOS DE 06:00 – 19:00 HRS. CICLISTAS: LUNES A VIERNES DE 06:00 – 19:00 HRS. FINES DE SEMANA Y FESTIVOS: 06:00 -13:30 HRS. FOTOGRAFÍAS: GUY WENBORNE PARA IMAGEN PAÍS, MARÍA JOSÉ PEDRAZA PARA IMAGEN PAÍS, GONZALO ZUÑIGA PARA @FOTOSAEREAS Y SERNATUR."
   },
   {
    "slug": "patonejo-cafe-y-bakery-de-barrio",
@@ -4660,7 +5234,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : VILLASECA 439 (AL PASO) Y HAMBURGO 1818 (CON MESITAS), ÑUÑOA. INSTAGRAM : @PATONEJO.CL HORARIO : MARTES A SÁBADO, DE 08:30 A 20:00 HRS. (INCLUYE FERIADOS). DATO DE INTERÉS : EL DISEÑO DEL LOCAL INCORPORA BALDOSAS CÓRDOVA TRADICIONALES, BUSCANDO RESPETAR LA ESTÉTICA DE LAS CASAS CLÁSICAS DEL BARRIO."
   },
   {
    "slug": "pausa-cafeteria-un-refugio-de-origen-sureno-en-una-casona-de-1900",
@@ -4675,7 +5251,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : SANTA ISABEL 0122 (A PASOS DEL METRO SANTA ISABEL), PROVIDENCIA. INSTAGRAM : @PAUSACAFETERIACL HORARIO : LUNES A VIERNES, DE 07:30 A 21:00 HRS. SÁBADO, DE 09:30 A 15:00 HRS. DATO DE INTERÉS : LA CAFETERÍA OCUPA UNA CASONA DE PRINCIPIOS DE SIGLO QUE MANTIENE SUS ELEMENTOS ORIGINALES Y FUNCIONA COMO UN OASIS ACÚSTICO AL INTERIOR DE LA GALERÍA."
   },
   {
    "slug": "persa-bio-bio-reflejo-de-la-idiosincrasia-chilena",
@@ -4691,7 +5269,9 @@
    "website": "https://PERSA-BIOBIO.COM",
    "instagram": "https://www.instagram.com/SANTIAGOADICTO",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: A PASOS DE METRO FRANKLIN. WEB: PERSA-BIOBIO.COM HORARIOS: SÁBADOS, DOMINGOS Y FESTIVOS. EL FUNCIONAMIENTO ÓPTIMO ES DESDE LAS 11:00 A LAS 16:00HRS. PERO DEPENDE DE CADA LOCAL Y GALPÓN. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "piegari-el-preciso-arte-de-la-comida-italiana",
@@ -4708,7 +5288,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB : WWW.PIEGARI.CL INSTAGRAM : @PIEGARI.RISTORANTE DIRECCIÓN : AVDA. NUEVA COSTANERA 4092, VITACURA, SANTIAGO TELÉFONO : +56 9 3453 7621"
   },
   {
    "slug": "pinsa-superfoods-wellness-superfoods-comunidad-deportiva-y-tecnica-italiana",
@@ -4723,7 +5305,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : CANDELARIA GOYENECHEA 3868, LOCAL 4, VITACURA. INSTAGRAM : @PINSA.WELLNESS HORARIO : LUN A MIÉ, 09:00 A 17:00 HRS. JUE A VIE, 09:00 A 19:00 HRS. SÁB A DOM, 10:00 A 19:00 HRS. DATO DE INTERÉS : SU MASA DE 72 HORAS DE FERMENTACIÓN UTILIZA UNA MEZCLA DE TRIGO, ARROZ Y SOYA, RESULTANDO EN UNA BASE CRUJIENTE Y ALTAMENTE DIGESTIVA."
   },
   {
    "slug": "piscina-escolar-de-la-universidad-de-chile",
@@ -4738,7 +5322,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA SANTA MARÍA 983, INDEPENDENCIA. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1929 / LUCIANO KULCZEWSKI GARCÍA. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (2016) E INMUEBLE DE CONSERVACIÓN HISTÓRICA. CÓMO LLEGAR : METRO CAL Y CANTO (LÍNEA 2 Y 3). ACCESO USO DEPORTIVO PARA LA COMUNIDAD UNIVERSITARIA Y PÚBLICO GENERAL (PREVIO PAGO DE ARANCEL). FACHADAS VISIBLES DESDE LA VÍA PÚBLICA 24/7. FOTOGRAFÍAS : GENTILEZA DEL CONSEJO DE MONUMENTOS NACIONALES (CMN)."
   },
   {
    "slug": "piso-uno-sofisticacion-en-formato-izakaya",
@@ -4755,7 +5341,9 @@
    "website": "https://www.pisounorestaurant.cl/",
    "instagram": "https://www.instagram.com/pisounorestaurant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56977676324"
+   "phone": "tel:+56977676324",
+   "locations": [],
+   "info": "DIRECCIÓN: SANTA MAGDALENA 116, PROVIDENCIA, SANTIAGO. WEB: WWW.PISOUNORESTAURANT.CL INSTAGRAM: @PISOUNORESTAURANT HORARIO: VARIABLE; SE RECOMIENDA CONFIRMAR DIRECTAMENTE. LA COCINA PERMANECE ABIERTA HASTA TARDE. RESERVAS: ALTAMENTE RECOMENDADAS, ESPECIALMENTE PARA CENAS. TELÉFONO : +56958633542 DATO DE INTERÉS: SU TRANSFORMACIÓN DESPUÉS DE MEDIANOCHE, DE RESTAURANTE A CLUB, LO CONVIERTE EN UNO DE LOS ESPACIOS MÁS VERSÁTILES Y SOFISTICADOS DE LA CAPITAL."
   },
   {
    "slug": "plantme",
@@ -4770,7 +5358,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.PLANTME.CL INSTAGRAM: @PLANTME.CL DIRECCIÓN: GENERAL O'BRIEN 2244, VITACURA HORARIO: LUNES A VIERNES DE 10:00 A 19:00 HRS. SÁBADO Y DOMINGO DE 10:00 A 16:00 HRS."
   },
   {
    "slug": "plaza-de-armas-nucleo-fundacional",
@@ -4786,7 +5376,9 @@
    "website": "https://MUNISTGO.CL",
    "instagram": "https://www.instagram.com/munistgo/",
    "reservation": null,
-   "phone": "tel:+56988195842"
+   "phone": "tel:+56988195842",
+   "locations": [],
+   "info": "DIRECCIÓN: ENTRE ROSAS, 21 DE MAYO, MONJITAS Y MERCED. WEB: MUNISTGO.CL INSTAGRAM: @MUNISTGO HORARIOS: ABIERTO 24 HRS. TELÉFONO: +56988195842 FOTOGRAFÍAS: MARÍA JOSÉ PEDRAZA Y GUY WENBORNE PARA IMAGEN PAÍS, GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "plaza-gabriela-mistral-cerro-san-cristobal-la-plaza-de-todas-las-generaciones",
@@ -4805,7 +5397,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @PARQUEMETMINVU"
   },
   {
    "slug": "portacafe-recorrer-y-vivir-la-ciudad-a-traves-del-cafe",
@@ -4820,7 +5414,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIONES MERCED : MERCED 158, SANTIAGO (FORESTAL). TAJAMAR : AV. PROVIDENCIA 1100, PROVIDENCIA. MONEDA : MORANDÉ 83, SANTIAGO. PERSA : VÍCTOR MANUEL 2220, SANTIAGO. INSTAGRAM : @PORTACAFE HORARIO MERCED : LUNES A VIERNES, DE 08:00 A 20:30 HRS. SÁBADO Y DOMINGO, DE 09:00 A 20:00 HRS. DATO DE INTERÉS : SUS UBICACIONES ESTÁN PENSADAS COMO HITOS ARQUITECTÓNICOS. LA SEDE DE MERCED CONECTA DOS CALLES Y OFRECE VISTAS DIRECTAS AL PARQUE FORESTAL."
   },
   {
    "slug": "posada-del-corregidor",
@@ -4835,7 +5431,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : ESMERALDA 749 (ESQUINA CORREGIDOR ZAÑARTU), SANTIAGO. ÉPOCA DE CONSTRUCCIÓN : FINALES DEL SIGLO XVIII. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (1970). CÓMO LLEGAR : METRO PLAZA DE ARMAS (LÍNEAS 3 Y 5) O METRO CAL Y CANTO (LÍNEAS 2 Y 3). HORARIOS / ACCESO MARTES A SÁBADO DE 10:00 A 13:30 HRS Y DE 14:30 A 17:30 HRS. ACCESO GRATUITO. FOTOGRAFÍAS : GENTILEZA DEL CONSEJO DE MONUMENTOS NACIONALES (CMN)."
   },
   {
    "slug": "prima-bar",
@@ -4853,7 +5451,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ALONSO DE CÓRDOVA 4355, VITACURA. INSTAGRAM: @PRIMA.BAR HORARIO: MARTES A JUEVES: 18:00 - 00:00 HRS. VIERNES Y SÁBADO: 18:00 - 01:00 HRS. RESERVAS: A TRAVÉS DE SU SITIO WEB O REDES SOCIALES. DATO DE INTERÉS: POSEE UNA DE LAS COLECCIONES DE VINILOS MÁS SELECTAS DE LA CIUDAD, CON UN DJ SET QUE ES PARTE FUNDAMENTAL DEL CONCEPTO DEL LUGAR. FOTOGRAFÍAS: CAROLINA VARGAS."
   },
   {
    "slug": "pristino-comfort-food-de-mantel-largo",
@@ -4870,7 +5470,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/pristinorestaurante?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56974776093"
+   "phone": "tel:+56974776093",
+   "locations": [],
+   "info": "\"tel:+56968437146\" DIRECCIÓN: DIRECCIÓN: EL COIHUE 3807, VITACURA, SANTIAGO.. INSTAGRAM: @PRISTINORESTAURANTE HORARIO: LUNES 19:00 A 23:30 HRS. MARTES A SÁBADO 12:30 A 23:30 HRS. DOM 12:30 A 16:30 HRS. RESERVAS: A TRAVÉS DE LOS TELÉFONOS +56974776093 Y +56968437146 DATO DE INTERÉS: LA APERTURA DE PRÍSTINO ES EL PROYECTO MÁS PERSONAL DEL CHEF CLAUDIO ÚBEDA, QUIEN INVOLUCRÓ A SU FAMILIA EN EL DISEÑO DEL MENÚ Y LA CREACIÓN DEL ESPACIO."
   },
   {
    "slug": "pueblito-los-dominicos-artesania-de-todo-chile",
@@ -4886,7 +5488,9 @@
    "website": "https://CULTURALLASCONDES.CL",
    "instagram": "https://www.instagram.com/CENTROLOSDOMINICOSLUNES",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA APOQUINDO 9085, LAS CONDES. WEB: CULTURALLASCONDES.CL INSTAGRAM: @CENTROLOSDOMINICOSLUNES HORARIOS: LUNES A DOMINGO DE 10:30 A 20:00 HRS. FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "puelo-cafe-identidad-surena-y-brunch-de-autor",
@@ -4901,7 +5505,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : LAS CATALPAS 1522, VITACURA. INSTAGRAM : @PUELOCAFE HORARIO : LUNES, 08:00 A 15:30 HRS. MAR A VIE, 08:00 A 21:30 HRS. SÁBADO, 09:00 A 21:30 HRS. DOMINGO, 09:00 A 15:30 HRS. DATO DE INTERÉS : SU PROPUESTA DE BRUNCH HA SIDO RECONOCIDA COMO UNA DE LAS MEJORES DE LA CIUDAD, DESTACANDO POR EL USO DE MATERIAS PRIMAS ORGÁNICAS Y UNA ELABORACIÓN ARTESANAL DIARIA."
   },
   {
    "slug": "puelo-coffee-roasters-tueste-de-origen-y-diseno-de-clase-mundial",
@@ -4916,7 +5522,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. VITACURA 3535, LOCAL 1, VITACURA. INSTAGRAM : @PUELOCOFFEEROASTERS HORARIO : LUNES A VIERNES, DE 08:00 A 20:00. SÁBADO, DE 08:30 A 20:00 HRS. DATO DE INTERÉS : GALARDONADO CON EL SCA COFFEE DESIGN AWARDS 2025, RECONOCIENDO SU LOCAL COMO UN REFERENTE GLOBAL EN DISEÑO Y ARQUITECTURA RELACIONADA CON EL CAFÉ."
   },
   {
    "slug": "puente-cafe-cafe-literatura-y-vida-comunitaria-en-el-zocalo-de-matucana",
@@ -4931,7 +5539,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : MATUCANA 151 (ZÓCALO BIBLIOTECA DE SANTIAGO), SANTIAGO. INSTAGRAM : @PUENTE.CAFE HORARIO : MARTES A VIERNES, 11:00 A 19:00. SÁBADO Y DOMINGO, 11:30 A 17:00 HRS. DATO DE INTERÉS : EL ESPACIO SE CARACTERIZA POR UNA AGENDA ACTIVA DE TALLERES GRATUITOS Y CLUBES DE LECTURA QUE SE INTEGRAN CON LA PROGRAMACIÓN CULTURAL DE LA BIBLIOTECA."
   },
   {
    "slug": "pulperia-santa-elvira-una-joya-de-matta-sur",
@@ -4949,7 +5559,9 @@
    "website": "https://pulperiasantaelvira.com/",
    "instagram": "https://instagram.com/pulperia.santa.elvira",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: STA. ELVIRA 475, SANTIAGO, REGIÓN METROPOLITANA, CHILE. WEB: WWW.PULPERIASANTAELVIRA.COM INSTAGRAM: @PULPERIA.SANTA.ELVIRA HORARIO: MARTES A SÁBADO, 19:30 - 22:30 HRS. RESERVAS: A TRAVÉS DEL SITIO WEB. DATO DE INTERÉS: EL RESTAURANTE OPERA EN UNA ANTIGUA CASONA PATRIMONIAL DEL BARRIO MATTA, UNA ZONA DE GRAN VALOR ARQUITECTÓNICO E HISTÓRICO EN LA CAPITAL CHILENA."
   },
   {
    "slug": "purapampa-oficio-textil-contemporaneo-desde-chile",
@@ -4965,7 +5577,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB : WWW.PURAPAMPA.CL INSTAGRAM : @PURAPAMPACHILE VENTA ONLINE : ENVÍOS A TODO CHILE. DATO DE INTERÉS : CADA TEMPORADA INCLUYE PRENDAS TEJIDAS A MANO EN TALLERES DE COMUNIDADES AYMARA DEL NORTE DE CHILE. ESTA COLABORACIÓN NO SOLO RESCATA SABERES TEXTILES ANCESTRALES, SINO QUE TAMBIÉN FORTALECE LA ECONOMÍA LOCAL Y LAS REDES DE CUIDADO TERRITORIAL."
   },
   {
    "slug": "quererte-cafe-con-carino-y-lindos-detalles",
@@ -4980,7 +5594,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "WEB : WWW.QUERERTE.CL INSTAGRAM : @CAFETERIAQUERERTE SUCURSALES EN SANTIAGO LAS CONDES : CRISTÓBAL COLÓN, DEL INCA Y SEBASTIÁN ELCANO. SAN CARLOS DE APOQUINDO. VITACURA. LOS TRAPENSES. PRÓXIMAMENTE : LA REINA."
   },
   {
    "slug": "quinoa-siempre-fresquisimo-y-de-temporada",
@@ -4997,7 +5613,9 @@
    "website": "http://www.quinoarestaurante.cl/",
    "instagram": "https://www.instagram.com/quinoarest",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: LUIS PASTEUR 5393, VITACURA, REGIÓN METROPOLITANA. WEB: WWW.QUINOARESTAURANTE.CL INSTAGRAM: @QUINOAREST HORARIO: LUNES A VIERNES DE 8:00 A 22:30 HRS; SÁBADO Y DOMINGO DE 9:00 A 16:30 HRS (HORARIO CONTINUO). RESERVAS: SE RECOMIENDA RESERVAR, ESPECIALMENTE PARA EL ALMUERZO. DATO DE INTERÉS: QUINOA ES UN RESTAURANTE DE GESTIÓN FAMILIAR Y LA CONTINUACIÓN NATURAL DE EL HUERTO, EL PRIMER RESTAURANTE VEGETARIANO DE SANTIAGO"
   },
   {
    "slug": "raval",
@@ -5014,7 +5632,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.ELRAVAL.CL INSTAGRAM: @RAVAL.SCL DIRECCIÓN: ALONSO DE CÓRDOVA 3884, VITACURA HORARIO: MARTES Y MIÉRCOLE S DE 13:00 A 01:00 HRS. COCINA : 13:00 A 17:00 / 18:00 A 23:00 HRS. BARRA : HASTA 00:00 HRS. JUEVES, VIERNES Y SÁBADO DE 13:00 A 01:30 HRS. COCINA : 13:00 A 17:00 / 18:00 A 23:00 HRS. BARRA : HASTA 00:30 HRS. DOMINGO DE 13:00 A 18:00 HRS. COCINA : HASTA 16:30 HRS. BARRA : HASTA 17:00 HRS. RESERVAS: CON RESERVAS Y TAMBIÉN POR ORDEN DE LLEGADA. DATO DE INTERÉS: COCINA A LA BRASA, "
   },
   {
    "slug": "rebelde-bakery-coffee-cafe-y-panaderia-artesanal-en-el-corazon-del-mut",
@@ -5029,7 +5649,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AV. APOQUINDO 2770, PISO 3, NIVEL JARDÍN, MERCADO URBANO TOBALABA (MUT), LAS CONDES, SANTIAGO. INSTAGRAM : @REBELDE.BAKERY HORARIOS LUNES A VIERNES : 09:00 A 21:00 HRS. SÁBADO : 10:00 A 21:00 HRS. DOMINGO : 10:00 A 20:00 HRS."
   },
   {
    "slug": "retrovision-desde-2008-es-mas-que-anteojos",
@@ -5044,7 +5666,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: RETROVISION.CL NSTAGRAM: @RETROVISION_ DIRECCIÓN CASA MATRIZ: AV. PROVIDENCIA 2124, LOCAL 9B, GALERÍA DRUGSTORE PROVIDENCIA (A PASOS DEL METRO LOS LEONES). HORARIO: LUNES A VIERNES, DE 11:00 A 19:00 HORAS. SÁBADOS, DE 11:00 A 15:30 HORAS."
   },
   {
    "slug": "reveler",
@@ -5061,7 +5685,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.REVELER.CL INSTAGRAM: @REVELER.CL DIRECCIÓN: PAUL HARRIS 10521, SANTIAGO HORARIO: LUNES A VIERNES DE 9:00 A 18:30 HRS. SÁBADO DE 9:30 A 18:30 HRS. DOMINGO DE 10:00 A 15:00 HRS."
   },
   {
    "slug": "ri-co-hifi-alta-fidelidad-cocteleria-diseno-y-vida-de-barrio",
@@ -5078,7 +5704,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @R.ICO.HIFI & @RI.CO.RECORDS DIRECCIÓN : UNIDAD VECINAL PROVIDENCIA, PROVIDENCIA, SANTIAGO HORARIO : CONSULTA DIRECTAMENTE EN SUS REDES SOCIALES PARA SUS SESIONES DE ESCUCHA Y HORARIOS DE APERTURA RESERVAS : A TRAVÉS DE SUS CANALES OFICIALES EN REDES SOCIALES DATO DE INTERÉS: TODO EL ESPACIO FUE DISEÑADO EN FUNCIÓN DE LA ACÚSTICA; INCLUSO LA BARRA EVITA EL USO DE LICUADORAS O MAQUINARIA ELECTRÓNICA PARA NO GENERAR RUIDO DE FONDO NI INTERFERIR CON LAS FRECUENCIAS MUSICALES"
   },
   {
    "slug": "rivoli-ristorante-lo-mejor-de-roma-y-del-lazio",
@@ -5095,7 +5723,9 @@
    "website": "http://rivoli.cl/",
    "instagram": "https://www.instagram.com/rivolicl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": "tel:+56222317969"
+   "phone": "tel:+56222317969",
+   "locations": [],
+   "info": "DIRECCIÓN: NUEVA DE LYON 79, LOCAL 10, PROVIDENCIA, SANTIAGO. WEB: WWW.RIVOLI.CL INSTAGRAM: @RIVOLICL HORARIO: DE LUNES A DOMINGO DESDE LAS 12:00 HRS. RESERVAS: AL TELÉFONO +56222317969 (NO DISPONE DE SISTEMA DE RESERVAS ONLINE) DATO DE INTERÉS: EL CHEF Y DUEÑO MASSIMO FUNARI ELABORA PERSONALMENTE LA MAYORÍA DE LOS INGREDIENTES QUE UTILIZA EN SUS PLATOS, INCLUYENDO QUESOS, PAN Y VEGETALES."
   },
   {
    "slug": "rubaiyat-santiago-icono-de-la-parrilla-brasilena",
@@ -5112,7 +5742,9 @@
    "website": "http://www.gruporubaiyat.com/",
    "instagram": "https://www.instagram.com/rubaiyat_chile",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. NUEVA COSTANERA 4031, VITACURA, SANTIAGO. WEB: WWW.GRUPORUBAIYAT.COM INSTAGRAM: @RUBAIYAT_CHILE HORARIO: LUNES A JUEVES 12:30 A 16:30 - 19.00 A 22:30 HRS. VIERNES Y SÁBADOS 12:30 A 16:30 - 19.00 A 23.00 HRS. DOMINGOS 12:30 A 16:30 HRS. RESERVAS: A TRAVÉS DE SU SITIO WEB OFICIAL O DE PLATAFORMAS COMO RESY. SE RECOMIENDA RESERVAR CON ANTICIPACIÓN. DATO DE INTERÉS: EL RESTAURANTE IMPORTA LAS CARNES DE SU PROPIA HACIENDA EN BRASIL, ASEGURANDO UN CONTROL COMPLETO DESDE LA CRÍA DEL GANA"
   },
   {
    "slug": "sala-gasco-regalo-para-santiago",
@@ -5128,7 +5760,9 @@
    "website": "http://www.fundaciongasco.cl/",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: SANTO DOMINGO 1061 (METRO PLAZA DE ARMAS) WEB: WWW.FUNDACIONGASCO.CL HORARIOS : LUNES A VIERNES, 10:00 A 17:00 HRS."
   },
   {
    "slug": "santa-cafeina",
@@ -5143,7 +5777,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.SANTACAFEINA.CL INSTAGRAM: @SANTA.CAFEINA DIRECCIÓN: AV. PROVIDENCIA 2471, PROVIDENCIA HORARIO: LUNES A VIERNES DE 10:00 A 20:00 HORAS; SÁBADO DE 10:00 A 17:00 HORAS"
   },
   {
    "slug": "savia-asia-en-todo-su-esplendor",
@@ -5160,7 +5796,9 @@
    "website": "http://www.saviabar.cl/",
    "instagram": "https://www.instagram.com/saviabar_cl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: DIRECCIÓN: ALONSO DE CÓRDOVA 3080, VITACURA, SANTIAGO. WEB: WWW.SAVIABAR.CL INSTAGRAM: @SAVIABAR_CL HORARIO: NO DISPONIBLE EN LÍNEA (SE RECOMIENDA CONSULTAR SUS REDES SOCIALES). RESERVAS: A TRAVÉS DE COVERMANAGER, ACCESIBLE DESDE SU SITIO WEB. DATO DE INTERÉS: LA CHEF CATALINA REBOLLEDO, FORMADA EN LA COCINA FRANCESA, FUSIONA SUS CONOCIMIENTOS CON LAS TÉCNICAS Y SABORES ASIÁTICOS, CREANDO PLATOS QUE YA SON ICÓNICOS, COMO SU FAMOSO KATSU SANDO."
   },
   {
    "slug": "sede-nacional-del-colegio-de-arquitectos-de-chile",
@@ -5175,7 +5813,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : AVENIDA LIBERTADOR BERNARDO O’HIGGINS 115, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1920 / LUCIANO KULCZEWSKI GARCÍA. CATEGORÍA DE MONUMENTO: MONUMENTO HISTÓRICO (2010). CÓMO LLEGAR : METRO BAQUEDANO (LÍNEAS 1 Y 5) O METRO UNIVERSIDAD CATÓLICA (LÍNEA 1). HORARIOS / ACCESO • GREMIO : SEDE ADMINISTRATIVA DE LUNES A VIERNES. • PLANTA COMERCIAL : ACCESO LIBRE A LIBROS ODISEA Y CAFÉ ODISEA EN HORARIOS COMERCIALES EXTENDIDOS (INCLUYENDO SÁBADOS). • CULTURA : PROTAGONISTA DEL DÍA DE LOS"
   },
   {
    "slug": "siam-thai",
@@ -5192,7 +5832,9 @@
    "website": "http://www.siamthai.cl/",
    "instagram": "https://www.instagram.com/siamthaichile?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. ITALIA 1139, PROVIDENCIA. WEB: WWW.SIAMTHAI.CL INSTAGRAM: @SIAMTHAI.CL HORARIO: LUNES A JUEVES DE 18:30 A 00:00 HRS. VIERNES DE 13:30 A 01:30 HRS. SÁBADO DE 13:00 A 00:00 HRS. DOMINGO DE 13:00 A 17:00 HRS. RESERVAS: SE RECOMIENDA ENCARECIDAMENTE. DATO DE INTERÉS: ANTERIORMENTE LA COCTELERÍA SE INSPIRABA EN LAS CARTAS DEL TAROT; ACTUALMENTE SE BASA EN EL CONCEPTO DE “PIEDRAS PRECIOSAS”"
   },
   {
    "slug": "siete-negronis",
@@ -5209,7 +5851,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @SIETENEGRONIS DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: ELEVADO, REFINADO Y CASUAL, PERFECTO PARA CITAS O SESIONES EXTENDIDAS EN LA BARRA."
   },
   {
    "slug": "singular-coffee-dia-a-dia-en-busca-de-la-maxima-calidad",
@@ -5224,7 +5868,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @SINGULARCOFFEEROASTERS BARRIO ITALIA ( TOSTADURÍA ): GIRARDI 1569, ÑUÑOA LASTARRIA : MERCED 295-A, SANTIAGO PROVIDENCIA ( SUECIA ): SUECIA 161, PROVIDENCIA PROVIDENCIA ( LOS LEONES ): AV. LOS LEONES 1969, PROVIDENCIA VITACURA / LAS CONDES : AV. LAS CONDES 11700, LOCAL 102-A"
   },
   {
    "slug": "somoszen-economia-circular-ocupando-el-patrimonio",
@@ -5239,7 +5885,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : BANDERA 620, OFICINA 311, SANTIAGO CENTRO. INSTAGRAM : @SOMOSZENCAFETERIA HORARIO : LUNES A VIERNES, DE 08:30 A 20:00 HRS. SÁBADO, DE 10:00 A 20:00 HRS. DATO DE INTERÉS : EL ESPACIO FUNCIONA BAJO UN MODELO DE ECONOMÍA CIRCULAR, COLABORANDO EXCLUSIVAMENTE CON PYMES Y ARTESANOS LOCALES PARA SU OPERACIÓN Y DISEÑO."
   },
   {
    "slug": "taller-nube-un-laboratorio-creativo-para-todas-las-edades-en-el-parque-padre-hurtado",
@@ -5255,7 +5903,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : PARQUE PADRE HURTADO, AV. FRANCISCO BILBAO 8105, LA REINA. WEB : WWW.NUBELAB.CL INSTAGRAM : @NUBELAB.CL HORARIO : LUNES A VIERNES, DE 09:30 A 17:00 HRS. (PREVIA INSCRIPCIÓN). CORREO ELECTRONICO : HOLA@NUBELAB.CL"
   },
   {
    "slug": "tanaka-la-fusion-redefinida",
@@ -5273,7 +5923,9 @@
    "website": "http://www.tanaka.cl/",
    "instagram": "https://www.instagram.com/tanakafusion?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AV. EL RODEO 13032, LO BARNECHEA, Y AV. ALONSO DE CÓRDOVA 4248, VITACURA. WEB: WWW.TANAKA.CL INSTAGRAM: @TANAKAFUSION HORARIO: ALMUERZO: MARTES A DOMINGO, DE 13:00 A 16:00 HRS. / CENA: MARTES A SÁBADO, DE 18:00 A 23:45 HRS. RESERVAS: MUY RECOMENDADAS. SE PUEDEN HACER A TRAVÉS DE SU SITIO WEB. DATO DE INTERÉS: SUELEN OFRECER DESCUENTOS CON TARJETAS DE BANCOS COMO BANCO DE CHILE Y BANCO BICE, HACIENDO QUE LA EXPERIENCIA DE LUJO SEA MÁS ACCESIBLE"
   },
   {
    "slug": "tapas-y-birra",
@@ -5290,7 +5942,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @TAPASYBIRRA DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: DINÁMICO, CASUAL Y MEDITERRÁNEO, RECOMENDADO PARA COMPARTIR EN GRUPO O SALIDAS DE FIN DE SEMANA."
   },
   {
    "slug": "teatro-c-la-noche-de-vitacura-que-nacio-de-un-cine-y-un-homenaje",
@@ -5305,7 +5959,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @TEATROC.CL UBICACIÓN : CENTRO COMERCIAL PLAZA LO CASTILLO, VITACURA"
   },
   {
    "slug": "teatro-huemul",
@@ -5320,7 +5976,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : BÍO BÍO 1367, BARRIO HUEMUL, SANTIAGO. AÑO DE CONSTRUCCIÓN / ARQUITECTO : 1914–1918 / RICARDO LARRAÍN BRAVO. CATEGORÍA DE MONUMENTO : MONUMENTO HISTÓRICO (2016) E INSERTO EN ZONA DE CONSERVACIÓN HISTÓRICA. CÓMO LLEGAR : METRO BÍO BÍO (LÍNEA 6) O METRO FRANKLIN (LÍNEAS 2 Y 6). HORARIOS / ACCESO • CULTURA : FUNCIONA COMO CENTRO DE EVENTOS, CONCIERTOS Y ACTIVIDADES VECINALES SEGÚN CARTELERA. • BIBLIOTECA : EN EL SECTOR FUNCIONA UNA BIBLIOTECA VECINAL ABIERTA DE LUNES A VIERNES DE 16:00 "
   },
   {
    "slug": "teatro-municipal-la-gran-obra-de-brunet-de-baines",
@@ -5336,7 +5994,9 @@
    "website": "https://MUNICIPAL.CL",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AGUSTINAS 794, SANTIAGO. WEB: WWW.MUNICIPAL.CL INSTAGRAM : @MUNICIPALDESANTIAGO"
   },
   {
    "slug": "templo-bahai-arquitectura-que-emociona",
@@ -5352,7 +6012,9 @@
    "website": "https://BAHAI.CL",
    "instagram": "https://www.instagram.com/TEMPLOBAHAI",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: DIAGONAL LAS TORRES 2000, PEÑALOLÉN. WEB: BAHAI.CL INSTAGRAM: @TEMPLOBAHAI HORARIOS : ABIERTO DE MARTES A DOMINGO, DE 9:00 A 18:00 HRS. FOTOGRAFÍAS: MARÍA JOSÉ PEDRAZA"
   },
   {
    "slug": "templo-votivo-de-maipu-emblema-de-la-independencia",
@@ -5368,7 +6030,9 @@
    "website": "https://SANTUARIOS.CL",
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: EL CARMEN 1751, MAIPÚ WEB: SANTUARIOS.CL HORARIO : ABIERTO TODOS LOS DÍAS. HORARIO MISAS LUNES 19:00 HRS. MARTES A SÁBADO 12:00 Y 19:00 HRS. DOMINGOS 10:00, 12:00, 17:00 Y 19:00 HRS. CORREO ELCTRÓNICO: CONTACTO@SANTUARIONACIONAL.CL FOTOGRAFÍAS: JUAN MARTINEZ"
   },
   {
    "slug": "tencha-matcheria-un-rincon-de-kioto-en-el-corazon-de-barrio-italia",
@@ -5383,7 +6047,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @TENCHA.MATCHERIA DIRECCIÓN : CONDELL 1574, LOCAL 51, BARRIO ITALIA, ÑUÑOA HORARIO : MARTES A DOMINGO: 9:00 A 21:00 HRS"
   },
   {
    "slug": "the-elephant-coffee-experiencia-distintiva",
@@ -5401,7 +6067,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @THEELEPHANTCOFFEECHILE UBICACIÓN : NAPOLEÓN 2868, LAS CONDES. HORARIOS : LUNES A VIERNES DE 7:30 A 19:30 HRS. SÁBADOS Y DOMINGOS DE 9:00 A 19:30 HRS. TERRAZA PET FRIENDLY."
   },
   {
    "slug": "the-loft",
@@ -5418,7 +6086,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "SITIO WEB: WWW.THELOFTROOM.CL INSTAGRAM: @THELOFTSANTIAGO DIRECCIÓN: AV. APOQUINDO 2739, 5.º PISO, MUT, LAS CONDES"
   },
   {
    "slug": "the-singular",
@@ -5435,7 +6105,9 @@
    "website": "https://WWW.THESINGULAR.COM/SANTIAGO",
    "instagram": "@THESINGULARHOTELS",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: MERCED 294, BARRIO LASTARRIA, SANTIAGO, CHILE. WEB: WWW.THESINGULAR.COM/SANTIAGO INSTAGRAM: @THESINGULARHOTELS HORARIO: RESTAURANTE: LUNES A SÁBADO, ALMUERZO Y CENA. ROOFTOP BAR: MARTES A SÁBADO, DESDE LAS 18:00 HRS. RESERVAS : A TRAVÉS DE SU SITIO WEB O VÍA TELEFÓNICA. DATO DE INTERÉS : THE SINGULAR SANTIAGO FUE EL PRIMER HOTEL DE LA MARCA EN ABRIR EN LA CAPITAL, TRAS EL ÉXITO DE SU HOMÓLOGO EN LA PATAGONIA."
   },
   {
    "slug": "torre-costanera-center-la-mas-alta-de-sudamerica",
@@ -5451,7 +6123,9 @@
    "website": "https://OFFICEHUBCOSTANERA.CL",
    "instagram": "https://www.instagram.com/OFFICEHUBCOSTANERA",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: ANDRÉS BELLO 2457, PROVIDENCIA. WEB: OFFICEHUBCOSTANERA.CL INSTAGRAM: @OFFICEHUBCOSTANERA HORARIOS : SKY COSTANERA LUNES A DOMINGO, DE 10:00 A 22:00 HRS. FOTOGRAFÍAS: MARÍA JOSÉ PEDRAZA AND GUY WENBORNE FOR IMAGEN PAÍS"
   },
   {
    "slug": "torre-entel-una-nueva-era-de-las-telecomunicaciones",
@@ -5467,7 +6141,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/FOTOSAEREAS",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA LIBERTADOR BERNARDO O’HIGGINS (ALAMEDA) ESQUINA AMUNÁTEGUI, SANTIAGO CENTRO, CHILE. INSTAGRAM: @ENTEL FOTOGRAFÍAS: GONZALO ZUÑIGA PARA @FOTOSAEREAS"
   },
   {
    "slug": "torres-de-san-borja-utopia-lecorbusiana",
@@ -5483,7 +6159,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: AVENIDA LIBERTADOR BERNARDO O’HIGGINS 240, SANTIAGO. FOTOGRAFÍAS: FELIPE RESTREPO ACOSTA"
   },
   {
    "slug": "tralkan-sabores-chilenos-y-cafe-de-autor-en-el-edificio-ariztia",
@@ -5498,7 +6176,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN : NUEVA YORK 52, LOCAL 3, SANTIAGO CENTRO. INSTAGRAM : @TRALKAN.CAFETERIA HORARIO : LUNES A VIERNES, DE 08:00 A 19:30 HRS. DATO DE INTERÉS : SE UBICA EN EL EMBLEMÁTICO EDIFICIO ARIZTÍA, EL PRIMER RASCACIELOS DE CHILE, CONSTRUIDO EN 1921 POR EL ARQUITECTO ALBERTO CRUZ MONTT."
   },
   {
    "slug": "trama-cafe",
@@ -5513,7 +6193,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @TRAMACAFE.NUNOA DIRECCIÓN: DIAGONAL ORIENTE 5569, ÑUÑOA HORARIO: LUNES A VIERNES 09:00 A 19:00 HRS. SÁBADO 10:00-20:00 HRS. (DOMINGO CERRADO) DATO DE INTERÉS: SUS FUNDADORES SON EXDEPORTISTAS DE ALTO RENDIMIENTO; DESTACAN SU KUCHEN DE FRAMBUESA Y SU REPOSTERÍA ESTACIONAL QUE INCLUYE SOPAIPILLAS Y CALZONES ROTOS CASEROS"
   },
   {
    "slug": "unidad-vecinal-portales-referente-modernista",
@@ -5529,7 +6211,9 @@
    "website": null,
    "instagram": "https://www.instagram.com/SANTIAGOADICTO",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: EL BELLOTO, LAS SOPHORAS, EL ARRAYÁN, LAS ENCINAS, AV. PORTALES Y GENERAL VELÁSQUEZ; ESTACIÓN CENTRAL. INSTAGRAM: @SANTIAGOADICTO FOTOGRAFÍAS: @SANTIAGOADICTO"
   },
   {
    "slug": "verde-sazon-la-revolucion-vegetal",
@@ -5546,7 +6230,9 @@
    "website": "http://www.verdesazon.cl/",
    "instagram": "https://www.instagram.com/verdesazonchile?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: MIGUEL CLARO 1873, PROVIDENCIA, SANTIAGO. WEB: WWW.VERDESAZON.CL INSTAGRAM: @VERDESAZONCHILE HORARIO: LUNES A SÁBADO, DE 14:00 A 22:00 HRS. RESERVAS: RECOMENDADAS A TRAVÉS DE SU SITIO WEB. DATO DE INTERÉS: EL RESTAURANTE FUE FINALISTA DE LOS PRESTIGIOSOS PREMIOS DE DISEÑO “BUILDING OF THE YEAR 2023” POR SU INNOVADORA ARQUITECTURA INTERIOR"
   },
   {
    "slug": "via-cafetera-cafe-buena-onda-comida-arte-local-y-mas",
@@ -5561,7 +6247,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM : @VIACAFETERA UBICACIÓN : JOSÉ ANTONIO SOFFIA 2747, PROVIDENCIA HORARIO : LUNES A VIERNES DE 08:00 A 19:30 HORAS; SÁBADO DE 09:00 A 15:00 HORAS; DOMINGO CERRADO; FESTIVOS, CONFIRMAR POR REDES SOCIALES PROPUESTA : CAFÉ DE ESPECIALIDAD, GASTRONOMÍA ARTESANAL, ARTE LOCAL Y EL MERCADITO COLABORATIVO"
   },
   {
    "slug": "villa-presidente-frei-hito-de-la-vivienda-social",
@@ -5579,7 +6267,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: SECTOR ENTRE AV. IRARRÁZABAL, AV. RAMÓN CRUZ, AV. DUBLÉ ALMEYDA Y AV. ALCALDE JORGE MONCKEBERG"
   },
   {
    "slug": "vina-santa-rita-casona-de-verano-convertida-en-hotel",
@@ -5595,7 +6285,9 @@
    "website": "https://SANTARITA.COM",
    "instagram": "https://www.instagram.com/SANTARITAWINES",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: CAMINO PADRE HURTADO 695, BUIN. WEB: SANTARITA.COM INSTAGRAM: @SANTARITAWINES"
   },
   {
    "slug": "vinacasas-del-bosque",
@@ -5611,7 +6303,9 @@
    "website": "https://CASASDELBOSQUE.CL",
    "instagram": "https://www.instagram.com/CASASDELBOSQUE",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: HIJUELA Nº 2 EX FUNDO SANTA ROSA, CASABLANCA. WEB: WWW.CASASDELBOSQUE.CL INSTAGRAM: @CASASDELBOSQUE HORARIOS: DEPENDEN DE CADA EXPERIENCIA. FOTOGRAFÍAS: DREAMSCOMETOUR.COM"
   },
   {
    "slug": "yum-cha-comer-y-beber-con-te",
@@ -5629,7 +6323,9 @@
    "website": "https://WWW.YUMCHA.CL",
    "instagram": "https://www.instagram.com/YUMCHACL",
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "DIRECCIÓN: LA HERRADURA 2722, PROVIDENCIA, SANTIAGO. WEB: WWW.YUMCHA.CL INSTAGRAM: @YUMCHACL HORARIO: MARTES - SÁBADO 18:30 - 21:00 HRS. RESERVAS: IMPRESCINDIBLES A TRAVÉS DE SU SITIO WEB. DATO DE INTERÉS: EL RESTAURANTE SE LIMITA A UN REDUCIDO NÚMERO DE COMENSALES POR TURNO PARA ASEGURAR UNA EXPERIENCIA PERSONALIZADA Y DE INTERACCIÓN CON EL CHEF."
   },
   {
    "slug": "zacarias",
@@ -5646,7 +6342,9 @@
    "website": null,
    "instagram": null,
    "reservation": null,
-   "phone": null
+   "phone": null,
+   "locations": [],
+   "info": "INSTAGRAM: @ZACARIASCOCINACHILENA DIRECCIÓN: CONSTITUCIÓN 145, TERRAZAS SAN CRISTÓBAL, PROVIDENCIA PERFIL: PATRIMONIAL, CONTEMPORÁNEO Y ENTRAÑABLE, IDEAL PARA ALMUERZOS TRADICIONALES O LARGAS TARDES DE CHILEAN FUENTE DE SODA."
   }
  ]
 }
