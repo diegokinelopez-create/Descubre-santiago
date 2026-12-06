@@ -83,27 +83,6 @@
    "or": "pub"
   },
   {
-   "t": "Podcast La Hora del Museo del Museo Histórico Nacional",
-   "c": "Santiago",
-   "d": "2026-01-02",
-   "d2": "2026-12-31",
-   "h": "12:00",
-   "l": "Lugar por confirmar",
-   "g": false,
-   "k": "cul",
-   "tp": "Exposición",
-   "o": "Museo Histórico Nacional",
-   "u": "https://www.mhn.gob.cl/cartelera/podcast-la-hora-del-museo-del-museo-historico-nacional",
-   "v": "partial",
-   "n": "Falta confirmar lugar en la fuente oficial.",
-   "src": [
-    "web:mhn.gob.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "dda9e39da3",
-   "or": "pub"
-  },
-  {
    "t": "Me lo contó un pajarito",
    "c": "Santiago",
    "d": "2026-05-14",
@@ -121,26 +100,6 @@
    ],
    "chk": "2026-12-06",
    "id": "d3c99f5076",
-   "or": "pub"
-  },
-  {
-   "t": "Muestra “Vertebrados, Anatomía–Evolución–Extinción” en el Museo Nacional de Historia Natural",
-   "c": "Quinta Normal",
-   "d": "2026-06-16",
-   "d2": "2026-12-31",
-   "h": "10:00",
-   "l": "Museo Nacional de Historia Natural, Parque Quinta Normal, Santiago, Región Metropolitana",
-   "g": true,
-   "k": "cul",
-   "tp": "Exposición",
-   "o": "Disfruta Santiago",
-   "u": "https://disfrutasantiago.cl/events/muestra-vertebrados-anatomia-evolucion-extincion/",
-   "v": "verified",
-   "src": [
-    "web:disfrutasantiago.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "d7eb989f15",
    "or": "pub"
   },
   {
@@ -332,7 +291,7 @@
    "g": true,
    "k": "fam",
    "o": "Corporación Cultural de La Reina",
-   "u": "http://www.culturalareina.cl/",
+   "u": "https://www.culturalareina.cl/",
    "d2": "2026-12-19",
    "tp": "Taller",
    "id": "7d8add6d9b",
@@ -1064,7 +1023,7 @@
    "or": "show"
   },
   {
-   "t": "CHOCOLATE NIGHT",
+   "t": "Chocolate Night",
    "c": "Recoleta",
    "d": "2026-12-07",
    "d2": "2026-12-08",
@@ -1085,7 +1044,7 @@
    "or": "show"
   },
   {
-   "t": "PIEDRA NEGRA",
+   "t": "Piedra Negra",
    "c": "Recoleta",
    "d": "2026-12-07",
    "d2": "2026-12-08",
@@ -1346,7 +1305,7 @@
    "t": "Taller Tradición en la mesa: recetas navideñas",
    "c": "Lo Barnechea",
    "d": "2026-12-09",
-   "h": "",
+   "h": "Horario por confirmar",
    "l": "Av. Lo Barnechea 1200",
    "g": null,
    "k": "food",
@@ -1892,7 +1851,7 @@
    "or": "show"
   },
   {
-   "t": "THE WAILERS",
+   "t": "THE Wailers",
    "c": "Recoleta",
    "d": "2026-12-10",
    "d2": "2026-12-11",
@@ -2101,7 +2060,7 @@
    "g": true,
    "k": "cul",
    "o": "Corporación Cultural de La Reina",
-   "u": "http://www.culturalareina.cl/",
+   "u": "https://www.culturalareina.cl/",
    "d2": "2026-12-13",
    "tp": "Feria de diseño",
    "id": "2c0108a41a",
@@ -2245,7 +2204,7 @@
    "or": "muni"
   },
   {
-   "t": "BENJA VALENCIA",
+   "t": "Benja Valencia",
    "c": "Recoleta",
    "d": "2026-12-11",
    "d2": "2026-12-12",
@@ -2284,7 +2243,7 @@
    "or": "show"
   },
   {
-   "t": "NOCHE DE ENTIERRO",
+   "t": "Noche de Entierro",
    "c": "Recoleta",
    "d": "2026-12-11",
    "d2": "2026-12-12",
@@ -2485,7 +2444,7 @@
    "t": "Navidad en concierto",
    "c": "Las Condes",
    "d": "2026-12-12",
-   "h": "",
+   "h": "Horario por confirmar",
    "l": "Los Dominicos",
    "g": false,
    "k": "cul",
@@ -2501,7 +2460,7 @@
    "t": "Festival Yerba Loca",
    "c": "Lo Barnechea",
    "d": "2026-12-12",
-   "h": "",
+   "h": "Horario por confirmar",
    "l": "Cuatro Vientos 13553",
    "g": null,
    "k": "fam",
@@ -2757,7 +2716,7 @@
    "or": "show"
   },
   {
-   "t": "CHOCOLATE SÁBADO",
+   "t": "Chocolate Sábado",
    "c": "Recoleta",
    "d": "2026-12-12",
    "d2": "2026-12-13",
@@ -2967,7 +2926,7 @@
    "or": "muni"
   },
   {
-   "t": "COMPETENCIA CORTOS INTERNACIONALES II | SHFF 2026",
+   "t": "Competencia Cortos Internacionales II | SHFF 2026",
    "c": "Santiago",
    "d": "2026-12-13",
    "h": "12:00",
@@ -3416,7 +3375,7 @@
    "or": "show"
   },
   {
-   "t": "CHOCOLATE JUEVES",
+   "t": "Chocolate Jueves",
    "c": "Recoleta",
    "d": "2026-12-17",
    "d2": "2026-12-18",
@@ -3437,7 +3396,7 @@
    "or": "show"
   },
   {
-   "t": "LA VIDA FESTIVAL",
+   "t": "La VIDA Festival",
    "c": "Recoleta",
    "d": "2026-12-17",
    "d2": "2026-12-18",
@@ -3645,7 +3604,7 @@
    "or": "show"
   },
   {
-   "t": "YO QUIERO BAILAR",
+   "t": "YO Quiero Bailar",
    "c": "Recoleta",
    "d": "2026-12-18",
    "d2": "2026-12-19",
@@ -3941,7 +3900,7 @@
    "or": "muni"
   },
   {
-   "t": "CHOCOLATE NIGHT",
+   "t": "Chocolate Night",
    "c": "Recoleta",
    "d": "2026-12-19",
    "d2": "2026-12-20",
@@ -4274,7 +4233,7 @@
    "or": "pub"
   },
   {
-   "t": "AFTER XMAS",
+   "t": "After XMAS",
    "c": "Recoleta",
    "d": "2026-12-25",
    "d2": "2026-12-26",
@@ -4314,7 +4273,7 @@
    "or": "show"
   },
   {
-   "t": "CHOCOLATE SÁBADO",
+   "t": "Chocolate Sábado",
    "c": "Recoleta",
    "d": "2026-12-26",
    "d2": "2026-12-27",
@@ -4335,7 +4294,7 @@
    "or": "show"
   },
   {
-   "t": "JULIUS POPPER",
+   "t": "Julius Popper",
    "c": "Recoleta",
    "d": "2026-12-26",
    "d2": "2026-12-27",
@@ -4518,7 +4477,7 @@
    "or": "pub"
   },
   {
-   "t": "AÑO NUEVO EN CHOCOLATE",
+   "t": "AÑO Nuevo en Chocolate",
    "c": "Recoleta",
    "d": "2026-12-31",
    "d2": "2027-01-01",
@@ -4602,7 +4561,7 @@
    "or": "show"
   },
   {
-   "t": "EL CALA",
+   "t": "El CALA",
    "c": "Ñuñoa",
    "d": "2027-01-07",
    "d2": "2027-01-09",
@@ -4626,7 +4585,7 @@
    "or": "show"
   },
   {
-   "t": "LA OMISION DE LA FAMILIA COLEMAN",
+   "t": "La Omision de la Familia Coleman",
    "c": "Las Condes",
    "d": "2027-01-08",
    "d2": "2027-01-10",
@@ -4650,7 +4609,7 @@
    "or": "show"
   },
   {
-   "t": "JOE VASCONCELLOS",
+   "t": "JOE Vasconcellos",
    "c": "Recoleta",
    "d": "2027-01-08",
    "d2": "2027-01-09",
@@ -4727,7 +4686,7 @@
    "or": "show"
   },
   {
-   "t": "ROBOT: ECOS NEURODIVERGENTES",
+   "t": "Robot: ECOS Neurodivergentes",
    "c": "Ñuñoa",
    "d": "2027-01-14",
    "d2": "2027-01-16",
@@ -4906,7 +4865,7 @@
    "or": "show"
   },
   {
-   "t": "SIN ANILLO - MAGIC MIKE",
+   "t": "SIN Anillo - Magic MIKE",
    "c": "Recoleta",
    "d": "2027-01-28",
    "d2": "2027-01-29",

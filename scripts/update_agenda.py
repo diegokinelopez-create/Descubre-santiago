@@ -308,8 +308,28 @@ def tribe_events(origin, src, today):
     return out
 
 
+SMALLW = {"de", "del", "la", "las", "los", "y", "en", "el", "a", "al", "con", "por", "para", "e", "o", "u"}
+
+
+def nice_title(t):
+    """TÍTULOS EN MAYÚSCULAS -> Títulos legibles (las siglas cortas se mantienen)."""
+    letters = [c for c in t if c.isalpha()]
+    if len(letters) < 6 or sum(c.isupper() for c in letters) / len(letters) < 0.85:
+        return t
+    out = []
+    for i, w in enumerate(t.split(" ")):
+        lw = w.lower()
+        if len(w) <= 4 and w.isalpha() and w.isupper() and w not in ("LA", "EL", "LOS", "LAS", "DE", "DEL", "Y", "EN", "CON", "POR", "UN", "UNA", "MI", "TU", "SU", "AL"):
+            out.append(w)                      # siglas: GAM, MAC, SCD, UC
+        elif lw in SMALLW and i:
+            out.append(lw)
+        else:
+            out.append(lw[:1].upper() + lw[1:])
+    return " ".join(out)
+
+
 def build(title, start, end, venue, addr, price, url, desc, src, today, cancelled=False, all_day=False):
-    t = clean(title, 140)
+    t = nice_title(clean(title, 140))
     d = pdate(start)
     if not t or not d:
         return None
