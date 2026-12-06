@@ -1012,6 +1012,22 @@
    "or": "muni"
   },
   {
+   "t": "Mercado LTO",
+   "c": "Providencia",
+   "d": "2026-12-07",
+   "d2": "2026-12-31",
+   "h": "Lunes a sábado, 11:00 a 20:00",
+   "l": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
+   "g": true,
+   "k": "shop",
+   "tp": "Mercado o bazar",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Funciona de lunes a sábado; la municipalidad no indica fecha de término.",
+   "id": "d48d8b86cc"
+  },
+  {
    "t": "Mercado a un metro",
    "c": "Providencia",
    "d": "2026-12-07",
@@ -1164,21 +1180,6 @@
    "chk": "2026-12-06",
    "id": "0151baa4a6",
    "or": "show"
-  },
-  {
-   "t": "Mercado LTO",
-   "c": "Providencia",
-   "d": "2026-12-07",
-   "d2": "2026-12-31",
-   "h": "Lunes a sábado, 11:00 a 20:00",
-   "l": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
-   "g": true,
-   "k": "shop",
-   "tp": "Mercado o bazar",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "v": "partial",
-   "n": "Funciona de lunes a sábado; la municipalidad no indica fecha de término."
   },
   {
    "t": "Inauguración de la Feria Navideña de Independencia",
@@ -2651,6 +2652,22 @@
    "or": "muni"
   },
   {
+   "t": "Feria Mercado Drugstore",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "d2": "2026-12-26",
+   "h": "Sábados, 10:00 a 17:00",
+   "l": "Andrés Fuenzalida entre Av. Providencia y Av. Andrés Bello",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Solo los sábados (12, 19 y 26 de diciembre).",
+   "id": "46a6250e65"
+  },
+  {
    "t": "Feria «Navidad hecha a mano»",
    "c": "Providencia",
    "d": "2026-12-12",
@@ -2720,6 +2737,21 @@
    "tp": "Feria",
    "id": "b0c03fd1d5",
    "or": "muni"
+  },
+  {
+   "t": "Salsa con Geppi",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "19:30",
+   "l": "Club Providencia",
+   "g": false,
+   "k": "out",
+   "tp": "Fiesta y vida nocturna",
+   "o": "Club Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Precio no publicado; revisa en Club Providencia.",
+   "id": "e14edcfe17"
   },
   {
    "t": "Torneo relámpago juvenil de tenis de mesa y ajedrez",
@@ -2951,35 +2983,6 @@
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
    "id": "d7d8d6291f",
    "or": "muni"
-  },
-  {
-   "t": "Feria Mercado Drugstore",
-   "c": "Providencia",
-   "d": "2026-12-12",
-   "d2": "2026-12-26",
-   "h": "Sábados, 10:00 a 17:00",
-   "l": "Andrés Fuenzalida entre Av. Providencia y Av. Andrés Bello",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria de emprendimiento",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "v": "partial",
-   "n": "Solo los sábados (12, 19 y 26 de diciembre)."
-  },
-  {
-   "t": "Salsa con Geppi",
-   "c": "Providencia",
-   "d": "2026-12-12",
-   "h": "19:30",
-   "l": "Club Providencia",
-   "g": false,
-   "k": "out",
-   "tp": "Fiesta y vida nocturna",
-   "o": "Club Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "v": "partial",
-   "n": "Precio no publicado; revisa en Club Providencia."
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -3237,6 +3240,20 @@
    "or": "muni"
   },
   {
+   "t": "Inauguración de «La Casita», Oficina de Juventud",
+   "c": "Providencia",
+   "d": "2026-12-16",
+   "h": "18:00–21:00",
+   "l": "Marchant Pereira 859",
+   "g": true,
+   "k": "free",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "verified",
+   "id": "733105f12f"
+  },
+  {
    "t": "Yerko Puchento en Casa Comedia",
    "c": "Providencia",
    "d": "2026-12-16",
@@ -3397,19 +3414,6 @@
    "or": "muni"
   },
   {
-   "t": "Inauguración de «La Casita», Oficina de Juventud",
-   "c": "Providencia",
-   "d": "2026-12-16",
-   "h": "18:00–21:00",
-   "l": "Marchant Pereira 859",
-   "g": true,
-   "k": "free",
-   "tp": "Actividad municipal",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "v": "verified"
-  },
-  {
    "t": "Caravana navideña por los barrios",
    "c": "La Florida",
    "d": "2026-12-17",
@@ -3456,6 +3460,36 @@
    "chk": "2026-12-06",
    "id": "1900f351c9",
    "or": "show"
+  },
+  {
+   "t": "Transmisión de la ópera «Carmen»",
+   "c": "Providencia",
+   "d": "2026-12-17",
+   "h": "19:00",
+   "l": "Teatro Oriente, Av. Pedro de Valdivia 099",
+   "g": false,
+   "k": "cul",
+   "tp": "Cine",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Precio no publicado. 30% de descuento con Tarjeta Vecino y 60% con Tarjeta Vecino Mayor.",
+   "id": "aa7dc61531"
+  },
+  {
+   "t": "Tributo a Luis Miguel: especial de Navidad",
+   "c": "Providencia",
+   "d": "2026-12-17",
+   "h": "19:30",
+   "l": "Club Providencia",
+   "g": false,
+   "k": "out",
+   "tp": "Música en vivo",
+   "o": "Club Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Precio no publicado; revisa en Club Providencia.",
+   "id": "8b76668c2b"
   },
   {
    "t": "Chocolate Jueves",
@@ -3586,34 +3620,6 @@
    "chk": "2026-12-06",
    "id": "cf213866a1",
    "or": "muni"
-  },
-  {
-   "t": "Transmisión de la ópera «Carmen»",
-   "c": "Providencia",
-   "d": "2026-12-17",
-   "h": "19:00",
-   "l": "Teatro Oriente, Av. Pedro de Valdivia 099",
-   "g": false,
-   "k": "cul",
-   "tp": "Cine",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "v": "partial",
-   "n": "Precio no publicado. 30% de descuento con Tarjeta Vecino y 60% con Tarjeta Vecino Mayor."
-  },
-  {
-   "t": "Tributo a Luis Miguel: especial de Navidad",
-   "c": "Providencia",
-   "d": "2026-12-17",
-   "h": "19:30",
-   "l": "Club Providencia",
-   "g": false,
-   "k": "out",
-   "tp": "Música en vivo",
-   "o": "Club Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "v": "partial",
-   "n": "Precio no publicado; revisa en Club Providencia."
   },
   {
    "t": "Ballet «Sueño de una noche de verano»",
@@ -3980,6 +3986,22 @@
    "or": "muni"
   },
   {
+   "t": "Safari colectivo: feria de diseño en los parques",
+   "c": "Providencia",
+   "d": "2026-12-19",
+   "d2": "2026-12-20",
+   "h": "11:00–19:00",
+   "l": "Parque Inés de Suárez y Parque Balmaceda",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de diseño",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "verified",
+   "n": "Entrada liberada; los productos tienen su precio.",
+   "id": "95133fb24d"
+  },
+  {
    "t": "Encendido de luces y Concierto de Navidad con la Orquesta Sinfónica Juvenil",
    "c": "Puente Alto",
    "d": "2026-12-19",
@@ -4137,21 +4159,6 @@
    "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/",
    "id": "f36e10e450",
    "or": "muni"
-  },
-  {
-   "t": "Safari colectivo: feria de diseño en los parques",
-   "c": "Providencia",
-   "d": "2026-12-19",
-   "d2": "2026-12-20",
-   "h": "11:00–19:00",
-   "l": "Parque Inés de Suárez y Parque Balmaceda",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria de diseño",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "v": "verified",
-   "n": "Entrada liberada; los productos tienen su precio."
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -5163,6 +5170,25 @@
    "id": "ef4d739abb"
   },
   {
+   "t": "Genetics en Teatro Municipal de Santiago",
+   "c": "Santiago",
+   "d": "2027-03-06",
+   "h": "20:00",
+   "l": "Teatro Municipal de Santiago, Agustinas 794, Santiago Centro",
+   "g": false,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/genetics-2027?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-06",
+   "id": "e2032d1b3d"
+  },
+  {
    "t": "Piazzolla Eterno",
    "c": "Las Condes",
    "d": "2027-03-10",
@@ -5181,6 +5207,25 @@
    "chk": "2026-12-06",
    "id": "fba377110d",
    "or": "show"
+  },
+  {
+   "t": "Peter Hook & The Light en Teatro Coliseo",
+   "c": "Santiago",
+   "d": "2027-03-11",
+   "h": "21:00",
+   "l": "Teatro Coliseo, Nataniel Cox 59, Santiago Centro",
+   "g": false,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/peter-hook-the-light-teatro-coliseo?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-06",
+   "id": "621a3a559e"
   }
  ]
 }
