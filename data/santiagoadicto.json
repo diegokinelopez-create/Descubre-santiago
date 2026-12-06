@@ -1,0 +1,5652 @@
+{
+ "fuente": "santiagoadicto.cl",
+ "total": 349,
+ "items": [
+  {
+   "slug": "99",
+   "url": "https://www.santiagoadicto.cl/99",
+   "name": "99",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "ALONSO DE CÓRDOVA 4355, DENTRO DE CV GALERÍA, VITACURA",
+   "hours": "ABIERTO DE MARTES A SÁBADO, CON UN ÚNICO SERVICIO DE CENA.",
+   "website": "https://99restaurante.com/",
+   "instagram": "https://www.instagram.com/99_restaurante",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "ac-kitchen-equilibrio-y-precision",
+   "url": "https://www.santiagoadicto.cl/ac-kitchen-equilibrio-y-precision",
+   "name": "AC KITCHEN",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia",
+    "Vitacura"
+   ],
+   "address": "AVENIDA VITACURA 130, PROVIDENCIA.",
+   "hours": "Almuerzo: 12:30  a 15:30  y cena: 19:00  a 23:00.",
+   "website": "https://www.marriott.com/es/dining/restaurant-bar/sclac-ac-hotel-santiago-cenco-costanera/6636311-ac-kitchen.mi",
+   "instagram": "https://www.instagram.com/acstgocencocostanera?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "ambrosia-restaurante-bistro-dos-versiones-de-un-gran-concepto",
+   "url": "https://www.santiagoadicto.cl/ambrosia-restaurante-bistro-dos-versiones-de-un-gran-concepto",
+   "name": "AMBROSÍA RESTAURANTE & BISTRÓ",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes",
+    "Vitacura"
+   ],
+   "address": "PAMPLONA 78, VITACURA",
+   "hours": "ALMUERZO: LUNES A DOMINGO, 13:00–15:30 HRS\nCENA: LUNES A SÁBADO, 18:30–22:30 HRS",
+   "website": "http://www.ambrosia.cl/",
+   "instagram": "https://www.instagram.com/AMBROSIA_REST",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "anfiteatro-del-instituto-de-anatomia-monumento-nacional-y-cuna-de-la-anatomia-medica-en-chile",
+   "url": "https://www.santiagoadicto.cl/anfiteatro-del-instituto-de-anatomia-monumento-nacional-y-cuna-de-la-anatomia-medica-en-chile",
+   "name": "ANFITEATRO DEL INSTITUTO DE ANATOMÍA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "anima",
+   "url": "https://www.santiagoadicto.cl/anima",
+   "name": "ÁNIMA",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "aninat-galeria-casi-30-anos-proyectando-el-arte-chileno-al-mundo",
+   "url": "https://www.santiagoadicto.cl/aninat-galeria-casi-30-anos-proyectando-el-arte-chileno-al-mundo",
+   "name": "ANINAT GALERÍA",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "anitta-brett",
+   "url": "https://www.santiagoadicto.cl/anitta-brett",
+   "name": "ANITTA BRETT",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "arca-sabores-del-mundo-reunidos-en-vitacura",
+   "url": "https://www.santiagoadicto.cl/arca-sabores-del-mundo-reunidos-en-vitacura",
+   "name": "ARCA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "NUEVA COSTANERA 3986, VITACURA, SANTIAGO",
+   "hours": "Lunes 18:00 a 23:30 Martes a Sábado 13:00 A 01:30 Domingo de 13:00 a 17:30",
+   "website": "https://gour.media/grupo-arca/",
+   "instagram": "https://www.instagram.com/arca_cl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "artemisa",
+   "url": "https://www.santiagoadicto.cl/artemisa",
+   "name": "ARTEMISA",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": "TAJAMAR 287, LAS CONDES, REGIÓN METROPOLITANA, SANTIAGO",
+   "hours": "MARTES A SÁBADO: 11:00 – 01:00 HRS (COFFEE BAR Y COCKTAIL BAR) DOMINGO: 14:00 – 20:00 HRS",
+   "website": "https://artemisa-bar.cl/",
+   "instagram": "https://www.instagram.com/artemisa_cocktailbar?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "artemisa-coffee-cocktail-bar-barismo-de-alta-gama-y-tecnica-de-vanguardia",
+   "url": "https://www.santiagoadicto.cl/artemisa-coffee-cocktail-bar-barismo-de-alta-gama-y-tecnica-de-vanguardia",
+   "name": "ARTEMISA COFFEE COCKTAIL BAR",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "asilo-de-ancianos-de-la-congregacion-de-las-hermanitas-de-los-pobres",
+   "url": "https://www.santiagoadicto.cl/asilo-de-ancianos-de-la-congregacion-de-las-hermanitas-de-los-pobres",
+   "name": "ASILO DE ANCIANOS",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "aszu-cafe",
+   "url": "https://www.santiagoadicto.cl/aszu-cafe",
+   "name": "ASZU CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bar-enigma",
+   "url": "https://www.santiagoadicto.cl/bar-enigma",
+   "name": "BAR ENIGMA",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "CONSTITUCIÓN 182, PROVIDENCIA, SANTIAGO",
+   "hours": "Martes a jueves: 18:00–1:00 - Viernes y sábado: 18:00–2:00",
+   "website": "http://www.barenigma.cl/",
+   "instagram": "https://www.instagram.com/barenigmachile",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bar-la-providencia",
+   "url": "https://www.santiagoadicto.cl/bar-la-providencia",
+   "name": "BAR LA PROVIDENCIA",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Las Condes",
+    "Providencia"
+   ],
+   "address": "ISABEL LA CATÓLICA 3145, LAS CONDES, SANTIAGO",
+   "hours": "Lunes desde 18 hr Martes a Jueves: 13:30 a 00:30 Viernes y Sábados: 13:30 a 1:30",
+   "website": "http://www.barlaprovidencia.cl/",
+   "instagram": "https://www.instagram.com/barlaprovidencia?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barbazul-terrazas-san-cristobal",
+   "url": "https://www.santiagoadicto.cl/barbazul-terrazas-san-cristobal",
+   "name": "BARBAZUL TERRAZAS SAN CRISTÓBAL",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bardot",
+   "url": "https://www.santiagoadicto.cl/bardot",
+   "name": "BARDOT",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": "Costanera Sur 2730, Parque Titanium, Las Condes",
+   "hours": "Almuerzo: lunes a viernes a partir de las 12:30. After office: martes a sábado de 18:00 a 01:00. Fiesta: miércoles y jueves de 23:00 a 03:30. Viernes y sábado de 23:00 a 04:30.",
+   "website": "https://www.bardot.cl/",
+   "instagram": "https://www.instagram.com/bardoteatanddance?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barra-b-en-102-panaderia-experimentacion-tecnica-y-oficio-de-barrio-en-maipu",
+   "url": "https://www.santiagoadicto.cl/barra-b-en-102-panaderia-experimentacion-tecnica-y-oficio-de-barrio-en-maipu",
+   "name": "BARRA B EN 102 PANADERÍA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-alonso-de-cordova-gastronomia-y-comercio-exclusivo",
+   "url": "https://www.santiagoadicto.cl/barrio-alonso-de-cordova-gastronomia-y-comercio-exclusivo",
+   "name": "BARRIO ALONSO DE CÓRDOVA",
+   "categories": [
+    "BARRIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ALONSO DE CÓRDOVA, \nENTRE LAS AVENIDAS AMÉRICO VESPUCIO Y BICENTENARIO. ",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-bellavista-bohemia-y-cultura",
+   "url": "https://www.santiagoadicto.cl/barrio-bellavista-bohemia-y-cultura",
+   "name": "BARRIO BELLAVISTA",
+   "categories": [
+    "BARRIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "RIBERA NORTE DEL RÍO MAPOCHO, A LOS PIES DEL CERRO SAN CRISTÓBAL. ",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-el-golf-sanhattan",
+   "url": "https://www.santiagoadicto.cl/barrio-el-golf-sanhattan",
+   "name": "BARRIO EL GOLF",
+   "categories": [
+    "BARRIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ALREDEDORES DEL METRO EL GOLF. ",
+   "hours": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/FOTOSA",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-infante-identidad-en-formacion",
+   "url": "https://www.santiagoadicto.cl/barrio-infante-identidad-en-formacion",
+   "name": "BARRIO INFANTE",
+   "categories": [
+    "BARRIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "JOSÉ MANUEL INFANTE HACIA EL SUR.",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-italia-migracion-italiana",
+   "url": "https://www.santiagoadicto.cl/barrio-italia-migracion-italiana",
+   "name": "BARRIO ITALIA",
+   "categories": [
+    "BARRIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "TERRITORIO EXTENSO ENTRE LAS COMUNAS DE\nPROVIDENCIA Y ÑUÑOA, EN TORNO A LAS CALLES SANTA ISABEL Y AVENIDA ITALIA",
+   "hours": null,
+   "website": "https://BARRIOITALIACHILE.CL",
+   "instagram": "https://www.instagram.com/BARRIOITALIA.CHILE",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-paris-londres",
+   "url": "https://www.santiagoadicto.cl/barrio-paris-londres",
+   "name": "BARRIO PARÍS LONDRES",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-paris-londres-influencias-europeas",
+   "url": "https://www.santiagoadicto.cl/barrio-paris-londres-influencias-europeas",
+   "name": "BARRIO PARÍS LONDRES",
+   "categories": [
+    "BARRIOS"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "AVENIDA LIBERTADOR BERNARDO O’HIGGINS,\nA UN COSTADO DE LA IGLESIA Y CONVENTO DE SAN FRANCISCO. ",
+   "hours": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/BARRIO.PARISLONDRES",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-republica",
+   "url": "https://www.santiagoadicto.cl/barrio-republica",
+   "name": "BARRIO REPÚBLICA",
+   "categories": [
+    "BARRIOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-san-diego-un-clasico-al-sur-de-la-alameda",
+   "url": "https://www.santiagoadicto.cl/barrio-san-diego-un-clasico-al-sur-de-la-alameda",
+   "name": "BARRIO SAN DIEGO",
+   "categories": [
+    "BARRIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "barrio-yungay-raices-de-la-republica",
+   "url": "https://www.santiagoadicto.cl/barrio-yungay-raices-de-la-republica",
+   "name": "BARRIO YUNGAY",
+   "categories": [
+    "BARRIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "SECTOR NORPONIENTE DE SANTIAGO, ENTRE LAS CALLES MATUCANA Y RICARDO CUMMING",
+   "hours": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/BARRIO_YUNGAY",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bartolo",
+   "url": "https://www.santiagoadicto.cl/bartolo",
+   "name": "BARTOLO",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "basilica-del-salvador",
+   "url": "https://www.santiagoadicto.cl/basilica-del-salvador",
+   "name": "BASÍLICA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bassotto-cafe-un-cafe-de-especialidad-pet-friendly-como-punto-de-encuentro-en-las-condes",
+   "url": "https://www.santiagoadicto.cl/bassotto-cafe-un-cafe-de-especialidad-pet-friendly-como-punto-de-encuentro-en-las-condes",
+   "name": "BASSOTTO",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "beasty-butchers-fuente-carnicera-contemporanea",
+   "url": "https://www.santiagoadicto.cl/beasty-butchers-fuente-carnicera-contemporanea",
+   "name": "BEASTY BUTCHERS",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bellas-artes-lastarria-cultura-y-gastronomia-para-recorrer",
+   "url": "https://www.santiagoadicto.cl/bellas-artes-lastarria-cultura-y-gastronomia-para-recorrer",
+   "name": "BELLAS ARTES + LASTARRIA",
+   "categories": [
+    "BARRIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": "https://BARRIOBELLASARTES.CL",
+   "instagram": "https://www.instagram.com/BARRIOBELLASARTES.CL",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bene-bene-bakery-coffee-herencia-italo-americana-y-manufactura-diaria-en-el-centro-civico",
+   "url": "https://www.santiagoadicto.cl/bene-bene-bakery-coffee-herencia-italo-americana-y-manufactura-diaria-en-el-centro-civico",
+   "name": "BENE BENE - BAKERY & COFFEE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "biblioteca-nacional-de-chile",
+   "url": "https://www.santiagoadicto.cl/biblioteca-nacional-de-chile",
+   "name": "BIBLIOTECA NACIONAL",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "biblioteca-nacional-joya-santiaguina",
+   "url": "https://www.santiagoadicto.cl/biblioteca-nacional-joya-santiaguina",
+   "name": "BIBLIOTECA NACIONAL",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ALAMEDA 651 HORARIOS: LUNES A JUEVES: 9:15 A 18:00 VIERNES: 9:15 A 17:00",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "black-mamba-cultura-cafetera-de-melbourne-en-el-corazon-de-providencia",
+   "url": "https://www.santiagoadicto.cl/black-mamba-cultura-cafetera-de-melbourne-en-el-corazon-de-providencia",
+   "name": "BLACK MAMBA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bloclab",
+   "url": "https://www.santiagoadicto.cl/bloclab",
+   "name": "BLOCLAB",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bloody-mary-kitchen-bar",
+   "url": "https://www.santiagoadicto.cl/bloody-mary-kitchen-bar",
+   "name": "BLOODY MARY KITCHEN BAR",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "blue-bird-diseno-vinilo-y-cultura-cafetera",
+   "url": "https://www.santiagoadicto.cl/blue-bird-diseno-vinilo-y-cultura-cafetera",
+   "name": "BLUE BIRD",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "blue-jar-nunca-decepciona",
+   "url": "https://www.santiagoadicto.cl/blue-jar-nunca-decepciona",
+   "name": "BLUE JAR",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "PROFESORA AMANDA LABARCA 102, SANTIAGO",
+   "hours": "Martes a Sábado 17:00 a 24:00",
+   "website": "https://www.bluejar.cl/",
+   "instagram": "https://www.instagram.com/bluejar_restaurant",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bocanariz-la-vitrina-del-vino-chileno",
+   "url": "https://www.santiagoadicto.cl/bocanariz-la-vitrina-del-vino-chileno",
+   "name": "BOCANARIZ",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "JOSÉ VICTORINO LASTARRIA 276, SANTIAGO",
+   "hours": "Lunes a Miércoles: 12:00 – 22:30 Jueves y Viernes: 12:00 – 23:30 Sábado: 12:30 – 23:30 Domingo: 17:30 – 22:30",
+   "website": "http://www.bocanariz.cl/",
+   "instagram": "https://www.instagram.com/bocanariz_lastarria",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bolsa-de-comercio-de-santiago",
+   "url": "https://www.santiagoadicto.cl/bolsa-de-comercio-de-santiago",
+   "name": "BOLSA DE COMERCIO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "borago-un-viaje-a-la-esencia-de-chile",
+   "url": "https://www.santiagoadicto.cl/borago-un-viaje-a-la-esencia-de-chile",
+   "name": "BORAGÓ Nº 6",
+   "categories": [
+    "RESTAURANTES",
+    "toprestoranes"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "Costanera Sur S.J.E. de Balaguer 5970, Vitacura.",
+   "hours": "Martes a sábado, solo cena. ",
+   "website": "https://www.borago.cl/",
+   "instagram": "https://www.instagram.com/boragoscl/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "brussels-heart-of-chocolate",
+   "url": "https://www.santiagoadicto.cl/brussels-heart-of-chocolate",
+   "name": "BRUSSELS HEART OF CHOCOLATE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "bucarest-art-and-antiques-cada-pieza-se-convierte-en-una-caricia-del-pasado",
+   "url": "https://www.santiagoadicto.cl/bucarest-art-and-antiques-cada-pieza-se-convierte-en-una-caricia-del-pasado",
+   "name": "BUCAREST ART AND ANTIQUES",
+   "categories": [
+    "TODOS",
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "buin-zoo-mas-que-un-zoo-un-bio-parque",
+   "url": "https://www.santiagoadicto.cl/buin-zoo-mas-que-un-zoo-un-bio-parque",
+   "name": "BUIN ZOO",
+   "categories": [
+    "FUERA DE STGO",
+    "TODOS",
+    "NIÑOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": "https://BUINZOO.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-bistrot-de-la-barra",
+   "url": "https://www.santiagoadicto.cl/cafe-bistrot-de-la-barra",
+   "name": "CAFÉ BISTROT DE LA BARRA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-calderon-una-experiencia-gastronomica-contemporanea-en-el-corazon-de-providencia",
+   "url": "https://www.santiagoadicto.cl/cafe-calderon-una-experiencia-gastronomica-contemporanea-en-el-corazon-de-providencia",
+   "name": "CAFÉ CALDERÓN",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-cite-conexion-entre-lo-patrimonial-y-lo-contemporaneo",
+   "url": "https://www.santiagoadicto.cl/cafe-cite-conexion-entre-lo-patrimonial-y-lo-contemporaneo",
+   "name": "CAFÉ CITÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-cortaderas",
+   "url": "https://www.santiagoadicto.cl/cafe-cortaderas",
+   "name": "CAFÉ CORTADERAS",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-de-la-santa",
+   "url": "https://www.santiagoadicto.cl/cafe-de-la-santa",
+   "name": "CAFÉ DE LA SANTA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-green-book-cafe-e-intercambio-de-libros",
+   "url": "https://www.santiagoadicto.cl/cafe-green-book-cafe-e-intercambio-de-libros",
+   "name": "CAFÉ GREEN BOOK",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-magnolio-un-refugio-contemporaneo-en-una-casa-historica-de-providencia",
+   "url": "https://www.santiagoadicto.cl/cafe-magnolio-un-refugio-contemporaneo-en-una-casa-historica-de-providencia",
+   "name": "CAFÉ MAGNOLIO",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-marelli",
+   "url": "https://www.santiagoadicto.cl/cafe-marelli",
+   "name": "CAFÉ MARELLI",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-meche-el-tercer-espacio-entre-la-casa-y-el-trabajo",
+   "url": "https://www.santiagoadicto.cl/cafe-meche-el-tercer-espacio-entre-la-casa-y-el-trabajo",
+   "name": "CAFÉ MECHE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-nuk-cafeteria-de-barrio-de-especialidad-y-al-paso-en-providencia",
+   "url": "https://www.santiagoadicto.cl/cafe-nuk-cafeteria-de-barrio-de-especialidad-y-al-paso-en-providencia",
+   "name": "CAFÉ NUK",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-prensa",
+   "url": "https://www.santiagoadicto.cl/cafe-prensa",
+   "name": "CAFÉ PRENSA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-recolector",
+   "url": "https://www.santiagoadicto.cl/cafe-recolector",
+   "name": "CAFÉ RECOLECTOR",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-rita-roux-biodiversidad-memoria-y-gastronomia",
+   "url": "https://www.santiagoadicto.cl/cafe-rita-roux-biodiversidad-memoria-y-gastronomia",
+   "name": "CAFÉ RITA ROUX",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cafe-triciclo-del-oficio-movil-al-tueste-de-origen-en-bellas-artes",
+   "url": "https://www.santiagoadicto.cl/cafe-triciclo-del-oficio-movil-al-tueste-de-origen-en-bellas-artes",
+   "name": "CAFÉ TRICICLO",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "caffe-letelier-el-cafe-de-la-vecindad",
+   "url": "https://www.santiagoadicto.cl/caffe-letelier-el-cafe-de-la-vecindad",
+   "name": "CAFFE LETELIER",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "calle-vina-del-mar-providencia",
+   "url": "https://www.santiagoadicto.cl/calle-vina-del-mar-providencia",
+   "name": "CALLE VIÑA DEL MAR, PROVIDENCIA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "campus-antumapu-de-la-universidad-de-chile-uno-de-los-espacios-mas-extraordinarios-de-santiago",
+   "url": "https://www.santiagoadicto.cl/campus-antumapu-de-la-universidad-de-chile-uno-de-los-espacios-mas-extraordinarios-de-santiago",
+   "name": "CAMPUS ANTUMAPU DE LA UNIVERSIDAD DE CHILE",
+   "categories": [
+    "ARQUITECTURA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "caos",
+   "url": "https://www.santiagoadicto.cl/caos",
+   "name": "CAOS COMEDOR CAFÉ",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "Santa Beatriz 223, Providencia",
+   "hours": "Ma/vie 10 a 20 hrs - sab 10 a 16 hrs.",
+   "website": null,
+   "instagram": "https://www.instagram.com/caos_comedor_cafe",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "capogrossi-tradicion-con-innovacion",
+   "url": "https://www.santiagoadicto.cl/capogrossi-tradicion-con-innovacion",
+   "name": "CAPOGROSSI",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "ALONSO DE CÓRDOVA 4225, VITACURA, SANTIAGO DE CHILE",
+   "hours": "Martes a sábado de 13:00 a 15:00 horas y de 18:30 a 22:00 horas. Los domingos abren solo para el almuerzo, de 13:00 a 15:00 horas",
+   "website": "http://www.capogrossi.cl/",
+   "instagram": "https://www.instagram.com/capogrossi_chile/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "caracol-coffee-house",
+   "url": "https://www.santiagoadicto.cl/caracol-coffee-house",
+   "name": "CARACOL COFFEE HOUSE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "carloto",
+   "url": "https://www.santiagoadicto.cl/carloto",
+   "name": "CARLOTO",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "carmine-casacostanera",
+   "url": "https://www.santiagoadicto.cl/carmine-casacostanera",
+   "name": "CARMINE CASACOSTANERA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "carrer-nou-la-honesta-esquina-catalana",
+   "url": "https://www.santiagoadicto.cl/carrer-nou-la-honesta-esquina-catalana",
+   "name": "CARRER NOU",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-asa-el-arte-de-la-parrilla-y-el-precio-justo",
+   "url": "https://www.santiagoadicto.cl/casa-asa-el-arte-de-la-parrilla-y-el-precio-justo",
+   "name": "CASA ASA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-cien-cafe",
+   "url": "https://www.santiagoadicto.cl/casa-cien-cafe",
+   "name": "CASA CIEN CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-colorada-museo-de-santiago",
+   "url": "https://www.santiagoadicto.cl/casa-colorada-museo-de-santiago",
+   "name": "CASA COLORADA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-d-agostino-la-pausa-antes-de-subir-o-bajar-el-cerro-san-cristobal",
+   "url": "https://www.santiagoadicto.cl/casa-d-agostino-la-pausa-antes-de-subir-o-bajar-el-cerro-san-cristobal",
+   "name": "CASA D’AGOSTINO",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-de-la-cultura-de-nunoa-palacio-ossa",
+   "url": "https://www.santiagoadicto.cl/casa-de-la-cultura-de-nunoa-palacio-ossa",
+   "name": "CASA DE LA CULTURA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-de-las-gargolas",
+   "url": "https://www.santiagoadicto.cl/casa-de-las-gargolas",
+   "name": "CASA DE LAS GÁRGOLAS",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-don-melchor",
+   "url": "https://www.santiagoadicto.cl/casa-don-melchor",
+   "name": "CASA DON MELCHOR",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-ignacio-domeyko",
+   "url": "https://www.santiagoadicto.cl/casa-ignacio-domeyko",
+   "name": "CASA IGNACIO DOMEYKO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-las-cujas-deleite-marino",
+   "url": "https://www.santiagoadicto.cl/casa-las-cujas-deleite-marino",
+   "name": "CASA LAS CUJAS Nº 14",
+   "categories": [
+    "RESTAURANTES",
+    "toprestoranes"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-lastarria-nobleza-arquitectonica",
+   "url": "https://www.santiagoadicto.cl/casa-lastarria-nobleza-arquitectonica",
+   "name": "CASA LASTARRIA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "JOSÉ VICTORINO LASTARRIA 70, SANTIAGO, REGIÓN METROPOLITANA",
+   "hours": "Lunes y martes de 13:00 a 21:00. Miércoles y jueves de 13:00 a 22:00. Viernes y sábado de 13.00 a 23.00. Domingo de 12:00 a 17:00",
+   "website": "http://www.casalastarria.cl/",
+   "instagram": "https://www.instagram.com/casa_lastarria",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-lo-contador-facultad-de-arquitectura-diseno-y-estudios-urbanos-universidad-catolica",
+   "url": "https://www.santiagoadicto.cl/casa-lo-contador-facultad-de-arquitectura-diseno-y-estudios-urbanos-universidad-catolica",
+   "name": "CASA LO CONTADOR",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-matriz-del-banco-de-chile",
+   "url": "https://www.santiagoadicto.cl/casa-matriz-del-banco-de-chile",
+   "name": "CASA MATRIZ",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-mo-bistrot-cafe",
+   "url": "https://www.santiagoadicto.cl/casa-mo-bistrot-cafe",
+   "name": "CASA MO BISTROT CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casa-sanz-gastronomia-de-alta-vibracion",
+   "url": "https://www.santiagoadicto.cl/casa-sanz-gastronomia-de-alta-vibracion",
+   "name": "CASA SANZ",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "AV. VITACURA 4873, DENTRO DEL HOTEL BIDASOA",
+   "hours": "Lun a Sáb - 18:30 hasta 00:00",
+   "website": "http://www.hotelbidasoa.cl/",
+   "instagram": "https://www.instagram.com/casasanzb",
+   "reservation": null,
+   "phone": "tel:+56991651370"
+  },
+  {
+   "slug": "casaluz-una-brillante-luz-en-barrio-italia",
+   "url": "https://www.santiagoadicto.cl/casaluz-una-brillante-luz-en-barrio-italia",
+   "name": "CASALUZ",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "casona-rauli-el-oficio-de-la-madera",
+   "url": "https://www.santiagoadicto.cl/casona-rauli-el-oficio-de-la-madera",
+   "name": "CASONA RAULÍ",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cassis-alma-de-refugio",
+   "url": "https://www.santiagoadicto.cl/cassis-alma-de-refugio",
+   "name": "CASSIS",
+   "categories": [
+    "RESTAURANTES",
+    "CAFES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": "ISIDORA GOYENECHEA 2880, LAS CONDES",
+   "hours": "Lunes a sábado de 8:30 a 22:00. Domingo de 9:00 a 22.00. ",
+   "website": "http://www.cassiscafe.com/",
+   "instagram": "https://www.instagram.com/cassiscafe/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "catedral-metropolitana-de-santiago",
+   "url": "https://www.santiagoadicto.cl/catedral-metropolitana-de-santiago",
+   "name": "CATEDRAL METROPOLITANA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "ceiba-roof-top",
+   "url": "https://www.santiagoadicto.cl/ceiba-roof-top",
+   "name": "CEIBA ROOF TOP",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Lo Barnechea",
+    "Santiago"
+   ],
+   "address": "JOSÉ ALCALDE DÉLANO 10425, LOCAL 25, TERCER PISO, LA DEHESA, SANTIAGO",
+   "hours": "Martes a Sábado - 19:00 a 1:30",
+   "website": "https://ceibastgo.cl/",
+   "instagram": "https://www.instagram.com/ceibastgo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "ceina-de-catacumbas-a-gran-espacio-cultural",
+   "url": "https://www.santiagoadicto.cl/ceina-de-catacumbas-a-gran-espacio-cultural",
+   "name": "CEINA",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ARTURO PRAT 33\n\nHORARIOS LUNES A VIERNES: 8:00 A 22:00\nSÁBADOS Y DOMINGOS: 9:00 A 22:00",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cementerio-general-multiples-capas-de-historia",
+   "url": "https://www.santiagoadicto.cl/cementerio-general-multiples-capas-de-historia",
+   "name": "CEMENTERIO GENERAL",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA LA PAZ 1037, RECOLETA,\nHORARIO DE APERTURA Y CIERRE: LUNES A VIERNES DE 9:00 A 17:00.\nSÁBADOS, DOMINGOS Y FESTIVOS DE 9:00 A 14:00 (INGRESO PEATONAL DESDE 8:45)",
+   "hours": null,
+   "website": "https://CEMENTERIOGENERAL.CL",
+   "instagram": "https://www.instagram.com/CEMENTERIOGRAL",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-cultural-casona-nemesio-antunez-la-reina-restauro-la-casona-y-hoy-brilla",
+   "url": "https://www.santiagoadicto.cl/centro-cultural-casona-nemesio-antunez-la-reina-restauro-la-casona-y-hoy-brilla",
+   "name": "CENTRO CULTURAL CASONA NEMESIO ANTÚNEZ",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "CARLOS OSSANDÓN 11, LA REINA\n\nHORARIOS MARTES A SÁBADO, DE 9:30 A 18:30",
+   "hours": null,
+   "website": "http://www.culturalareina.cl/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-cultural-el-tranque-lo-barnechea-se-la-juega-por-la-cultura",
+   "url": "https://www.santiagoadicto.cl/centro-cultural-el-tranque-lo-barnechea-se-la-juega-por-la-cultura",
+   "name": "CENTRO CULTURAL EL TRANQUE",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AV. EL TRANQUE 10300, LO BARNECHEA\n\nHORARIOS, MARTES A DOMINGO, DE 9:00 A 19:00\nENTRADA, GRATIS",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-cultural-estacion-mapocho",
+   "url": "https://www.santiagoadicto.cl/centro-cultural-estacion-mapocho",
+   "name": "CENTRO CULTURAL",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-cultural-estacion-mapocho-una-joya-de-la-arquitectura-neoclasica",
+   "url": "https://www.santiagoadicto.cl/centro-cultural-estacion-mapocho-una-joya-de-la-arquitectura-neoclasica",
+   "name": "CENTRO CULTURAL ESTACIÓN MAPOCHO",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "PLAZA DE LA CULTURA S/N, EX ESTACIÓN DE TRENES\nMETRO, PUENTE CAL Y CANTO",
+   "hours": null,
+   "website": "https://www.estacionmapocho.cl/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-cultural-gabriela-mistral-gam-el-centro-cultural-mas-visitado",
+   "url": "https://www.santiagoadicto.cl/centro-cultural-gabriela-mistral-gam-el-centro-cultural-mas-visitado",
+   "name": "CENTRO CULTURAL GABRIELA MISTRAL (GAM)",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "AVENIDA LIBERTADOR BERNARDO O’HIGGINS 227, SANTIAGO.\n\nHORARIOS VARÍAN POR SALAS Y ESPACIOS EXPOSITIVOS, VAN DESDE LAS 09:00 A 22:00",
+   "hours": null,
+   "website": "https://gam.cl/",
+   "instagram": "https://www.instagram.com/centrogam/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-cultural-la-moneda-acceso-democratico-al-arte",
+   "url": "https://www.santiagoadicto.cl/centro-cultural-la-moneda-acceso-democratico-al-arte",
+   "name": "CENTRO CULTURAL LA MONEDA",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "PLAZA DE LA CIUDADANÍA 26, SANTIAGO.\n\nEXPOSICIONES Y CINE DE MARTES A DOMINGO.\nTIENDAS Y RESTAURANTES DE LUNES A DOMINGO DE 10:00 A 19:00",
+   "hours": null,
+   "website": "https://www.cclm.cl/",
+   "instagram": "https://www.instagram.com/CCPLM/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-de-innovacion-anacleto-angelini-catalizador-de-nuevas-ideas",
+   "url": "https://www.santiagoadicto.cl/centro-de-innovacion-anacleto-angelini-catalizador-de-nuevas-ideas",
+   "name": "CENTRO DE INNOVACIÓN ANACLETO ANGELINI",
+   "categories": [
+    "ARQUITECTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "VICUÑA MACKENNA 4860, MACUL.",
+   "hours": null,
+   "website": "https://UC.CL",
+   "instagram": "https://www.instagram.com/CENTROINNOVAUC",
+   "reservation": null,
+   "phone": "tel:+56955044000"
+  },
+  {
+   "slug": "centro-del-vino-concha-y-toro",
+   "url": "https://www.santiagoadicto.cl/centro-del-vino-concha-y-toro",
+   "name": "CENTRO DEL VINO CONCHA Y TORO",
+   "categories": [
+    "FUERA DE STGO"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-nacional-de-arte-contemporaneo",
+   "url": "https://www.santiagoadicto.cl/centro-nacional-de-arte-contemporaneo",
+   "name": "CENTRO NACIONAL DE ARTE CONTEMPORÁNEO",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centro-nave-la-residencia-de-la-danza",
+   "url": "https://www.santiagoadicto.cl/centro-nave-la-residencia-de-la-danza",
+   "name": "CENTRO NAVE",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "LIBERTAD 430, SANTIAGO.",
+   "hours": null,
+   "website": "https://nave.io/",
+   "instagram": "https://www.instagram.com/CENTRO_NAVE",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "centros-de-esqui-la-blanca-montana",
+   "url": "https://www.santiagoadicto.cl/centros-de-esqui-la-blanca-montana",
+   "name": "CENTROS DE ESQUÍ",
+   "categories": [
+    "FUERA DE STGO",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": "https://VALLENEVADO.COM",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cerro-calan-observar-la-urbe-y-los-cielos",
+   "url": "https://www.santiagoadicto.cl/cerro-calan-observar-la-urbe-y-los-cielos",
+   "name": "CERRO CALÁN",
+   "categories": [
+    "MIRADORES",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "CAMINO EL OBSERVATORIO 1515, LAS CONDES.\nCONTACTO@OUTLIFE.CL\nHORARIO DE APERTURA Y CIERRE: ABIERTO TODOS LOS DÍAS ENTRE LAS 7:30 A 20:00",
+   "hours": null,
+   "website": "https://www.parquecerrocalan.cl/",
+   "instagram": "https://www.instagram.com/parquecerrocalan/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cerro-carbon-el-atardecer-desde-las-alturas",
+   "url": "https://www.santiagoadicto.cl/cerro-carbon-el-atardecer-desde-las-alturas",
+   "name": "CERRO CARBÓN",
+   "categories": [
+    "MIRADORES",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "CAMINO LA PIRÁMIDE 6000, SANTIAGO,\nHORARIO DE APERTURA Y CIERRE: MARTES A DOMINGO: 10:00 A 16:00 ",
+   "hours": null,
+   "website": "https://PARQUEMET.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": "tel:+56226259124"
+  },
+  {
+   "slug": "cerro-pochoco-paisajes-montanosos",
+   "url": "https://www.santiagoadicto.cl/cerro-pochoco-paisajes-montanosos",
+   "name": "CERRO POCHOCO",
+   "categories": [
+    "MIRADORES",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "CAMINO EL ALTO 18390, LO BARNECHEA",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cerro-renca-hito-natural-y-cultural",
+   "url": "https://www.santiagoadicto.cl/cerro-renca-hito-natural-y-cultural",
+   "name": "CERRO RENCA",
+   "categories": [
+    "MIRADORES",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "CAMINO EL CERRO 1555 Y CAMINO LO BOZA 5407, RENCA,\n\nHORARIO DE APERTURA Y CIERRE: LUNES A VIERNES: 08:30 A 19:00.\nSÁBADO, DOMINGO Y FESTIVOS: 09:00 A 19:00​",
+   "hours": null,
+   "website": "https://RENCA.CL",
+   "instagram": "https://www.instagram.com/PARQUECERROSDERENCA",
+   "reservation": null,
+   "phone": "tel:+56226856600"
+  },
+  {
+   "slug": "cerro-santa-lucia-testigo-de-la-evolucion-de-santiago",
+   "url": "https://www.santiagoadicto.cl/cerro-santa-lucia-testigo-de-la-evolucion-de-santiago",
+   "name": "CERRO SANTA LUCIA",
+   "categories": [
+    "MIRADORES",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "MERCED CON SANTA LUCÍA, SANTIAGO\n\nHORARIO DE APERTURA Y CIERRE: LUNES A DOMINGO DE 08:00 A 20:00 \nEN CASO DE LLUVIA, EL PARQUE PERMANECE CERRADO.",
+   "hours": null,
+   "website": "http://santiagoturismo.cl/cerro-santa-lucia/",
+   "instagram": null,
+   "reservation": null,
+   "phone": "tel:+56223867185"
+  },
+  {
+   "slug": "chat-noir-bistronomie-el-nuevo-panorama-culinario-de-franck-dieudonne-en-lo-barnechea",
+   "url": "https://www.santiagoadicto.cl/chat-noir-bistronomie-el-nuevo-panorama-culinario-de-franck-dieudonne-en-lo-barnechea",
+   "name": "CHAT NOIR BISTRONOMIE",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Lo Barnechea"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "chiuso-ristorante",
+   "url": "https://www.santiagoadicto.cl/chiuso-ristorante",
+   "name": "CHIUSO RISTORANTE",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "ciao-fiorentina-memoria-familiar-y-laboratorio-de-sabores-en-una-casona-de-1942",
+   "url": "https://www.santiagoadicto.cl/ciao-fiorentina-memoria-familiar-y-laboratorio-de-sabores-en-una-casona-de-1942",
+   "name": "CIAO FIORENTINA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "citadelle",
+   "url": "https://www.santiagoadicto.cl/citadelle",
+   "name": "CITADELLE",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "AV. TOBALABA 1199, PROVIDENCIA, SANTIAGO",
+   "hours": "Lunes a Domingo de 12.30 a 02.00",
+   "website": null,
+   "instagram": "https://www.instagram.com/barcitadelle?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "civico-la-moneda-cultura-y-gastronomia-en-pleno-centro",
+   "url": "https://www.santiagoadicto.cl/civico-la-moneda-cultura-y-gastronomia-en-pleno-centro",
+   "name": "CÍVICO LA MONEDA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "civico-las-condes-el-ritmo-de-rosario-norte",
+   "url": "https://www.santiagoadicto.cl/civico-las-condes-el-ritmo-de-rosario-norte",
+   "name": "CÍVICO LAS CONDES",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "club-de-la-union",
+   "url": "https://www.santiagoadicto.cl/club-de-la-union",
+   "name": "CLUB",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cobalto-coffee-colab",
+   "url": "https://www.santiagoadicto.cl/cobalto-coffee-colab",
+   "name": "COBALTO COFFEE & COLAB",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "coco-cafe-arraigo-patrimonial-y-desarrollo-familiar-en-la-zona-sur-de-santiago",
+   "url": "https://www.santiagoadicto.cl/coco-cafe-arraigo-patrimonial-y-desarrollo-familiar-en-la-zona-sur-de-santiago",
+   "name": "COCÓ CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "coffee-culture-coffee-roasters-cccr-pioneros-del-tueste-y-cultura-colaborativa-en-maipu",
+   "url": "https://www.santiagoadicto.cl/coffee-culture-coffee-roasters-cccr-pioneros-del-tueste-y-cultura-colaborativa-en-maipu",
+   "name": "COFFEE CULTURE COFFEE ROASTERS (CCCR)",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "complejo-universitario-vicuna-mackenna-20-la-cultura-de-la-u",
+   "url": "https://www.santiagoadicto.cl/complejo-universitario-vicuna-mackenna-20-la-cultura-de-la-u",
+   "name": "COMPLEJO UNIVERSITARIO VICUÑA MACKENNA 20",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "VICUÑA MACKENNA 20",
+   "hours": null,
+   "website": "http://www.ceacuchile.cl/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "conjunto-alcantara-una-nueva-propuesta-de-vivienda",
+   "url": "https://www.santiagoadicto.cl/conjunto-alcantara-una-nueva-propuesta-de-vivienda",
+   "name": "CONJUNTO ALCÁNTARA",
+   "categories": [
+    "ARQUITECTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ALCÁNTARA 360, LAS CONDES.",
+   "hours": null,
+   "website": "https://IZQUIERDOLEHMANN.COM",
+   "instagram": "https://www.instagram.com/SANTIAGOADICTO",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "conserbar",
+   "url": "https://www.santiagoadicto.cl/conserbar",
+   "name": "CONSERBAR",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "AV. CONDELL 1189, PROVIDENCIA, SANTIAGO",
+   "hours": "MARTES A JUEVES: 18:00 – 00:00 HRS VIERNES Y SÁBADO: 18:00 – 02:00 HRS",
+   "website": "http://www.conserbar.cl/",
+   "instagram": "https://www.instagram.com/ConserBar/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "copper-room-y-gran-cafe-hotel-debaines-homenajes-necesarios",
+   "url": "https://www.santiagoadicto.cl/copper-room-y-gran-cafe-hotel-debaines-homenajes-necesarios",
+   "name": "COPPER ROOM Y GRAN CAFÉ HOTEL DEBAINES",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "AGUSTINAS 720, SANTIAGO",
+   "hours": "Copper Room abierto de 13:00 a 16:00, lunes a viernes. Gran Café abierto de 07:00 a 23:00.",
+   "website": "http://www.debaines.com/",
+   "instagram": "https://www.instagram.com/debainessantiago/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cora-bistro-oda-a-la-cocina-chilena",
+   "url": "https://www.santiagoadicto.cl/cora-bistro-oda-a-la-cocina-chilena",
+   "name": "CORA BISTRO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "MONSEÑOR FÉLIX CABRERA 14, PROVIDENCIA, SANTIAGO",
+   "hours": "Martes a sábado desde las 19:00",
+   "website": "http://corabistro.cl/",
+   "instagram": "https://www.instagram.com/cora.bistro/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cosenza-casacostanera",
+   "url": "https://www.santiagoadicto.cl/cosenza-casacostanera",
+   "name": "COSENZA CASACOSTANERA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "cuerovaca-una-casona-patagonica-en-vitacura",
+   "url": "https://www.santiagoadicto.cl/cuerovaca-una-casona-patagonica-en-vitacura",
+   "name": "CUEROVACA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "de-calle-cocina-asiatica-de-barrio",
+   "url": "https://www.santiagoadicto.cl/de-calle-cocina-asiatica-de-barrio",
+   "name": "DE CALLE",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia",
+    "Ñuñoa"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "demencia-un-espectaculo-gastronomico",
+   "url": "https://www.santiagoadicto.cl/demencia-un-espectaculo-gastronomico",
+   "name": "DEMENCIA Nº 95",
+   "categories": [
+    "RESTAURANTES",
+    "toprestoranes"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "AV. VITACURA 3520, VITACURA, SANTIAGO",
+   "hours": "Lunes a miércoles de 19:00 a 01:00. Jueves a sábado de 19:00 a 02:00.",
+   "website": "http://www.demencia.cl/",
+   "instagram": "https://www.instagram.com/demenciastgo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56932170696"
+  },
+  {
+   "slug": "demo-magnolia-honestidad-refrescante",
+   "url": "https://www.santiagoadicto.cl/demo-magnolia-honestidad-refrescante",
+   "name": "DEMO MAGNOLIA Nº 28",
+   "categories": [
+    "RESTAURANTES",
+    "toprestoranes"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "HUÉRFANOS 539, SANTIAGO, REGIÓN METROPOLITANA",
+   "hours": "Martes a Sábado de 19:00 - 20:00 - 21:00 ",
+   "website": "http://www.hotelmagnolia.cl/DEMO/",
+   "instagram": "https://www.instagram.com/hotelmagnoliacl/",
+   "reservation": null,
+   "phone": "tel:+56942729053"
+  },
+  {
+   "slug": "diablo-vino-y-fuego-pacto-entre-expertos",
+   "url": "https://www.santiagoadicto.cl/diablo-vino-y-fuego-pacto-entre-expertos",
+   "name": "DIABLO - VINO Y FUEGO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": "MERCADO URBANO TOBALABA (MUT), AV. APOQUINDO 5757, PISO 5, LOCAL 501, LAS CONDES, SANTIAGO",
+   "hours": "Lunes a sábado 12:30 hrs. a 22:30 hrs. Domingo 13:00 hrs. a 17:30 hrs.",
+   "website": "http://www.diablorestaurant.com/",
+   "instagram": "https://www.instagram.com/diablo.restaurant",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "divertimento-chileno-treinta-anos-cocinando-identidad",
+   "url": "https://www.santiagoadicto.cl/divertimento-chileno-treinta-anos-cocinando-identidad",
+   "name": "DIVERTIMENTO CHILENO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "dolce-salato",
+   "url": "https://www.santiagoadicto.cl/dolce-salato",
+   "name": "DOLCE SALATO",
+   "categories": [
+    "RESTAURANTES",
+    "CAFES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "ELIODORO YÁÑEZ 2820, PROVIDENCIA. FRENTE A PLAZA LAS LILAS Y EL PARQUE LORETO COUSIÑO.",
+   "hours": "LUNES A DOMINGO DE 9 A 21 HRS . INCLUIDO LOS FERIADOS",
+   "website": "https://dolceysalato.cl/",
+   "instagram": "https://www.instagram.com/dolceysalato",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "dona-paula-experiencia-enoturistica",
+   "url": "https://www.santiagoadicto.cl/dona-paula-experiencia-enoturistica",
+   "name": "DOÑA PAULA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Independencia",
+    "Alto Jahuel"
+   ],
+   "address": "CAMINO PADRE HURTADO 0695, ALTO JAHUEL, BUIN, REGIÓN METROPOLITANA, CHILE",
+   "hours": "MARTES A DOMINGO, SERVICIO DE ALMUERZO",
+   "website": "http://www.santarita.cl/",
+   "instagram": "https://www.instagram.com/santaritawines?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56223622590"
+  },
+  {
+   "slug": "dosis-coffee-maximalismo-curado-y-diseno-nacional",
+   "url": "https://www.santiagoadicto.cl/dosis-coffee-maximalismo-curado-y-diseno-nacional",
+   "name": "DOSIS COFFEE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "dr-martens-el-valor-de-un-diseno-hecho-para-durar",
+   "url": "https://www.santiagoadicto.cl/dr-martens-el-valor-de-un-diseno-hecho-para-durar",
+   "name": "DR. MARTENS",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "drops-moda-y-accesorios-con-fina-curatoria",
+   "url": "https://www.santiagoadicto.cl/drops-moda-y-accesorios-con-fina-curatoria",
+   "name": "DROPS",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "drugstore-un-clasico-de-providencia",
+   "url": "https://www.santiagoadicto.cl/drugstore-un-clasico-de-providencia",
+   "name": "DRUGSTORE",
+   "categories": [
+    "MERCADOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-banco-de-chile-casi-100-anos-de-arquitectura-patrimonial",
+   "url": "https://www.santiagoadicto.cl/edificio-banco-de-chile-casi-100-anos-de-arquitectura-patrimonial",
+   "name": "EDIFICIO BANCO DE CHILE",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "DIRECCIÓN: AHUMADA 251",
+   "hours": null,
+   "website": "https://BANCOCHILE.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-ccu-integrado-al-entorno",
+   "url": "https://www.santiagoadicto.cl/edificio-ccu-integrado-al-entorno",
+   "name": "EDIFICIO CCU",
+   "categories": [
+    "ARQUITECTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA VITACURA 2670, LAS CONDES",
+   "hours": null,
+   "website": "https://EDIFICIOCCU.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-cepal-la-obra-de-arquitectura-moderna-mas-importante-de-chile",
+   "url": "https://www.santiagoadicto.cl/edificio-cepal-la-obra-de-arquitectura-moderna-mas-importante-de-chile",
+   "name": "EDIFICIO CEPAL",
+   "categories": [
+    "ARQUITECTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-comercial-edwards",
+   "url": "https://www.santiagoadicto.cl/edificio-comercial-edwards",
+   "name": "EDIFICIO COMERCIAL",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-consorcio-pionero-en-sustentabilidad",
+   "url": "https://www.santiagoadicto.cl/edificio-consorcio-pionero-en-sustentabilidad",
+   "name": "EDIFICIO CONSORCIO",
+   "categories": [
+    "ARQUITECTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "EL BOSQUE CENTRAL 180, LAS CONDES.",
+   "hours": null,
+   "website": "https://CONSORCIO.CL",
+   "instagram": "https://www.instagram.com/CONSORCIO.CL",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-de-la-ex-caja-de-credito-hipotecario-tribunal-constitucional",
+   "url": "https://www.santiagoadicto.cl/edificio-de-la-ex-caja-de-credito-hipotecario-tribunal-constitucional",
+   "name": "EDIFICIO DE LA EX CAJA DE CRÉDITO HIPOTECARIO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-de-la-ex-dae-biblioteca-de-santiago-y-archivo-nacional",
+   "url": "https://www.santiagoadicto.cl/edificio-de-la-ex-dae-biblioteca-de-santiago-y-archivo-nacional",
+   "name": "EDIFICIO DE LA EX DAE",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-de-la-gobernacion-regional-ex-diario-ilustrado",
+   "url": "https://www.santiagoadicto.cl/edificio-de-la-gobernacion-regional-ex-diario-ilustrado",
+   "name": "EDIFICIO DE LA GOBERNACIÓN REGIONAL",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-del-correo-central",
+   "url": "https://www.santiagoadicto.cl/edificio-del-correo-central",
+   "name": "Edificio",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-del-ex-hotel-mundial",
+   "url": "https://www.santiagoadicto.cl/edificio-del-ex-hotel-mundial",
+   "name": "EDIFICIO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-tanica-eficiencia-y-diseno",
+   "url": "https://www.santiagoadicto.cl/edificio-tanica-eficiencia-y-diseno",
+   "name": "EDIFICIO TÁNICA",
+   "categories": [
+    "ARQUITECTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "SANTA MARÍA 5888, VITACURA.",
+   "hours": null,
+   "website": "https://TANICAINMOBILIARIA.COM",
+   "instagram": "https://www.instagram.com/TANICAINMOBILIARIA",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "edificio-y-parque-del-instituto-cultural-de-las-condes",
+   "url": "https://www.santiagoadicto.cl/edificio-y-parque-del-instituto-cultural-de-las-condes",
+   "name": "EDIFICIO Y PARQUE DEL INSTITUTO CULTURAL",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "el-huerto-pionero-de-lo-organico-y-saludable",
+   "url": "https://www.santiagoadicto.cl/el-huerto-pionero-de-lo-organico-y-saludable",
+   "name": "EL HUERTO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "ORREGO LUCO 054, PROVIDENCIA, SANTIAGO",
+   "hours": "LUNES A SÁBADO: 9:00 – 23:00 HRS DOMINGO: 9:00 – 16:00 HRS",
+   "website": "http://www.elhuerto.cl/",
+   "instagram": "https://www.instagram.com/elhuerto.cl/",
+   "reservation": null,
+   "phone": "tel:+56973810442"
+  },
+  {
+   "slug": "el-rey-fuente-de-soda-chilena-con-toques-de-bistro-frances",
+   "url": "https://www.santiagoadicto.cl/el-rey-fuente-de-soda-chilena-con-toques-de-bistro-frances",
+   "name": "EL REY",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "NUEVA DE LYON 99, PROVIDENCIA, SANTIAGO",
+   "hours": "Lunes. a miércoles. de 8 AM. hasta las 22 hrs. Viernes. y sábados. hasta las 00 hrs. Domingos. de 9 AM. hasta las 19 hrs.",
+   "website": "http://www.el-rey.cl/",
+   "instagram": "https://www.instagram.com/elrey_cl/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "elementor-15596",
+   "url": "https://www.santiagoadicto.cl/elementor-15596",
+   "name": "MUSEO ANDINO",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "VIÑA SANTA RITA – CAMINO PADRE HURTADO 0695, ALTO JAHUEL, BUIN\n\nHORARIO MARTES A DOMINGO, DE 10:30 A 17:00 HORAS\nENTRADA GRATUITA",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "elementor-17486",
+   "url": "https://www.santiagoadicto.cl/elementor-17486",
+   "name": "TONI LAUTARO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": "AV. APOQUINDO 2730, PISO 4, MUT, LAS CONDES, SANTIAGO",
+   "hours": "Lu/Sab 12:30 a 22:30 hrs Brunch Sab/Dom 10:00 a 12:00 hrs Dom 12:30 a 17:30 hrs",
+   "website": "http://www.tonilautaro.com/",
+   "instagram": "https://www.instagram.com/toni_lautaro?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "espacio-matta-el-centro-cultural-que-homenajea-el-mural-de-matta",
+   "url": "https://www.santiagoadicto.cl/espacio-matta-el-centro-cultural-que-homenajea-el-mural-de-matta",
+   "name": "ESPACIO MATTA",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "AV. SANTA ROSA 9014\nENTRADA GRATIS",
+   "hours": null,
+   "website": "https://www.espaciomatta.cl/web/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "estacion-de-ferrocarriles-del-estado-de-san-bernardo",
+   "url": "https://www.santiagoadicto.cl/estacion-de-ferrocarriles-del-estado-de-san-bernardo",
+   "name": "ESTACIÓN DE FERROCARRILES DEL ESTADO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "estadio-nacional-deporte-entretencion-y-memoria",
+   "url": "https://www.santiagoadicto.cl/estadio-nacional-deporte-entretencion-y-memoria",
+   "name": "ESTADIO NACIONAL",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA GRECIA 2001, ÑUÑOA\nHORARIO DE APERTURA Y CIERRE: SÁBADOS DE 9:00 A 17:00.\nDOMINGOS DE 9:00 A 14:00 (PARQUE ESTADIO NACIONAL)\nMINDEP.CL",
+   "hours": null,
+   "website": "https://MEMORIAESTADIONACIONAL.CL",
+   "instagram": "https://www.instagram.com/ENMN.CL",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "factoria-franklin-zona-de-emprendimiento-innovador",
+   "url": "https://www.santiagoadicto.cl/factoria-franklin-zona-de-emprendimiento-innovador",
+   "name": "FACTORÍA FRANKLIN",
+   "categories": [
+    "MERCADOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "FRANKLIN 741, SANTIAGO.\nLUNES A DOMINGO, FESTIVOS, DE 10:00 A 20:00",
+   "hours": null,
+   "website": "https://FACTORIA-FRANKLIN.CL",
+   "instagram": "https://www.instagram.com/FACTORIA_FRANKLIN",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "fantasilandia-el-parque-de-atracciones-de-santiago",
+   "url": "https://www.santiagoadicto.cl/fantasilandia-el-parque-de-atracciones-de-santiago",
+   "name": "FANTASILANDIA",
+   "categories": [
+    "ICONOS",
+    "TODOS",
+    "NIÑOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "felix-cafe-cultura-cafetera-gastronomia-y-comunidad",
+   "url": "https://www.santiagoadicto.cl/felix-cafe-cultura-cafetera-gastronomia-y-comunidad",
+   "name": "FÉLIX CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "fiero-revalorizacion-del-producto-y-memoria-gastronomica",
+   "url": "https://www.santiagoadicto.cl/fiero-revalorizacion-del-producto-y-memoria-gastronomica",
+   "name": "FIERO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "figo-cafe",
+   "url": "https://www.santiagoadicto.cl/figo-cafe",
+   "name": "FIGO CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "filomena-cafe-cafe-de-especialidad-cocina-casera-y-un-espacio-familiar-que-invita-a-quedarse",
+   "url": "https://www.santiagoadicto.cl/filomena-cafe-cafe-de-especialidad-cocina-casera-y-un-espacio-familiar-que-invita-a-quedarse",
+   "name": "FILOMENA CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "flama",
+   "url": "https://www.santiagoadicto.cl/flama",
+   "name": "FLAMA",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia",
+    "Santiago"
+   ],
+   "address": "LASTARRIA: MERCED 346, LOCAL 28, SANTIAGO. PROVIDENCIA: MARDOQUEO FERNÁNDEZ 15, SANTIAGO",
+   "hours": "(VARIABLE SEGÚN LOCAL) PROVIDENCIA: LUNES A SÁBADO, 13:00 – 23:00 HRS LASTARRIA: LUNES A SÁBADO, 13:00 – 23:00 HRS / DOMINGO, 13:00 – 21:00 HRS",
+   "website": "https://linktr.ee/barflama?fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnQEOLSDSP_jvr2qWObgW-TeOERIaqT0gCWbfflv4TgZROay-utumr761qweQ_aem_Hwwm63YvlzEmTO8gV0wkVQ",
+   "instagram": "https://www.instagram.com/barflama/?hl=es",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "fukasawa-esencia-japonesa",
+   "url": "https://www.santiagoadicto.cl/fukasawa-esencia-japonesa",
+   "name": "FUKASAWA Nº 100",
+   "categories": [
+    "RESTAURANTES",
+    "toprestoranes"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "AV. NUEVA COSTANERA 3900, 4° PISO, VITACURA, REGIÓN METROPOLITANA",
+   "hours": "lunes a sábado de 13:00 a 23:30 horas",
+   "website": "https://fukasawa.cl/",
+   "instagram": "https://www.instagram.com/fukasawa_chile",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "galgo-cafe-tostaduria-propia-y-la-primera-cava-de-cafe-de-santiago",
+   "url": "https://www.santiagoadicto.cl/galgo-cafe-tostaduria-propia-y-la-primera-cava-de-cafe-de-santiago",
+   "name": "GALGO CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "gino-lautaro-la-trattoria-de-pastas-frescas-que-corona-la-familia-lautaro-en-barrio-italia",
+   "url": "https://www.santiagoadicto.cl/gino-lautaro-la-trattoria-de-pastas-frescas-que-corona-la-familia-lautaro-en-barrio-italia",
+   "name": "GINO LAUTARO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "giratorio-una-experiencia-gastronomica-en-360",
+   "url": "https://www.santiagoadicto.cl/giratorio-una-experiencia-gastronomica-en-360",
+   "name": "GIRATORIO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "gueros",
+   "url": "https://www.santiagoadicto.cl/gueros",
+   "name": "GÜEROS",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "happening-santiago",
+   "url": "https://www.santiagoadicto.cl/happening-santiago",
+   "name": "HAPPENING SANTIAGO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": "AVENIDA APOQUINDO 3090, LAS CONDES, SANTIAGO",
+   "hours": "NO ESPECIFICADO; SE RECOMIENDA CONFIRMAR AL MOMENTO DE RESERVAR.",
+   "website": "https://happening.cl",
+   "instagram": "https://www.instagram.com/happening_scl",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "hotel-boutique-la-casona-de-vina-matetic-una-experiencia-unica-que-une-vino-y-naturaleza-en-el-valle-del-rosario",
+   "url": "https://www.santiagoadicto.cl/hotel-boutique-la-casona-de-vina-matetic-una-experiencia-unica-que-une-vino-y-naturaleza-en-el-valle-del-rosario",
+   "name": "HOTEL BOUTIQUE LA CASONA DE VIÑA MATETIC",
+   "categories": [
+    "FUERA DE STGO",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "FUNDO EL ROSARIO S/N, PROVINCIA DE SAN ANTONIO\n\nHORARIOS, DEPENDEN DE CADA EXPERIENCIA",
+   "hours": null,
+   "website": "https://turismo.matetic.com/",
+   "instagram": "https://www.instagram.com/MATETICTURISMO",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "iglesia-de-los-sacramentinos-icono-neogotico",
+   "url": "https://www.santiagoadicto.cl/iglesia-de-los-sacramentinos-icono-neogotico",
+   "name": "IGLESIA DE LOS SACRAMENTINOS",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA SANTA ISABEL 1127, SANTIAGO, \nHORARIO DE APERTURA Y CIERRE: LUNES A VIERNES 11:00 A 13:30 Y 15:30 A 19:00\n(OFICINA). HORARIO MISAS: LUNES A VIERNES 19:30, DOMINGO 10:00 Y 12:00",
+   "hours": null,
+   "website": "https://SACRAMENTINOS.CL",
+   "instagram": "https://www.instagram.com/sacramentinos.cl/",
+   "reservation": null,
+   "phone": "tel:+56226383189"
+  },
+  {
+   "slug": "inti-mapu-cafe-de-especialidad-que-rescata-los-sabores-ancestrales-de-chile",
+   "url": "https://www.santiagoadicto.cl/inti-mapu-cafe-de-especialidad-que-rescata-los-sabores-ancestrales-de-chile",
+   "name": "INTI MAPU",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "isabel-croxatto-galeria",
+   "url": "https://www.santiagoadicto.cl/isabel-croxatto-galeria",
+   "name": "ISABEL CROXATTO GALERÍA",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "izipizi-casa-costanera",
+   "url": "https://www.santiagoadicto.cl/izipizi-casa-costanera",
+   "name": "IZIPIZI CASA COSTANERA",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "jardin-japones-del-parque-metropolitano-un-refugio-de-calma-y-contemplacion-en-medio-de-santiago",
+   "url": "https://www.santiagoadicto.cl/jardin-japones-del-parque-metropolitano-un-refugio-de-calma-y-contemplacion-en-medio-de-santiago",
+   "name": "JARDÍN JAPONÉS DEL PARQUE METROPOLITANO",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "jeronimo-cocina-del-mundo",
+   "url": "https://www.santiagoadicto.cl/jeronimo-cocina-del-mundo",
+   "name": "JERONIMO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "jose-jose-un-refugio-de-barrio-entre-la-historia-y-la-bohemia-de-lastarria",
+   "url": "https://www.santiagoadicto.cl/jose-jose-un-refugio-de-barrio-entre-la-historia-y-la-bohemia-de-lastarria",
+   "name": "JOSÉ & JOSÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "jose-ramon-277-oda-a-lo-mas-sabroso-de-chile",
+   "url": "https://www.santiagoadicto.cl/jose-ramon-277-oda-a-lo-mas-sabroso-de-chile",
+   "name": "JOSÉ RAMÓN 277",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "JOSÉ RAMÓN GUTIÉRREZ 277, BARRIO LASTARRIA, SANTIAGO",
+   "hours": "LUNES A SÁBADO, DE 13:00 A 23:00 HRS",
+   "website": "http://www.joseramon277.cl/",
+   "instagram": "https://www.instagram.com/joseramon_277",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "justicia-cafe-barismo-de-barrio-en-el-corazon-de-la-biblioteca-nacional",
+   "url": "https://www.santiagoadicto.cl/justicia-cafe-barismo-de-barrio-en-el-corazon-de-la-biblioteca-nacional",
+   "name": "JUSTICIA CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "karai-el-sello-del-mejor-del-mundo",
+   "url": "https://www.santiagoadicto.cl/karai-el-sello-del-mejor-del-mundo",
+   "name": "KARAI",
+   "categories": [
+    "RESTAURANTES",
+    "toprestoranes"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": "ISIDORA GOYENECHEA 3000, 4° PISO, HOTEL W SANTIAGO, LAS CONDES",
+   "hours": "LUNES A SÁBADO ALMUERZO: 12:30 – 15:30 HRS CENA: 18:30 – 23:00 HRS",
+   "website": "https://www.marriott.com/es/dining/restaurant-bar/sclwh-w-santiago/5971410-karai.mi",
+   "instagram": "https://www.instagram.com/marriottbonvoy/",
+   "reservation": null,
+   "phone": "tel:+56227700082"
+  },
+  {
+   "slug": "kato-experiencia-asiatica-con-actitud",
+   "url": "https://www.santiagoadicto.cl/kato-experiencia-asiatica-con-actitud",
+   "name": "KATO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "kechua",
+   "url": "https://www.santiagoadicto.cl/kechua",
+   "name": "KECHUA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "kilu-casa-de-carnes",
+   "url": "https://www.santiagoadicto.cl/kilu-casa-de-carnes",
+   "name": "KILÚ CASA DE CARNES",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "JOSÉ MANUEL INFANTE 28, PROVIDENCIA, SANTIAGO",
+   "hours": "LUNES A JUEVES: 13:00 – 00:00 HRS VIERNES Y SÁBADO: 13:00 – 01:00 HRS",
+   "website": "http://www.kilucasadecarnes.cl/",
+   "instagram": "https://www.instagram.com/kilucasadecarnes?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-biferia",
+   "url": "https://www.santiagoadicto.cl/la-biferia",
+   "name": "LA BIFERÍA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "AV. PEDRO DE VALDIVIA 065, PROVIDENCIA, SANTIAGO",
+   "hours": "CONSULTAR EN EL SITIO WEB (SUELE VARIAR).",
+   "website": "https://labiferia.cl",
+   "instagram": "https://www.instagram.com/labiferiarestaurant",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-cabrera-chile-mucho-mas-que-una-parrilla-argentina",
+   "url": "https://www.santiagoadicto.cl/la-cabrera-chile-mucho-mas-que-una-parrilla-argentina",
+   "name": "LA CABRERA CHILE",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura",
+    "Las Condes"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-campina-francesa",
+   "url": "https://www.santiagoadicto.cl/la-campina-francesa",
+   "name": "LA CAMPIÑA FRANCESA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Lo Barnechea"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-chascona-la-casa-de-neruda-en-el-barrio-bellavista",
+   "url": "https://www.santiagoadicto.cl/la-chascona-la-casa-de-neruda-en-el-barrio-bellavista",
+   "name": "LA CHASCONA",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "FERNANDO MÁRQUEZ DE LA PLATA 0192, PROVIDENCIA\nHORARIO CONTINUO, INGRESO DE TURISTAS POR ORDEN DE LLEGADA Y SIN RESERVA PREVIA",
+   "hours": null,
+   "website": "https://fundacionneruda.org/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-chimba",
+   "url": "https://www.santiagoadicto.cl/la-chimba",
+   "name": "LA CHIMBA",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-compania-patrimonio-de-1936-y-dinamismo-cultural-en-providencia",
+   "url": "https://www.santiagoadicto.cl/la-compania-patrimonio-de-1936-y-dinamismo-cultural-en-providencia",
+   "name": "LA COMPAÑÍA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-dicha-refugio-del-goce-y-la-alegria",
+   "url": "https://www.santiagoadicto.cl/la-dicha-refugio-del-goce-y-la-alegria",
+   "name": "LA DICHA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "ALONSO DE CÓRDOVA 4355, LOCAL 202, VITACURA, SANTIAGO",
+   "hours": "LUNES A SÁBADO: 12:30 – 00:00 HRS DOMINGO: 12:30 – 17:00 HRS",
+   "website": "http://www.ladicha.cl/",
+   "instagram": "https://www.instagram.com/ladicharestaurant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56228990031"
+  },
+  {
+   "slug": "la-foresta-coffee-cakes-un-refugio-de-calma-y-reposteria-surena-en-providencia",
+   "url": "https://www.santiagoadicto.cl/la-foresta-coffee-cakes-un-refugio-de-calma-y-reposteria-surena-en-providencia",
+   "name": "LA FORESTA COFFEE & CAKES",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-huerfana-oficio-gastronomico-y-patrimonio-en-el-centro-de-santiago",
+   "url": "https://www.santiagoadicto.cl/la-huerfana-oficio-gastronomico-y-patrimonio-en-el-centro-de-santiago",
+   "name": "LA HUÉRFANA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-jungla-cafe-de-especialidad-gelato-y-diseno-botanico-en-barrio-italia",
+   "url": "https://www.santiagoadicto.cl/la-jungla-cafe-de-especialidad-gelato-y-diseno-botanico-en-barrio-italia",
+   "name": "LA JUNGLA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-mesa-el-lugar-para-compartir",
+   "url": "https://www.santiagoadicto.cl/la-mesa-el-lugar-para-compartir",
+   "name": "LA MESA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "ALONSO DE CÓRDOVA 2767, VITACURA, SANTIAGO",
+   "hours": "Lunes a Sábado desde 13:00 a 23:00",
+   "website": "http://www.restaurantlamesa.com/",
+   "instagram": "https://www.instagram.com/lamesa_chile?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-pastora-cafe-con-identidad-de-barrio-en-santiago",
+   "url": "https://www.santiagoadicto.cl/la-pastora-cafe-con-identidad-de-barrio-en-santiago",
+   "name": "LA PASTORA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-posada-del-corregidor-una-de-las-casas-mas-antiguas-de-santiago",
+   "url": "https://www.santiagoadicto.cl/la-posada-del-corregidor-una-de-las-casas-mas-antiguas-de-santiago",
+   "name": "LA POSADA DEL CORREGIDOR",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ESMERALDA 749, ENTRE SAN ANTONIO Y MAC IVER\n\nHORARIOS MARTES A VIERNES: 10:00 A 13:00 / 14:00 A 17:00\nSÁBADO: 10:00 A 13:00\nENTRADA GRATIS",
+   "hours": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/posadadelcorregidor?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-resistencia",
+   "url": "https://www.santiagoadicto.cl/la-resistencia",
+   "name": "LA RESISTENCIA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-sociedad-zoco",
+   "url": "https://www.santiagoadicto.cl/la-sociedad-zoco",
+   "name": "LA SOCIEDAD ZOCO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Lo Barnechea"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-vermuteria",
+   "url": "https://www.santiagoadicto.cl/la-vermuteria",
+   "name": "LA VERMUTERÍA",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "la-vinoteca-zoco-celebracion-del-vino",
+   "url": "https://www.santiagoadicto.cl/la-vinoteca-zoco-celebracion-del-vino",
+   "name": "LA VINOTECA ZOCO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Lo Barnechea"
+   ],
+   "address": "Av. La Dehesa 1500 local, 16B, Lo Barnechea.",
+   "hours": "LUNES A SÁBADO, DE 13:00 A 23:00 HRS",
+   "website": "http://www.lavinoteca.cl/",
+   "instagram": "https://www.instagram.com/lavinotecacl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56971097089"
+  },
+  {
+   "slug": "las-majadas-de-pirque",
+   "url": "https://www.santiagoadicto.cl/las-majadas-de-pirque",
+   "name": "LAS MAJADAS DE PIRQUE",
+   "categories": [
+    "FUERA DE STGO",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "JOSÉ JULIO NIETO S/N, LOTEO PARQUE LAS MAJADAS, PIRQUE. ",
+   "hours": null,
+   "website": "https://www.lasmajadas.cl/",
+   "instagram": "https://www.instagram.com/LASMAJADASHOTEL",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "leonera-hotel-tradicion-naturaleza-y-experiencias-inolvidables-en-la-precordillera-de-codegua",
+   "url": "https://www.santiagoadicto.cl/leonera-hotel-tradicion-naturaleza-y-experiencias-inolvidables-en-la-precordillera-de-codegua",
+   "name": "LEONERA HOTEL",
+   "categories": [
+    "FUERA DE STGO",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "A SOLO 80 MINUTOS DE SANTIAGO\nA 1 HORA Y MEDIA DESDE SANTIAGO EN AUTO\nACTIVIDADES AL AIRE LIBRE\nSPA\nRESTAURANTE & BAR\nNATURALEZA Y ENTRETENCIÓN",
+   "hours": null,
+   "website": "https://leonerahotel.cl/",
+   "instagram": "https://www.instagram.com/leonerahotel?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "libertario-coffee-roasters-una-nueva-perspectiva-del-cafe",
+   "url": "https://www.santiagoadicto.cl/libertario-coffee-roasters-una-nueva-perspectiva-del-cafe",
+   "name": "LIBERTARIO COFFEE ROASTERS",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "libreria-catalonia-un-punto-de-encuentro-para-lectores",
+   "url": "https://www.santiagoadicto.cl/libreria-catalonia-un-punto-de-encuentro-para-lectores",
+   "name": "LIBRERÍA CATALONIA",
+   "categories": [
+    "TODOS",
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "liguria-lastarria-la-filosofia-cicali",
+   "url": "https://www.santiagoadicto.cl/liguria-lastarria-la-filosofia-cicali",
+   "name": "LIGURIA LASTARRIA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "MERCED 298, ESQUINA JOSÉ VICTORINO LASTARRIA, SANTIAGO",
+   "hours": "Lunes y martes: 12:00 a 23:30 hrs. Miércoles a sábado: 12:00 a 00:30 hrs.",
+   "website": "http://www.liguria.cl/",
+   "instagram": "https://www.instagram.com/bar_liguria?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "liwen-coffee-identidad-neoancestral-en-el-cerro-santa-lucia",
+   "url": "https://www.santiagoadicto.cl/liwen-coffee-identidad-neoancestral-en-el-cerro-santa-lucia",
+   "name": "LIWEN COFFEE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "lola-bar-cocteleria-botanica-cocina-y-una-nueva-forma-de-vivir-la-noche",
+   "url": "https://www.santiagoadicto.cl/lola-bar-cocteleria-botanica-cocina-y-una-nueva-forma-de-vivir-la-noche",
+   "name": "LOLA BAR",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "lover-cafeteria-para-los-amantes-de-la-alta-pasteleria",
+   "url": "https://www.santiagoadicto.cl/lover-cafeteria-para-los-amantes-de-la-alta-pasteleria",
+   "name": "LOVER CAFETERÍA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "lumiere-bistro-refugio-de-la-memoria-en-el-eje-apoquindo",
+   "url": "https://www.santiagoadicto.cl/lumiere-bistro-refugio-de-la-memoria-en-el-eje-apoquindo",
+   "name": "LUMIÈRE BISTRÓ",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "luna-bar",
+   "url": "https://www.santiagoadicto.cl/luna-bar",
+   "name": "LUNA BAR",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "make-make",
+   "url": "https://www.santiagoadicto.cl/make-make",
+   "name": "MAKE MAKE",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "manquehue-simbolo-natural",
+   "url": "https://www.santiagoadicto.cl/manquehue-simbolo-natural",
+   "name": "MANQUEHUE",
+   "categories": [
+    "MIRADORES",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ACCESO PRINCIPAL POR VÍA ROJA, VITACURA\nHORARIO DE APERTURA Y CIERRE: LUNES A DOMINGO: 08:00 A 20:00",
+   "hours": null,
+   "website": "https://OUTLIFE.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "manquehuito-el-trekking-favorito",
+   "url": "https://www.santiagoadicto.cl/manquehuito-el-trekking-favorito",
+   "name": "MANQUEHUITO",
+   "categories": [
+    "MIRADORES",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ACCESO PRINCIPAL POR VÍA ROJA, VITACURA\nHORARIO DE APERTURA Y CIERRE: LUNES A DOMINGO: 08:00 A 20:00",
+   "hours": null,
+   "website": "https://www.outlife.cl/parques/manquehue/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "maple-s-pet-cafe-cafe-perritos-y-mucho-amor",
+   "url": "https://www.santiagoadicto.cl/maple-s-pet-cafe-cafe-perritos-y-mucho-amor",
+   "name": "MAPLE’S PET CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "marina-mar-de-tapas-un-oasis-maritimo-en-santiago",
+   "url": "https://www.santiagoadicto.cl/marina-mar-de-tapas-un-oasis-maritimo-en-santiago",
+   "name": "MARINA MAR DE TAPAS",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "TEGUALDA 1375, PROVIDENCIA, SANTIAGO",
+   "hours": "VARIABLE; SE RECOMIENDA CONSULTAR SUS REDES SOCIALES. GENERALMENTE, ABRE DESDE EL JUEVES POR LA TARDE Y LOS FINES DE SEMANA AL MEDIODÍA",
+   "website": "https://www.marinamardetapas.cl/",
+   "instagram": "https://www.instagram.com/marinamardetapas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mavi-arte-contemporaneo-en-el-corazon-de-lastarria",
+   "url": "https://www.santiagoadicto.cl/mavi-arte-contemporaneo-en-el-corazon-de-lastarria",
+   "name": "MAVI",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "JOSÉ VICTORINO LASTARRIA 307, SANTIAGO.\n\nMARTES A DOMINGO DE 10:00 A 18:00",
+   "hours": null,
+   "website": "https://mavi.uc.cl/",
+   "instagram": "https://www.instagram.com/mavichile/?hl=es-la",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mayan",
+   "url": "https://www.santiagoadicto.cl/mayan",
+   "name": "MAYAN",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "HOLANDA 148, PROVIDENCIA, SANTIAGO",
+   "hours": "Lun a Vie 12:30–01:30 Sáb y dom 10:30–01:30",
+   "website": "NO POSEE SITIO OFICIAL; SU PRINCIPAL PLATAFORMA ES @MAYAN.BAR.",
+   "instagram": "https://www.instagram.com/mayan.bar",
+   "reservation": null,
+   "phone": "tel:+56954948813"
+  },
+  {
+   "slug": "meli-melo",
+   "url": "https://www.santiagoadicto.cl/meli-melo",
+   "name": "MELI MELÓ",
+   "categories": [
+    "RESTAURANTES",
+    "CAFES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mercado-drugstore-sostenible-y-basura-cero-en-la-comuna-de-providencia",
+   "url": "https://www.santiagoadicto.cl/mercado-drugstore-sostenible-y-basura-cero-en-la-comuna-de-providencia",
+   "name": "MERCADO DRUGSTORE",
+   "categories": [
+    "MERCADOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mestizo-barrio-italia",
+   "url": "https://www.santiagoadicto.cl/mestizo-barrio-italia",
+   "name": "MESTIZO BARRIO ITALIA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "metro-de-santiagocolumna-vertebral-del-transporte-urbano",
+   "url": "https://www.santiagoadicto.cl/metro-de-santiagocolumna-vertebral-del-transporte-urbano",
+   "name": "METRO DE SANTIAGO",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "OFICINAS DE ATENCIÓN AL CLIENTE EN ESTACIONES ESPECÍFICAS, \nHORARIO DE APERTURA Y CIERRE: LUNES A VIERNES: 6:00 A 23:00. SÁBADO: 6:30 A 23:00. DOMINGO Y FESTIVOS: 7:30 A 23:00.",
+   "hours": null,
+   "website": "https://METRO.CL",
+   "instagram": "https://www.instagram.com/METRODESANTIAGO",
+   "reservation": null,
+   "phone": "tel:6006009292"
+  },
+  {
+   "slug": "millefleur",
+   "url": "https://www.santiagoadicto.cl/millefleur",
+   "name": "MILLEFLEUR",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "millefleur-casa-costanera",
+   "url": "https://www.santiagoadicto.cl/millefleur-casa-costanera",
+   "name": "MILLEFLEUR CASA COSTANERA",
+   "categories": [
+    "RESTAURANTES",
+    "CAFES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mim-centro-interactivo-de-los-conocimientos",
+   "url": "https://www.santiagoadicto.cl/mim-centro-interactivo-de-los-conocimientos",
+   "name": "MIM",
+   "categories": [
+    "CULTURA",
+    "NIÑOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA PUNTA ARENAS 6711, LA GRANJA\n\nHORARIOS MARTES: 9:30 A 13:30 HORAS\nMIÉRCOLES A VIERNES: 9:30 A 17:30 HORAS\nSÁBADOS, DOMINGOS Y FESTIVOS: 10:00 A 18:00 HORAS",
+   "hours": null,
+   "website": "http://www.mim.cl/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mirador-pablo-neruda-santiago-desde-arriba-como-solo-la-piedra-sabe-mostrarla",
+   "url": "https://www.santiagoadicto.cl/mirador-pablo-neruda-santiago-desde-arriba-como-solo-la-piedra-sabe-mostrarla",
+   "name": "MIRADOR PABLO NERUDA",
+   "categories": [
+    "MIRADORES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mirai-food-lab",
+   "url": "https://www.santiagoadicto.cl/mirai-food-lab",
+   "name": "MIRAI FOOD LAB",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Las Condes",
+    "Santiago"
+   ],
+   "address": null,
+   "hours": "REVISA SUS REDES SOCIALES, YA QUE VARÍAN.",
+   "website": "https://www.miraifoodlab.cl",
+   "instagram": "https://www.instagram.com/mirai.foodlab",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mirlo-joyita-de-barrio",
+   "url": "https://www.santiagoadicto.cl/mirlo-joyita-de-barrio",
+   "name": "MIRLO",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "monasterio-benedictino-de-la-santisima-trinidad-la-luz-como-elemento-central",
+   "url": "https://www.santiagoadicto.cl/monasterio-benedictino-de-la-santisima-trinidad-la-luz-como-elemento-central",
+   "name": "MONASTERIO BENEDICTINO DE LA SANTÍSIMA TRINIDAD",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "Montecassino 960, Comuna de Las Condes",
+   "hours": null,
+   "website": "https://BENEDICTINOS.CL",
+   "instagram": "https://www.instagram.com/BENEDIC_TIENDA",
+   "reservation": null,
+   "phone": "tel:56222417992"
+  },
+  {
+   "slug": "montana-gelato",
+   "url": "https://www.santiagoadicto.cl/montana-gelato",
+   "name": "MONTANA GELATO",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-a-cielo-abierto-de-san-miguel-muralismo-y-encuentro-comunitario",
+   "url": "https://www.santiagoadicto.cl/museo-a-cielo-abierto-de-san-miguel-muralismo-y-encuentro-comunitario",
+   "name": "MUSEO A CIELO ABIERTO DE SAN MIGUEL",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [
+    "San Miguel"
+   ],
+   "address": "CARLOS EDWARDS 1502, SAN MIGUEL.\n\nESPACIO ABIERTO SIN RESTRICCIÓN DE DÍAS U HORARIOS",
+   "hours": null,
+   "website": "https://www.museoacieloabiertoensanmiguel.cl/",
+   "instagram": "https://www.instagram.com/museosanmiguel",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-artequin-arte-para-ninos-de-0-a-100-anos",
+   "url": "https://www.santiagoadicto.cl/museo-artequin-arte-para-ninos-de-0-a-100-anos",
+   "name": "MUSEO ARTEQUIN",
+   "categories": [
+    "CULTURA",
+    "TODOS",
+    "NIÑOS"
+   ],
+   "communes": [],
+   "address": "AV. PORTALES 3530, FRENTE A LA QUINTA NORMAL\n\nMARTES A VIERNES: 09:00 A 17:00\nFINES DE SEMANA Y FESTIVOS: 11:00 A 18:00\nENTRADAS: ADULTOS: $3.000\nESTUDIANTES: $1.000\nNIÑOS HASTA 3 AÑOS: GRATIS",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-benjamin-vicuna-mackenna-el-museo-ciudadano",
+   "url": "https://www.santiagoadicto.cl/museo-benjamin-vicuna-mackenna-el-museo-ciudadano",
+   "name": "MUSEO BENJAMÍN VICUÑA MACKENNA",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "VICUÑA MACKENNA 94\n\nHORARIO MARTES A SÁBADO, DE 10:00 A 17:00 HORAS (A PARTIR DEL 3 DE MARZO DE 202)\nENTRADA GRATIS",
+   "hours": null,
+   "website": "https://www.museovicunamackenna.gob.cl/",
+   "instagram": null,
+   "reservation": null,
+   "phone": "tel:18311886"
+  },
+  {
+   "slug": "museo-casa-colorada-un-espacio-patrimonial-de-250-anos-que-cuenta-la-historia-de-santiago",
+   "url": "https://www.santiagoadicto.cl/museo-casa-colorada-un-espacio-patrimonial-de-250-anos-que-cuenta-la-historia-de-santiago",
+   "name": "MUSEO CASA COLORADA",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "MERCED 860, A PASOS DE LA PLAZA DE ARMAS\n\nHORARIOS, MARTES A VIERNES: 10:00 A 18:00\nSÁBADOS: 10:00 A 14:00",
+   "hours": null,
+   "website": "https://www.munistgo.cl/casacolorada/",
+   "instagram": null,
+   "reservation": null,
+   "phone": "tel:17691779"
+  },
+  {
+   "slug": "museo-de-arte-contemporaneo-mac-el-espacio-de-las-vanguardias",
+   "url": "https://www.santiagoadicto.cl/museo-de-arte-contemporaneo-mac-el-espacio-de-las-vanguardias",
+   "name": "MUSEO DE ARTE CONTEMPORÁNEO (MAC)",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ISMAEL VALDÉS VERGARA 506, SANTIAGO.\n\nMARTES A DOMINGO DE 10:30 A 17:30",
+   "hours": null,
+   "website": "https://mac.uchile.cl/",
+   "instagram": "https://www.instagram.com/museo_mac/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-de-artes-decorativas-museo-historico-dominico-biblioteca-patrimonial-recoleta-dominica-centro-patrimonial-recoleta-dominica-3-en-1",
+   "url": "https://www.santiagoadicto.cl/museo-de-artes-decorativas-museo-historico-dominico-biblioteca-patrimonial-recoleta-dominica-centro-patrimonial-recoleta-dominica-3-en-1",
+   "name": "MUSEO DE ARTES DECORATIVAS + MUSEO HISTÓRICO DOMINICO + BIBLIOTECA PATRIMONIAL RECOLETA DOMINICA",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "RECOLETA 683\n\nHORARIOS: MARTES A VIERNES: 10:00 A 17:00\nSÁBADO: 10:00 A 14:00\nENTRADA Y ESTACIONAMIENTO GRATIS",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-de-la-memoria-y-los-derechos-humanos-recordar-para-no-repetir",
+   "url": "https://www.santiagoadicto.cl/museo-de-la-memoria-y-los-derechos-humanos-recordar-para-no-repetir",
+   "name": "MUSEO DE LA MEMORIA Y LOS DERECHOS HUMANOS",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "MATUCANA 501, SANTIAGO\n\nMARTES A DOMINGO DE 10:00 A 18:00",
+   "hours": null,
+   "website": "https://mmdh.cl/",
+   "instagram": "https://www.instagram.com/museodelamemoria/?hl=es-la",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-de-la-solidaridad-salvador-allende-mssa",
+   "url": "https://www.santiagoadicto.cl/museo-de-la-solidaridad-salvador-allende-mssa",
+   "name": "MUSEO DE LA SOLIDARIDAD SALVADOR ALLENDE (MSSA)",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-del-sonido-patrimonio-sonoro",
+   "url": "https://www.santiagoadicto.cl/museo-del-sonido-patrimonio-sonoro",
+   "name": "MUSEO DEL SONIDO",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "HUÉRFANOS 2919, SANTIAGO.\n\nMARTES A DOMINGO DE 10:00 A 18:00",
+   "hours": null,
+   "website": "https://www.museodelsonido.cl/",
+   "instagram": "https://www.instagram.com/museodelsonido?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-historico-nacional-mhn",
+   "url": "https://www.santiagoadicto.cl/museo-historico-nacional-mhn",
+   "name": "MUSEO HISTÓRICO NACIONAL",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "PLAZA DE ARMAS 951, SANTIAGO.\n\nMARTES A DOMINGO DE 10:00 A 17:30",
+   "hours": null,
+   "website": "https://www.mhn.gob.cl/",
+   "instagram": "https://www.instagram.com/mhnchile/?hl=es-la",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-historico-y-militar-la-casa-que-acoge-el-monumento-al-general-baquedano",
+   "url": "https://www.santiagoadicto.cl/museo-historico-y-militar-la-casa-que-acoge-el-monumento-al-general-baquedano",
+   "name": "MUSEO HISTÓRICO Y MILITAR",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "AV. ALMIRANTE BLANCO ENCALADA 1550\n\nHORARIOS MARTES A VIERNES: 9:30 A 16:30 HRS.\nSÁBADOS: 10:00 A 14:00 HRS.\nDOMINGO Y LUNES: CERRADO\nENTRADA GRATIS",
+   "hours": null,
+   "website": "http://www.mhm.cl/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-jedimar",
+   "url": "https://www.santiagoadicto.cl/museo-jedimar",
+   "name": "MUSEO JEDIMAR",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-nacional-de-bellas-artes-mnba-un-recorrido-por-la-historia-del-arte-chileno",
+   "url": "https://www.santiagoadicto.cl/museo-nacional-de-bellas-artes-mnba-un-recorrido-por-la-historia-del-arte-chileno",
+   "name": "MUSEO NACIONAL DE BELLAS ARTES (MNBA)",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "JOSÉ MIGUEL DE LA BARRA 650, SANTIAGO.\n\nMARTES A DOMINGO DE 10:00 A 18:30",
+   "hours": null,
+   "website": "https://www.mnba.gob.cl/",
+   "instagram": "https://www.instagram.com/mnbachile/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-nacional-de-historia-natural-mnhn-un-palacio-para-la-flora-y-la-fauna",
+   "url": "https://www.santiagoadicto.cl/museo-nacional-de-historia-natural-mnhn-un-palacio-para-la-flora-y-la-fauna",
+   "name": "MUSEO NACIONAL DE HISTORIA NATURAL (MNHN)",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "INTERIOR PARQUE QUINTA NORMAL, SANTIAGO.\n\nMARTES A SÁBADO DE 10:00 A 17:30. DOMINGOS Y FESTIVOS DE 11:00 A 17:30",
+   "hours": null,
+   "website": "https://www.mnhn.gob.cl/",
+   "instagram": "https://www.instagram.com/mnhncl/?hl=es-la",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-precolombino-rescate-ejemplar",
+   "url": "https://www.santiagoadicto.cl/museo-precolombino-rescate-ejemplar",
+   "name": "MUSEO PRECOLOMBINO",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "BANDERA 361, SANTIAGO.\n\nMARTES A DOMINGO DE 10:00 A 18:00",
+   "hours": null,
+   "website": "https://museo.precolombino.cl/",
+   "instagram": "https://www.instagram.com/museoprecolombino/?hl=en",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-ralli-santiago",
+   "url": "https://www.santiagoadicto.cl/museo-ralli-santiago",
+   "name": "MUSEO RALLI SANTIAGO",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-san-francisco-una-de-las-mejores-colecciones-de-arte-virreinal-de-sudamerica",
+   "url": "https://www.santiagoadicto.cl/museo-san-francisco-una-de-las-mejores-colecciones-de-arte-virreinal-de-sudamerica",
+   "name": "MUSEO SAN FRANCISCO",
+   "categories": [
+    "CULTURA"
+   ],
+   "communes": [],
+   "address": "ALAMEDA LIBERTADOR BERNARDO O’HIGGINS 834\n\nHORARIOS LUNES A VIERNES: 9:30 A 14:00 Y 15:00 A 17:00\nSÁBADO: 9:30 A 14:00",
+   "hours": null,
+   "website": "https://museosanfrancisco.com/",
+   "instagram": "https://www.instagram.com/museosanfranciscochile?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "museo-taller-el-valor-del-oficio",
+   "url": "https://www.santiagoadicto.cl/museo-taller-el-valor-del-oficio",
+   "name": "MUSEO TALLER",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "COMPAÑÍA DE JESÚS 2784, SANTIAGO.\n\nMARTES A DOMINGO DE 10:00 A 18:00",
+   "hours": null,
+   "website": "https://museotaller.cl/",
+   "instagram": "https://www.instagram.com/museotaller",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "mut-la-renovacion-del-concepto-mercado",
+   "url": "https://www.santiagoadicto.cl/mut-la-renovacion-del-concepto-mercado",
+   "name": "MUT",
+   "categories": [
+    "MERCADOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA APOQUINDO 2730, LAS CONDES.\nLUNES A SÁBADO DE 08:00 A 21:00, DOMINGOS DE 08:00 A 20:00",
+   "hours": null,
+   "website": "https://MUT.CL",
+   "instagram": "https://www.instagram.com/MUT.CL",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "nacion-cafe",
+   "url": "https://www.santiagoadicto.cl/nacion-cafe",
+   "name": "NACIÓN CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Ñuñoa"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "naoki-entre-japon-y-la-costa-chilena",
+   "url": "https://www.santiagoadicto.cl/naoki-entre-japon-y-la-costa-chilena",
+   "name": "NAOKI",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "Av. Vitacura 3875, VITACURA, SANTIAGO",
+   "hours": "Lunes a Sábado 12:30-16:30/18:00-23:30| Domingo 12:30-16:30",
+   "website": "https://WWW.NAOKI.CL",
+   "instagram": "https://www.instagram.com/naokichile",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "nolia-siempre-dan-ganas-de-volver",
+   "url": "https://www.santiagoadicto.cl/nolia-siempre-dan-ganas-de-volver",
+   "name": "NOLIA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "normandie-tradicion-francesa-y-mediterranea",
+   "url": "https://www.santiagoadicto.cl/normandie-tradicion-francesa-y-mediterranea",
+   "name": "NORMANDIE",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "AV. PROVIDENCIA 1234, PROVIDENCIA, SANTIAGO",
+   "hours": "LUNES A SÁBADO DE 13:00 A 16:00 Y DE 19:00 A 23:00 HRS",
+   "website": "https://www.normandie1234.cl/",
+   "instagram": "https://www.instagram.com/normandie_restaurant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "ocean-pacifics-destino-gastronomico-patrimonial",
+   "url": "https://www.santiagoadicto.cl/ocean-pacifics-destino-gastronomico-patrimonial",
+   "name": "OCEAN PACIFIC’S",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Santiago",
+    "Vitacura"
+   ],
+   "address": "AGUSTINAS 2267, SANTIAGO (BUQUE INSIGNIA). SUCURSAL: AV. KENNEDY 5682, VITACURA (EL ESMERALDA)",
+   "hours": "LUNES A SÁBADO DE 13:00 A 23:00 HRS. DOMINGO Y FESTIVOS DE 13:00 A 17:00 HRS",
+   "website": "https://www.oceanpacifics.cl/",
+   "instagram": "https://www.instagram.com/oceanpacificsrestaurant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56968317281"
+  },
+  {
+   "slug": "old-barber-el-rescate-de-un-oficio-con-mirada-contemporanea",
+   "url": "https://www.santiagoadicto.cl/old-barber-el-rescate-de-un-oficio-con-mirada-contemporanea",
+   "name": "OLD BARBER",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-bruna-camara-nacional-de-comercio",
+   "url": "https://www.santiagoadicto.cl/palacio-bruna-camara-nacional-de-comercio",
+   "name": "PALACIO BRUNA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-cousino-museo-de-la-belle-epoque",
+   "url": "https://www.santiagoadicto.cl/palacio-cousino-museo-de-la-belle-epoque",
+   "name": "PALACIO COUSIÑO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-cousinotestimonio-de-la-aristocracia",
+   "url": "https://www.santiagoadicto.cl/palacio-cousinotestimonio-de-la-aristocracia",
+   "name": "PALACIO COUSIÑO",
+   "categories": [
+    "PALACIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "DIECIOCHO 438, SANTIAGO,\n\n+56 2 23867449 / +56 2 23867450 / +56 2 23867451 / +56 2 23867452\n\nHORARIO DE APERTURA Y CIERRE:\nVISITAS GUIADAS DE MARTES A VIERNES DE 9:30 A 16:30. SÁBADOS DE 10:00 A 13:00. DOMINGOS CERRADO.",
+   "hours": null,
+   "website": "https://www.santiagocultura.cl/palacio-cousino/",
+   "instagram": null,
+   "reservation": null,
+   "phone": "tel:+56223867449"
+  },
+  {
+   "slug": "palacio-de-la-moneda",
+   "url": "https://www.santiagoadicto.cl/palacio-de-la-moneda",
+   "name": "PALACIO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-de-la-moneda-y-plazas-de-la-ciudadania-y-de-la-constitucion-el-corazon-politico-y-administrativo",
+   "url": "https://www.santiagoadicto.cl/palacio-de-la-moneda-y-plazas-de-la-ciudadania-y-de-la-constitucion-el-corazon-politico-y-administrativo",
+   "name": "PALACIO DE LA MONEDA, PLAZAS DE LA CIUDADANÍA Y DE LA CONSTITUCIÓN",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "MANZANA COMPRENDIDA POR LAS CALLES MORANDÉ,\nMONEDA, TEATINOS Y AVDA. LIBERTADOR BERNARDO O’HIGGINS.",
+   "hours": null,
+   "website": "https://visitaspatrimonio.presidencia.cl/",
+   "instagram": null,
+   "reservation": null,
+   "phone": "tel:+56226904000"
+  },
+  {
+   "slug": "palacio-de-la-real-aduana-museo-chileno-de-arte-precolombino",
+   "url": "https://www.santiagoadicto.cl/palacio-de-la-real-aduana-museo-chileno-de-arte-precolombino",
+   "name": "PALACIO DE LA REAL ADUANA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-de-tribunales-de-justicia-la-ley-de-la-belleza",
+   "url": "https://www.santiagoadicto.cl/palacio-de-tribunales-de-justicia-la-ley-de-la-belleza",
+   "name": "PALACIO DE TRIBUNALES DE JUSTICIA",
+   "categories": [
+    "ICONOS"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-del-congreso-nacional",
+   "url": "https://www.santiagoadicto.cl/palacio-del-congreso-nacional",
+   "name": "PALACIO DEL CONGRESO NACIONAL",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-errazuriz-cuando-santiago-quiso-ser-paris",
+   "url": "https://www.santiagoadicto.cl/palacio-errazuriz-cuando-santiago-quiso-ser-paris",
+   "name": "PALACIO ERRÁZURIZ",
+   "categories": [
+    "PALACIOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-falabella-el-edificio-consistorial-de-providencia",
+   "url": "https://www.santiagoadicto.cl/palacio-falabella-el-edificio-consistorial-de-providencia",
+   "name": "PALACIO FALABELLA",
+   "categories": [
+    "PALACIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "PEDRO DE VALDIVIA 963, PROVIDENCIA.",
+   "hours": null,
+   "website": "https://PROVIDENCIA.CL",
+   "instagram": "https://www.instagram.com/muniprovi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56226543200"
+  },
+  {
+   "slug": "palacio-falabella-sede-municipal-de-providencia",
+   "url": "https://www.santiagoadicto.cl/palacio-falabella-sede-municipal-de-providencia",
+   "name": "PALACIO FALABELLA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-larrain-el-titanic",
+   "url": "https://www.santiagoadicto.cl/palacio-larrain-el-titanic",
+   "name": "PALACIO LARRAÍN",
+   "categories": [
+    "PALACIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "CALLE CIENFUEGOS 99, SANTIAGO, REGIÓN METROPOLITANA, CHILE\n\nHORARIO DE APERTURA Y CIERRE: SÁBADOS Y DOMINGOS DE 12:30 A 19:00",
+   "hours": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/PALACIOLARRAIN",
+   "reservation": null,
+   "phone": "tel:+56978758709"
+  },
+  {
+   "slug": "palacio-matte",
+   "url": "https://www.santiagoadicto.cl/palacio-matte",
+   "name": "PALACIO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "palacio-pereira-la-nueva-sede-del-mincap",
+   "url": "https://www.santiagoadicto.cl/palacio-pereira-la-nueva-sede-del-mincap",
+   "name": "PALACIO PEREIRA",
+   "categories": [
+    "PALACIOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "CALLE SAN MARTÍN ESQUINA HUÉRFANOS, SANTIAGO,\n\nCENTRO DE EXTENSIÓN PALACIO PEREIRA: ",
+   "hours": null,
+   "website": "https://PALACIOPEREIRA.CL",
+   "instagram": "https://www.instagram.com/CULTURA.GOB.CL",
+   "reservation": null,
+   "phone": "tel:+56229979475"
+  },
+  {
+   "slug": "palacio-pereira-sede-del-ministerio-de-las-culturas",
+   "url": "https://www.santiagoadicto.cl/palacio-pereira-sede-del-ministerio-de-las-culturas",
+   "name": "PALACIO PEREIRA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "pallozzi",
+   "url": "https://www.santiagoadicto.cl/pallozzi",
+   "name": "PALLOZZI",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "La Reina"
+   ],
+   "address": "AV. LARRAÍN 5941, LA REINA, SANTIAGO",
+   "hours": "CONSULTAR HORARIOS ACTUALIZADOS EN SU SITIO WEB",
+   "website": "https://www.pallozzi.cl/",
+   "instagram": "https://www.instagram.com/pallozzi.cl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56965265138"
+  },
+  {
+   "slug": "parque-araucano-areas-verdes-vivas-y-ejemplares",
+   "url": "https://www.santiagoadicto.cl/parque-araucano-areas-verdes-vivas-y-ejemplares",
+   "name": "PARQUE ARAUCANO",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago",
+    "Las Condes"
+   ],
+   "address": "PRESIDENTE RIESCO 5877, LAS CONDES.\n\nLUNES A DOMINGO DE 06:00 A 21:00",
+   "hours": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/parquearaucano/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-bicentenario-de-cerrillos-el-ex-aerodromo",
+   "url": "https://www.santiagoadicto.cl/parque-bicentenario-de-cerrillos-el-ex-aerodromo",
+   "name": "PARQUE BICENTENARIO DE CERRILLOS",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "PEDRO AGUIRRE CERDA 6100\n\nHORARIO DE APERTURA Y CIERRE: MARTES A DOMINGO Y FERIADOS, 6:00 A 20:30",
+   "hours": null,
+   "website": "https://PARQUEMET.CL",
+   "instagram": "https://www.instagram.com/parquemetminvu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-bicentenario-vitacura-paisajismo-de-excelencia",
+   "url": "https://www.santiagoadicto.cl/parque-bicentenario-vitacura-paisajismo-de-excelencia",
+   "name": "PARQUE BICENTENARIO VITACURA",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago",
+    "Providencia",
+    "Vitacura"
+   ],
+   "address": "AVENIDA BICENTENARIO 3236, VITACURA,",
+   "hours": null,
+   "website": "https://vitacura.cl/",
+   "instagram": "https://www.instagram.com/parquebicentenario?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56222402200"
+  },
+  {
+   "slug": "parque-de-la-familia-una-ribera-reaprovechada",
+   "url": "https://www.santiagoadicto.cl/parque-de-la-familia-una-ribera-reaprovechada",
+   "name": "PARQUE DE LA FAMILIA",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "COSTANERA SUR N°3201, QUINTA NORMAL\n\nHORARIOS DE APERTURA Y CIERRE: MARTES A DOMINGO\n(CERRADO LOS LUNES) 06:00 A 19:00",
+   "hours": null,
+   "website": "https://parquemet.cl/",
+   "instagram": "https://www.instagram.com/parquemetminvu/?hl=es",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-de-las-esculturas-un-espacio-que-fusiona-arte-y-paisaje",
+   "url": "https://www.santiagoadicto.cl/parque-de-las-esculturas-un-espacio-que-fusiona-arte-y-paisaje",
+   "name": "PARQUE DE LAS ESCULTURAS",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago",
+    "Providencia"
+   ],
+   "address": "AVENIDA SANTA MARÍA, ENTRE PEDRO DE VALDIVIA Y NUEVA DE LYON, PROVIDENCIA, SANTIAGO\nHORARIOS, ABIERTO TODOS LOS DÍAS\nINVIERNO: 08:00 A 19:00\nVERANO: 08:00 A 20:00",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-guay-guay",
+   "url": "https://www.santiagoadicto.cl/parque-guay-guay",
+   "name": "PARQUE GUAY GUAY",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-la-hondonada-multifuncional-y-verde",
+   "url": "https://www.santiagoadicto.cl/parque-la-hondonada-multifuncional-y-verde",
+   "name": "PARQUE LA HONDONADA",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-mapocho-rio-la-integracion-del-rio-al-tejido-urbano",
+   "url": "https://www.santiagoadicto.cl/parque-mapocho-rio-la-integracion-del-rio-al-tejido-urbano",
+   "name": "PARQUE MAPOCHO RÍO",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "AVENIDA COSTANERA SUR 2596, QUINTA NORMAL\nDESDE METRO QUINTA NORMAL (L5)",
+   "hours": "MARTES A DOMINGO DE 06:00 A 20:30 GRATUITO",
+   "website": "https://PARQUEMET.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-metropolitano-sur-cerro-chena-los-miradores-del-sur-que-democratizan-la-ciudad",
+   "url": "https://www.santiagoadicto.cl/parque-metropolitano-sur-cerro-chena-los-miradores-del-sur-que-democratizan-la-ciudad",
+   "name": "PARQUE METROPOLITANO SUR CERRO CHENA",
+   "categories": [
+    "PARQUES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-ohiggins-la-sede-de-las-fiestas-patrias",
+   "url": "https://www.santiagoadicto.cl/parque-ohiggins-la-sede-de-las-fiestas-patrias",
+   "name": "PARQUE O’HIGGINS",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "AVENIDA VIEL, ENTRE CALLES TUPPER Y RONDIZZONI, SANTIAGO\n\nHORARIO DE APERTURA Y CIERRE: MARTES A DOMINGO, 7:00 A 20:00",
+   "hours": null,
+   "website": "https://MUNISTGO.CL",
+   "instagram": "https://www.instagram.com/munistgo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56223867720"
+  },
+  {
+   "slug": "parque-penalolen-un-pulmon-para-la-comuna",
+   "url": "https://www.santiagoadicto.cl/parque-penalolen-un-pulmon-para-la-comuna",
+   "name": "PARQUE PEÑALOLÉN",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-pier-dubois-de-vertedero-a-parque-urbano",
+   "url": "https://www.santiagoadicto.cl/parque-pier-dubois-de-vertedero-a-parque-urbano",
+   "name": "PARQUE PIER DUBOIS",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-quinta-normal-concentracion-de-museos",
+   "url": "https://www.santiagoadicto.cl/parque-quinta-normal-concentracion-de-museos",
+   "name": "PARQUE QUINTA NORMAL",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "AVENIDA MATUCANA 520,\nHORARIO DE APERTURA Y CIERRE LUNES A DOMINGO: 08:00 A 20:00",
+   "hours": null,
+   "website": "https://www.santiagoturismo.cl/parque-quinta-normal/?utm_source=chatgpt.com",
+   "instagram": "https://www.instagram.com/MUNISTGO",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-san-alberto-hurtado-escenario-de-grandes-eventos",
+   "url": "https://www.santiagoadicto.cl/parque-san-alberto-hurtado-escenario-de-grandes-eventos",
+   "name": "PARQUE SAN ALBERTO HURTADO",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago",
+    "Providencia",
+    "Las Condes",
+    "La Reina"
+   ],
+   "address": "AVENIDA FRANCISCO BILBAO 8105, LAS CONDES, LA REINA,\n\nHORARIO DE APERTURA Y CIERRE: MARTES A DOMINGO\nY FESTIVOS. DE 8:30 A 19:00. LUNES CERRADO",
+   "hours": null,
+   "website": "https://PARQUESANALBERTOHURTADO.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-santa-monica-siete-hectareas-de-calma-en-el-corazon-de-recoleta",
+   "url": "https://www.santiagoadicto.cl/parque-santa-monica-siete-hectareas-de-calma-en-el-corazon-de-recoleta",
+   "name": "PARQUE SANTA MÓNICA",
+   "categories": [
+    "PARQUES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parque-titanium-un-gran-jardin-urbano",
+   "url": "https://www.santiagoadicto.cl/parque-titanium-un-gran-jardin-urbano",
+   "name": "PARQUE TITANIUM",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": "PARQUE TITANIUM, AV. COSTANERA SUR 2710-2730, LAS CONDES",
+   "hours": null,
+   "website": "https://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-1.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-2.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-3.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-4.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-5.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-6.webphttps://azure-seal-918691.hostingersite.com/wp-content/uploads/2025/09/TITANIUM-7.webp",
+   "instagram": null,
+   "reservation": null,
+   "phone": "tel:27102730"
+  },
+  {
+   "slug": "parque-violeta-parra-un-homenaje-vivo",
+   "url": "https://www.santiagoadicto.cl/parque-violeta-parra-un-homenaje-vivo",
+   "name": "PARQUE VIOLETA PARRA",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parqueadero-bicentenario-de-la-infancia-dedicado-a-los-mas-pequenos",
+   "url": "https://www.santiagoadicto.cl/parqueadero-bicentenario-de-la-infancia-dedicado-a-los-mas-pequenos",
+   "name": "PARQUE BICENTENARIO DE LA INFANCIA",
+   "categories": [
+    "PARQUES",
+    "NIÑOS",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Recoleta"
+   ],
+   "address": "PERÚ 1001, RECOLETA,\n\nHORARIO DE APERTURA Y CIERRE: MARTES A DOMINGO, 6:00 A 19:00",
+   "hours": null,
+   "website": "https://parquemet.cl/",
+   "instagram": "https://www.instagram.com/parquemetminvu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parqueadero-inundable-victor-jara-humedal-artificial",
+   "url": "https://www.santiagoadicto.cl/parqueadero-inundable-victor-jara-humedal-artificial",
+   "name": "PARQUE INUNDABLE VICTOR JARA",
+   "categories": [
+    "PARQUES",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "HORARIO DE APERTURA Y CIERRE: MARTES A DOMINGO DE 08:00 A 19:00. ",
+   "hours": null,
+   "website": "https://parquevictorjara.cl/",
+   "instagram": "https://www.instagram.com/FOTOSAEREAS",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "parqueadero-metropolitano-un-versatil-pulmon-verde",
+   "url": "https://www.santiagoadicto.cl/parqueadero-metropolitano-un-versatil-pulmon-verde",
+   "name": "PARQUE METROPOLITANO",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "PIO NONO 450, RECOLETA.\nPEATONES: LUNES A DOMINGO Y FESTIVOS DE 06:00 – 19:00\nCICLISTAS: LUNES A VIERNES DE 06:00 – 19:00\nFINES DE SEMANA Y FESTIVOS: 06:00 -13:30",
+   "hours": null,
+   "website": "https://PARQUEMET.CL",
+   "instagram": "https://www.instagram.com/parquemetminvu/",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "patonejo-cafe-y-bakery-de-barrio",
+   "url": "https://www.santiagoadicto.cl/patonejo-cafe-y-bakery-de-barrio",
+   "name": "PATONEJO",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "pausa-cafeteria-un-refugio-de-origen-sureno-en-una-casona-de-1900",
+   "url": "https://www.santiagoadicto.cl/pausa-cafeteria-un-refugio-de-origen-sureno-en-una-casona-de-1900",
+   "name": "PAUSA CAFETERÍA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "persa-bio-bio-reflejo-de-la-idiosincrasia-chilena",
+   "url": "https://www.santiagoadicto.cl/persa-bio-bio-reflejo-de-la-idiosincrasia-chilena",
+   "name": "PERSA BIO BÍO",
+   "categories": [
+    "MERCADOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "A PASOS DE METRO FRANKLIN.\nSÁBADOS, DOMINGOS Y FESTIVOS. EL FUNCIONAMIENTO ÓPTIMO\nES DESDE LAS 11:00 A LAS 16:00, PERO DEPENDE DE CADA LOCAL Y GALPÓN. ",
+   "hours": null,
+   "website": "https://PERSA-BIOBIO.COM",
+   "instagram": "https://www.instagram.com/SANTIAGOADICTO",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "piegari-el-preciso-arte-de-la-comida-italiana",
+   "url": "https://www.santiagoadicto.cl/piegari-el-preciso-arte-de-la-comida-italiana",
+   "name": "PIEGARI",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "pinsa-superfoods-wellness-superfoods-comunidad-deportiva-y-tecnica-italiana",
+   "url": "https://www.santiagoadicto.cl/pinsa-superfoods-wellness-superfoods-comunidad-deportiva-y-tecnica-italiana",
+   "name": "PINSA SUPERFOODS & WELLNESS",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "piscina-escolar-de-la-universidad-de-chile",
+   "url": "https://www.santiagoadicto.cl/piscina-escolar-de-la-universidad-de-chile",
+   "name": "PISCINA ESCOLAR",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "piso-uno-sofisticacion-en-formato-izakaya",
+   "url": "https://www.santiagoadicto.cl/piso-uno-sofisticacion-en-formato-izakaya",
+   "name": "PISO UNO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "SANTA MAGDALENA 116, PROVIDENCIA, SANTIAGO.",
+   "hours": "VARIABLE; SE RECOMIENDA CONFIRMAR DIRECTAMENTE. LA COCINA PERMANECE ABIERTA HASTA TARDE",
+   "website": "https://www.pisounorestaurant.cl/",
+   "instagram": "https://www.instagram.com/pisounorestaurant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56977676324"
+  },
+  {
+   "slug": "plantme",
+   "url": "https://www.santiagoadicto.cl/plantme",
+   "name": "PLANTME",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "plaza-de-armas-nucleo-fundacional",
+   "url": "https://www.santiagoadicto.cl/plaza-de-armas-nucleo-fundacional",
+   "name": "PLAZA DE ARMAS",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ENTRE ROSAS, 21 DE MAYO, MONJITAS Y MERCED. \nABIERTO 24 HRS. ",
+   "hours": null,
+   "website": "https://MUNISTGO.CL",
+   "instagram": "https://www.instagram.com/munistgo/",
+   "reservation": null,
+   "phone": "tel:+56988195842"
+  },
+  {
+   "slug": "plaza-gabriela-mistral-cerro-san-cristobal-la-plaza-de-todas-las-generaciones",
+   "url": "https://www.santiagoadicto.cl/plaza-gabriela-mistral-cerro-san-cristobal-la-plaza-de-todas-las-generaciones",
+   "name": "PLAZA GABRIELA MISTRAL, CERRO SAN CRISTÓBAL",
+   "categories": [
+    "PARQUES",
+    "NIÑOS",
+    "LA RUTA TOYOTA"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "portacafe-recorrer-y-vivir-la-ciudad-a-traves-del-cafe",
+   "url": "https://www.santiagoadicto.cl/portacafe-recorrer-y-vivir-la-ciudad-a-traves-del-cafe",
+   "name": "PORTACAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "posada-del-corregidor",
+   "url": "https://www.santiagoadicto.cl/posada-del-corregidor",
+   "name": "POSADA",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "prima-bar",
+   "url": "https://www.santiagoadicto.cl/prima-bar",
+   "name": "PRIMA BAR",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia",
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "pristino-comfort-food-de-mantel-largo",
+   "url": "https://www.santiagoadicto.cl/pristino-comfort-food-de-mantel-largo",
+   "name": "PRÍSTINO",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "DIRECCIÓN: EL COIHUE 3807, VITACURA, SANTIAGO..",
+   "hours": "Lu 19:00 a 23:30 Hrs Mar a sáb 12:30 a 23:30 Hrs Dom 12:30 a 16:30 Hrs",
+   "website": null,
+   "instagram": "https://www.instagram.com/pristinorestaurante?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56974776093"
+  },
+  {
+   "slug": "pueblito-los-dominicos-artesania-de-todo-chile",
+   "url": "https://www.santiagoadicto.cl/pueblito-los-dominicos-artesania-de-todo-chile",
+   "name": "PUEBLITO LOS DOMINICOS",
+   "categories": [
+    "MERCADOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA APOQUINDO 9085, LAS CONDES.\nLUNES A DOMINGO DE 10:30 A 20:00",
+   "hours": null,
+   "website": "https://CULTURALLASCONDES.CL",
+   "instagram": "https://www.instagram.com/CENTROLOSDOMINICOSLUNES",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "puelo-cafe-identidad-surena-y-brunch-de-autor",
+   "url": "https://www.santiagoadicto.cl/puelo-cafe-identidad-surena-y-brunch-de-autor",
+   "name": "PUELO CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "puelo-coffee-roasters-tueste-de-origen-y-diseno-de-clase-mundial",
+   "url": "https://www.santiagoadicto.cl/puelo-coffee-roasters-tueste-de-origen-y-diseno-de-clase-mundial",
+   "name": "PUELO COFFEE ROASTERS",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "puente-cafe-cafe-literatura-y-vida-comunitaria-en-el-zocalo-de-matucana",
+   "url": "https://www.santiagoadicto.cl/puente-cafe-cafe-literatura-y-vida-comunitaria-en-el-zocalo-de-matucana",
+   "name": "PUENTE CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "pulperia-santa-elvira-una-joya-de-matta-sur",
+   "url": "https://www.santiagoadicto.cl/pulperia-santa-elvira-una-joya-de-matta-sur",
+   "name": "PULPERÍA SANTA ELVIRA Nº 63",
+   "categories": [
+    "RESTAURANTES",
+    "toprestoranes"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "Sta. Elvira 475, SANTIAGO, REGIÓN METROPOLITANA, CHILE",
+   "hours": "MARTES A SÁBADO, 19:30 - 22:30 HRS",
+   "website": "https://pulperiasantaelvira.com/",
+   "instagram": "https://instagram.com/pulperia.santa.elvira",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "purapampa-oficio-textil-contemporaneo-desde-chile",
+   "url": "https://www.santiagoadicto.cl/purapampa-oficio-textil-contemporaneo-desde-chile",
+   "name": "PURAPAMPA",
+   "categories": [
+    "TODOS",
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "quererte-cafe-con-carino-y-lindos-detalles",
+   "url": "https://www.santiagoadicto.cl/quererte-cafe-con-carino-y-lindos-detalles",
+   "name": "QUERERTE CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "quinoa-siempre-fresquisimo-y-de-temporada",
+   "url": "https://www.santiagoadicto.cl/quinoa-siempre-fresquisimo-y-de-temporada",
+   "name": "QUINOA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "LUIS PASTEUR 5393, VITACURA, REGIÓN METROPOLITANA",
+   "hours": "LUNES A VIERNES DE 8:00 A 22:30 HRS; SÁBADO Y DOMINGO DE 9:00 A 16:30 HRS (HORARIO CONTINUO)",
+   "website": "http://www.quinoarestaurante.cl/",
+   "instagram": "https://www.instagram.com/quinoarest",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "raval",
+   "url": "https://www.santiagoadicto.cl/raval",
+   "name": "RAVAL",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "rebelde-bakery-coffee-cafe-y-panaderia-artesanal-en-el-corazon-del-mut",
+   "url": "https://www.santiagoadicto.cl/rebelde-bakery-coffee-cafe-y-panaderia-artesanal-en-el-corazon-del-mut",
+   "name": "REBELDE BAKERY & COFFEE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "retrovision-desde-2008-es-mas-que-anteojos",
+   "url": "https://www.santiagoadicto.cl/retrovision-desde-2008-es-mas-que-anteojos",
+   "name": "RETROVISION",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "reveler",
+   "url": "https://www.santiagoadicto.cl/reveler",
+   "name": "RÉVÉLER",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "ri-co-hifi-alta-fidelidad-cocteleria-diseno-y-vida-de-barrio",
+   "url": "https://www.santiagoadicto.cl/ri-co-hifi-alta-fidelidad-cocteleria-diseno-y-vida-de-barrio",
+   "name": "RI.CO HIFI",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "rivoli-ristorante-lo-mejor-de-roma-y-del-lazio",
+   "url": "https://www.santiagoadicto.cl/rivoli-ristorante-lo-mejor-de-roma-y-del-lazio",
+   "name": "RIVOLI RISTORANTE",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "NUEVA DE LYON 79, LOCAL 10, PROVIDENCIA, SANTIAGO",
+   "hours": "De Lunes a Domingo Desde las 12:00",
+   "website": "http://rivoli.cl/",
+   "instagram": "https://www.instagram.com/rivolicl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": "tel:+56222317969"
+  },
+  {
+   "slug": "rubaiyat-santiago-icono-de-la-parrilla-brasilena",
+   "url": "https://www.santiagoadicto.cl/rubaiyat-santiago-icono-de-la-parrilla-brasilena",
+   "name": "RUBAIYAT CHILE",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "AV. NUEVA COSTANERA 4031, VITACURA, SANTIAGO",
+   "hours": "Lunes a jueves 12:30 a 16:30 - 19.00 a 22:30. Viernes y sábados 12:30 a 16:30 - 19.00 a 23.00. Domingos 12:30 a 16:30.",
+   "website": "http://www.gruporubaiyat.com/",
+   "instagram": "https://www.instagram.com/rubaiyat_chile",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "sala-gasco-regalo-para-santiago",
+   "url": "https://www.santiagoadicto.cl/sala-gasco-regalo-para-santiago",
+   "name": "SALA GASCO",
+   "categories": [
+    "CULTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "SANTO DOMINGO 1061 (METRO PLAZA DE ARMAS)\n\nHORARIOS LUNES A VIERNES, 10:00 A 17:00",
+   "hours": null,
+   "website": "http://www.fundaciongasco.cl/",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "santa-cafeina",
+   "url": "https://www.santiagoadicto.cl/santa-cafeina",
+   "name": "SANTA CAFEÍNA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "savia-asia-en-todo-su-esplendor",
+   "url": "https://www.santiagoadicto.cl/savia-asia-en-todo-su-esplendor",
+   "name": "SAVIA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura"
+   ],
+   "address": "DIRECCIÓN: ALONSO DE CÓRDOVA 3080, VITACURA, SANTIAGO.",
+   "hours": "NO DISPONIBLE EN LÍNEA (SE RECOMIENDA CONSULTAR SUS REDES SOCIALES)",
+   "website": "http://www.saviabar.cl/",
+   "instagram": "https://www.instagram.com/saviabar_cl?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "sede-nacional-del-colegio-de-arquitectos-de-chile",
+   "url": "https://www.santiagoadicto.cl/sede-nacional-del-colegio-de-arquitectos-de-chile",
+   "name": "SEDE NACIONAL DEL COLEGIO DE ARQUITECTOS",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "siam-thai",
+   "url": "https://www.santiagoadicto.cl/siam-thai",
+   "name": "SIAM THAI",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "Av. Italia 1139",
+   "hours": "Lunes a jueves de 18:30 a 00:00 hrs. · Viernes de 13:30 a 01:30 hrs. · Sábado de 13:00 a 00:00 hrs. Domingo de 13:00 A 17:00 hrs.",
+   "website": "http://www.siamthai.cl/",
+   "instagram": "https://www.instagram.com/siamthaichile?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "siete-negronis",
+   "url": "https://www.santiagoadicto.cl/siete-negronis",
+   "name": "SIETE NEGRONIS",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "singular-coffee-dia-a-dia-en-busca-de-la-maxima-calidad",
+   "url": "https://www.santiagoadicto.cl/singular-coffee-dia-a-dia-en-busca-de-la-maxima-calidad",
+   "name": "SINGULAR COFFEE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "somoszen-economia-circular-ocupando-el-patrimonio",
+   "url": "https://www.santiagoadicto.cl/somoszen-economia-circular-ocupando-el-patrimonio",
+   "name": "SOMOSZEN",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "taller-nube-un-laboratorio-creativo-para-todas-las-edades-en-el-parque-padre-hurtado",
+   "url": "https://www.santiagoadicto.cl/taller-nube-un-laboratorio-creativo-para-todas-las-edades-en-el-parque-padre-hurtado",
+   "name": "TALLER NUBE",
+   "categories": [
+    "TODOS",
+    "NIÑOS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "tanaka-la-fusion-redefinida",
+   "url": "https://www.santiagoadicto.cl/tanaka-la-fusion-redefinida",
+   "name": "TANAKA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Vitacura",
+    "Lo Barnechea"
+   ],
+   "address": "AV. EL RODEO 13032, LO BARNECHEA, Y AV. ALONSO DE CÓRDOVA 4248, VITACURA",
+   "hours": "ALMUERZO: MARTES A DOMINGO, DE 13:00 A 16:00 HRS. / CENA: MARTES A SÁBADO, DE 18:00 A 23:45 HRS",
+   "website": "http://www.tanaka.cl/",
+   "instagram": "https://www.instagram.com/tanakafusion?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "tapas-y-birra",
+   "url": "https://www.santiagoadicto.cl/tapas-y-birra",
+   "name": "TAPAS Y BIRRA",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "teatro-c-la-noche-de-vitacura-que-nacio-de-un-cine-y-un-homenaje",
+   "url": "https://www.santiagoadicto.cl/teatro-c-la-noche-de-vitacura-que-nacio-de-un-cine-y-un-homenaje",
+   "name": "TEATRO C",
+   "categories": [
+    "SORPRESAS URBANAS"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "teatro-huemul",
+   "url": "https://www.santiagoadicto.cl/teatro-huemul",
+   "name": "TEATRO",
+   "categories": [
+    "MONUMENTOS NACIONALES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "teatro-municipal-la-gran-obra-de-brunet-de-baines",
+   "url": "https://www.santiagoadicto.cl/teatro-municipal-la-gran-obra-de-brunet-de-baines",
+   "name": "TEATRO MUNICIPAL",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AGUSTINAS 794",
+   "hours": null,
+   "website": "https://MUNICIPAL.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "templo-bahai-arquitectura-que-emociona",
+   "url": "https://www.santiagoadicto.cl/templo-bahai-arquitectura-que-emociona",
+   "name": "TEMPLO BAHÁ’Í",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "DIAGONAL LAS TORRES 2000, PEÑALOLÉN.\nABIERTO DE MARTES A DOMINGO, DE 9:00 A 18:00",
+   "hours": null,
+   "website": "https://BAHAI.CL",
+   "instagram": "https://www.instagram.com/TEMPLOBAHAI",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "templo-votivo-de-maipu-emblema-de-la-independencia",
+   "url": "https://www.santiagoadicto.cl/templo-votivo-de-maipu-emblema-de-la-independencia",
+   "name": "TEMPLO VOTIVO DE MAIPÚ",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "EL CARMEN 1751, MAIPÚ\nHORARIO DE APERTURA Y CIERRE: ABIERTO TODOS LOS DÍAS. HORARIO MISAS LUNES 19:00 MARTES A\nSÁBADO 12:00 Y 19:00. DOMINGOS 10:00, 12:00, 17:00 Y 19:0",
+   "hours": null,
+   "website": "https://SANTUARIOS.CL",
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "tencha-matcheria-un-rincon-de-kioto-en-el-corazon-de-barrio-italia",
+   "url": "https://www.santiagoadicto.cl/tencha-matcheria-un-rincon-de-kioto-en-el-corazon-de-barrio-italia",
+   "name": "TENCHA MATCHERIA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "the-elephant-coffee-experiencia-distintiva",
+   "url": "https://www.santiagoadicto.cl/the-elephant-coffee-experiencia-distintiva",
+   "name": "THE ELEPHANT COFFEE",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [
+    "Las Condes",
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "the-loft",
+   "url": "https://www.santiagoadicto.cl/the-loft",
+   "name": "THE LOFT",
+   "categories": [
+    "BARES"
+   ],
+   "communes": [
+    "Las Condes"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "the-singular",
+   "url": "https://www.santiagoadicto.cl/the-singular",
+   "name": "RESTAURANTE THE SINGULAR",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Santiago"
+   ],
+   "address": "MERCED 294, BARRIO LASTARRIA, SANTIAGO, CHILE.",
+   "hours": null,
+   "website": "https://WWW.THESINGULAR.COM/SANTIAGO",
+   "instagram": "@THESINGULARHOTELS",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "torre-costanera-center-la-mas-alta-de-sudamerica",
+   "url": "https://www.santiagoadicto.cl/torre-costanera-center-la-mas-alta-de-sudamerica",
+   "name": "TORRE COSTANERA CENTER",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "ANDRÉS BELLO 2457, PROVIDENCIA.\nSKY COSTANERA ABIERTO DE LUNES A DOMINGO, DE 10:00 A 22:00",
+   "hours": null,
+   "website": "https://OFFICEHUBCOSTANERA.CL",
+   "instagram": "https://www.instagram.com/OFFICEHUBCOSTANERA",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "torre-entel-una-nueva-era-de-las-telecomunicaciones",
+   "url": "https://www.santiagoadicto.cl/torre-entel-una-nueva-era-de-las-telecomunicaciones",
+   "name": "TORRE ENTEL",
+   "categories": [
+    "ICONOS",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA LIBERTADOR BERNARDO O’HIGGINS\n(ALAMEDA) ESQUINA AMUNÁTEGUI, SANTIAGO CENTRO, CHILE.",
+   "hours": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/FOTOSAEREAS",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "torres-de-san-borja-utopia-lecorbusiana",
+   "url": "https://www.santiagoadicto.cl/torres-de-san-borja-utopia-lecorbusiana",
+   "name": "TORRES DE SAN BORJA",
+   "categories": [
+    "ARQUITECTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "AVENIDA LIBERTADOR BERNARDO O’HIGGINS 240, SANTIAGO.",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "tralkan-sabores-chilenos-y-cafe-de-autor-en-el-edificio-ariztia",
+   "url": "https://www.santiagoadicto.cl/tralkan-sabores-chilenos-y-cafe-de-autor-en-el-edificio-ariztia",
+   "name": "TRALKAN",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "trama-cafe",
+   "url": "https://www.santiagoadicto.cl/trama-cafe",
+   "name": "TRAMA CAFÉ",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "unidad-vecinal-portales-referente-modernista",
+   "url": "https://www.santiagoadicto.cl/unidad-vecinal-portales-referente-modernista",
+   "name": "UNIDAD VECINAL PORTALES",
+   "categories": [
+    "ARQUITECTURA",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "El Belloto, Las Sophoras, El Arrayán, Las Encinas, Av. Portales y General Velásquez; Estación Central. ",
+   "hours": null,
+   "website": null,
+   "instagram": "https://www.instagram.com/SANTIAGOADICTO",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "verde-sazon-la-revolucion-vegetal",
+   "url": "https://www.santiagoadicto.cl/verde-sazon-la-revolucion-vegetal",
+   "name": "VERDE SAZÓN",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "MIGUEL CLARO 1873, PROVIDENCIA, SANTIAGO.\n\n",
+   "hours": "LUNES A SÁBADO, DE 14:00 A 22:00 HRS",
+   "website": "http://www.verdesazon.cl/",
+   "instagram": "https://www.instagram.com/verdesazonchile?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "via-cafetera-cafe-buena-onda-comida-arte-local-y-mas",
+   "url": "https://www.santiagoadicto.cl/via-cafetera-cafe-buena-onda-comida-arte-local-y-mas",
+   "name": "VÍA CAFETERA",
+   "categories": [
+    "CAFES"
+   ],
+   "communes": [],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "villa-presidente-frei-hito-de-la-vivienda-social",
+   "url": "https://www.santiagoadicto.cl/villa-presidente-frei-hito-de-la-vivienda-social",
+   "name": "VILLA PRESIDENTE FREI",
+   "categories": [
+    "ARQUITECTURA"
+   ],
+   "communes": [
+    "Ñuñoa",
+    "Santiago"
+   ],
+   "address": "SECTOR ENTRE AV. IRARRÁZABAL, AV. RAMÓN CRUZ, AV. DUBLÉ ALMEYDA Y AV. ALCALDE JORGE MONCKEBERG",
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "vina-santa-rita-casona-de-verano-convertida-en-hotel",
+   "url": "https://www.santiagoadicto.cl/vina-santa-rita-casona-de-verano-convertida-en-hotel",
+   "name": "VIÑA SANTA RITA",
+   "categories": [
+    "FUERA DE STGO",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "CAMINO PADRE HURTADO 695, BUIN.",
+   "hours": null,
+   "website": "https://SANTARITA.COM",
+   "instagram": "https://www.instagram.com/SANTARITAWINES",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "vinacasas-del-bosque",
+   "url": "https://www.santiagoadicto.cl/vinacasas-del-bosque",
+   "name": "VIÑA",
+   "categories": [
+    "FUERA DE STGO",
+    "TODOS"
+   ],
+   "communes": [],
+   "address": "HIJUELA Nº 2 EX FUNDO SANTA ROSA, CASABLANCA.\n\nLOS HORARIOS DEPENDEN DE CADA EXPERIENCIA",
+   "hours": null,
+   "website": "https://CASASDELBOSQUE.CL",
+   "instagram": "https://www.instagram.com/CASASDELBOSQUE",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "yum-cha-comer-y-beber-con-te",
+   "url": "https://www.santiagoadicto.cl/yum-cha-comer-y-beber-con-te",
+   "name": "YUM CHA Nº 28",
+   "categories": [
+    "RESTAURANTES",
+    "toprestoranes"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": "La Herradura 2722, Providencia, SANTIAGO",
+   "hours": "MARTES - SÁBADO 18:30 - 21:00",
+   "website": "https://WWW.YUMCHA.CL",
+   "instagram": "https://www.instagram.com/YUMCHACL",
+   "reservation": null,
+   "phone": null
+  },
+  {
+   "slug": "zacarias",
+   "url": "https://www.santiagoadicto.cl/zacarias",
+   "name": "ZACARÍAS",
+   "categories": [
+    "RESTAURANTES"
+   ],
+   "communes": [
+    "Providencia"
+   ],
+   "address": null,
+   "hours": null,
+   "website": null,
+   "instagram": null,
+   "reservation": null,
+   "phone": null
+  }
+ ]
+}
