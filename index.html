@@ -72,13 +72,13 @@ html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
 .mapmsg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--soft);font-size:15px;z-index:500;pointer-events:none}
 .pin{width:34px;height:34px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);background:var(--c,#4f46e5);border:2px solid #fff;box-shadow:0 4px 10px rgb(0 0 0 / .3);display:flex;align-items:center;justify-content:center}
 .pin span{transform:rotate(45deg);font-size:17px;line-height:1}
-.pin.ap{border-style:dashed;opacity:.85}.pin.pl{--c:#0f766e}.pin.nx{--c:#15803d}.pin.ev{--c:#4f46e5}.pin.fr{--c:#db2777}
+.pin.co{--c:#c2410c}.pin.ap{border-style:dashed;opacity:.85}.pin.pl{--c:#0f766e}.pin.nx{--c:#15803d}.pin.ev{--c:#4f46e5}.pin.fr{--c:#db2777}
 .me-dot{width:18px;height:18px;border-radius:50%;background:#2563eb;border:3px solid #fff;box-shadow:0 0 0 6px rgb(37 99 235 / .25)}
 .leaflet-popup-content{margin:12px 14px;font:14px/1.4 inherit}.leaflet-popup-content h4{margin:0 0 4px;font-size:15px}
 .pop small{color:#667}.pop .lk{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}.pop .lk a{font-weight:700}
 .near{margin-top:6px}.near h3{margin:14px 0 8px}
 .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--soft);margin:4px 0 8px}.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
-@media(max-width:430px){.bnav{padding-left:4px;padding-right:4px}.bnav a{flex:1 1 auto!important;font-size:10px!important;letter-spacing:-.015em}}
+@media(max-width:430px){.bnav{padding-left:2px;padding-right:2px;overflow-x:auto;scrollbar-width:none}.bnav::-webkit-scrollbar{display:none}.bnav a{flex:1 0 auto!important;font-size:10px!important;letter-spacing:-.015em;padding-left:3px!important;padding-right:3px!important}}
 </style>
 </head>
 <body>
@@ -197,6 +197,7 @@ html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
     <a href="#inicio" data-v="inicio"><span class="es">Inicio</span><span class="en">Home</span></a>
     <a href="#semana" data-v="semana"><span class="es">Actividades</span><span class="en">Activities</span></a>
     <a href="#mapa" data-v="mapa"><span class="es">Mapa</span><span class="en">Map</span></a>
+    <a href="#comer" data-v="comer"><span class="es">Restaurantes y cafés</span><span class="en">Food & coffee</span></a>
     <a href="#lugares" data-v="lugares"><span class="es">Lugares</span><span class="en">Places</span></a>
     <a href="#museos" data-v="museos"><span class="es">Museos</span><span class="en">Museums</span></a>
     <a href="#escapadas" data-v="escapadas"><span class="es">Escapadas y naturaleza</span><span class="en">Escapes & nature</span></a>
@@ -255,6 +256,12 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-top
 .hl{display:grid;gap:4px;margin:0 0 20px;padding:18px 20px;border-radius:16px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#d7263d,#b0185f 55%,#263f8f);box-shadow:0 16px 30px -18px rgb(120 20 60 / .7);transition:transform .25s ease}
 .hl:hover{transform:translateY(-2px)}.hl.swap>*{animation:rise .5s ease both}
 #quick{margin:0 0 26px}.shm{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px;margin:-4px 0 0}.shm>span{font-weight:700;opacity:.8}.shm a{padding:5px 11px;border-radius:999px;background:var(--chip);text-decoration:none;color:inherit;font-weight:600;transition:background-color .2s}.shm a small{opacity:.65;font-weight:500}.shm a.all{background:none;color:var(--accent,#4f46e5)}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:0 0 18px}
+.gc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px;display:flex;flex-direction:column;gap:5px}
+.gc h3{margin:2px 0 2px;font-size:17px;line-height:1.25}.gch{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.gk{font-size:12.5px;font-weight:700;opacity:.75}
+.gl{margin:0;font-size:13.5px;line-height:1.4;opacity:.85}.glk{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.glk a{font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--chip);color:inherit;text-decoration:none;transition:background-color .2s}.glk a.src2{background:none;opacity:.6;padding-left:2px}
+.cog{margin:0 0 8px}.cogh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 12px;margin:18px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}.cogh h2{margin:0;font-size:20px}.cogh h2 small{font-size:14px;font-weight:500;opacity:.6}.cogh a{font-size:13.5px;font-weight:700;color:var(--accent,#4f46e5);text-decoration:none}
 .menote{margin:0 0 12px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,#4f46e5 10%,var(--card));font-size:15px;line-height:1.4}.menote.ok{background:color-mix(in srgb,#16a34a 12%,var(--card))}.menote.warn{background:color-mix(in srgb,#f59e0b 16%,var(--card))}
 .wxc{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center;padding:16px 18px;border-radius:18px;margin:0 0 18px;color:#fff;background:linear-gradient(120deg,#1e3a8a,#2563eb 60%,#38bdf8);box-shadow:0 14px 28px -18px rgb(20 60 160 / .8)}
 .wxc.hot{background:linear-gradient(120deg,#9a3412,#ea580c 55%,#fbbf24)}.wxc.rain{background:linear-gradient(120deg,#1f2937,#475569 60%,#64748b)}.wxc.night{background:linear-gradient(120deg,#0f172a,#312e81 60%,#4338ca)}
@@ -391,7 +398,7 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-top
           <button type="button" class="go" id="nearMe"><span class="es">📍 Cerca de mí</span><span class="en">📍 Near me</span></button>
           <div class="row days" id="mapLayers" role="group" aria-label="Capas"></div>
         </div>
-        <div class="legend"><span><i style="background:#4f46e5"></i><span class="es">Actividades</span><span class="en">Activities</span></span><span><i style="background:#db2777"></i><span class="es">Gratis</span><span class="en">Free</span></span><span><i style="background:#0f766e"></i><span class="es">Lugares para visitar</span><span class="en">Places to visit</span></span><span><i style="background:#15803d"></i><span class="es">Naturaleza y escapadas</span><span class="en">Nature and escapes</span></span></div>
+        <div class="legend"><span><i style="background:#4f46e5"></i><span class="es">Actividades</span><span class="en">Activities</span></span><span><i style="background:#db2777"></i><span class="es">Gratis</span><span class="en">Free</span></span><span><i style="background:#c2410c"></i><span class="es">Restaurantes y cafés</span><span class="en">Food & coffee</span></span><span><i style="background:#0f766e"></i><span class="es">Lugares para visitar</span><span class="en">Places to visit</span></span><span><i style="background:#15803d"></i><span class="es">Escapadas y naturaleza</span><span class="en">Escapes & nature</span></span></div>
         <p class="menote" id="meNote" hidden></p>
         <div class="mapbox"><div id="map" role="region" aria-label="Mapa"></div><div class="mapmsg" id="mapMsg"></div></div>
         <p class="tip" id="mapNote"></p>
@@ -406,6 +413,12 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-top
         <div class="tp wide" style="margin-top:18px"><h3><span class="es">Compra seguro</span><span class="en">Buy safely</span></h3><p><span class="es">Compra solo en las ticketeras oficiales de cada evento, como Ticketmaster o Puntoticket, y desconfía de reventas y de sitios que imitan sus nombres o logos. Revisa siempre la fecha, el recinto y las condiciones de acceso antes de pagar.</span><span class="en">Buy only from each event's official ticket seller, such as Ticketmaster or Puntoticket, and be wary of resellers and sites that copy their names or logos. Always check the date, venue and entry conditions before paying.</span></p></div>
       </section>
 
+      <section id="v-comer" data-view hidden>
+        <p class="lead"><span class="es">Restaurantes, cafeterías y bares recomendados, separados por comuna. Partimos por Providencia, Las Condes y Vitacura. Para ver la calificación, toca <b>⭐ Reseñas</b> o <b>Mejor evaluados en Google Maps</b>.</span><span class="en">Recommended restaurants, cafés and bars, grouped by district, starting with Providencia, Las Condes and Vitacura. For ratings, tap <b>⭐ Reviews</b> or <b>Top rated on Google Maps</b>.</span></p>
+        <div class="row days" id="coTabs" role="group" aria-label="Tipo"></div>
+        <div class="meta"><h2 id="coCount"></h2><small><span class="es">Selección de la guía Santiago Adicto. Revisa horarios antes de ir.</span><span class="en">A selection from the Santiago Adicto guide. Check opening hours before you go.</span></small></div>
+        <div id="cogrid"></div>
+      </section>
       <section id="v-lugares" data-view hidden>
         <div class="explore">
           <h2 id="expT" style="font-size:22px">Lo mejor valorado en Google Maps</h2>
@@ -414,6 +427,7 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-top
         </div>
         <div class="meta"><h2 id="count">Lugares</h2><small><span class="es">Selección de lugares conocidos. Revisa horarios y precios antes de ir.</span><span class="en">A selection of well-known places. Check hours and prices before you go.</span></small></div>
         <div class="grid" id="grid"></div>
+        <div id="guiaP"></div>
       </section>
 
       <section id="v-museos" data-view hidden>
@@ -422,12 +436,13 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-top
         <div class="grid" id="mugrid"></div>
       </section>
       <section id="v-escapadas" data-view hidden>
-        <div class="meta"><h2><span class="es">Vino, nieve y naturaleza</span><span class="en">Wine, snow and nature</span></h2></div>
+        
         <p class="lead"><span class="es">Santiago está a una hora de viñas históricas, centros de ski y la alta cordillera. Las escapadas favoritas para un día.</span><span class="en">Santiago is an hour from historic wineries, ski resorts and the high Andes. The favourite day trips.</span></p>
         <div class="row days" id="xTabs" role="group" aria-label="Tipo de escapada"></div>
         <div class="row days" id="xLv" role="group" aria-label="Dificultad" hidden></div>
         <p class="tip" id="xNote" style="margin:0 0 14px"></p>
         <div class="grid" id="xgrid"></div>
+        <div id="guiaX"></div>
       </section>
 
       <section id="v-tips" data-view hidden>
@@ -531,8 +546,8 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}}
 footer .wrap{padding-top:18px;padding-bottom:28px}
 </style>
-<nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span class="es">Inicio</span><span class="en">Home</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="es">Actividades</span><span class="en">Activities</span></a><a href="#mapa" data-v="mapa"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg><span class="es">Mapa</span><span class="en">Map</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="es">Lugares</span><span class="en">Places</span></a><a href="#museos" data-v="museos"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/></svg><span class="es">Museos</span><span class="en">Museums</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span class="es">Escapadas</span><span class="en">Escapes</span></a><a href="#tips" data-v="tips"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><span>Tips</span></a><a href="#shows" data-v="shows"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span class="es">Conciertos</span><span class="en">Concerts</span></a></nav>
-<footer><div class="wrap"><span class="es">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales, y los conciertos dos veces por semana; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. Fotos: Wikipedia / Wikimedia Commons.</span><span class="en">Descubre Santiago · The agenda is updated every week with activities published by the municipalities and local media, and concerts twice a week; each item links to its source, which is usually in Spanish. Times, prices and capacity can change: check before you go. Photos: Wikipedia / Wikimedia Commons.</span> <span id="ver">v. 5 dic 2026, 23:45</span></div></footer>
+<nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span class="es">Inicio</span><span class="en">Home</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="es">Actividades</span><span class="en">Activities</span></a><a href="#mapa" data-v="mapa"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg><span class="es">Mapa</span><span class="en">Map</span></a><a href="#comer" data-v="comer"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M17 21V3c-2 1-3 4-3 7h3"/></svg><span class="es">Comer</span><span class="en">Food</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="es">Lugares</span><span class="en">Places</span></a><a href="#museos" data-v="museos"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/></svg><span class="es">Museos</span><span class="en">Museums</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span class="es">Escapadas</span><span class="en">Escapes</span></a><a href="#tips" data-v="tips"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><span>Tips</span></a><a href="#shows" data-v="shows"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span class="es">Conciertos</span><span class="en">Concerts</span></a></nav>
+<footer><div class="wrap"><span class="es">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales, y los conciertos dos veces por semana; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. Fotos: Wikipedia / Wikimedia Commons.</span><span class="en">Descubre Santiago · The agenda is updated every week with activities published by the municipalities and local media, and concerts twice a week; each item links to its source, which is usually in Spanish. Times, prices and capacity can change: check before you go. Photos: Wikipedia / Wikimedia Commons.</span> <span id="ver">v. 6 dic 2026, 00:30</span></div></footer>
 
 <script>
 {
@@ -829,7 +844,7 @@ const CONTACT="";   // correo para recibir sugerencias, p. ej. "hola@descubresan
 const GOATCOUNTER="descubresantiago"; // código de GoatCounter para estadísticas anónimas, p. ej. "descubresantiago"
 const EXP=[["Atracciones turísticas","atracciones turísticas"],["Restaurantes","restaurantes"],["Cafeterías","cafeterías"],["Cerros y miradores","cerros y miradores"],["Parques","parques"],["Centros culturales","centros culturales"],["Museos","museos"]];
 
-const st={more:false,view:"inicio",xg:"vino",lv:"all",shf:"all",com:load("fs-com","all"),cats:new Set(),wx:"any",q:"",day:"all",hi:"",sur:""};
+const st={ck:"all",gk:"all",gmore:false,more:false,view:"inicio",xg:"vino",lv:"all",shf:"all",com:load("fs-com","all"),cats:new Set(),wx:"any",q:"",day:"all",hi:"",sur:""};
 let SH=[],SHM={},EV=[],META={},plan=load("fs-plan3",{});
 for(const k of Object.keys(plan))if(pd(k)<today||!Array.isArray(plan[k]))delete plan[k];
 
@@ -1013,13 +1028,52 @@ function render(){
   if(v!==lastView){document.querySelectorAll(".nocv").forEach(x=>x.classList.remove("nocv"));lastView=v;const m=document.querySelector("main");m.classList.add("anim");clearTimeout(render.t);render.t=setTimeout(()=>m.classList.remove("anim"),1000)}
   document.querySelectorAll("[data-view]").forEach(s=>s.hidden=s.id!=="v-"+v);
   document.querySelectorAll(".tabs a,.bnav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-  $("bar").hidden=!(v==="semana"||v==="lugares"||v==="mapa");
+  $("bar").hidden=!(v==="semana"||v==="lugares"||v==="mapa"||v==="comer");document.querySelector("#cats").hidden=v==="comer";
   document.querySelectorAll("#cats [data-c]").forEach(b=>{const c=b.dataset.c;const hide=v==="semana"&&(c==="top"||c==="barrio"||c==="plaza"||(EV.length&&!EV.some(e=>c==="free"?e.g===true:e.k===c)));b.hidden=hide;if(hide&&st.cats.has(c)){st.cats.delete(c);b.setAttribute("aria-pressed","false")}});$("sub").hidden=v!=="inicio";$("wxRow").hidden=v!=="lugares";
   const place=st.com==="all"?"Santiago":st.com;
-  $("h1").innerHTML=v==="mapa"?T(`Mapa de <span class="tag">${esc(place)}</span>`,`Map of <span class="tag">${esc(place)}</span>`):v==="shows"?T("Conciertos y festivales","Concerts and festivals"):v==="semana"?T(`¿Qué hacer esta semana en <span class="tag">${esc(place)}</span>?`,`What to do this week in <span class="tag">${esc(place)}</span>`):v==="lugares"?T(`Lugares para conocer en <span class="tag">${esc(place)}</span>`,`Places to discover in <span class="tag">${esc(place)}</span>`):v==="escapadas"?T("Vino, nieve y naturaleza","Wine, snow and nature"):v==="tips"?T("Tips y ayuda","Tips and help"):"Descubre Santiago";
-  if(v==="inicio"){renderQuick();renderZones()}if(v==="semana"){renderWeek();renderNearby()}if(v==="lugares")renderPlaces();if(v==="tips")renderTips();if(v==="shows")renderShows();if(v==="escapadas")renderX();if(v==="museos")renderMuseos();if(v==="mapa")renderMap();if(v==="museos")$("h1").innerHTML=T("Museos de Santiago","Santiago\u2019s museums");
+  $("h1").innerHTML=v==="mapa"?T(`Mapa de <span class="tag">${esc(place)}</span>`,`Map of <span class="tag">${esc(place)}</span>`):v==="shows"?T("Conciertos y festivales","Concerts and festivals"):v==="semana"?T(`¿Qué hacer esta semana en <span class="tag">${esc(place)}</span>?`,`What to do this week in <span class="tag">${esc(place)}</span>`):v==="lugares"?T(`Lugares para conocer en <span class="tag">${esc(place)}</span>`,`Places to discover in <span class="tag">${esc(place)}</span>`):v==="comer"?T(`Restaurantes y cafés en <span class="tag">${esc(place)}</span>`,`Food & coffee in <span class="tag">${esc(place)}</span>`):v==="escapadas"?T("Escapadas y naturaleza","Escapes & nature"):v==="tips"?T("Tips y ayuda","Tips and help"):"Descubre Santiago";
+  if(v==="inicio"){renderQuick();renderZones()}if(v==="semana"){renderWeek();renderNearby()}if(v==="lugares"){renderPlaces();renderGuiaP()}if(v==="comer")renderComer();if(v==="tips")renderTips();if(v==="shows")renderShows();if(v==="escapadas"){renderX();renderGuiaX()}if(v==="museos")renderMuseos();if(v==="mapa")renderMap();if(v==="museos")$("h1").innerHTML=T("Museos de Santiago","Santiago\u2019s museums");
   renderPlan();
 }
+
+/* ===================== GUÍA (Santiago Adicto) ===================== */
+let GU=[];
+const GK={rest:["🍽️","Restaurante","Restaurant"],cafe:["☕","Cafetería","Café"],bar:["🍸","Bar","Bar"],fuera:["🚗","Escapada","Day trip"],mirador:["🌄","Mirador","Viewpoint"],parque:["🌳","Parque","Park"],mercado:["🧺","Mercado","Market"],barrio:["🏘️","Barrio","Neighbourhood"],palacio:["🏰","Palacio","Palace"],cultura:["🎨","Museo y cultura","Museum & culture"],icono:["⭐","Ícono","Landmark"],arq:["🏢","Arquitectura","Architecture"],ninos:["🧸","Para niños","For kids"],tienda:["🛍️","Tienda o galería","Shop or gallery"],monumento:["🏛️","Monumento nacional","National monument"]};
+const FOCUS=["Providencia","Las Condes","Vitacura","Santiago","Ñuñoa","Lo Barnechea","La Reina","Recoleta"];
+const gkL=k=>T(GK[k][1],GK[k][2]);
+const ordC=cs=>cs.sort((a,b)=>{const ia=FOCUS.indexOf(a),ib=FOCUS.indexOf(b);return(a===""?1:0)-(b===""?1:0)||(ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b,"es")});
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return""}};
+function gCard(g){const q=[g.n,g.a||"",g.c||"Santiago","Chile"].filter(Boolean).join(", ");
+  return `<article class="gc"><div class="gch"><span class="gk">${GK[g.k][0]} ${esc(gkL(g.k))}${g.c?" · "+esc(g.c):""}</span>${g.top?`<span class="tg top">⭐ ${T("Destacado","Featured")}</span>`:""}${g.kids?`<span class="tg">${T("Para niños","Kids")}</span>`:""}</div>
+  <h3>${esc(g.n)}</h3>${g.a?`<p class="gl">📍 ${esc(g.a)}</p>`:""}${g.h?`<p class="gl">🕒 ${esc(g.h)}</p>`:""}
+  <div class="glk"><a href="${esc("https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(q))}" target="_blank" rel="noopener">${T("Cómo llegar","Directions")}</a><a href="${esc(gm(q))}" target="_blank" rel="noopener">⭐ ${T("Reseñas","Reviews")}</a>${g.r?`<a href="${esc(g.r)}" target="_blank" rel="noopener">${T("Reservar","Book")}</a>`:""}${g.w?`<a href="${esc(g.w)}" target="_blank" rel="noopener">${T("Web","Website")}</a>`:""}${g.ig&&!/santiagoadicto/i.test(g.ig)?`<a href="${esc(g.ig)}" target="_blank" rel="noopener">Instagram</a>`:""}<a class="src2" href="${esc(g.u)}" target="_blank" rel="noopener">Santiago Adicto ↗</a></div></article>`}
+const FOODK=["rest","cafe","bar"];
+function renderComer(){const box=$("cogrid");if(!box)return;
+  const TY=[["all",T("Todo","All")],["rest","🍽️ "+T("Restaurantes","Restaurants")],["cafe","☕ "+T("Cafeterías","Cafés")],["bar","🍸 "+T("Bares","Bars")]];
+  $("coTabs").innerHTML=TY.map(([k,l])=>`<button type="button" class="chip" data-ck="${k}" aria-pressed="${st.ck===k}">${l}</button>`).join("");
+  const q=st.q.toLowerCase();
+  const L=GU.filter(g=>FOODK.includes(g.k)&&(st.ck==="all"||g.k===st.ck)&&(st.com==="all"||g.c===st.com)&&(!q||(g.n+" "+(g.a||"")+" "+(g.c||"")).toLowerCase().includes(q)));
+  const by={};L.forEach(g=>(by[g.c||""]=by[g.c||""]||[]).push(g));
+  const word=st.ck==="cafe"?T("cafeterías","cafés"):st.ck==="bar"?T("bares","bars"):T("restaurantes","restaurants");
+  $("coCount").textContent=`${L.length} ${T("lugares","places")}`;
+  box.innerHTML=GU.length?(ordC(Object.keys(by)).map(c=>{const it=by[c].sort((a,b)=>(b.top?1:0)-(a.top?1:0)||a.n.localeCompare(b.n,"es"));
+    return `<section class="cog"><div class="cogh"><h2>${c?esc(c):T("Comuna por confirmar","District to be confirmed")} <small>${it.length}</small></h2>${c?`<a href="${esc(gm(T("mejores ","best ")+word+T(" en "," in ")+c+", Santiago, Chile"))}" target="_blank" rel="noopener">⭐ ${T("Mejor evaluados en Google Maps","Top rated on Google Maps")} ↗</a>`:""}</div><div class="gg">${it.map(gCard).join("")}</div></section>`}).join("")||`<div class="empty">${T("No hay lugares con estos filtros.","Nothing matches these filters.")}${st.com!=="all"?`<br><a class="chip" style="margin-top:10px;display:inline-block" href="${esc(gm(word+T(" en "," in ")+st.com+", Santiago, Chile"))}" target="_blank" rel="noopener">${T("Buscar ","Search ")}${word}${T(" en "," in ")}${esc(st.com)} ${T("en Google Maps","on Google Maps")} ↗</a>`:""}</div>`)
+   :`<div class="empty">${T("Cargando…","Loading…")}</div>`}
+const PLK=[["all",T("Todo","All")],["cultura","🎨 "+T("Museos y cultura","Museums & culture")],["monumento","🏛️ "+T("Monumentos","Monuments")],["palacio","🏰 "+T("Palacios","Palaces")],["icono","⭐ "+T("Íconos","Landmarks")],["barrio","🏘️ "+T("Barrios","Neighbourhoods")],["arq","🏢 "+T("Arquitectura","Architecture")],["parque","🌳 "+T("Parques","Parks")],["mirador","🌄 "+T("Miradores","Viewpoints")],["mercado","🧺 "+T("Mercados","Markets")],["tienda","🛍️ "+T("Tiendas y galerías","Shops & galleries")],["ninos","🧸 "+T("Niños","Kids")]];
+function renderGuiaP(){const box=$("guiaP");if(!box)return;if(!GU.length){box.innerHTML="";return}
+  const have=new Set(P.map(p=>normN(p[0])));
+  const L=GU.filter(g=>!FOODK.includes(g.k)&&g.k!=="fuera"&&!have.has(normN(g.n))&&(st.com==="all"||g.c===st.com)&&(st.gk==="all"||g.k===st.gk||(st.gk==="ninos"&&g.kids)));
+  const by={};L.forEach(g=>(by[g.c||""]=by[g.c||""]||[]).push(g));const cs=ordC(Object.keys(by));
+  const lim=st.gmore?1e9:18;let n=0;
+  box.innerHTML=`<div class="meta" style="margin-top:28px"><h2>${T("Más para descubrir","More to discover")} <small style="font-weight:500;opacity:.7">${L.length}</small></h2><small>${T("Clasificados por tipo y comuna, de la guía Santiago Adicto.","Sorted by type and district, from the Santiago Adicto guide.")}</small></div>
+  <div class="row days" role="group">${PLK.map(([k,l])=>`<button type="button" class="chip" data-gk="${k}" aria-pressed="${st.gk===k}">${l}</button>`).join("")}</div>
+  ${cs.map(c=>{if(n>=lim)return"";const it=by[c].sort((a,b)=>a.k.localeCompare(b.k)||a.n.localeCompare(b.n,"es")).slice(0,lim-n);n+=it.length;return `<section class="cog"><div class="cogh"><h2>${c?esc(c):T("Otras","Other")} <small>${by[c].length}</small></h2></div><div class="gg">${it.map(gCard).join("")}</div></section>`}).join("")}
+  ${L.length>n?`<button type="button" class="btn pri" id="gmore" style="display:block;margin:10px auto">${T("Ver todos","See all")} (${L.length})</button>`:""}`}
+function renderGuiaX(){const box=$("guiaX");if(!box)return;const L=GU.filter(g=>g.k==="fuera");
+  box.innerHTML=L.length&&st.xg!=="nat"?`<div class="meta" style="margin-top:28px"><h2>${T("Más escapadas","More day trips")}</h2><small>${T("De la guía Santiago Adicto.","From the Santiago Adicto guide.")}</small></div><div class="gg">${L.map(gCard).join("")}</div>`:""}
+const normN=s=>(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+fetch("guia.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{GU=Array.isArray(j.items)?j.items:[];render()}).catch(()=>{});
+document.addEventListener("click",e=>{const a=e.target.closest("[data-ck]");if(a){st.ck=a.dataset.ck;soft(render);return}const b=e.target.closest("[data-gk]");if(b){st.gk=b.dataset.gk;st.gmore=false;soft(render);return}if(e.target.id==="gmore"){st.gmore=true;render()}});
 
 /* ===================== MAPA ===================== */
 const WKRM="https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana";const WK={"Monumento Natural El Morado": "https://www.wikiloc.com/hiking-trails/monumento-natural-el-morado-25309872", "Salto de Apoquindo": "https://www.wikiloc.com/hiking-trails/salto-san-carlos-de-apoquindo-la-reina-san-carlos-88165790", "Cerro Provincia": "https://es.wikiloc.com/waypoints/VqARfi/cumbre-provincia", "Cerro El Carbón": "https://www.wikiloc.com/hiking-trails/mirador-el-litre-mirador-la-montana-y-cumbre-cerro-carbon-desde-mirador-da-piramide-290734292", "Cajón del Maipo": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Embalse El Yeso": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Santuario de la Naturaleza Yerba Loca": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Reserva Nacional Río Clarillo": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Parque Cordillera San Carlos de Apoquindo": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Santuario de la Naturaleza El Arrayán": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Cascada de las Ánimas": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Humedal de Batuco": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Cerro Calán": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Alto del Naranjo": "https://www.wikiloc.com/waypoints/TOmEbY/el-naranjo", "Bosque Panul": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Cerro La Cruz": "https://es.wikiloc.com/rutas/outdoor/chile/region-metropolitana", "Morro Las Papas": "https://es.wikiloc.com/waypoints/krRMRk/morro-las-papas", "Cerro Conchalí": "https://es.wikiloc.com/waypoints/OHixAl/cumbre-conchali", "Cerro Carpa": "https://es.wikiloc.com/rutas-senderismo/cerro-carpa-30143543", "Cerro Pochoco": "https://es.wikiloc.com/waypoints/mu0VlN/cumbre-pochoco", "Cerro Manquehue y Manquehuito": "https://www.wikiloc.com/hiking-trails/cerro-carbon-manquehue-y-manquehuito-58890135"};
@@ -1033,7 +1087,7 @@ const gk=(t,...a)=>{const v=GEO&&GEO[t+"|"+a.join("|")];return v&&(v[2]==="exact
 const jit=(s,n)=>{let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))|0;return((h%1000)/1000)*n};
 const comC=c=>{const v=GEO&&GEO["C|"+c];return v?[v[0],v[1]]:null};
 function nearestComuna(lat,lng){let best=null,bd=1e9;COMUNAS.forEach(c=>{const p=comC(c);if(p){const d=kmTo(lat,lng,p[0],p[1]);if(d<bd){bd=d;best=c}}});return best}
-if(!st.layers)st.layers=new Set(["ev","pl","nx"]);
+if(!st.layers)st.layers=new Set(["ev","co","pl","nx"]);
 function fmtDay(e){const d=pd(e.d);return `${DIAS[d.getDay()]} ${d.getDate()} ${MES[d.getMonth()]}`+(e.d2&&e.d2!==e.d?T(" al "," to ")+pd(e.d2).getDate()+" "+MES[pd(e.d2).getMonth()]:"")}
 function dirA(lat,lng){return `<a href="https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}" target="_blank" rel="noopener">${T("Cómo llegar ↗","Directions ↗")}</a>`}
 function mapItems(){
@@ -1045,11 +1099,16 @@ function mapItems(){
   if(st.layers.has("pl"))plList().forEach(({p,i})=>{const g=gk("P",p[0]);if(g)out.push({lat:g[0],lng:g[1],cls:"pl",emo:p[2].includes("top")?"⭐":(KEMO[p[2][0]]||"📍"),html:`<div class="pop"><small>${esc(p[1])}</small><h4>${esc(p[0])}</h4><small>${esc(LANG==="en"&&P_EN[i]?P_EN[i][0]:p[4])}</small><div class="lk">${dirA(g[0],g[1])}</div></div>`})});
   if(st.layers.has("nx"))X.forEach((x,i)=>{if(st.com!=="all"&&x[2]!==st.com)return;const g=gk("X",x[0]);if(!g)return;const emo=x[1]==="vino"?"🍷":x[1]==="nieve"?"⛷️":"🥾";const wk=WK[x[0]];
     out.push({lat:g[0],lng:g[1],cls:"nx",emo,html:`<div class="pop"><small>${esc(x[2])}${x[6]?" · "+esc(T(x[6][0],x[6][1])):""}</small><h4>${esc(x[0])}</h4><div class="lk">${dirA(g[0],g[1])}${wk?`<a href="${esc(wk)}" target="_blank" rel="noopener">${T("Ruta en Wikiloc ↗","Wikiloc trail ↗")}</a>`:""}</div></div>`})});
+  const gAdd=(g,cls)=>{const v=GEO&&GEO["G|"+g.n+"|"+(g.c||"")];if(!v||v[2]!=="exacto")return;if(st.com!=="all"&&g.c!==st.com&&g.k!=="fuera")return;
+    const q=[g.n,g.a||"",g.c||"",'Chile'].filter(Boolean).join(", ");out.push({lat:v[0],lng:v[1],cls,emo:GK[g.k][0],html:`<div class="pop"><small>${esc(gkL(g.k))}${g.c?" · "+esc(g.c):""}</small><h4>${esc(g.n)}</h4>${g.a?`<small>${esc(g.a)}</small>`:""}<div class="lk">${dirA(v[0],v[1])}<a href="${esc(gm(q))}" target="_blank" rel="noopener">⭐ ${T("Reseñas","Reviews")}</a>${g.w?`<a href="${esc(g.w)}" target="_blank" rel="noopener">Web</a>`:""}</div></div>`})};
+  if(st.layers.has("co"))GU.filter(g=>FOODK.includes(g.k)).forEach(g=>gAdd(g,"co"));
+  if(st.layers.has("pl"))GU.filter(g=>!FOODK.includes(g.k)&&g.k!=="fuera").forEach(g=>gAdd(g,"pl"));
+  if(st.layers.has("nx"))GU.filter(g=>g.k==="fuera").forEach(g=>gAdd(g,"nx"));
   return {out,sinUb};
 }
 function renderMap(){
   $("mapTitle").textContent=T("Mapa de ","Map of ")+(st.com==="all"?"Santiago":st.com);
-  const LY=[["ev",T("Actividades","Activities")],["pl",T("Lugares","Places")],["nx",T("Escapadas y naturaleza","Escapes & nature")]];
+  const LY=[["ev",T("Actividades","Activities")],["co",T("Restaurantes y cafés","Food & coffee")],["pl",T("Lugares","Places")],["nx",T("Escapadas y naturaleza","Escapes & nature")]];
   $("mapLayers").innerHTML=LY.map(([k,l])=>`<button type="button" class="chip" data-ly="${k}" aria-pressed="${st.layers.has(k)}">${l}</button>`).join("");
   $("mapMsg").textContent=T("Cargando mapa…","Loading map…");
   Promise.all([loadGeo(),needLeaflet()]).then(()=>{
@@ -1109,7 +1168,7 @@ $("nearMe").addEventListener("click",()=>nearMe(false));$("nearBar").addEventLis
 // Si el usuario ya dio permiso de ubicación antes, al abrir el mapa lo ubica solo (la ubicación no se guarda ni se envía a ningún lado).
 window.addEventListener("hashchange",()=>{if(location.hash==="#mapa"&&!st.me&&navigator.permissions)navigator.permissions.query({name:"geolocation"}).then(r=>{if(r.state==="granted")nearMe(true)}).catch(()=>{})});
 
-const VIEWS=["inicio","semana","mapa","lugares","museos","escapadas","tips","shows"];
+const VIEWS=["inicio","semana","comer","mapa","lugares","museos","escapadas","tips","shows"];
 const fromHash=()=>{let h=location.hash.slice(1);if(h==="turistas")h="tips";if(h.startsWith("t-")){st.view="tips";render();const el=$(h);if(el)el.scrollIntoView();return}st.view=VIEWS.includes(h)?h:"inicio";render()};
 window.addEventListener("hashchange",()=>{const t=location.hash.startsWith("#t-");soft(()=>{fromHash();if(!t)window.scrollTo({top:0,behavior:"instant"})})});
 

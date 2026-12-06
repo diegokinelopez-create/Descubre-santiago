@@ -7,6 +7,7 @@ Guarda todo en data/geo.json:
   "C|<comuna>"          centro de cada comuna
   "P|<nombre>"          lugares imperdibles (const P de index.html)
   "X|<nombre>"          vino, nieve y naturaleza (const X de index.html)
+  "G|<nombre>|<comuna>" guía de restaurantes, cafés y lugares (guia.json)
   "L|<lugar>|<comuna>"  lugar de cada actividad de events.json
 Cada valor: [lat, lng, precisión] con precisión "exacto" o "comuna";
 o null si no se encontró (se reintenta después de 14 días).
@@ -150,6 +151,19 @@ def main():
                 continue
             seen.add(key)
             solve(key, variants(e["l"], e["c"]), cen(e["c"]) or None)
+        gp = os.path.join(ROOT, "guia.json")                 # 5) guía de restaurantes, cafés y lugares
+        if os.path.exists(gp):
+            G = json.load(open(gp, encoding="utf-8")).get("items", [])
+            FOC = ["Providencia", "Las Condes", "Vitacura", "Santiago", "Ñuñoa"]
+            G.sort(key=lambda g: FOC.index(g.get("c")) if g.get("c") in FOC else 9)
+            for g in G:
+                c, a = g.get("c", ""), g.get("a", "")
+                qs = []
+                if a:
+                    a1 = a.split("(")[0].strip(" .,")
+                    qs += [f"{a1}, {c}, Chile" if c and c.lower() not in a1.lower() else f"{a1}, Chile"]
+                qs += [f"{g['n']}, {c or 'Santiago'}, Chile"]
+                solve(f"G|{g['n']}|{c}", qs, cen(c) or None if c in comunas else None, WIDE if g.get("k") == "fuera" else RM)
     except TimeoutError as ex:
         print("Fin parcial:", ex)
 
