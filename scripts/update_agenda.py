@@ -70,7 +70,8 @@ TP_RULES = [  # (palabras clave, tipo "tp", categoría "k")
     (r"música|musica|banda|tocata|jazz|rock|cumbia|folclor", "Música en vivo", "cul"),
     (r"stand.?up|comedia|humor", "Stand-up", "cul"),
     (r"teatro|obra|danza|ballet|circo|títere|titere", "Teatro", "cul"),
-    (r"cine|película|pelicula|documental", "Cine al aire libre", "cul"),
+    (r"(cine|película|pelicula).{0,40}(aire libre|bajo las estrellas)|autocine", "Cine al aire libre", "cul"),
+    (r"\bcine\b|película|pelicula|documental|funci[oó]n de cine", "Cine", "cul"),
     (r"exposici|muestra|galería|galeria|museo", "Exposición", "cul"),
     (r"taller|workshop|clase abierta|curso", "Taller", "cul"),
     (r"corrida|maratón|maraton|cicletada|trail|running", "Corrida o cicletada", "out"),
@@ -179,6 +180,54 @@ def fetch(url, accept="text/html,application/json;q=0.9,*/*;q=0.8"):
         return r.status, r.geturl(), ctype, body.decode(enc.group(1) if enc else "utf-8", "ignore")
 
 
+# ----------------------------------------------------------------- comuna de un evento
+COMUNAS_RM = ["Santiago", "Providencia", "Las Condes", "Vitacura", "Ñuñoa", "La Reina", "Lo Barnechea", "Recoleta",
+    "Independencia", "Peñalolén", "Macul", "La Florida", "Maipú", "San Miguel", "Estación Central", "Quinta Normal",
+    "Huechuraba", "Pirque", "San José de Maipo", "Puente Alto", "Colina", "Buin", "Paine", "Talagante", "Isla de Maipo",
+    "Calera de Tango", "Cerrillos", "Pudahuel", "Renca", "Conchalí", "Quilicura", "San Joaquín", "La Cisterna",
+    "El Bosque", "Melipilla", "Curacaví", "Lampa", "Tiltil", "Padre Hurtado", "Peñaflor", "El Monte", "María Pinto",
+    "San Pedro", "Alhué", "Lo Espejo", "Pedro Aguirre Cerda", "La Granja", "San Ramón", "La Pintana", "Lo Prado",
+    "Cerro Navia", "San Bernardo"]
+# recintos frecuentes de ticketeras -> comuna
+VENUES = [("santander arena", "Santiago"), ("movistar arena", "Santiago"), ("parque o'higgins", "Santiago"),
+    ("parque ohiggins", "Santiago"), ("club hipico", "Santiago"), ("estadio nacional", "Ñuñoa"),
+    ("estadio monumental", "Macul"), ("teatro caupolican", "Santiago"), ("teatro coliseo", "Santiago"),
+    ("teatro cariola", "Santiago"), ("teatro municipal de santiago", "Santiago"), ("municipal de santiago", "Santiago"),
+    ("gam", "Santiago"), ("gabriela mistral", "Santiago"), ("matucana 100", "Estación Central"),
+    ("teatro oriente", "Providencia"), ("nescafe de las artes", "Providencia"), ("teatro finis terrae", "Providencia"),
+    ("teatro uc", "Ñuñoa"), ("mori bellavista", "Providencia"), ("mori recoleta", "Recoleta"),
+    ("mori parque arauco", "Las Condes"), ("mori vitacura", "Vitacura"), ("teatro zoco", "Lo Barnechea"),
+    ("club chocolate", "Recoleta"), ("espacio riesco", "Huechuraba"), ("hipodromo chile", "Independencia"),
+    ("arena hipodromo", "Independencia"), ("claro arena", "Las Condes"), ("estadio san carlos de apoquindo", "Las Condes"),
+    ("estacion mapocho", "Santiago"), ("teatro universidad de chile", "Providencia"), ("teatro municipal de las condes", "Las Condes"),
+    ("teatro las condes", "Las Condes"), ("centro cultural la moneda", "Santiago"), ("teatro ictus", "Santiago"),
+    ("teatro del puente", "Santiago"), ("casa comedia", "Providencia"), ("estadio bicentenario de la florida", "La Florida"),
+    ("estadio santa laura", "Independencia"), ("teatro nacional chileno", "Santiago"), ("sala sCD", "Santiago"),
+    ("cineteca nacional", "Santiago"), ("biblioteca nacional", "Santiago"), ("parque araucano", "Las Condes"),
+    ("parque bicentenario", "Vitacura"), ("mut", "Las Condes"), ("costanera center", "Providencia"),
+    ("parque arauco", "Las Condes"), ("teatro camilo henriquez", "Santiago"), ("teatro sidarte", "Recoleta"),
+    ("centro mori", "Providencia"), ("teatro municipal de maipu", "Maipú"), ("espacio matta", "La Granja"),
+    ("centro cultural chimkowe", "Peñalolén"), ("teatro la cupula", "Santiago"), ("blondie", "Santiago")]
+OUTSIDE = ["valparaiso", "vina del mar", "concepcion", "temuco", "la serena", "coquimbo", "antofagasta", "rancagua",
+    "talca", "puerto montt", "valdivia", "iquique", "arica", "chillan", "osorno", "punta arenas", "calama",
+    "copiapo", "curico", "los angeles", "quillota", "san antonio", "pucon", "puerto varas", "buenos aires", "lima"]
+
+
+def comuna_of(*texts):
+    t = " " + ntext(" ".join(str(x or "") for x in texts)).replace("’", "'") + " "
+    for c in sorted(COMUNAS_RM, key=len, reverse=True):
+        if c != "Santiago" and re.search(r"\b" + re.escape(ntext(c)) + r"\b", t):
+            return c
+    for v, c in VENUES:
+        if re.search(r"\b" + re.escape(ntext(v)) + r"\b", t):
+            return c
+    if any(re.search(r"\b" + o + r"\b", t) for o in OUTSIDE):
+        return None
+    if re.search(r"\bsantiago\b", t):
+        return "Santiago"
+    return None
+
+
 # ----------------------------------------------------------------- extracción
 def jsonld_events(page):
     out = []
@@ -260,7 +309,14 @@ def build(title, start, end, venue, addr, price, url, desc, src, today, cancelle
         hour = f"{int(m.group(1))}:{m.group(2)}"
     tp, k = classify(f"{t} {clean(desc, 400)}")
     place = ", ".join(p for p in (clean(venue, 120), clean(addr, 120)) if p)
-    e = {"t": t, "c": src["comuna"], "d": d.isoformat()}
+    com = src["comuna"]
+    if not com or com == "RM":                      # ticketeras y carteleras: la comuna sale del recinto
+        com = comuna_of(venue, addr)
+        if not com:
+            return None                             # fuera de la RM o sin lugar identificable: no se importa
+    elif any(re.search(r"\b" + o + r"\b", ntext(f"{venue} {addr}")) for o in OUTSIDE):
+        return None
+    e = {"t": t, "c": com, "d": d.isoformat()}
     if d2 and d2 != d:
         e["d2"] = d2.isoformat()
     e["h"] = hour or "Horario por confirmar"
@@ -302,6 +358,24 @@ def check_source(src, today):
     if events:
         methods.append("jsonld")
     p = urllib.parse.urlparse(final)
+    if src.get("follow"):                         # fichas de eventos enlazadas desde la cartelera
+        rx = re.compile(src["follow"], re.I)
+        links = []
+        for h in re.findall(r'href="([^"#]+)"', page, re.I):
+            u = urllib.parse.urljoin(final, h).split("?")[0]
+            if rx.search(u) and u not in links and u.rstrip("/") != final.rstrip("/"):
+                links.append(u)
+        got = 0
+        for u in links[: int(src.get("max_follow", 40))]:
+            try:
+                for x in jsonld_events(fetch(u)[3]):
+                    e = from_jsonld(x, dict(src, url=u), today)
+                    if e:
+                        events.append(e); got += 1
+            except Exception:
+                continue
+        if got:
+            methods.append(f"follow:{got}/{min(len(links), int(src.get('max_follow', 40)))}")
     if "wp-content" in page or "wp-json" in page:
         tr = tribe_events(f"{p.scheme}://{p.netloc}", src, today)
         if tr is not None:
