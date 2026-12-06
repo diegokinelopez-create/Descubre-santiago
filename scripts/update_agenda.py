@@ -347,6 +347,7 @@ def build(title, start, end, venue, addr, price, url, desc, src, today, cancelle
         e["n"] = "Falta confirmar " + " y ".join(missing) + " en la fuente oficial."
     if cancelled or CANCEL_RE.search(t):
         e["st"] = "cancelado"
+    e["or"] = "priv" if src.get("province") == "Región Metropolitana" else "muni"   # municipal vs privado/otros
     e["src"] = [src["source_id"]]
     e["chk"] = today.isoformat()
     e["id"] = event_id(e)
