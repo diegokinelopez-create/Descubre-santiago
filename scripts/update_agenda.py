@@ -141,12 +141,26 @@ def event_id(e):
     return hashlib.sha1(key.encode()).hexdigest()[:10]
 
 
-def classify(text):
+CAT_DEFAULT = {"teatro": ("Teatro", "cul"), "comedia": ("Stand-up", "cul"), "musica": ("Música en vivo", "cul"),
+               "cine": ("Cine", "cul"), "museos": ("Exposición", "cul"), "bibliotecas": ("Taller", "cul"),
+               "deportes": ("Deporte", "out"), "ferias": ("Feria de emprendimiento", "shop"), "vinas": ("Turismo rural", "out"),
+               "infantil": ("Actividad infantil", "fam"), "parques": ("Panorama familiar", "out"),
+               "ticketera": ("Espectáculo", "cul"), "cartelera": ("Espectáculo", "cul"), "comunidad": ("Taller", "cul"),
+               "comercio": ("Panorama familiar", "fam"), "turismo": ("Tour turístico", "out"), "cultura": ("Exposición", "cul"),
+               "universidad": ("Taller", "cul")}
+
+
+def classify(text, extra="", category=""):
     t = ntext(text)
     for pat, tp, k in TP_RULES:
         if re.search(pat, t):
             return tp, k
-    return "Actividad municipal", "cul"
+    if extra:                                   # el recinto ayuda: "Teatro …", "Cine …", "Museo …"
+        x = ntext(extra)
+        for pat, tp, k in TP_RULES:
+            if tp in ("Teatro", "Cine", "Exposición", "Stand-up", "Música en vivo") and re.search(pat, x):
+                return tp, k
+    return CAT_DEFAULT.get(category, ("Actividad municipal", "cul"))
 
 
 # ----------------------------------------------------------------- red
@@ -307,7 +321,7 @@ def build(title, start, end, venue, addr, price, url, desc, src, today, cancelle
     m = re.search(r"[T ](\d{2}):(\d{2})", str(start or ""))
     if m and not all_day and m.group(0)[1:] != "00:00":
         hour = f"{int(m.group(1))}:{m.group(2)}"
-    tp, k = classify(f"{t} {clean(desc, 400)}")
+    tp, k = classify(f"{t} {clean(desc, 400)}", venue, src.get("category", ""))
     place = ", ".join(p for p in (clean(venue, 120), clean(addr, 120)) if p)
     com = src["comuna"]
     if not com or com == "RM":                      # ticketeras y carteleras: la comuna sale del recinto
@@ -322,6 +336,8 @@ def build(title, start, end, venue, addr, price, url, desc, src, today, cancelle
     e["h"] = hour or "Horario por confirmar"
     e["l"] = place or "Lugar por confirmar"
     e["g"] = bool(FREE_RE.search(str(price or "")))   # precio desconocido NUNCA se marca gratis
+    if src.get("category") in ("ticketera", "cartelera", "comunidad") and not FREE_RE.search(f"{t} {clean(desc, 400)}"):
+        e["g"] = False                                 # en ticketeras "0" suele ser precio no informado
     e["k"], e["tp"] = k, tp
     e["o"] = src["name"]
     e["u"] = safe_url(url) or src["url"]

@@ -2959,7 +2959,7 @@
    "name": "Ticketplus Teatros",
    "comuna": "RM",
    "province": "Región Metropolitana",
-   "category": "ticketera",
+   "category": "teatro",
    "type": "web",
    "url": "https://ticketplus.cl/taxons/teatros",
    "official_status": "verified",
@@ -2976,7 +2976,7 @@
    "name": "Ticketplus Red Salas de Teatro",
    "comuna": "RM",
    "province": "Región Metropolitana",
-   "category": "ticketera",
+   "category": "teatro",
    "type": "web",
    "url": "https://ticketplus.cl/collections/red-salas-de-teatro",
    "official_status": "verified",
@@ -3128,7 +3128,7 @@
    "name": "TelonTicket",
    "comuna": "RM",
    "province": "Región Metropolitana",
-   "category": "ticketera",
+   "category": "teatro",
    "type": "web",
    "url": "https://telonticket.cl/",
    "official_status": "verified",
@@ -5437,9 +5437,9 @@
    "official_status": "verified",
    "verification_url": "https://finis.cl/agenda/",
    "access_method": "auto_structured",
-   "enabled": true,
+   "enabled": false,
    "freq_hours": 48,
-   "notes": "Prueba 6-dic-2026: 12 eventos JSON-LD en la portada."
+   "notes": "Agenda interna de la universidad (misas, talleres académicos): no se usa para la agenda pública."
   },
   {
    "source_id": "web:institutofrances.cl",
