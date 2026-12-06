@@ -1,0 +1,3957 @@
+{
+ "probe": [
+  {
+   "url": "https://www.puntoticket.com/todos",
+   "name": "PuntoTicket",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.puntoticket.com/todos",
+   "bytes": 497713,
+   "title": "Calendario de espectáculos - Agenda de Próximos Eventos | PuntoTicket",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 95,
+   "link_prefixes": [
+    [
+     "/evento",
+     94
+    ],
+    [
+     "/concierto-sinfonico-nacional",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.puntoticket.com/concierto-sinfonico-nacional",
+    "https://www.puntoticket.com/evento/BYN298",
+    "https://www.puntoticket.com/evento/abono-temporada-de-musica-de-camara-2027",
+    "https://www.puntoticket.com/evento/abono-temporada-opera-para-todos-2027"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://ticketplus.cl/",
+   "name": "Ticketplus",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://ticketplus.cl/",
+   "bytes": 230340,
+   "title": "Sitio Oficial de Venta de Entradas - Ticketplus",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 15,
+   "link_prefixes": [
+    [
+     "/events",
+     15
+    ]
+   ],
+   "sample_links": [
+    "https://ticketplus.cl/events/31-minutos-romeo-y-julieta-conce-a-mil",
+    "https://ticketplus.cl/events/KiddVoodoo2027",
+    "https://ticketplus.cl/events/bci-sportfest-vitacura",
+    "https://ticketplus.cl/events/cd-udec-vs-vs-cdc-los-leones-liga-chery-by-cecinas-llanquihue-big-8-playoffs-semifinales-juego-3"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://ticketplus.cl/taxons/teatros",
+   "name": "Ticketplus Teatros",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://ticketplus.cl/taxons/teatros",
+   "bytes": 499846,
+   "title": "Eventos - Teatros - Ticketplus",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 98,
+   "link_prefixes": [
+    [
+     "/events",
+     98
+    ]
+   ],
+   "sample_links": [
+    "https://ticketplus.cl/events/31-minutos-Romeo-y-Julieta-FITAM-2027",
+    "https://ticketplus.cl/events/31-minutos-don-quijote-FITAM2027",
+    "https://ticketplus.cl/events/aban-ensemble-FITAM2027",
+    "https://ticketplus.cl/events/acreedores-FITAM2027"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://ticketplus.cl/collections/red-salas-de-teatro",
+   "name": "Ticketplus Red Salas de Teatro",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://ticketplus.cl/collections/red-salas-de-teatro",
+   "bytes": 344321,
+   "title": "",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 52,
+   "link_prefixes": [
+    [
+     "/events",
+     52
+    ]
+   ],
+   "sample_links": [
+    "https://ticketplus.cl/events/chaika-2027-01-06-20-30-00-0300",
+    "https://ticketplus.cl/events/ciclo-de-teatro-dracula-domingo-27-diciembre-19hrs",
+    "https://ticketplus.cl/events/ciclo-de-teatro-noche-3-4-viernes-11-diciembre-22-15-hrs",
+    "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-10-de-diciembre-19-30-hrs"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://www.passline.com/",
+   "name": "Passline",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://home.passline.com/",
+   "bytes": 10999,
+   "title": "",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://www.ticketmaster.cl/",
+   "name": "Ticketmaster Chile",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.ticketmaster.cl/page/artes-y-teatro",
+   "name": "Ticketmaster Artes y Teatro",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://feverup.com/es/santiago",
+   "name": "Fever Santiago",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://feverup.com/es/santiago",
+   "bytes": 962733,
+   "title": "Planes en Santiago: Eventos y cosas que hacer | Fever",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/es",
+     4
+    ]
+   ],
+   "sample_links": [
+    "https://feverup.com/es/santiago/actividades-juegos",
+    "https://feverup.com/es/santiago/conciertos-festivales",
+    "https://feverup.com/es/santiago/espectaculos-danza",
+    "https://feverup.com/es/santiago/eventos-musicales"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.eventbrite.cl/d/chile--santiago/events/",
+   "name": "Eventbrite Santiago",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  {
+   "url": "https://www.meetup.com/find/?location=cl--Santiago",
+   "name": "Meetup Santiago",
+   "category": "comunidad",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.meetup.com/find/?location=cl--Santiago",
+   "bytes": 250154,
+   "title": "Find Events & Groups | Meetup",
+   "jsonld_events": 12,
+   "wordpress": false,
+   "event_links": 12,
+   "link_prefixes": [
+    [
+     "/fitfam-santiago",
+     4
+    ],
+    [
+     "/santiago-nomads",
+     2
+    ],
+    [
+     "/hack-the-box-meetup-lima-pe",
+     1
+    ],
+    [
+     "/datadog-user-group-chile",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.meetup.com/datadog-user-group-chile/events/317516811/",
+    "https://www.meetup.com/despertar-con-proposito-budismo-en-lima/events/317648346/",
+    "https://www.meetup.com/fitfam-santiago/events/317479407/",
+    "https://www.meetup.com/fitfam-santiago/events/317511339/"
+   ],
+   "spa": false
+  },
+  {
+   "url": "https://welcu.com/",
+   "name": "Welcu",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://welcu.com/es",
+   "bytes": 103722,
+   "title": "Welcu.com: Descubre eventos | Vende tus entradas con Welcu - Welcu",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 3,
+   "link_prefixes": [
+    [
+     "/musica-uc",
+     1
+    ],
+    [
+     "/events",
+     1
+    ],
+    [
+     "/account",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://welcu.com/account/tickets",
+    "https://welcu.com/events/new",
+    "https://welcu.com/musica-uc/concierto-de-navidad-uc-el-mesias-templo-mayor"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://portaldisc.com/",
+   "name": "PortalDisc",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://portaldisc.com/",
+   "bytes": 116931,
+   "title": "PORTALDISC - MÚSICA CHILENA Descarga, Escucha y Comparte!",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 23,
+   "link_prefixes": [
+    [
+     "/evento",
+     17
+    ],
+    [
+     "/tickets",
+     3
+    ],
+    [
+     "/eventos",
+     2
+    ],
+    [
+     "/cartelera",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://portaldisc.com/evento/123yavel",
+    "https://portaldisc.com/evento/amorymemoriavecesmilla",
+    "https://portaldisc.com/evento/bienvenidoamor3",
+    "https://portaldisc.com/evento/dunavaguadaenlaserena"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://comedypass.online/cartelera/",
+   "name": "ComedyPass",
+   "category": "comedia",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://comedypass.online/cartelera/",
+   "bytes": 146249,
+   "title": "Cartelera - ComedyPass.cl",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://telonticket.cl/",
+   "name": "TelonTicket",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://telonticket.cl/",
+   "bytes": 397188,
+   "title": "🎭 Cartelera Teatral Actualizada | Obras en Santiago y Regiones – TelonTicket",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 125,
+   "link_prefixes": [
+    [
+     "/obra",
+     124
+    ],
+    [
+     "/events-list-style",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://telonticket.cl/events-list-style/",
+    "https://telonticket.cl/obra/31-minutos-don-quijote/",
+    "https://telonticket.cl/obra/31-minutos-romeo-y-julieta/",
+    "https://telonticket.cl/obra/acreedores/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 4
+  },
+  {
+   "url": "https://www.joinnus.com/CL",
+   "name": "Joinnus Chile",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "url": "https://www.ticketpro.cl/",
+   "name": "Ticketpro",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.eventrid.cl/",
+   "name": "Eventrid",
+   "category": "ticketera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.eventrid.cl/",
+   "bytes": 1514,
+   "title": "Eventrid - Los mejores eventos en un sólo lugar",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://www.jaranax.com/eventos/region-metropolitana-de-santiago",
+   "name": "JaranaX",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.jaranax.com/eventos/region-metropolitana-de-santiago",
+   "bytes": 463180,
+   "title": "Eventos y panoramas en Santiago: conciertos, teatro y más",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 183,
+   "link_prefixes": [
+    [
+     "/evento",
+     147
+    ],
+    [
+     "/eventos",
+     36
+    ]
+   ],
+   "sample_links": [
+    "https://www.jaranax.com/evento/region-metropolitana-de-santiago/10-anos-cada-vez-peor-2979",
+    "https://www.jaranax.com/evento/region-metropolitana-de-santiago/4ta-corrida-gana-santiago-gobierno-de-santiago-y-10854",
+    "https://www.jaranax.com/evento/region-metropolitana-de-santiago/after-office-i-sostenibilidad-en-accion-la-12546",
+    "https://www.jaranax.com/evento/region-metropolitana-de-santiago/alonso-verblete-vacilando-la-decadencia-8353"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://eventhoy.com/",
+   "name": "EventHoy",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://eventhoy.com/",
+   "bytes": 593079,
+   "title": "EventHoy — Qué hacer hoy cerca de ti",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 68,
+   "link_prefixes": [
+    [
+     "/evento",
+     68
+    ]
+   ],
+   "sample_links": [
+    "https://eventhoy.com/evento/abono-temporada-de-musica-de-camara-2027-en-teatro-zoco-2027-04-01",
+    "https://eventhoy.com/evento/abono-temporada-de-piano-2027-en-teatro-zoco-2027-04-01",
+    "https://eventhoy.com/evento/abono-temporada-opera-para-todos-2027-en-teatro-zoco-2027-04-01",
+    "https://eventhoy.com/evento/altas-mareas-hielo-negro-in-edit22-en-centro-arte-alameda-2026-12-06"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://salirsantiago.com/",
+   "name": "Salir Santiago",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://salirsantiago.com/",
+   "bytes": 35317,
+   "title": "Salir Santiago: panoramas y actividades en Santiago hoy",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 103,
+   "link_prefixes": [
+    [
+     "/panoramas",
+     67
+    ],
+    [
+     "/panorama",
+     36
+    ]
+   ],
+   "sample_links": [
+    "https://salirsantiago.com/panorama/2-campeonato-nacional-para-natacion-diciembre-20-9cbdd3eb",
+    "https://salirsantiago.com/panorama/anticuarios-plaza-peru-en-navidad-18e65608",
+    "https://salirsantiago.com/panorama/anticuarios-plaza-peru-en-navidad-706fdcd2",
+    "https://salirsantiago.com/panorama/anticuarios-plaza-peru-en-navidad-ca50ceee"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://www.panoramas.app/",
+   "name": "Panoramas.app",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.panoramas.app/",
+   "bytes": 534677,
+   "title": "Panoramas — Eventos en Santiago, Chile: conciertos, teatro y más",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 10,
+   "link_prefixes": [
+    [
+     "/evento",
+     4
+    ],
+    [
+     "/eventos-hoy",
+     1
+    ],
+    [
+     "/eventos-este-fin-de-semana",
+     1
+    ],
+    [
+     "/eventos-esta-semana",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.panoramas.app/calendario",
+    "https://www.panoramas.app/conciertos",
+    "https://www.panoramas.app/evento/batalla-lipsyng-05-12-2026",
+    "https://www.panoramas.app/evento/facup-laliga-fecha-7-clausura-06-12-2026"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 1
+  },
+  {
+   "url": "https://aitickets.cl/",
+   "name": "AI Tickets",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://aitickets.cl/",
+   "bytes": 104082,
+   "title": "Ticketera para productores de eventos en Chile | AI Tickets",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/eventos",
+     2
+    ],
+    [
+     "/entradas-con-qr",
+     1
+    ],
+    [
+     "/panoramas",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://aitickets.cl/entradas-con-qr",
+    "https://aitickets.cl/eventos",
+    "https://aitickets.cl/eventos/evento-demo-aitickets",
+    "https://aitickets.cl/panoramas"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://veamos.cl/agenda/teatro",
+   "name": "Veamos Teatro",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://veamos.cl/agenda/teatro",
+   "bytes": 16699,
+   "title": "Teatro en Santiago: próximos eventos | Veamos.cl",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 83,
+   "link_prefixes": [
+    [
+     "/evento",
+     71
+    ],
+    [
+     "/agenda",
+     12
+    ]
+   ],
+   "sample_links": [
+    "https://veamos.cl/agenda",
+    "https://veamos.cl/agenda/artes_diversas",
+    "https://veamos.cl/agenda/charlas",
+    "https://veamos.cl/agenda/cine"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.planificate.cl/",
+   "name": "Planifícate",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.planificate.cl/",
+   "bytes": 36454,
+   "title": "Planifícate — cortes, bencina, clima y más por comuna",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/panoramas-para-ninos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.planificate.cl/panoramas-para-ninos/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://articaescena.cl/cartelera",
+   "name": "Ártica Escena",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://articaescena.cl/cartelera",
+   "bytes": 871064,
+   "title": "Cartelera · ÁRTICA | ÁRTICA",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 28,
+   "link_prefixes": [
+    [
+     "/obra",
+     27
+    ],
+    [
+     "/panel",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://articaescena.cl/obra/abandono",
+    "https://articaescena.cl/obra/antologia-de-la-resistencia-fragmentos-de-un-organismo-vivo",
+    "https://articaescena.cl/obra/biblioteca",
+    "https://articaescena.cl/obra/caceria-el-cazador-y-el-conejo"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.konolive.cl/",
+   "name": "KonoLive",
+   "category": "musica",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.konolive.cl/",
+   "bytes": 272405,
+   "title": "KonoLive",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://finde.latercera.com/",
+   "name": "Finde La Tercera",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.latercera.com/",
+   "bytes": 1262858,
+   "title": "La Tercera - Noticias de Chile y el Mundo",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://chilecultura.gob.cl/",
+   "name": "Chile Cultura",
+   "category": "cultura",
+   "comuna": "",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.chilepatrimonios.gob.cl/",
+   "name": "Chile Patrimonios",
+   "category": "cultura",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.chilepatrimonios.gob.cl/",
+   "bytes": 119977,
+   "title": "Inicio | Portal Chile Patrimonios",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/agenda",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.chilepatrimonios.gob.cl/agenda"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.santiagoturismo.cl/",
+   "name": "Santiago Turismo",
+   "category": "turismo",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.santiagoturismo.cl/es/",
+   "bytes": 86286,
+   "title": "Santiago Turismo – Ilustre Municipalidad de Santiago",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 5,
+   "link_prefixes": [
+    [
+     "/es",
+     4
+    ],
+    [
+     "/agenda",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.santiagoturismo.cl/agenda/",
+    "https://www.santiagoturismo.cl/es/eventos-anuales/",
+    "https://www.santiagoturismo.cl/es/events/cambio-de-guardia-en-el-palacio-de-la-moneda/",
+    "https://www.santiagoturismo.cl/es/panoramas-cercanos-a-santiago/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://disfrutasantiago.cl/",
+   "name": "Disfruta Santiago",
+   "category": "turismo",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://disfrutasantiago.cl/",
+   "bytes": 269085,
+   "title": "Disfruta Santiago - Página oficial del Servicio Nacional de Turismo Región Metropolitana - Disfruta",
+   "jsonld_events": 9,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 11,
+   "link_prefixes": [
+    [
+     "/events",
+     9
+    ],
+    [
+     "/eventos-turismo-santiago",
+     2
+    ]
+   ],
+   "sample_links": [
+    "https://disfrutasantiago.cl/eventos-turismo-santiago",
+    "https://disfrutasantiago.cl/eventos-turismo-santiago/",
+    "https://disfrutasantiago.cl/events/5mercado-de-emprendedores-curacavi/",
+    "https://disfrutasantiago.cl/events/concierto-planeta-no-santiago-diciembre-2026/"
+   ],
+   "spa": false
+  },
+  {
+   "url": "https://visitsantiago.org/",
+   "name": "Visit Santiago",
+   "category": "turismo",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://site.visitsantiago.org/",
+   "bytes": 39043,
+   "title": "VisitSantiago - De la Corporacion Regional de turismo de chile",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/index",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://site.visitsantiago.org/index/actividades-gratuitas/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.hoyteatro.cl/cartelera/",
+   "name": "Hoy Teatro",
+   "category": "cartelera",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.hoyteatro.cl/cartelera/",
+   "bytes": 187293,
+   "title": "Cartelera - Hoy Teatro",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/cartelera-archivos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.hoyteatro.cl/cartelera-archivos/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.parquemet.cl/",
+   "name": "Parquemet",
+   "category": "parques",
+   "comuna": "Providencia",
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "url": "https://vitacura.cl/actividades/",
+   "name": "Agenda Vitacura",
+   "category": "municipalidad",
+   "comuna": "Vitacura",
+   "status": "ok",
+   "http": 200,
+   "final": "https://vitacura.cl/actividades/",
+   "bytes": 149374,
+   "title": "Actividades – Vitacura",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 11,
+   "link_prefixes": [
+    [
+     "/actividad",
+     10
+    ],
+    [
+     "/tramites-online",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://vitacura.cl/actividad/bazar-de-navidad-2/",
+    "https://vitacura.cl/actividad/bci-sportfest-vitacura-2026/",
+    "https://vitacura.cl/actividad/celebremos-juntas-el-fin-de-ano/",
+    "https://vitacura.cl/actividad/creando-navidad-en-familia/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.parquesanalbertohurtado.cl/",
+   "name": "Parque Padre Hurtado",
+   "category": "parques",
+   "comuna": "La Reina",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.parquesanalbertohurtado.cl/",
+   "bytes": 86349,
+   "title": "Parque – Padre Hurtado",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://asociacionparquecordillera.cl/",
+   "name": "Asociación Parque Cordillera",
+   "category": "parques",
+   "comuna": "",
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "url": "https://ind.cl/",
+   "name": "Instituto Nacional de Deportes",
+   "category": "deportes",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://ind.cl/",
+   "bytes": 362103,
+   "title": "Instituto Nacional de Deportes | IND",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/actividades-deportivas-gratuitas",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://ind.cl/actividades-deportivas-gratuitas/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.ciclorecreovia.cl/",
+   "name": "CicloRecreoVía",
+   "category": "deportes",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://ciclorecreovia.cl/",
+   "bytes": 193476,
+   "title": "CicloRecreoVía",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.pasesparques.cl/",
+   "name": "Pases Parques",
+   "category": "parques",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.pasesparques.cl/es",
+   "bytes": 539231,
+   "title": "Pases Digitales Parques Nacionales",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.lascondes.cl/",
+   "name": "Municipalidad de Las Condes",
+   "category": "municipalidad",
+   "comuna": "Las Condes",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.lascondes.cl/",
+   "bytes": 147917,
+   "title": "Municipalidad de Las Condes | Sitio Oficial",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/municipalidad",
+     1
+    ],
+    [
+     "/vive-las-condes",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.lascondes.cl/municipalidad/unidades-municipales/obras-municipales/",
+    "https://www.lascondes.cl/vive-las-condes/panorama-mensual/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.lareina.cl/",
+   "name": "Municipalidad de La Reina",
+   "category": "municipalidad",
+   "comuna": "La Reina",
+   "status": "ok",
+   "http": 200,
+   "final": "https://lareina.cl/",
+   "bytes": 341670,
+   "title": "Municipalidad de La Reina",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://teatrofinisterrae.cl/",
+   "name": "Teatro Finis Terrae",
+   "category": "teatro",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatrofinisterrae.cl/",
+   "bytes": 74397,
+   "title": "Teatro Finis Terrae",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": 0,
+   "event_links": 10,
+   "link_prefixes": [
+    [
+     "/eventos",
+     7
+    ],
+    [
+     "/cartelera-teatro-finis-terrae",
+     1
+    ],
+    [
+     "/wp-json",
+     1
+    ],
+    [
+     "/evento",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://teatrofinisterrae.cl/cartelera-teatro-finis-terrae/",
+    "https://teatrofinisterrae.cl/evento/un-enemigo-del-pueblo/",
+    "https://teatrofinisterrae.cl/eventos/categoria/cartelera-2023/",
+    "https://teatrofinisterrae.cl/eventos/categoria/cartelera-2024/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 1
+  },
+  {
+   "url": "https://teatromori.com/",
+   "name": "Centro Mori",
+   "category": "teatro",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatromori.com/",
+   "bytes": 84090,
+   "title": "Teatro Mori | Home",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 36,
+   "link_prefixes": [
+    [
+     "/obra",
+     34
+    ],
+    [
+     "/cartelera",
+     1
+    ],
+    [
+     "/eventos-corporativos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://teatromori.com/cartelera",
+    "https://teatromori.com/eventos-corporativos",
+    "https://teatromori.com/obra/3tnlAcK4/2026-12-03-galanes-vintage",
+    "https://teatromori.com/obra/3tnlAcK4/galanes-vintage"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://municipal.cl/calendario/",
+   "name": "Teatro Municipal de Santiago",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://municipal.cl/calendario/",
+   "bytes": 203155,
+   "title": "Calendario - Teatro Municipal de Santiago",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 23,
+   "link_prefixes": [
+    [
+     "/espectaculos",
+     17
+    ],
+    [
+     "/wp-json",
+     2
+    ],
+    [
+     "/calendario",
+     1
+    ],
+    [
+     "/events",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://municipal.cl/actividades-gratuitas/",
+    "https://municipal.cl/calendario/teatro@municipal.cl",
+    "https://municipal.cl/entradas",
+    "https://municipal.cl/espectaculos"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.tmlascondes.cl/",
+   "name": "Teatro Municipal de Las Condes",
+   "category": "teatro",
+   "comuna": "Las Condes",
+   "status": "ok",
+   "http": 200,
+   "final": "https://tmlascondes.cl/",
+   "bytes": 110289,
+   "title": "Teatro Municipal de Las Condes | Cartelera y entradas",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/concierto-navidad-uc-el-mesias",
+     1
+    ],
+    [
+     "/exposiciones",
+     1
+    ],
+    [
+     "/estrenos",
+     1
+    ],
+    [
+     "/conciertos-universidad-mayor-pilar-garrido",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://tmlascondes.cl/concierto-navidad-uc-el-mesias/",
+    "https://tmlascondes.cl/conciertos-universidad-mayor-pilar-garrido/",
+    "https://tmlascondes.cl/estrenos/eventos-suspendidos/",
+    "https://tmlascondes.cl/exposiciones/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 2
+  },
+  {
+   "url": "https://www.teatro-nescafe-delasartes.cl/",
+   "name": "Teatro NESCAFÉ de las Artes",
+   "category": "teatro",
+   "comuna": "Providencia",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://teatrouc.uc.cl/",
+   "name": "Teatro UC",
+   "category": "teatro",
+   "comuna": "Ñuñoa",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatrouc.uc.cl/",
+   "bytes": 76855,
+   "title": "Teatro UC",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": 5,
+   "event_links": 26,
+   "link_prefixes": [
+    [
+     "/eventos",
+     12
+    ],
+    [
+     "/evento",
+     11
+    ],
+    [
+     "/wp-json",
+     1
+    ],
+    [
+     "/programacion-2025",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://teatrouc.uc.cl/evento/chaika/",
+    "https://teatrouc.uc.cl/evento/chaika/ ",
+    "https://teatrouc.uc.cl/evento/dog/",
+    "https://teatrouc.uc.cl/evento/dog/ "
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://teatroictus.cl/",
+   "name": "Teatro Ictus",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatroictus.cl/",
+   "bytes": 93086,
+   "title": "Teatro Ictus – Teatro ICTUS constituye uno de los grupos teatrales con más historia y trayectoria de",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 5,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     5
+    ]
+   ],
+   "sample_links": [
+    "https://teatroictus.cl/cartelera/descabelladas-en-vivo/",
+    "https://teatroictus.cl/cartelera/duo-pajarito/",
+    "https://teatroictus.cl/cartelera/el-bosque/",
+    "https://teatroictus.cl/cartelera/siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://teatrodelpuente.cl/",
+   "name": "Teatro del Puente",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatrodelpuente.cl/",
+   "bytes": 47805,
+   "title": "Teatro del Puente",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 9,
+   "link_prefixes": [
+    [
+     "/espectaculos",
+     7
+    ],
+    [
+     "/cartelera",
+     1
+    ],
+    [
+     "/category",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://teatrodelpuente.cl/cartelera/",
+    "https://teatrodelpuente.cl/category/exposicion/",
+    "https://teatrodelpuente.cl/espectaculos/bere-2/",
+    "https://teatrodelpuente.cl/espectaculos/exposicion-del-artista-alberto-beas/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.m100.cl/",
+   "name": "Matucana 100",
+   "category": "teatro",
+   "comuna": "Estación Central",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.m100.cl/",
+   "bytes": 159660,
+   "title": "Matucana 100 – Centro Cultural",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 26,
+   "link_prefixes": [
+    [
+     "/programacion",
+     20
+    ],
+    [
+     "/categoria",
+     6
+    ]
+   ],
+   "sample_links": [
+    "https://www.m100.cl/categoria/programacion/artes-visuales",
+    "https://www.m100.cl/categoria/programacion/cine",
+    "https://www.m100.cl/categoria/programacion/circo",
+    "https://www.m100.cl/categoria/programacion/danza"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://gam.cl/es/calendario/",
+   "name": "GAM",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://gam.cl/es/calendario/",
+   "bytes": 1030877,
+   "title": "GAM",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 24,
+   "link_prefixes": [
+    [
+     "/es",
+     23
+    ],
+    [
+     "/calendario",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://gam.cl/calendario/",
+    "https://gam.cl/es/calendario/01-2027/",
+    "https://gam.cl/es/calendario/11-2026/",
+    "https://gam.cl/es/que-hacer-en-gam/actividades/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.teatroamil.cl/",
+   "name": "Teatro a Mil",
+   "category": "teatro",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.teatroamil.cl/",
+   "bytes": 156923,
+   "title": "Festival Teatro a Mil 2027 | 2 al 27 de enero",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/articulos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.teatroamil.cl/articulos/entradas-desde-2-mil-festival-teatro-mil-se-une-metro-de-santiago/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://redsalasdeteatro.cl/",
+   "name": "Red Salas de Teatro",
+   "category": "teatro",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://redsalasdeteatro.cl/",
+   "bytes": 301004,
+   "title": "Inicio - Red Salas de Teatro",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 32,
+   "link_prefixes": [
+    [
+     "/events",
+     32
+    ]
+   ],
+   "sample_links": [
+    "https://redsalasdeteatro.cl/events/altoyoyo-3/",
+    "https://redsalasdeteatro.cl/events/asskha-sumathra-2/",
+    "https://redsalasdeteatro.cl/events/ciclo-de-teatro-dracula/",
+    "https://redsalasdeteatro.cl/events/ciclo-de-teatro-la-terapia-ql-del-panda/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.teatrozoco.cl/",
+   "name": "Teatro Zoco",
+   "category": "teatro",
+   "comuna": "Lo Barnechea",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatrozoco.cl/",
+   "bytes": 119728,
+   "title": "Centro para las artes Zoco – Centro para las artes Zoco",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 8,
+   "link_prefixes": [
+    [
+     "/evento",
+     6
+    ],
+    [
+     "/category",
+     1
+    ],
+    [
+     "/programacion",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://teatrozoco.cl/category/programacion/",
+    "https://teatrozoco.cl/evento/abono-flexible/",
+    "https://teatrozoco.cl/evento/concierto-temblor-andrea-motis/",
+    "https://teatrozoco.cl/evento/la-persona-deprimida/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.tnch.uchile.cl/",
+   "name": "Teatro Nacional Chileno",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "error",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tnch.uchile.cl'. (_ssl"
+  },
+  {
+   "url": "https://www.teatrocamilohenriquez.cl/",
+   "name": "Teatro Camilo Henríquez",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "url": "https://www.teatrolamemoria.cl/",
+   "name": "Teatro La Memoria",
+   "category": "teatro",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.teatrolamemoria.cl/",
+   "bytes": 159638,
+   "title": "teatrolamemoria",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.teatrosidarte.cl/",
+   "name": "Teatro Sidarte",
+   "category": "teatro",
+   "comuna": "Recoleta",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatrosidarte.cl/",
+   "bytes": 106032,
+   "title": "Teatro Sidarte – Fundación Sidarte",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     1
+    ],
+    [
+     "/programacion-2026",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://teatrosidarte.cl/cartelera/",
+    "https://teatrosidarte.cl/programacion-2026/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.teatrocamino.cl/",
+   "name": "Teatro Camino",
+   "category": "teatro",
+   "comuna": "Peñalolén",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatrocamino.cl/web/",
+   "bytes": 143300,
+   "title": "TEATRO CAMINO",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 8,
+   "link_prefixes": [
+    [
+     "/web",
+     8
+    ]
+   ],
+   "sample_links": [
+    "https://teatrocamino.cl/web/categoria-producto/cartelera/",
+    "https://teatrocamino.cl/web/categoria-producto/cartelera/temporada-2025/",
+    "https://teatrocamino.cl/web/category/cartelera/archivo/",
+    "https://teatrocamino.cl/web/category/cartelera/temporada/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.teatroaleph.cl/",
+   "name": "Teatro Aleph",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatroaleph.cl/",
+   "bytes": 68250,
+   "title": "Teatro Aleph – Compañia de Teatro – La Cisterna Santiago de Chile",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": 2,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     1
+    ],
+    [
+     "/obras",
+     1
+    ],
+    [
+     "/obra",
+     1
+    ],
+    [
+     "/wp-json",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://teatroaleph.cl/cartelera/",
+    "https://teatroaleph.cl/obra/feria-de-las-pulgas-teatro-aleph/",
+    "https://teatroaleph.cl/obras/",
+    "https://teatroaleph.cl/wp-json/tribe/events/v1/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 5
+  },
+  {
+   "url": "https://www.teatrouchile.cl/",
+   "name": "Teatro Universidad de Chile",
+   "category": "teatro",
+   "comuna": "Providencia",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.lacupula.cl/",
+   "name": "Teatro La Cúpula",
+   "category": "teatro",
+   "comuna": "Providencia",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.teatrocariola.cl/",
+   "name": "Teatro Cariola",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.teatrocariola.cl/",
+   "bytes": 19293,
+   "title": "Teatro Carlos Cariola",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://teatrocaupolican.cl/",
+   "name": "Teatro Caupolicán",
+   "category": "musica",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://teatrocaupolican.cl/",
+   "bytes": 171687,
+   "title": "Teatro Caupolicán | Conciertos y eventos en Santiago",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://teatrocaupolican.cl/cartelera/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.teatrocoliseo.cl/",
+   "name": "Teatro Coliseo",
+   "category": "musica",
+   "comuna": "Santiago",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.teatroc.cl/",
+   "name": "Teatro C",
+   "category": "teatro",
+   "comuna": "Vitacura",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "url": "https://www.viajeinmovil.cl/",
+   "name": "Teatro Viajeinmóvil",
+   "category": "teatro",
+   "comuna": "Santiago",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 522: <none>"
+  },
+  {
+   "url": "https://www.ceina.cl/",
+   "name": "Centro Cultural CEINA",
+   "category": "cultura",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://ceina.cl/",
+   "bytes": 200281,
+   "title": "Inicio - CEINA",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 10,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     9
+    ],
+    [
+     "/eventos-anteriores",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://ceina.cl/cartelera/",
+    "https://ceina.cl/cartelera/de-saloon-teatro-a-mil/",
+    "https://ceina.cl/cartelera/dream-lab-exposicion-de-paula-abalos/",
+    "https://ceina.cl/cartelera/el-juicio-pelicot-teatro-a-mil/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.espaciomatta.cl/",
+   "name": "Centro Cultural Espacio Matta",
+   "category": "cultura",
+   "comuna": "La Granja",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.espaciomatta.cl/web/",
+   "bytes": 172879,
+   "title": "espaciomatta",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/web",
+     4
+    ]
+   ],
+   "sample_links": [
+    "https://www.espaciomatta.cl/web/cartelera/",
+    "https://www.espaciomatta.cl/web/exposiciones/",
+    "https://www.espaciomatta.cl/web/wp-json/tribe/events/v1/",
+    "https://www.espaciomatta.cl/web/wp-json/tribe/tickets/v1/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 12
+  },
+  {
+   "url": "https://www.chimkowe.cl/",
+   "name": "Centro Cultural Chimkowe",
+   "category": "cultura",
+   "comuna": "Peñalolén",
+   "status": "ok",
+   "http": 200,
+   "final": "https://chimkowe.cl/",
+   "bytes": 111574,
+   "title": "Corporación de Cultura Peñalolén – Chimkowe",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://teatromaipu.cl/",
+   "name": "Teatro Municipal de Maipú",
+   "category": "teatro",
+   "comuna": "Maipú",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.teatrosanjoaquin.cl/",
+   "name": "Teatro Municipal de San Joaquín",
+   "category": "teatro",
+   "comuna": "San Joaquín",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.elhonestomike.cl/",
+   "name": "El Honesto Mike",
+   "category": "comedia",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.elhonestomike.cl/",
+   "bytes": 98692,
+   "title": "Burgers & Beers en Santiago | El Honesto Mike",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/eventos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.elhonestomike.cl/eventos"
+   ],
+   "spa": true,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://risaycomedia.com/",
+   "name": "Risa y Comedia",
+   "category": "comedia",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://risaycomedia.com/",
+   "bytes": 21101,
+   "title": "El lugar de la comedia — Risa y Comedia",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/shows",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://risaycomedia.com/shows/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 2
+  },
+  {
+   "url": "https://www.puntoticket.com/casa-comedia",
+   "name": "Casa Comedia",
+   "category": "comedia",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.puntoticket.com/casa-comedia",
+   "bytes": 34471,
+   "title": "Eventos Casa Comedia",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://ignaciosocias.com/",
+   "name": "Ignacio Socías",
+   "category": "comedia",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://ignaciosocias.com/",
+   "bytes": 111841,
+   "title": "Home - Ignacio Socias",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://www.santanderarena.cl/",
+   "name": "Santander Arena",
+   "category": "musica",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.santanderarena.cl/",
+   "bytes": 99703,
+   "title": "Inicio | Santander Arena",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 6,
+   "link_prefixes": [
+    [
+     "/nuestra-cartelera",
+     5
+    ],
+    [
+     "/cartelera",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.santanderarena.cl/cartelera",
+    "https://www.santanderarena.cl/nuestra-cartelera/conciertos/camilo",
+    "https://www.santanderarena.cl/nuestra-cartelera/conciertos/edo-caroe-1",
+    "https://www.santanderarena.cl/nuestra-cartelera/conciertos/la-combo-tortuga"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.movistararena.cl/",
+   "name": "Movistar Arena (sitio anterior)",
+   "category": "musica",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.santanderarena.cl/",
+   "bytes": 99703,
+   "title": "Inicio | Santander Arena",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 6,
+   "link_prefixes": [
+    [
+     "/nuestra-cartelera",
+     5
+    ],
+    [
+     "/cartelera",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.santanderarena.cl/cartelera",
+    "https://www.santanderarena.cl/nuestra-cartelera/conciertos/camilo",
+    "https://www.santanderarena.cl/nuestra-cartelera/conciertos/edo-caroe-1",
+    "https://www.santanderarena.cl/nuestra-cartelera/conciertos/la-combo-tortuga"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://clubchocolate.cl/",
+   "name": "Club Chocolate",
+   "category": "musica",
+   "comuna": "Recoleta",
+   "status": "ok",
+   "http": 200,
+   "final": "https://clubchocolate.cl/",
+   "bytes": 284264,
+   "title": "Club Chocolate | Fiestas y música en vivo en Barrio Bellavista",
+   "jsonld_events": 22,
+   "wordpress": false,
+   "event_links": 24,
+   "link_prefixes": [
+    [
+     "/evento",
+     12
+    ],
+    [
+     "/api",
+     12
+    ]
+   ],
+   "sample_links": [
+    "https://clubchocolate.cl/api/eventos/048977b4-c929-4e44-9370-555897818f18/calendario/",
+    "https://clubchocolate.cl/api/eventos/34666a14-c913-4199-9a6b-e013fa2146c4/calendario/",
+    "https://clubchocolate.cl/api/eventos/35c79dd6-e441-4e78-b73f-72eaf685ec65/calendario/",
+    "https://clubchocolate.cl/api/eventos/6ea312ac-ee00-4d80-8cd0-67cd9682ea44/calendario/"
+   ],
+   "spa": false
+  },
+  {
+   "url": "https://theloniouschile.com/",
+   "name": "Thelonious",
+   "category": "musica",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://theloniouschile.com/",
+   "bytes": 21409,
+   "title": "inicio",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://www.clubdejazz.cl/",
+   "name": "Club de Jazz de Santiago",
+   "category": "musica",
+   "comuna": "Ñuñoa",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.clubdejazz.cl/",
+   "bytes": 78125,
+   "title": "Club de Jazz de Santiago – Desde 1943, el mejor Jazz de Santiago.",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/category",
+     1
+    ],
+    [
+     "/programacion-qr",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.clubdejazz.cl/category/conciertos/",
+    "https://www.clubdejazz.cl/programacion-qr/feed/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.piknic.cl/",
+   "name": "Piknic Électronik",
+   "category": "musica",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.piknic.cl/",
+   "bytes": 26948,
+   "title": "Piknic Électronik Santiago",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://dgmedios.com/",
+   "name": "DG Medios",
+   "category": "musica",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://dgmedios.com/",
+   "bytes": 521779,
+   "title": "Productora de Conciertos y Espectáculos - Festivales | DG medios",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.thepiwke.com/",
+   "name": "The Piwke",
+   "category": "musica",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.thepiwke.com/",
+   "bytes": 301055,
+   "title": "The Piwke",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/category",
+     1
+    ],
+    [
+     "/eventos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.thepiwke.com/category/eventos/",
+    "https://www.thepiwke.com/eventos/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 4
+  },
+  {
+   "url": "https://www.songkick.com/es/metro-areas/27726-chile-santiago",
+   "name": "Songkick Santiago",
+   "category": "musica",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.songkick.com/es/metro-areas/27726-china-guangshui",
+   "bytes": 51641,
+   "title": "Conciertos, Festivales, entradas y fechas de gira de Guangshui en 2026 y 2027 – Songkick",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://ra.co/events/cl/santiago",
+   "name": "Resident Advisor Santiago",
+   "category": "musica",
+   "comuna": "",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.lotus.cl/",
+   "name": "Lotus",
+   "category": "musica",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://api.whatsapp.com/send?phone=56991768774",
+   "bytes": 220746,
+   "title": "Compartir en Whatsapp",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://www.bizarro.cl/",
+   "name": "Bizarro",
+   "category": "musica",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://bizarro.cl/",
+   "bytes": 110253,
+   "title": "Bizarro Live Entertainment",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/eventos-pasados",
+     1
+    ],
+    [
+     "/eventos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://bizarro.cl/eventos-pasados",
+    "https://bizarro.cl/eventos/karol-g31012027"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.lollapaloozacl.com/",
+   "name": "Lollapalooza Chile",
+   "category": "musica",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://lollapaloozacl.com/",
+   "bytes": 169890,
+   "title": "Lollapalooza Chile – 12, 13 Y 14 DE MARZ0 2027 | PARQUE O'HIGGINS",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.espacioriesco.cl/",
+   "name": "Espacio Riesco",
+   "category": "musica",
+   "comuna": "Huechuraba",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.espacioriesco.cl/",
+   "bytes": 81126,
+   "title": "Espacio Riesco - Centro de Eventos y Convenciones",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/tipos-de-eventos",
+     3
+    ],
+    [
+     "/calendario",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.espacioriesco.cl/calendario/",
+    "https://www.espacioriesco.cl/tipos-de-eventos/conciertos-y-espectaculos/",
+    "https://www.espacioriesco.cl/tipos-de-eventos/eventos-empresariales/",
+    "https://www.espacioriesco.cl/tipos-de-eventos/eventos-sociales/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.estacionmapocho.cl/",
+   "name": "Centro Cultural Estación Mapocho",
+   "category": "cultura",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.estacionmapocho.cl/",
+   "bytes": 68078,
+   "title": "Centro Cultural Estacion Mapocho",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.blondie.cl/",
+   "name": "Blondie",
+   "category": "musica",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.blondie.cl/",
+   "bytes": 53006,
+   "title": "BLONDIE – www.blondie.cl",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://www.bazared.cl/",
+   "name": "Bazar ED",
+   "category": "ferias",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.bazared.cl/",
+   "bytes": 386102,
+   "title": "Bazar ED Edit | Diseño, decoración, moda y estilo de vida – BazarED.cl",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/blogs",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.bazared.cl/blogs/tiempo-libre-regalos/panoramas-diciembre-guias-culturales-ferias-navidad-chile"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.fondaschile.cl/",
+   "name": "Fondas Chile",
+   "category": "ferias",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.fondaschile.cl/",
+   "bytes": 310728,
+   "title": "Fondas Chile 2026: fechas, precios, entradas y ubicaciones",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.munistgo.cl/eligepyme/",
+   "name": "Elige Pyme Santiago",
+   "category": "ferias",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.munistgo.cl/eligepyme/",
+   "bytes": 160810,
+   "title": "Elige Pyme, Elige Santiago – Ilustre Municipalidad de Santiago",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.puroDiseno.cl/",
+   "name": "Feria Puro Diseño",
+   "category": "ferias",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.puroDiseno.cl/",
+   "bytes": 385038,
+   "title": "Website Under Construction",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.feriarara.cl/",
+   "name": "Feria Rara",
+   "category": "ferias",
+   "comuna": "",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.chaco.cl/",
+   "name": "Feria Ch.ACO",
+   "category": "ferias",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.chaco.cl/cgi-sys/suspendedpage.cgi",
+   "bytes": 7610,
+   "title": "Account Suspended",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://www.expovino.cl/",
+   "name": "ExpoVino",
+   "category": "ferias",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://expovino.cl/",
+   "bytes": 71526,
+   "title": "VinoData – Información sobre el mercado del Vino",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.camaradellibro.cl/",
+   "name": "Cámara del Libro (FILSA)",
+   "category": "ferias",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://camaradellibro.cl/",
+   "bytes": 159072,
+   "title": "Camara Chilena del Libro |",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.comic-con.cl/",
+   "name": "Comic Con Chile",
+   "category": "ferias",
+   "comuna": "",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.festigame.cl/",
+   "name": "FestiGame",
+   "category": "ferias",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://cl.festigame.com/",
+   "bytes": 173222,
+   "title": "Festigame 2026 — 10 al 13 de diciembre, Cenco Florida",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.festivalnam.cl/",
+   "name": "Festival Ñam",
+   "category": "ferias",
+   "comuna": "",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.mut.cl/",
+   "name": "MUT",
+   "category": "comercio",
+   "comuna": "Las Condes",
+   "status": "ok",
+   "http": 200,
+   "final": "https://mut.cl/es/",
+   "bytes": 325133,
+   "title": "MUT - Mercado Urbano Tobalaba",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 6,
+   "link_prefixes": [
+    [
+     "/es",
+     6
+    ]
+   ],
+   "sample_links": [
+    "https://mut.cl/es/evento/festival-fermenta/",
+    "https://mut.cl/es/evento/mercado-de-verano/",
+    "https://mut.cl/es/evento/museo-31/",
+    "https://mut.cl/es/evento/talleres/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://www.parquearauco.cl/",
+   "name": "Parque Arauco",
+   "category": "comercio",
+   "comuna": "Las Condes",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.parquearauco.cl/",
+   "bytes": 736720,
+   "title": "Home - Parque Arauco",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/eventos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.parquearauco.cl/eventos"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.mallplaza.com/cl",
+   "name": "Mallplaza",
+   "category": "comercio",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.mallplaza.com/cl",
+   "bytes": 2995726,
+   "title": "Mallplaza Chile",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.espaciourbano.cl/",
+   "name": "Espacio Urbano",
+   "category": "comercio",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.espaciourbano.cl/",
+   "bytes": 43746,
+   "title": "Espacio Urbano",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.apumanque.cl/",
+   "name": "Apumanque",
+   "category": "comercio",
+   "comuna": "Las Condes",
+   "status": "ok",
+   "http": 200,
+   "final": "https://apumanque.cl/",
+   "bytes": 132277,
+   "title": "➤ Mall Apumanque | Siempre hay algo para ti",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/panoramas",
+     3
+    ],
+    [
+     "/tag",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://apumanque.cl/panoramas/gira-la-ruleta-y-participa-por-entretenidos-premios-en-apumanque/",
+    "https://apumanque.cl/panoramas/hay-regalos-que-lo-dicen-todo-y-una-tarjeta-los-hace-aun-mas-especiales/",
+    "https://apumanque.cl/panoramas/viejito-pascuero-o-grinch-descubre-quien-te-espera-en-apumanque/",
+    "https://apumanque.cl/tag/panoramas/"
+   ],
+   "spa": true,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.costaneracenter.cl/",
+   "name": "Costanera Center",
+   "category": "comercio",
+   "comuna": "Providencia",
+   "status": "error",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.costaneracenter.cl'. ("
+  },
+  {
+   "url": "https://www.altolascondes.cl/",
+   "name": "Alto Las Condes",
+   "category": "comercio",
+   "comuna": "Las Condes",
+   "status": "error",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+  },
+  {
+   "url": "https://www.factoriafranklin.cl/",
+   "name": "Factoría Franklin",
+   "category": "comercio",
+   "comuna": "Santiago",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.patiobellavista.cl/",
+   "name": "Patio Bellavista",
+   "category": "comercio",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://patiobellavista.cl/",
+   "bytes": 300186,
+   "title": "Patio Bellavista | Gastronomía y Cultura | Providencia",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/eventos",
+     2
+    ]
+   ],
+   "sample_links": [
+    "https://patiobellavista.cl/eventos",
+    "https://patiobellavista.cl/eventos/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.mnba.gob.cl/",
+   "name": "Museo Nacional de Bellas Artes",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.mnba.gob.cl/",
+   "bytes": 66280,
+   "title": "Inicio | Museo Nacional de Bellas Artes",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 12,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     10
+    ],
+    [
+     "/exposiciones-historicas-0",
+     1
+    ],
+    [
+     "/exposiciones-temporales",
+     1
+    ]
+   ],
+   "sample_links": [
+    "http://www.mnba.gob.cl/cartelera",
+    "https://www.mnba.gob.cl/cartelera",
+    "https://www.mnba.gob.cl/cartelera/145-anos-historias-de-una-coleccion",
+    "https://www.mnba.gob.cl/cartelera/enrique-ramirez-te-creo-paisaje"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 1
+  },
+  {
+   "url": "https://www.cclm.cl/",
+   "name": "Centro Cultural La Moneda",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.cclm.cl/",
+   "bytes": 73402,
+   "title": "Centro Cultural La Moneda | Un lugar de encuentro de diversas miradas",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 12,
+   "link_prefixes": [
+    [
+     "/actividades",
+     6
+    ],
+    [
+     "/exposicion",
+     4
+    ],
+    [
+     "/actividades-y-talleres",
+     1
+    ],
+    [
+     "/exposiciones",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.cclm.cl/actividades-y-talleres/",
+    "https://www.cclm.cl/actividades/big-band-de-la-escuela-santa-fe-san-miguel/",
+    "https://www.cclm.cl/actividades/chi-kung/",
+    "https://www.cclm.cl/actividades/enredaderas-mi-vida-entera-banda-sexto-sentido/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://mac.uchile.cl/",
+   "name": "Museo de Arte Contemporáneo",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://mac.uchile.cl/",
+   "bytes": 95699,
+   "title": "Museo de Arte Contemporáneo | Facultad de Artes | Universidad de Chile",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 22,
+   "link_prefixes": [
+    [
+     "/actividades",
+     21
+    ],
+    [
+     "/obras",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://mac.uchile.cl/actividades",
+    "https://mac.uchile.cl/actividades/",
+    "https://mac.uchile.cl/actividades/amor-es-lo-que-viene-despues-del-amor-de-la-exposicion-de-atajos-y-permanencias-visita-guiada-presentacion-de-publicacion/",
+    "https://mac.uchile.cl/actividades/apertura-de-taller-de-artista-en-residencia/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://museo.precolombino.cl/",
+   "name": "Museo Precolombino",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://museo.precolombino.cl/",
+   "bytes": 49066,
+   "title": "Museo Chileno de Arte Precolombino",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 9,
+   "link_prefixes": [
+    [
+     "/exposiciones-cartelera",
+     9
+    ]
+   ],
+   "sample_links": [
+    "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/",
+    "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/20-muestra-cine-video-ind%C3%ADgena-en-l%C3%ADnea/",
+    "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/reflexiones-sonoras-desde-el-sur-hacia-una-lectura-ecosistem%C3%A1tica-del-objeto-sonoro-prehisp%C3%A1nico/",
+    "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/resonandes-sonoridades-andinas-en-relieve/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://mmdh.cl/",
+   "name": "Museo de la Memoria",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://mmdh.cl/",
+   "bytes": 59839,
+   "title": "MMDH - Museo de la Memoria y los Derechos Humanos",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/exposiciones",
+     2
+    ],
+    [
+     "/peliculas-y-series",
+     1
+    ],
+    [
+     "/cartelera",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://mmdh.cl/cartelera",
+    "https://mmdh.cl/exposiciones",
+    "https://mmdh.cl/exposiciones/recorre-el-museo",
+    "https://mmdh.cl/peliculas-y-series"
+   ],
+   "spa": true,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://mim.cl/",
+   "name": "Museo Interactivo Mirador",
+   "category": "museos",
+   "comuna": "La Granja",
+   "status": "ok",
+   "http": 200,
+   "final": "https://mim.cl/",
+   "bytes": 796590,
+   "title": "MIM - Museo interactivo mirador",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 12,
+   "link_prefixes": [
+    [
+     "/eventos",
+     11
+    ],
+    [
+     "/articulos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://mim.cl/articulos/exposicion-travesia-solar-ya-esta-en-temuco-invitar-a-explorar-el-sistema-planetario",
+    "https://mim.cl/eventos",
+    "https://mim.cl/eventos/en-el-mim-se-lanza-kosmofono-ciencia-y-musica-para-escuchar-las-ondas-gravitacionales",
+    "https://mim.cl/eventos/halloween-el-sabado-31-hay-descuentos-para-ninos-y-jovenes"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.museovioletaparra.cl/",
+   "name": "Museo Violeta Parra",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.museovioletaparra.cl/",
+   "bytes": 282239,
+   "title": "Inicio | Museo Violeta Parra | www.museovioletaparra.cl",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 12,
+   "link_prefixes": [
+    [
+     "/violeta-parra",
+     5
+    ],
+    [
+     "/agenda",
+     4
+    ],
+    [
+     "/actividades",
+     3
+    ]
+   ],
+   "sample_links": [
+    "https://www.museovioletaparra.cl/actividades/",
+    "https://www.museovioletaparra.cl/actividades/agenda/",
+    "https://www.museovioletaparra.cl/actividades/recurso-educativo/",
+    "https://www.museovioletaparra.cl/agenda/mediacion-diciembre-manos-de-barro-y-canto-3/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://ccesantiago.cl/",
+   "name": "Centro Cultural de España",
+   "category": "museos",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.aecid.es/web/cc-santiago",
+   "bytes": 240790,
+   "title": "Inicio - CCE-Santiago - aecid.es",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/web",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.aecid.es/web/cc-santiago/actividades/actividades-recomendadas"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.bibliotecasantiago.gob.cl/",
+   "name": "Biblioteca de Santiago",
+   "category": "bibliotecas",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.bibliotecasantiago.gob.cl/",
+   "bytes": 43542,
+   "title": "Inicio | Biblioteca de Santiago",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 11,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     10
+    ],
+    [
+     "/cartelera-2024",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.bibliotecasantiago.gob.cl/cartelera",
+    "https://www.bibliotecasantiago.gob.cl/cartelera-2024",
+    "https://www.bibliotecasantiago.gob.cl/cartelera/campamento-de-cuentos-para-esperar-el-verano",
+    "https://www.bibliotecasantiago.gob.cl/cartelera/lanzamiento-de-libro-muerte-presunta-de-andrea-machuca-elgueta"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 1
+  },
+  {
+   "url": "https://www.bibliotecanacional.gob.cl/",
+   "name": "Biblioteca Nacional",
+   "category": "bibliotecas",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.bibliotecanacional.gob.cl/",
+   "bytes": 65401,
+   "title": "Inicio | Biblioteca Nacional",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 5,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     5
+    ]
+   ],
+   "sample_links": [
+    "https://www.bibliotecanacional.gob.cl/cartelera",
+    "https://www.bibliotecanacional.gob.cl/cartelera/el-pais-en-escena-sergio-vodanovic-100-anos",
+    "https://www.bibliotecanacional.gob.cl/cartelera/red-nacional",
+    "https://www.bibliotecanacional.gob.cl/cartelera/un-archivo-en-construccion-la-obra-de-tito-vasquez"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 1
+  },
+  {
+   "url": "https://www.mhn.gob.cl/",
+   "name": "Museo Histórico Nacional",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.mhn.gob.cl/",
+   "bytes": 103656,
+   "title": "Inicio | Museo Histórico Nacional",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 9,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     6
+    ],
+    [
+     "/exposiciones-temporales",
+     1
+    ],
+    [
+     "/noticias",
+     1
+    ],
+    [
+     "/exposiciones-temporales-y-salas-de-exhibicion-permanente",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.mhn.gob.cl/cartelera",
+    "https://www.mhn.gob.cl/cartelera/apertura-exposicion-temporal-electrizando-la-mente-la-chispa-que-ilumino-el-siglo-xviii",
+    "https://www.mhn.gob.cl/cartelera/apertura-exposicion-tiempo-de-sombreros-1920-1960-coleccion-museo-historico-nacional",
+    "https://www.mhn.gob.cl/cartelera/la-vida-en-una-mirada-fernando-opazo"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 2
+  },
+  {
+   "url": "https://www.mnhn.gob.cl/",
+   "name": "Museo Nacional de Historia Natural",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.mnhn.gob.cl/",
+   "bytes": 53217,
+   "title": "Inicio | Museo Nacional de Historia Natural",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 5,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     5
+    ]
+   ],
+   "sample_links": [
+    "https://www.mnhn.gob.cl/cartelera",
+    "https://www.mnhn.gob.cl/cartelera/mariposas-y-polillas-colores-en-movimiento",
+    "https://www.mnhn.gob.cl/cartelera/me-lo-conto-un-pajarito",
+    "https://www.mnhn.gob.cl/cartelera/red-nacional"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 2
+  },
+  {
+   "url": "https://www.mavi.cl/",
+   "name": "MAVI UC",
+   "category": "museos",
+   "comuna": "Santiago",
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "url": "https://www.culturaprovidencia.cl/",
+   "name": "Fundación Cultural de Providencia",
+   "category": "cultura",
+   "comuna": "Providencia",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.artequin.cl/",
+   "name": "Museo Artequin",
+   "category": "museos",
+   "comuna": "Estación Central",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.artequin.cl/",
+   "bytes": 300132,
+   "title": "Artequin – La gente hace los museos",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 10,
+   "link_prefixes": [
+    [
+     "/category",
+     3
+    ],
+    [
+     "/exposicion-actual",
+     2
+    ],
+    [
+     "/actividades-paso-a-paso",
+     1
+    ],
+    [
+     "/exposicion-arpilleras-una-ventana-reimaginada",
+     1
+    ]
+   ],
+   "sample_links": [
+    "http://www.artequin.cl/exposicion-actual/",
+    "https://www.artequin.cl/actividades-paso-a-paso/",
+    "https://www.artequin.cl/actividades/",
+    "https://www.artequin.cl/category/actividades/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.museodelamoda.cl/",
+   "name": "Museo de la Moda",
+   "category": "museos",
+   "comuna": "Vitacura",
+   "status": "ok",
+   "http": 200,
+   "final": "https://museodelamoda.cl/es",
+   "bytes": 2246612,
+   "title": "Museo de la moda",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.museoaeronautico.gob.cl/",
+   "name": "Museo de la Aeronáutica",
+   "category": "museos",
+   "comuna": "Cerrillos",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "url": "https://www.galeriapatriciaready.com/",
+   "name": "Galería Patricia Ready",
+   "category": "museos",
+   "comuna": "Vitacura",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://www.casao.cl/",
+   "name": "Centro Cultural Casa O",
+   "category": "cultura",
+   "comuna": "Santiago",
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://cinetecanacional.gob.cl/",
+   "name": "Cineteca Nacional",
+   "category": "cine",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://cinetecanacional.gob.cl/",
+   "bytes": 325628,
+   "title": "Cineteca Nacional de Chile | La Cineteca Nacional de Chile es la institución patrimonial dedicada a",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/cartelera",
+     1
+    ],
+    [
+     "/actividades-de-mediacion",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://cinetecanacional.gob.cl/actividades-de-mediacion/",
+    "https://cinetecanacional.gob.cl/cartelera/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 32
+  },
+  {
+   "url": "https://normandie.cl/",
+   "name": "Cine Arte Normandie",
+   "category": "cine",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://normandie.cl/",
+   "bytes": 144376,
+   "title": "Normandie – En el corazón de Santiago",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/category",
+     1
+    ],
+    [
+     "/cartelera",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://normandie.cl/cartelera/",
+    "https://normandie.cl/category/peliculas/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://centroartealameda.cl/",
+   "name": "Centro Arte Alameda",
+   "category": "cine",
+   "comuna": "Santiago",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://agendacine.cl/",
+   "name": "Agenda Cine",
+   "category": "cine",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://agendacine.cl/",
+   "bytes": 333765,
+   "title": "Cartelera de Cine Independiente y Cine de Autor en Chile | Agenda Cine",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 85,
+   "link_prefixes": [
+    [
+     "/evento",
+     85
+    ]
+   ],
+   "sample_links": [
+    "https://agendacine.cl/evento/3-days-rising-2",
+    "https://agendacine.cl/evento/alma-salvaje",
+    "https://agendacine.cl/evento/altas-mareas-el-pacto-de-hielo-negro",
+    "https://agendacine.cl/evento/amelie-y-los-secretos-de-la-lluvia-2"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 3
+  },
+  {
+   "url": "https://www.inedit.cl/",
+   "name": "In-Edit",
+   "category": "cine",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.inedit.cl/",
+   "bytes": 161064,
+   "title": "IN-EDIT CHILE – Festival Internacional de Cine y Documental Musical",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 4,
+   "link_prefixes": [
+    [
+     "/panorama-nacional-2",
+     1
+    ],
+    [
+     "/programacion-por-dia-2026",
+     1
+    ],
+    [
+     "/programacion-con-entrada-liberada",
+     1
+    ],
+    [
+     "/entradas-por-funcion",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.inedit.cl/entradas-por-funcion/",
+    "https://www.inedit.cl/panorama-nacional-2/",
+    "https://www.inedit.cl/programacion-con-entrada-liberada/",
+    "https://www.inedit.cl/programacion-por-dia-2026"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://sanfic.com/",
+   "name": "SANFIC",
+   "category": "cine",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://sanfic.com/",
+   "bytes": 294247,
+   "title": "SANFIC | Santiago Festival Internacional de Cine",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/esta-edicion",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://sanfic.com/esta-edicion/programacion/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.fantasilandia.cl/",
+   "name": "Fantasilandia",
+   "category": "infantil",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.fantasilandia.cl/",
+   "bytes": 101483,
+   "title": "Fantasilandia - La Diversión Total",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 5,
+   "link_prefixes": [
+    [
+     "/entradas",
+     4
+    ],
+    [
+     "/actividades-empresas-colegios.html",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.fantasilandia.cl/actividades-empresas-colegios.html",
+    "https://www.fantasilandia.cl/entradas/entradas.html",
+    "https://www.fantasilandia.cl/entradas/estacionamiento.html",
+    "https://www.fantasilandia.cl/entradas/eventos-especiales.html"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.buinzoo.cl/",
+   "name": "Buin Zoo",
+   "category": "infantil",
+   "comuna": "Buin",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.buinzoo.cl/",
+   "bytes": 106940,
+   "title": "Bioparque Buinzoo: el zoológico más grande de Chile",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/planifica-tu-visita",
+     2
+    ]
+   ],
+   "sample_links": [
+    "https://www.buinzoo.cl/planifica-tu-visita/actividades/",
+    "https://www.buinzoo.cl/planifica-tu-visita/agenda-tu-visita/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 1
+  },
+  {
+   "url": "https://santiago.kidzania.com/",
+   "name": "KidZania",
+   "category": "infantil",
+   "comuna": "Las Condes",
+   "status": "ok",
+   "http": 200,
+   "final": "https://santiago.kidzania.com/es-cl",
+   "bytes": 134555,
+   "title": "KidZania Santiago!",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/es-cl",
+     2
+    ]
+   ],
+   "sample_links": [
+    "https://santiago.kidzania.com/es-cl/pages/actividades-para-padres",
+    "https://santiago.kidzania.com/es-cl/pages/eventos-de-empresa"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.skycostanera.cl/",
+   "name": "Sky Costanera",
+   "category": "turismo",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.skycostanera.cl/es",
+   "bytes": 134888,
+   "title": "Inicio | Sky",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 3,
+   "link_prefixes": [
+    [
+     "/es",
+     2
+    ],
+    [
+     "/eventos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://skycostanera.cl/es/eventos",
+    "https://www.skycostanera.cl/es/eventos",
+    "https://www.skycostanera.cl/eventos"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://telefericoonline.cl/",
+   "name": "Teleférico Santiago",
+   "category": "turismo",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://telefericoonline.cl/",
+   "bytes": 37090,
+   "title": "Teleférico Santiago | telefericoonline.cl",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/tickets-teleferico-santiago",
+     1
+    ],
+    [
+     "/ticket-doble",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://telefericoonline.cl/ticket-doble",
+    "https://telefericoonline.cl/tickets-teleferico-santiago"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.planetariochile.cl/",
+   "name": "Planetario USACH",
+   "category": "infantil",
+   "comuna": "Estación Central",
+   "status": "ok",
+   "http": 200,
+   "final": "https://planetariochile.cl/",
+   "bytes": 467925,
+   "title": "Planetario Chile – Universidad de Santiago de Chile",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 3,
+   "link_prefixes": [
+    [
+     "/entradas-para-la-jornada-de-observacion-astronomica-sabado-19-de-diciembre-20-horas",
+     1
+    ],
+    [
+     "/eventos-y-reuniones",
+     1
+    ],
+    [
+     "/cartelera-colegios",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://planetariochile.cl/cartelera-colegios/",
+    "https://planetariochile.cl/entradas-para-la-jornada-de-observacion-astronomica-sabado-19-de-diciembre-20-horas/",
+    "https://planetariochile.cl/eventos-y-reuniones/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://corre.cl/RM",
+   "name": "Corre.cl",
+   "category": "deportes",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://corre.cl/RM",
+   "bytes": 34426,
+   "title": "Calendario de corridas Región Metropolitana | Corre.cl",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 48,
+   "link_prefixes": [
+    [
+     "/evento",
+     48
+    ]
+   ],
+   "sample_links": [
+    "https://corre.cl/evento/11777",
+    "https://corre.cl/evento/11898",
+    "https://corre.cl/evento/12046",
+    "https://corre.cl/evento/12069"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.andestrail.cl/region/metropolitana/",
+   "name": "Andes Trail",
+   "category": "deportes",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.andestrail.cl/region/metropolitana/",
+   "bytes": 18093,
+   "title": "Carreras de trail running en la Región Metropolitana | Andes Trail",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 13,
+   "link_prefixes": [
+    [
+     "/calendario",
+     13
+    ]
+   ],
+   "sample_links": [
+    "https://www.andestrail.cl/calendario/abril-2027/",
+    "https://www.andestrail.cl/calendario/diciembre-2026/",
+    "https://www.andestrail.cl/calendario/diciembre-2027/",
+    "https://www.andestrail.cl/calendario/enero-2027/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://espaciorunner.cl/",
+   "name": "Espacio Runner",
+   "category": "deportes",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://espaciorunner.cl/",
+   "bytes": 59890,
+   "title": "Espacio Runner | Carreras y equipamiento en Chile",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/_next",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://espaciorunner.cl/_next/static/chunks/events-DaNi3I4v.js"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://tumeta.cl/",
+   "name": "TuMeta",
+   "category": "deportes",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://tumeta.cl/",
+   "bytes": 778449,
+   "title": "TuMeta.cl | Calendario de eventos deportivos en Chile",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 12,
+   "link_prefixes": [
+    [
+     "/events",
+     12
+    ]
+   ],
+   "sample_links": [
+    "https://tumeta.cl/events",
+    "https://tumeta.cl/events/3ra-version-media-maraton-negrete-2026",
+    "https://tumeta.cl/events/6ab882cadb09ea76f7fc614c",
+    "https://tumeta.cl/events/corrida-concon-10k-2a-fecha-2026"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 2
+  },
+  {
+   "url": "https://www.cronolap.cl/",
+   "name": "Cronolap",
+   "category": "deportes",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.cronolap.cl/",
+   "bytes": 62018,
+   "title": "Cronolap — Cronometraje deportivo",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/eventos",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.cronolap.cl/eventos"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://conchaytoro.com/turismo/",
+   "name": "Viña Concha y Toro",
+   "category": "vinas",
+   "comuna": "Pirque",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://www.santarita.com/turismo/",
+   "name": "Viña Santa Rita",
+   "category": "vinas",
+   "comuna": "Buin",
+   "status": "error",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+  },
+  {
+   "url": "https://www.undurraga.cl/",
+   "name": "Viña Undurraga",
+   "category": "vinas",
+   "comuna": "Talagante",
+   "status": "ok",
+   "http": 200,
+   "final": "https://undurraga.cl/",
+   "bytes": 274665,
+   "title": "Viña Undurraga - Established in 1885",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.cousinomacul.com/",
+   "name": "Viña Cousiño Macul",
+   "category": "vinas",
+   "comuna": "Peñalolén",
+   "status": "ok",
+   "http": 200,
+   "final": "https://cousinomacul.com/",
+   "bytes": 225838,
+   "title": "Viña Cousiño Macul - Chile",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.aquitania.cl/",
+   "name": "Viña Aquitania",
+   "category": "vinas",
+   "comuna": "Peñalolén",
+   "status": "ok",
+   "http": 200,
+   "final": "https://aquitania.cl/",
+   "bytes": 55120,
+   "title": "Viña Aquitania Chile",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.santacarolina.cl/",
+   "name": "Viña Santa Carolina",
+   "category": "vinas",
+   "comuna": "Macul",
+   "status": "ok",
+   "http": 200,
+   "final": "https://santacarolina.cl/",
+   "bytes": 98580,
+   "title": "Viña Santa Carolina – Chile 1875",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 2,
+   "link_prefixes": [
+    [
+     "/eventos-y-matrimonios",
+     2
+    ]
+   ],
+   "sample_links": [
+    "https://santacarolina.cl/eventos-y-matrimonios/eventos/",
+    "https://santacarolina.cl/eventos-y-matrimonios/matrimonios/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.harasdepirque.com/",
+   "name": "Viña Haras de Pirque",
+   "category": "vinas",
+   "comuna": "Pirque",
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "url": "https://www.perezcruz.com/",
+   "name": "Viña Pérez Cruz",
+   "category": "vinas",
+   "comuna": "Paine",
+   "status": "ok",
+   "http": 200,
+   "final": "https://perezcruz.com/",
+   "bytes": 218601,
+   "title": "Viña Perez Cruz – Viña Pérez Cruz",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.demartino.cl/",
+   "name": "Viña De Martino",
+   "category": "vinas",
+   "comuna": "Isla de Maipo",
+   "status": "ok",
+   "http": 200,
+   "final": "https://demartino.cl/",
+   "bytes": 1365924,
+   "title": "De Martino",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.tarapaca.cl/",
+   "name": "Viña Tarapacá",
+   "category": "vinas",
+   "comuna": "Isla de Maipo",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://www.odfjellvineyards.cl/",
+   "name": "Viña Odfjell",
+   "category": "vinas",
+   "comuna": "Padre Hurtado",
+   "status": "ok",
+   "http": 200,
+   "final": "https://odfjellvineyards.cl/",
+   "bytes": 402228,
+   "title": "Odfjell Wines",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": false
+  },
+  {
+   "url": "https://www.carmen.com/",
+   "name": "Viña Carmen",
+   "category": "vinas",
+   "comuna": "Buin",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.carmen.com/",
+   "bytes": 47700,
+   "title": "Viña Carmen – La primera viña de Chile",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  },
+  {
+   "url": "https://www.uchile.cl/agenda",
+   "name": "Universidad de Chile",
+   "category": "universidad",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://uchile.cl/agenda",
+   "bytes": 56009,
+   "title": "Buscador de agenda - Universidad de Chile",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 30,
+   "link_prefixes": [
+    [
+     "/agenda",
+     30
+    ]
+   ],
+   "sample_links": [
+    "https://uchile.cl/agenda/2",
+    "https://uchile.cl/agenda/244431/exposicion-sistema-publico-de-fluidos-en-sede-quinta-normal-del-mac",
+    "https://uchile.cl/agenda/244489/exhibicion-por-ambos-lados-en-el-museo-de-arte-contemporaneo-mac",
+    "https://uchile.cl/agenda/244490/muestra-en-la-punta-de-la-lengua-se-presenta-en-mac-quinta-normal0"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.uc.cl/agenda",
+   "name": "Universidad Católica",
+   "category": "universidad",
+   "comuna": "",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.uc.cl/agenda",
+   "bytes": 34975,
+   "title": "Agenda UC",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 1,
+   "link_prefixes": [
+    [
+     "/agenda",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.uc.cl/agenda/_next/static/css/8c5200f5b9f7bce2.css"
+   ],
+   "spa": true,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.usach.cl/agenda",
+   "name": "USACH",
+   "category": "universidad",
+   "comuna": "Estación Central",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.usach.cl/agenda",
+   "bytes": 75228,
+   "title": "agenda | Universidad de Santiago de Chile",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 7,
+   "link_prefixes": [
+    [
+     "/actividades",
+     6
+    ],
+    [
+     "/calendario-universitario-2026",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.usach.cl/actividades/ceremonia-celebracion-del-dia-la-secretaria-y-secretario-0",
+    "https://www.usach.cl/actividades/ceremonia-presentacion-la-actualizacion-del-modelo-educativo-institucional-mei",
+    "https://www.usach.cl/actividades/cierre-ano-la-usach-museo",
+    "https://www.usach.cl/actividades/iideg-gala-elencos-vocacionales"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.udp.cl/agenda/",
+   "name": "Universidad Diego Portales",
+   "category": "universidad",
+   "comuna": "Santiago",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.udp.cl/agenda/",
+   "bytes": 80572,
+   "title": "Agenda – UDP – Universidad Diego Portales",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 11,
+   "link_prefixes": [
+    [
+     "/agenda",
+     9
+    ],
+    [
+     "/calendario-academico",
+     1
+    ],
+    [
+     "/agenda-udp",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.udp.cl/agenda-udp/",
+    "https://www.udp.cl/agenda/'+item.external+'",
+    "https://www.udp.cl/agenda/'+item.link+'",
+    "https://www.udp.cl/agenda/cib-club-la-relevancia-del-diagnostico-de-trastorno-del-espectro-autista-en-adultos-y-sus-consideraciones-metodologicas/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.uft.cl/agenda",
+   "name": "Universidad Finis Terrae",
+   "category": "universidad",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://finis.cl/agenda/",
+   "bytes": 177774,
+   "title": "Eventos en diciembre 6 – diciembre 10 – Universidad Finis Terrae",
+   "jsonld_events": 12,
+   "wordpress": true,
+   "tribe": 5,
+   "event_links": 19,
+   "link_prefixes": [
+    [
+     "/agenda",
+     17
+    ],
+    [
+     "/wp-json",
+     1
+    ],
+    [
+     "/vinculacion-extension-comunicaciones",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://finis.cl/agenda/alumni/jornada-de-actualizacion-docente/",
+    "https://finis.cl/agenda/comunidad-finis-terrae/club-de-collage-2026-2027/",
+    "https://finis.cl/agenda/escuela-de-teatro/presentar-el-libro-que-actuo-cuando-actuo-actores-y-actrices-en-el-cine-chileno-conversaciones-con-federico-zurita-hecht/",
+    "https://finis.cl/agenda/extension/seminario-trenes-italianos-en-chile/"
+   ],
+   "spa": false
+  },
+  {
+   "url": "https://www.institutofrances.cl/",
+   "name": "Instituto Francés",
+   "category": "cultura",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.institutofrances.cl/",
+   "bytes": 581519,
+   "title": "Instituto Francés de Chile – El Instituto Francés de Chile es parte de una red cultural mundial depe",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 21,
+   "link_prefixes": [
+    [
+     "/eventos",
+     13
+    ],
+    [
+     "/actividades",
+     5
+    ],
+    [
+     "/categoria-eventos",
+     2
+    ],
+    [
+     "/cooperacion",
+     1
+    ]
+   ],
+   "sample_links": [
+    "https://www.institutofrances.cl/actividades/",
+    "https://www.institutofrances.cl/actividades/eventos-anteriores/",
+    "https://www.institutofrances.cl/actividades/eventos/",
+    "https://www.institutofrances.cl/actividades/if-virtual/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.goethe.de/ins/cl/es/ver.cfm",
+   "name": "Goethe-Institut Santiago",
+   "category": "cultura",
+   "comuna": "Providencia",
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://iicsantiago.esteri.it/es/",
+   "name": "Instituto Italiano de Cultura",
+   "category": "cultura",
+   "comuna": "Providencia",
+   "status": "ok",
+   "http": 200,
+   "final": "https://iicsantiago.esteri.it/es/",
+   "bytes": 106461,
+   "title": "Istituto Italiano di Cultura di Santiago – Sito Ufficiale dell'Istituto Italiano di Cultura di Santi",
+   "jsonld_events": 0,
+   "wordpress": true,
+   "tribe": null,
+   "event_links": 6,
+   "link_prefixes": [
+    [
+     "/es",
+     6
+    ]
+   ],
+   "sample_links": [
+    "https://iicsantiago.esteri.it/es/gli_eventi/calendario/",
+    "https://iicsantiago.esteri.it/es/gli_eventi/calendario/caffe-letterario-diciembre-cantos-de-giacomo-leopardi/",
+    "https://iicsantiago.esteri.it/es/gli_eventi/calendario/fluvial-2026-desde-italia-llega-la-federacion-de-la-industria-musical-italiana-fimi-music-experience-italia-y-el-festival-hit-week/",
+    "https://iicsantiago.esteri.it/es/gli_eventi/calendario/giornata-nazionale-dello-spazio-2026-en-busca-de-otros-mundos-para-comprender-nuestro-origen-conferncia-del-astronomo-italiano-gaspare-lo-curto/"
+   ],
+   "spa": false,
+   "jsonld_in_detail": 0
+  },
+  {
+   "url": "https://www.das.uchile.cl/",
+   "name": "Observatorio Astronómico Nacional (Cerro Calán)",
+   "category": "cultura",
+   "comuna": "Las Condes",
+   "status": "ok",
+   "http": 200,
+   "final": "https://www.das.uchile.cl/",
+   "bytes": 69,
+   "title": "",
+   "jsonld_events": 0,
+   "wordpress": false,
+   "event_links": 0,
+   "link_prefixes": [],
+   "sample_links": [],
+   "spa": true
+  }
+ ]
+}
