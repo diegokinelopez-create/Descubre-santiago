@@ -596,21 +596,6 @@
    "or": "muni"
   },
   {
-   "t": "Safari colectivo: feria de artes gráficas",
-   "c": "Providencia",
-   "d": "2026-12-05",
-   "h": "11:00–19:00",
-   "l": "Parque Inés de Suárez y Parque Balmaceda",
-   "g": true,
-   "k": "cul",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "d2": "2026-12-06",
-   "tp": "Feria",
-   "id": "f72c616850",
-   "or": "muni"
-  },
-  {
    "t": "Safari colectivo: feria de diseño en los parques",
    "c": "Providencia",
    "d": "2026-12-05",
@@ -1179,6 +1164,21 @@
    "chk": "2026-12-06",
    "id": "0151baa4a6",
    "or": "show"
+  },
+  {
+   "t": "Mercado LTO",
+   "c": "Providencia",
+   "d": "2026-12-07",
+   "d2": "2026-12-31",
+   "h": "Lunes a sábado, 11:00 a 20:00",
+   "l": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
+   "g": true,
+   "k": "shop",
+   "tp": "Mercado o bazar",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Funciona de lunes a sábado; la municipalidad no indica fecha de término."
   },
   {
    "t": "Inauguración de la Feria Navideña de Independencia",
@@ -2953,6 +2953,35 @@
    "or": "muni"
   },
   {
+   "t": "Feria Mercado Drugstore",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "d2": "2026-12-26",
+   "h": "Sábados, 10:00 a 17:00",
+   "l": "Andrés Fuenzalida entre Av. Providencia y Av. Andrés Bello",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Solo los sábados (12, 19 y 26 de diciembre)."
+  },
+  {
+   "t": "Salsa con Geppi",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "19:30",
+   "l": "Club Providencia",
+   "g": false,
+   "k": "out",
+   "tp": "Fiesta y vida nocturna",
+   "o": "Club Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Precio no publicado; revisa en Club Providencia."
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Peñalolén",
    "d": "2026-12-13",
@@ -3368,6 +3397,19 @@
    "or": "muni"
   },
   {
+   "t": "Inauguración de «La Casita», Oficina de Juventud",
+   "c": "Providencia",
+   "d": "2026-12-16",
+   "h": "18:00–21:00",
+   "l": "Marchant Pereira 859",
+   "g": true,
+   "k": "free",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "verified"
+  },
+  {
    "t": "Caravana navideña por los barrios",
    "c": "La Florida",
    "d": "2026-12-17",
@@ -3544,6 +3586,34 @@
    "chk": "2026-12-06",
    "id": "cf213866a1",
    "or": "muni"
+  },
+  {
+   "t": "Transmisión de la ópera «Carmen»",
+   "c": "Providencia",
+   "d": "2026-12-17",
+   "h": "19:00",
+   "l": "Teatro Oriente, Av. Pedro de Valdivia 099",
+   "g": false,
+   "k": "cul",
+   "tp": "Cine",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Precio no publicado. 30% de descuento con Tarjeta Vecino y 60% con Tarjeta Vecino Mayor."
+  },
+  {
+   "t": "Tributo a Luis Miguel: especial de Navidad",
+   "c": "Providencia",
+   "d": "2026-12-17",
+   "h": "19:30",
+   "l": "Club Providencia",
+   "g": false,
+   "k": "out",
+   "tp": "Música en vivo",
+   "o": "Club Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "partial",
+   "n": "Precio no publicado; revisa en Club Providencia."
   },
   {
    "t": "Ballet «Sueño de una noche de verano»",
@@ -4067,6 +4137,21 @@
    "u": "https://g5noticias.cl/2026/12/03/llega-diciembre-a-nunoa-con-nuevas-actividades-y-celebraciones-de-fin-de-ano/",
    "id": "f36e10e450",
    "or": "muni"
+  },
+  {
+   "t": "Safari colectivo: feria de diseño en los parques",
+   "c": "Providencia",
+   "d": "2026-12-19",
+   "d2": "2026-12-20",
+   "h": "11:00–19:00",
+   "l": "Parque Inés de Suárez y Parque Balmaceda",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria de diseño",
+   "o": "Municipalidad de Providencia",
+   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
+   "v": "verified",
+   "n": "Entrada liberada; los productos tienen su precio."
   },
   {
    "t": "Caravana navideña Coca-Cola",
