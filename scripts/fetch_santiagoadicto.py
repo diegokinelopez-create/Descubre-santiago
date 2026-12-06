@@ -1,7 +1,7 @@
 """Descarga el catálogo público de santiagoadicto.cl (lugares, cafés, restaurantes, parques…)
 y guarda solo datos de hecho (nombre, categoría, comuna, dirección, horario, web, Instagram)
 en data/santiagoadicto.json. No guarda textos ni fotos del sitio."""
-import json, os, time, urllib.request
+import json, os, re, time, urllib.request, html as H
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "DescubreSantiagoBot/1.0 (+https://diegokinelopez-create.github.io/Descubre-santiago/)"
@@ -37,7 +37,8 @@ for p in posts:
         "name": es.get("name") or en.get("name"), "categories": cats,
         "communes": p.get("communes") or [], "address": p.get("address"), "hours": p.get("hours"),
         "website": p.get("website"), "instagram": p.get("instagram"), "reservation": p.get("reservationLink"),
-        "phone": p.get("phone"),
+        "phone": p.get("phone"), "locations": p.get("locations") or [],
+        "info": re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", es.get("infoHtmlNew") or es.get("infoHtml") or ""))).strip()[:500],
     })
 json.dump({"fuente": "santiagoadicto.cl", "total": len(out), "items": out},
           open(os.path.join(ROOT, "data", "santiagoadicto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
