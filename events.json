@@ -1358,6 +1358,21 @@
    "or": "muni"
   },
   {
+   "t": "Caravana Navideña del Casco Histórico y encendido del árbol",
+   "c": "Huechuraba",
+   "d": "2026-12-09",
+   "h": "19:00–21:00",
+   "l": "Sale de Camino La Pirámide con Las Petunias y termina en la Plaza Cívica",
+   "g": false,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Huechuraba",
+   "u": "https://huechuraba.cl/sala-de-prensa/2598/detalle/caravanas-ferias-y-mucho-mas-para-disfrutar-en-familia",
+   "v": "verified",
+   "n": "Pasa por Cancha René Schneider, Plaza Villa Conchalí y sector Integración; cierra con el encendido del árbol en la Plaza Cívica. La municipalidad no indica costo.",
+   "or": "muni"
+  },
+  {
    "t": "Ciclo de cine navideño infantil",
    "c": "Cerro Navia",
    "d": "2026-12-10",
@@ -2365,6 +2380,21 @@
    "or": "muni"
   },
   {
+   "t": "Encendido de la Casa de Navidad y Feria Navideña de Pedro Fontova",
+   "c": "Huechuraba",
+   "d": "2026-12-11",
+   "h": "Desde las 20:00",
+   "l": "Av. Pedro Fontova 7777",
+   "g": false,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Huechuraba",
+   "u": "https://huechuraba.cl/sala-de-prensa/2598/detalle/caravanas-ferias-y-mucho-mas-para-disfrutar-en-familia",
+   "v": "verified",
+   "n": "Abre también la feria navideña con emprendedores y artesanos locales. La municipalidad no indica costo.",
+   "or": "muni"
+  },
+  {
    "t": "Ruta de la Memoria Centralina",
    "c": "Estación Central",
    "d": "2026-12-12",
@@ -3114,6 +3144,21 @@
    "u": "https://www.instagram.com/municipiomelipilla2/p/DghohShAEw_/",
    "v": "verified",
    "n": "Entradas en Passline o en la recepción del Teatro Serrano.",
+   "or": "muni"
+  },
+  {
+   "t": "Caravana Navideña Los Libertadores",
+   "c": "Huechuraba",
+   "d": "2026-12-12",
+   "h": "Desde las 19:00",
+   "l": "Sale del Parque 3 Pulgas y termina en Condominio Cumbres de Girasoles",
+   "g": false,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Huechuraba",
+   "u": "https://huechuraba.cl/sala-de-prensa/2598/detalle/caravanas-ferias-y-mucho-mas-para-disfrutar-en-familia",
+   "v": "verified",
+   "n": "Recorrido de unos 7 km con paradas en Plaza Punta Nogales, Villa Esperanza, Plaza Valle Verde y Plaza Las Tumbas. La municipalidad no indica costo.",
    "or": "muni"
   },
   {
@@ -3883,6 +3928,22 @@
    "v": "partial",
    "d2": "2026-12-23",
    "n": "Actividad gratuita de «Quilicura se Ilumina».",
+   "or": "muni"
+  },
+  {
+   "t": "Encuentros navideños familiares en los barrios",
+   "c": "Huechuraba",
+   "d": "2026-12-17",
+   "d2": "2026-12-22",
+   "h": "19:00",
+   "l": "El Rodeo / Última Hora (17 dic) y Plaza 12 de Marzo, sector Simón Bolívar (22 dic)",
+   "g": false,
+   "k": "plaza",
+   "tp": "Celebración comunal",
+   "o": "Municipalidad de Huechuraba",
+   "u": "https://huechuraba.cl/sala-de-prensa/2598/detalle/caravanas-ferias-y-mucho-mas-para-disfrutar-en-familia",
+   "v": "verified",
+   "n": "Jueves 17 y martes 22 de diciembre. La municipalidad no indica costo.",
    "or": "muni"
   },
   {
