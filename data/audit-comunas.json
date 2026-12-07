@@ -109,7 +109,7 @@
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 28,
+   "actividades_futuras": 27,
    "actividades_municipales": 18,
    "actividades_gratuitas": 18,
    "pistas_por_verificar": 0,
@@ -216,7 +216,7 @@
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 18,
+   "actividades_futuras": 17,
    "actividades_municipales": 9,
    "actividades_gratuitas": 7,
    "pistas_por_verificar": 4,
@@ -1145,9 +1145,9 @@
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 5,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 1,
+   "actividades_futuras": 0,
    "actividades_municipales": 0,
-   "actividades_gratuitas": 1,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 12,
    "errores_extraccion": [],
    "fuentes_restringidas": [
@@ -1157,7 +1157,7 @@
    "fuentes_alternativas": [
     "https://www.odfjellvineyards.cl/"
    ],
-   "cubierta": true
+   "cubierta": false
   },
   "El Monte": {
    "fuentes_identificadas": 5,
@@ -1321,12 +1321,13 @@
  },
  "resumen": {
   "comunas": 52,
-  "con_actividades": 46,
+  "con_actividades": 45,
   "con_fuente_web_activa": 47,
   "sin_actividades": [
    "Pudahuel",
    "Pedro Aguirre Cerda",
    "Calera de Tango",
+   "Padre Hurtado",
    "Curacaví",
    "San Pedro",
    "Alhué"

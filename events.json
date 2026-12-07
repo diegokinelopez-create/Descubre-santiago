@@ -2312,29 +2312,6 @@
    "id": "d312b2bb4b"
   },
   {
-   "t": "HYROX PFT Tour Santiago · Vibra Athletic Center",
-   "c": "Padre Hurtado",
-   "d": "2026-12-11",
-   "h": "Horario por confirmar",
-   "l": "Vibra Athletic Center, Av. Padre Hurtado 16360 L5, San Bernardo, Santiago, Av. Padre Hurtado 16360 L5, Santiago",
-   "g": true,
-   "k": "cul",
-   "tp": "Recorrido patrimonial",
-   "o": "TuMeta",
-   "u": "https://tumeta.cl/events/hyrox-pft-santiago-vibra-athletic-center-2026",
-   "v": "partial",
-   "n": "Falta confirmar horario en la fuente oficial.",
-   "or": "pub",
-   "src": [
-    "web:tumeta.cl"
-   ],
-   "chk": "2026-12-07",
-   "id": "cc27b1bee4",
-   "u2": [
-    "https://tumeta.cl/events/hyrox-pft-tour-santiago-vibra-athletic-center-turno-2-2026"
-   ]
-  },
-  {
    "t": "Encendido de árboles navideños",
    "c": "Peñalolén",
    "d": "2026-12-11",
@@ -3007,41 +2984,25 @@
    "t": "Desafío Trail Running Festival Yerba Loca 2026",
    "c": "Lo Barnechea",
    "d": "2026-12-12",
-   "h": "Horario por confirmar",
+   "h": "08:00",
    "l": "Centro del Visitante, Villa Paulina, Parque Yerba Loca (Curva 15 Camino a Farellones G-21), Lo Barnechea, Región Metropo, Curva 15 Ruta G-21, Camino a Farellones, Sector Villa Paulina, Lo Barnechea",
    "g": false,
    "k": "out",
    "tp": "Corrida o cicletada",
-   "o": "TuMeta",
-   "u": "https://tumeta.cl/events/desafio-trail-running-festival-yerba-loca-2026",
-   "v": "partial",
-   "n": "Falta confirmar horario en la fuente oficial.",
-   "or": "pub",
-   "src": [
-    "web:tumeta.cl"
-   ],
-   "chk": "2026-12-07",
-   "id": "f71b6ad0eb"
-  },
-  {
-   "t": "Desafío Trail Running Parque Yerba Loca",
-   "c": "Lo Barnechea",
-   "d": "2026-12-12",
-   "h": "08:00",
-   "l": "Parque Yerba Loca, Centro del Visitante (Curva 15, Camino a Farellones)",
-   "g": false,
-   "k": "out",
-   "tp": "Corrida o cicletada",
    "o": "Lo Barnechea Servicios y Parque Yerba Loca (Outlife)",
-   "u": "https://corre.cl/evento/12401",
-   "n": "3 km (niños), 7 y 12 km. 3 km: $15.000 ($10.000 con Tarjeta Club Preferente); 7 km: $20.000 ($15.000). Cupos: 200. Bus de acercamiento desde el Gimnasio Municipal.",
+   "u": "https://tumeta.cl/events/desafio-trail-running-festival-yerba-loca-2026",
    "v": "verified",
+   "n": "3 km (niños), 7 y 12 km. 3 km: $15.000 ($10.000 con Tarjeta Club Preferente); 7 km: $20.000 ($15.000). Cupos: 200. Bus de acercamiento desde el Gimnasio Municipal.",
    "or": "muni",
    "src": [
+    "web:tumeta.cl",
     "web:corre.cl"
    ],
    "chk": "2026-12-07",
-   "id": "fb59cb80c1"
+   "id": "f71b6ad0eb",
+   "u2": [
+    "https://corre.cl/evento/12401"
+   ]
   },
   {
    "t": "Festival Yerba Loca",
@@ -3878,24 +3839,10 @@
     "web:corre.cl"
    ],
    "chk": "2026-12-07",
-   "id": "aa115e661f"
-  },
-  {
-   "t": "Smart Fit Run 2026 (3K, 5K y 10K)",
-   "c": "Ñuñoa",
-   "d": "2026-12-13",
-   "h": "Horario por confirmar",
-   "l": "Parque Deportivo Estadio Nacional",
-   "g": false,
-   "k": "out",
-   "tp": "Corrida o cicletada",
-   "o": "Smart Fit",
-   "u": "https://g5noticias.cl/2026/09/03/conoce-smart-fit-run-2026-la-primera-carrera-de-la-cadena-de-gimnasios-en-chile/",
-   "v": "partial",
-   "chk": "2026-12-06",
-   "n": "Con inscripción. Termina con un evento de música. Falta confirmar horario y precio.",
-   "id": "d86563c8b7",
-   "or": "pub"
+   "id": "aa115e661f",
+   "u2": [
+    "https://g5noticias.cl/2026/09/03/conoce-smart-fit-run-2026-la-primera-carrera-de-la-cadena-de-gimnasios-en-chile/"
+   ]
   },
   {
    "t": "Feria Navideña 2026 de María Pinto",

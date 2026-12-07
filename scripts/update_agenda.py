@@ -229,9 +229,22 @@ OUTSIDE = ["valparaiso", "vina del mar", "concepcion", "temuco", "la serena", "c
 
 def comuna_of(*texts):
     t = " " + ntext(" ".join(str(x or "") for x in texts)).replace("’", "'") + " "
+    # Un nombre de comuna puede ser también el de una calle ("Av. Padre Hurtado 16360, San Bernardo"):
+    # se descartan las menciones que son calle y se elige la primera mención restante.
+    hits = []
     for c in sorted(COMUNAS_RM, key=len, reverse=True):
-        if c != "Santiago" and re.search(r"\b" + re.escape(ntext(c)) + r"\b", t):
-            return c
+        if c == "Santiago":
+            continue
+        for m in re.finditer(r"\b" + re.escape(ntext(c)) + r"\b", t):
+            if any(h[1] <= m.start() < h[2] for h in hits):
+                continue
+            pre, post = t[max(0, m.start() - 12):m.start()], t[m.end():m.end() + 8]
+            street = bool(re.search(r"\b(av|avda|avenida|calle|pasaje|psje|camino|ruta|parque|metro|estacion)\.?\s*$", pre)
+                          or re.match(r"\s*(n[°ºo]\.?\s*)?#?\d", post))
+            hits.append((street, m.start(), m.end(), c))
+    if hits:
+        good = [h for h in hits if not h[0]] or hits
+        return min(good, key=lambda h: h[1])[3]
     for v, c in VENUES:
         if re.search(r"\b" + re.escape(ntext(v)) + r"\b", t):
             return c
