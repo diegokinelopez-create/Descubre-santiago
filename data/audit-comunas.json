@@ -11,7 +11,7 @@
    "actividades_futuras": 85,
    "actividades_municipales": 15,
    "actividades_gratuitas": 43,
-   "pistas_por_verificar": 12,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [
     {
      "url": "https://www.tnch.uchile.cl/",
@@ -59,7 +59,7 @@
    "actividades_futuras": 67,
    "actividades_municipales": 47,
    "actividades_gratuitas": 40,
-   "pistas_por_verificar": 16,
+   "pistas_por_verificar": 7,
    "errores_extraccion": [
     {
      "url": "https://www.parquemet.cl/",
@@ -135,7 +135,7 @@
    "actividades_futuras": 15,
    "actividades_municipales": 3,
    "actividades_gratuitas": 5,
-   "pistas_por_verificar": 2,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [
     {
      "url": "https://www.culturallascondes.cl/",
@@ -167,10 +167,10 @@
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 6,
-   "actividades_municipales": 6,
-   "actividades_gratuitas": 5,
-   "pistas_por_verificar": 9,
+   "actividades_futuras": 18,
+   "actividades_municipales": 18,
+   "actividades_gratuitas": 15,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/vitacura_/",
@@ -307,7 +307,7 @@
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 11,
+   "pistas_por_verificar": 10,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_macul/"
@@ -347,7 +347,7 @@
    "fuentes_verificadas": 2,
    "fuentes_web_activas": 1,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 0,
+   "actividades_futuras": 1,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 0,
@@ -359,7 +359,7 @@
    "fuentes_alternativas": [
     "https://www.museoaeronautico.gob.cl/"
    ],
-   "cubierta": false
+   "cubierta": true
   },
   "Estación Central": {
    "fuentes_identificadas": 9,
@@ -368,10 +368,10 @@
    "fuentes_verificadas": 8,
    "fuentes_web_activas": 6,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 6,
-   "actividades_municipales": 4,
+   "actividades_futuras": 7,
+   "actividades_municipales": 5,
    "actividades_gratuitas": 3,
-   "pistas_por_verificar": 3,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muniecentral/",
@@ -460,7 +460,7 @@
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 5,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [
     {
      "url": "https://www.loprado.cl",
@@ -534,7 +534,7 @@
    "actividades_futuras": 6,
    "actividades_municipales": 3,
    "actividades_gratuitas": 2,
-   "pistas_por_verificar": 6,
+   "pistas_por_verificar": 5,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_independencia/",
@@ -553,9 +553,9 @@
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 1,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 0,
-   "actividades_municipales": 0,
-   "actividades_gratuitas": 0,
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
    "pistas_por_verificar": 1,
    "errores_extraccion": [
     {
@@ -568,7 +568,7 @@
     "https://www.instagram.com/conchalienmovimiento/"
    ],
    "fuentes_alternativas": [],
-   "cubierta": false
+   "cubierta": true
   },
   "Huechuraba": {
    "fuentes_identificadas": 7,
@@ -577,10 +577,10 @@
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 6,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 5,
-   "actividades_municipales": 4,
-   "actividades_gratuitas": 1,
-   "pistas_por_verificar": 5,
+   "actividades_futuras": 11,
+   "actividades_municipales": 10,
+   "actividades_gratuitas": 7,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munihuechuraba/"
@@ -630,7 +630,7 @@
    "actividades_futuras": 6,
    "actividades_municipales": 6,
    "actividades_gratuitas": 3,
-   "pistas_por_verificar": 5,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://somosrenca.cl",
@@ -652,7 +652,7 @@
    "actividades_futuras": 2,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 6,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/sanmiguel_cl/"
@@ -720,7 +720,7 @@
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 3,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muniloespejo/",
@@ -738,10 +738,10 @@
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 0,
-   "actividades_municipales": 0,
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 8,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni.lacisterna/",
@@ -752,7 +752,7 @@
     "https://cisterna.cl/paginas/oficina-de-deportes",
     "https://www.cisterna.cl/paginas/casa-de-la-cultura-victor-jara"
    ],
-   "cubierta": false
+   "cubierta": true
   },
   "San Ramón": {
    "fuentes_identificadas": 4,
@@ -764,7 +764,7 @@
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 2,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/municipalidadsanramon/",
@@ -780,10 +780,10 @@
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 0,
-   "actividades_municipales": 0,
+   "actividades_futuras": 3,
+   "actividades_municipales": 2,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 1,
+   "pistas_por_verificar": 0,
    "errores_extraccion": [
     {
      "url": "https://www.municipalidadlagranja.cl/",
@@ -799,7 +799,7 @@
     "https://www.espaciomatta.cl/web/category/cartelera/",
     "https://www.espaciomatta.cl/web/category/noticias/"
    ],
-   "cubierta": false
+   "cubierta": true
   },
   "La Pintana": {
    "fuentes_identificadas": 5,
@@ -832,7 +832,7 @@
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 9,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munielbosque/"
@@ -850,7 +850,7 @@
    "actividades_futuras": 5,
    "actividades_municipales": 4,
    "actividades_gratuitas": 3,
-   "pistas_por_verificar": 4,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/mpuentealto/",
@@ -871,7 +871,7 @@
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 7,
+   "pistas_por_verificar": 6,
    "errores_extraccion": [
     {
      "url": "https://conchaytoro.com/turismo/",
@@ -901,7 +901,7 @@
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 11,
+   "pistas_por_verificar": 5,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munisanjosedemaipo/"
@@ -919,7 +919,7 @@
    "actividades_futuras": 4,
    "actividades_municipales": 4,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 3,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/colinacultura/"
@@ -980,7 +980,7 @@
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 0,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 1,
+   "actividades_futuras": 2,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
    "pistas_por_verificar": 0,
@@ -1053,10 +1053,10 @@
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 2,
-   "actividades_municipales": 2,
-   "actividades_gratuitas": 2,
-   "pistas_por_verificar": 11,
+   "actividades_futuras": 6,
+   "actividades_municipales": 6,
+   "actividades_gratuitas": 6,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [
     {
      "url": "https://www.paine.cl/sala-de-prensa/",
@@ -1083,7 +1083,7 @@
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 2,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/municdt/"
@@ -1103,7 +1103,7 @@
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 14,
+   "pistas_por_verificar": 13,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/culturatalagante/"
@@ -1124,7 +1124,7 @@
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 10,
+   "pistas_por_verificar": 8,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munipenaflor/",
@@ -1145,10 +1145,10 @@
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 5,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 1,
+   "actividades_futuras": 0,
    "actividades_municipales": 0,
-   "actividades_gratuitas": 1,
-   "pistas_por_verificar": 15,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 9,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_mph/",
@@ -1157,7 +1157,7 @@
    "fuentes_alternativas": [
     "https://www.odfjellvineyards.cl/"
    ],
-   "cubierta": true
+   "cubierta": false
   },
   "El Monte": {
    "fuentes_identificadas": 5,
@@ -1169,7 +1169,7 @@
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 2,
-   "pistas_por_verificar": 4,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_elmonte/",
@@ -1186,10 +1186,10 @@
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 0,
-   "actividades_municipales": 0,
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 8,
+   "pistas_por_verificar": 6,
    "errores_extraccion": [
     {
      "url": "https://www.tarapaca.cl/",
@@ -1203,7 +1203,7 @@
     "https://www.demartino.cl/",
     "https://www.tarapaca.cl/"
    ],
-   "cubierta": false
+   "cubierta": true
   },
   "Melipilla": {
    "fuentes_identificadas": 5,
@@ -1266,8 +1266,8 @@
    "fuentes_verificadas": 1,
    "fuentes_web_activas": 1,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 0,
-   "actividades_municipales": 0,
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 1,
    "errores_extraccion": [],
@@ -1275,7 +1275,7 @@
     "https://www.instagram.com/muni_mariapinto/"
    ],
    "fuentes_alternativas": [],
-   "cubierta": false
+   "cubierta": true
   },
   "San Pedro": {
    "fuentes_identificadas": 4,
@@ -1287,7 +1287,7 @@
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 3,
+   "pistas_por_verificar": 0,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/sanpedromuni/"
@@ -1308,7 +1308,7 @@
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 8,
+   "pistas_por_verificar": 6,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_alhue/"
@@ -1321,19 +1321,14 @@
  },
  "resumen": {
   "comunas": 52,
-  "con_actividades": 40,
+  "con_actividades": 45,
   "con_fuente_web_activa": 47,
   "sin_actividades": [
-   "Cerrillos",
    "Pudahuel",
-   "Conchalí",
    "Pedro Aguirre Cerda",
-   "La Cisterna",
-   "La Granja",
    "Calera de Tango",
-   "Isla de Maipo",
+   "Padre Hurtado",
    "Curacaví",
-   "María Pinto",
    "San Pedro",
    "Alhué"
   ]

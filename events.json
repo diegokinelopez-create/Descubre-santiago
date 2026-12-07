@@ -822,6 +822,69 @@
    "id": "f67a709775"
   },
   {
+   "t": "Exposición «Ciudad imaginada», de Álvaro Bindis",
+   "c": "Vitacura",
+   "d": "2026-12-07",
+   "d2": "2026-12-13",
+   "h": "Horario de Lo Matta Cultural",
+   "l": "Lo Matta Cultural, Av. Kennedy 9350",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "c9bcbe6f63"
+  },
+  {
+   "t": "«El Gran Camino Inca. Perú: integración y diversidad»",
+   "c": "Vitacura",
+   "d": "2026-12-07",
+   "d2": "2026-12-27",
+   "h": "Lun 15:00–19:00; mar a dom 10:00–19:00",
+   "l": "Lo Matta Cultural, Av. Kennedy 9350",
+   "g": false,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/noticia/un-viaje-por-el-camino-que-unio-los-andes-llega-a-lo-matta-cultural-el-gran-camino-inca-peru-integracion-y-poder/",
+   "n": "Muestra de los ministerios de Cultura y Relaciones Exteriores del Perú. La nota no indica precio.",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/noticia/un-viaje-por-el-camino-que-unio-los-andes-llega-a-lo-matta-cultural-el-gran-camino-inca-peru-integracion-y-poder"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "a7c267e211"
+  },
+  {
+   "t": "Vibra Fest 2026: festival de música urbana",
+   "c": "Cerrillos",
+   "d": "2026-12-08",
+   "h": "Puertas 12:00, hasta 00:00",
+   "l": "Parque Bicentenario de Cerrillos",
+   "g": false,
+   "k": "cul",
+   "tp": "Festival",
+   "o": "Iguana Producciones",
+   "u": "https://www.puntoticket.com/evento/vibrafest-2026-parque-cerrillos-dic-2026",
+   "v": "verified",
+   "n": "Encabezan Anuel AA, Manuel Turizo, Chencho Corleone y Omar Courtz. Se trasladó del Hipódromo Chile al Parque Cerrillos. Entradas en PuntoTicket (general desde $96.000 más cargo).",
+   "src": [
+    "web:puntoticket.com",
+    "ig:muni_cerrillos"
+   ],
+   "chk": "2026-12-07",
+   "or": "show",
+   "id": "23020c9e0f"
+  },
+  {
    "t": "Feria Navideña de Independencia",
    "c": "Independencia",
    "d": "2026-12-08",
@@ -968,6 +1031,26 @@
    "n": "Incluye la apertura del expediente para declarar el sitio de memoria como Monumento Histórico.",
    "id": "15cfd9ed52",
    "or": "muni"
+  },
+  {
+   "t": "Inicio de la temporada de piscina municipal de Estación Central",
+   "c": "Estación Central",
+   "d": "2026-12-09",
+   "h": "Mar a vie 14:00–19:00; sáb y dom 12:00–19:00",
+   "l": "Recinto deportivo municipal, Los Nardos 5880",
+   "g": false,
+   "k": "out",
+   "tp": "Deporte",
+   "o": "Municipalidad de Estación Central",
+   "u": "https://www.ecentral.cl/noticias/temporada-de-piscina-2026-2027/",
+   "n": "Abre el 9 de diciembre. La publicación no indica precio ni fecha de cierre.",
+   "v": "verified",
+   "src": [
+    "web:www.ecentral.cl/noticias/temporada-de-piscina-2026-2027"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "d499627347"
   },
   {
    "t": "Caravana Navideña del Casco Histórico y encendido del árbol",
@@ -1412,6 +1495,26 @@
    "id": "28ec6f7766"
   },
   {
+   "t": "Conciertos en Movimiento: La Fa Mi Band y Araceli Cantora",
+   "c": "Conchalí",
+   "d": "2026-12-10",
+   "h": "18:30 (baile entretenido desde las 18:00)",
+   "l": "Plaza Bicentenario de Conchalí",
+   "g": true,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "Municipalidad de Conchalí (Conchalí en Movimiento)",
+   "u": "https://www.instagram.com/conchalienmovimiento/p/Dgp5NEOhov8/",
+   "n": "Última fecha del ciclo. Entrada liberada.",
+   "src": [
+    "ig:conchalienmovimiento"
+   ],
+   "v": "verified",
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "dd6322da39"
+  },
+  {
    "t": "Exposición «Derechos humanos, humanos derechos» de Guillo",
    "c": "Estación Central",
    "d": "2026-12-10",
@@ -1821,6 +1924,26 @@
    "id": "4f39f2e16c"
   },
   {
+   "t": "Conversatorio «A paso firme: vivir sin miedo a caer»",
+   "c": "Vitacura",
+   "d": "2026-12-10",
+   "h": "12:30",
+   "l": "Av. Bicentenario 4020",
+   "g": true,
+   "k": "cul",
+   "tp": "Charla",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "053a777524"
+  },
+  {
    "t": "Premiación del concurso literario Pedro de Oña",
    "c": "Ñuñoa",
    "d": "2026-12-10",
@@ -1833,6 +1956,26 @@
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
    "id": "269a7b61aa",
    "or": "muni"
+  },
+  {
+   "t": "Cierre de la Escuela de Música: guitarra, bajo, folclor y más",
+   "c": "Huechuraba",
+   "d": "2026-12-11",
+   "h": "19:00",
+   "l": "Centro Cultural de Huechuraba, Av. Recoleta 5660",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Huechuraba",
+   "u": "https://corporaciondehuechuraba.cl/inscribete-aqui-para-los-cierre-de-talleres-culturales-de-la-corporacion-huechuraba/",
+   "n": "Gratis con inscripción.",
+   "v": "verified",
+   "src": [
+    "web:corporaciondehuechuraba.cl/inscribete-aqui-para-los-cierre-de-talleres-culturales-de-la-corporacion-huechuraba"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "394abb8d44"
   },
   {
    "t": "Encendido de la Casa de Navidad y Feria Navideña de Pedro Fontova",
@@ -1868,6 +2011,27 @@
    "chk": "2026-12-06",
    "id": "3d5ad4f4a1",
    "or": "show"
+  },
+  {
+   "t": "Feria Navideña 2026 de Isla de Maipo",
+   "c": "Isla de Maipo",
+   "d": "2026-12-11",
+   "d2": "2026-12-24",
+   "h": "Por confirmar",
+   "l": "Estadio Fernando Prieto Concha, Av. Jaime Guzmán 136",
+   "g": false,
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Isla de Maipo",
+   "u": "https://www.islademaipo.cl/del-16-al-30-de-noviembre-comenzo-inscripcion-a-la-feria-navidena-2026/",
+   "n": "190 stands, foodtrucks y juegos inflables. Horario por confirmar.",
+   "v": "verified",
+   "src": [
+    "web:www.islademaipo.cl/del-16-al-30-de-noviembre-comenzo-inscripcion-a-la-feria-navidena-2026"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "79fb5b43b2"
   },
   {
    "t": "Cine de Navidad al aire libre",
@@ -1981,29 +2145,6 @@
    "n": "La cartelera no indica costo.",
    "or": "muni",
    "id": "d312b2bb4b"
-  },
-  {
-   "t": "HYROX PFT Tour Santiago · Vibra Athletic Center",
-   "c": "Padre Hurtado",
-   "d": "2026-12-11",
-   "h": "Horario por confirmar",
-   "l": "Vibra Athletic Center, Av. Padre Hurtado 16360 L5, San Bernardo, Santiago, Av. Padre Hurtado 16360 L5, Santiago",
-   "g": true,
-   "k": "cul",
-   "tp": "Recorrido patrimonial",
-   "o": "TuMeta",
-   "u": "https://tumeta.cl/events/hyrox-pft-santiago-vibra-athletic-center-2026",
-   "v": "partial",
-   "n": "Falta confirmar horario en la fuente oficial.",
-   "or": "pub",
-   "src": [
-    "web:tumeta.cl"
-   ],
-   "chk": "2026-12-07",
-   "id": "cc27b1bee4",
-   "u2": [
-    "https://tumeta.cl/events/hyrox-pft-tour-santiago-vibra-athletic-center-turno-2-2026"
-   ]
   },
   {
    "t": "Encendido de árboles navideños",
@@ -2217,6 +2358,29 @@
    "n": "Yoga, acondicionamiento físico y zumba, entre otras actividades.",
    "id": "d0036f4a15",
    "or": "muni"
+  },
+  {
+   "t": "HYROX PFT Tour Santiago · Vibra Athletic Center",
+   "c": "San Bernardo",
+   "d": "2026-12-11",
+   "h": "Horario por confirmar",
+   "l": "Vibra Athletic Center, Av. Padre Hurtado 16360 L5, San Bernardo",
+   "g": false,
+   "k": "out",
+   "tp": "Deporte",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/hyrox-pft-santiago-vibra-athletic-center-2026",
+   "v": "partial",
+   "n": "Competencia de entrenamiento funcional con inscripción. Falta confirmar horario y precio en la fuente oficial.",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "2572cdee01",
+   "u2": [
+    "https://tumeta.cl/events/hyrox-pft-tour-santiago-vibra-athletic-center-turno-2-2026"
+   ]
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -2470,6 +2634,46 @@
    "n": "Recorrido de unos 7 km con paradas en Plaza Punta Nogales, Villa Esperanza, Plaza Valle Verde y Plaza Las Tumbas. La municipalidad no indica costo.",
    "or": "muni",
    "id": "84b34048bb"
+  },
+  {
+   "t": "Stand-up de Álvaro Salas en Huechuraba",
+   "c": "Huechuraba",
+   "d": "2026-12-12",
+   "h": "20:00",
+   "l": "Centro Cultural de Huechuraba, Av. Recoleta 5660",
+   "g": true,
+   "k": "cul",
+   "tp": "Stand-up",
+   "o": "Corporación Cultural de Huechuraba",
+   "u": "https://corporaciondehuechuraba.cl/humor-teatro-danza-y-cine-conoce-la-cartelera-cultural-de-diciembre-en-huechuraba/",
+   "n": "Gratis con inscripción previa en el formulario de la Corporación.",
+   "v": "verified",
+   "src": [
+    "web:corporaciondehuechuraba.cl/humor-teatro-danza-y-cine-conoce-la-cartelera-cultural-de-diciembre-en-huechuraba"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "4af4305f20"
+  },
+  {
+   "t": "Corrida Navideña 2026 de La Cisterna",
+   "c": "La Cisterna",
+   "d": "2026-12-12",
+   "h": "08:30–14:00",
+   "l": "Partida en Plaza de los Bomberos; recorrido por Pedro Aguirre Cerda y Gran Avenida",
+   "g": false,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Municipalidad de La Cisterna",
+   "u": "https://www.instagram.com/muni.lacisterna/p/DgnD54TnGWz/",
+   "n": "Categorías 1,5K y 5K. Inscripciones cerradas; el público puede alentar en el recorrido.",
+   "src": [
+    "ig:muni.lacisterna"
+   ],
+   "v": "verified",
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "9ecdb52e99"
   },
   {
    "t": "Muestras anuales de Ballet y K-pop",
@@ -3203,6 +3407,26 @@
    "id": "b2a5a69227"
   },
   {
+   "t": "Muestra de talleres de la Orquesta Sinfónica de La Granja",
+   "c": "La Granja",
+   "d": "2026-12-13",
+   "h": "18:00",
+   "l": "Espacio Matta, Av. Santa Rosa 9014",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación de Cultura de La Granja (Espacio Matta)",
+   "u": "https://www.espaciomatta.cl/web/category/cartelera/",
+   "n": "La cartelera no indica precio.",
+   "v": "verified",
+   "src": [
+    "web:www.espaciomatta.cl/web/category/cartelera"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "0998109f31"
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Peñalolén",
    "d": "2026-12-13",
@@ -3301,6 +3525,27 @@
    "or": "pub"
   },
   {
+   "t": "Feria Navideña 2026 de María Pinto",
+   "c": "María Pinto",
+   "d": "2026-12-14",
+   "d2": "2026-12-24",
+   "h": "Por confirmar",
+   "l": "Plaza de Armas de María Pinto",
+   "g": false,
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de María Pinto",
+   "u": "https://www.mpinto.cl/",
+   "n": "Horario por confirmar.",
+   "v": "verified",
+   "src": [
+    "web:www.mpinto.cl"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "9d84b0d68a"
+  },
+  {
    "t": "Mercado Encantado",
    "c": "Providencia",
    "d": "2026-12-14",
@@ -3347,6 +3592,27 @@
    "n": "Parte del programa gratuito de Navidad; revisa si requiere retiro de entradas.",
    "id": "308b8dff30",
    "or": "muni"
+  },
+  {
+   "t": "Talleres infantiles «Navidad con sentido»",
+   "c": "Vitacura",
+   "d": "2026-12-14",
+   "d2": "2026-12-18",
+   "h": "9:00–13:30",
+   "l": "Lo Matta Cultural, Av. Kennedy 9350",
+   "g": false,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "n": "Pagado, con descuento con Tarjeta Mi Vita.",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "7f4b90b07b"
   },
   {
    "t": "«Razones para no morir» en Huechuraba",
@@ -3474,6 +3740,26 @@
    "n": "15, 16, 17, 18, 21, 22 y 23 de diciembre. Las ubicaciones se publican en la App Somos Renca.",
    "or": "muni",
    "id": "9fa4f063df"
+  },
+  {
+   "t": "Pop Up Music Vitacura",
+   "c": "Vitacura",
+   "d": "2026-12-15",
+   "h": "20:00",
+   "l": "Paseo El Mañío",
+   "g": true,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "35cdfa56df"
   },
   {
    "t": "Concierto de Navidad de la Orquesta",
@@ -3666,6 +3952,46 @@
    "or": "pub"
   },
   {
+   "t": "Charla «Más que música»: Niñerías musicales",
+   "c": "Vitacura",
+   "d": "2026-12-16",
+   "h": "19:00",
+   "l": "Sala Vitacura, Av. Bicentenario 3800",
+   "g": true,
+   "k": "cul",
+   "tp": "Charla",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "b734f61652"
+  },
+  {
+   "t": "Cine + Tertulia: «Arráncame la vida»",
+   "c": "Vitacura",
+   "d": "2026-12-16",
+   "h": "18:00",
+   "l": "Av. Bicentenario 4020",
+   "g": true,
+   "k": "cul",
+   "tp": "Cine",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "9750c60d3d"
+  },
+  {
    "t": "Dog",
    "c": "Ñuñoa",
    "d": "2026-12-16",
@@ -3765,6 +4091,47 @@
    "u": "https://www.instagram.com/p/DgU4OQum2d4/",
    "id": "5c46847ad9",
    "or": "muni"
+  },
+  {
+   "t": "Cierre de año de la Escuela de Danza UAHC",
+   "c": "La Granja",
+   "d": "2026-12-17",
+   "d2": "2026-12-20",
+   "h": "18:00",
+   "l": "Teatro de Espacio Matta, Av. Santa Rosa 9014",
+   "g": false,
+   "k": "cul",
+   "tp": "Danza",
+   "o": "Universidad Academia de Humanismo Cristiano en Espacio Matta",
+   "u": "https://www.espaciomatta.cl/web/category/cartelera/",
+   "n": "Estudiantes de Interpretación en Danza. La cartelera no indica precio.",
+   "v": "verified",
+   "src": [
+    "web:www.espaciomatta.cl/web/category/cartelera"
+   ],
+   "chk": "2026-12-07",
+   "or": "pub",
+   "id": "3d210ccd8c"
+  },
+  {
+   "t": "Presentación del Taller de Piano",
+   "c": "Paine",
+   "d": "2026-12-17",
+   "h": "19:00",
+   "l": "Centro Cultural de Paine",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Centro Cultural de Paine",
+   "u": "https://centroculturaldepaine.cl/",
+   "v": "verified",
+   "src": [
+    "web:centroculturaldepaine.cl"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "73177d0504"
   },
   {
    "t": "IX Festival Bandas en Navidad",
@@ -3977,6 +4344,26 @@
    "or": "muni"
   },
   {
+   "t": "Encuentros con autor: María José Navia",
+   "c": "Vitacura",
+   "d": "2026-12-17",
+   "h": "19:00",
+   "l": "Biblioteca de Vitacura, Av. San Josemaría Escrivá de Balaguer 6420",
+   "g": true,
+   "k": "cul",
+   "tp": "Lanzamiento o encuentro literario",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "708188740a"
+  },
+  {
    "t": "Ballet «Sueño de una noche de verano»",
    "c": "El Monte",
    "d": "2026-12-18",
@@ -3991,6 +4378,26 @@
    "v": "verified",
    "id": "f98f3742c5",
    "or": "muni"
+  },
+  {
+   "t": "Muestra anual de la Academia de Artes Visuales",
+   "c": "Huechuraba",
+   "d": "2026-12-18",
+   "h": "18:30",
+   "l": "Centro Cultural Rosa Trauka",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Corporación Cultural de Huechuraba",
+   "u": "https://corporaciondehuechuraba.cl/inscribete-aqui-para-los-cierre-de-talleres-culturales-de-la-corporacion-huechuraba/",
+   "n": "Gratis con inscripción.",
+   "v": "verified",
+   "src": [
+    "web:corporaciondehuechuraba.cl/inscribete-aqui-para-los-cierre-de-talleres-culturales-de-la-corporacion-huechuraba"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "9cd1cab376"
   },
   {
    "t": "Concierto anual de Navidad de coros y orquestas",
@@ -4022,6 +4429,26 @@
    "n": "La cartelera no indica costo.",
    "or": "muni",
    "id": "ee5afc076c"
+  },
+  {
+   "t": "Presentación del Taller de Teatro Infantil",
+   "c": "Paine",
+   "d": "2026-12-18",
+   "h": "19:30",
+   "l": "Centro Cultural de Paine",
+   "g": true,
+   "k": "fam",
+   "tp": "Teatro",
+   "o": "Centro Cultural de Paine",
+   "u": "https://centroculturaldepaine.cl/",
+   "v": "verified",
+   "src": [
+    "web:centroculturaldepaine.cl"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "d6be7a74ee"
   },
   {
    "t": "Muestra del Taller de Cine",
@@ -4348,6 +4775,26 @@
    "or": "show"
   },
   {
+   "t": "Cierre de la Escuela de Danza Contemporánea",
+   "c": "Huechuraba",
+   "d": "2026-12-19",
+   "h": "20:00",
+   "l": "Centro Cultural de Huechuraba, Av. Recoleta 5660",
+   "g": true,
+   "k": "cul",
+   "tp": "Danza",
+   "o": "Corporación Cultural de Huechuraba",
+   "u": "https://corporaciondehuechuraba.cl/inscribete-aqui-para-los-cierre-de-talleres-culturales-de-la-corporacion-huechuraba/",
+   "n": "Gratis con inscripción.",
+   "v": "verified",
+   "src": [
+    "web:corporaciondehuechuraba.cl/inscribete-aqui-para-los-cierre-de-talleres-culturales-de-la-corporacion-huechuraba"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "9a497d22ce"
+  },
+  {
    "t": "Concierto de Guitarras en Navidad, conjunto Newen",
    "c": "Melipilla",
    "d": "2026-12-19",
@@ -4362,6 +4809,26 @@
    "n": "La cartelera no indica costo.",
    "or": "muni",
    "id": "c78171d4a8"
+  },
+  {
+   "t": "«¡El Viejito Pascuero desapareció!»",
+   "c": "Paine",
+   "d": "2026-12-19",
+   "h": "19:00",
+   "l": "Centro Cultural de Paine",
+   "g": true,
+   "k": "fam",
+   "tp": "Teatro",
+   "o": "Centro Cultural de Paine",
+   "u": "https://centroculturaldepaine.cl/",
+   "v": "verified",
+   "src": [
+    "web:centroculturaldepaine.cl"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "10b6024472"
   },
   {
    "t": "Dinamización Barrio Triana",
@@ -4725,6 +5192,67 @@
    "or": "muni"
   },
   {
+   "t": "Cine en familia: cortos de Navidad",
+   "c": "Vitacura",
+   "d": "2026-12-21",
+   "h": "17:30",
+   "l": "Sala Vitacura, Av. Bicentenario 3800",
+   "g": true,
+   "k": "fam",
+   "tp": "Cine",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "abcbbd8e55"
+  },
+  {
+   "t": "Concierto de Navidad 2026 de Vitacura",
+   "c": "Vitacura",
+   "d": "2026-12-21",
+   "h": "20:00",
+   "l": "Av. Santa María 5600",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "884cb0c2f2"
+  },
+  {
+   "t": "Exposición Arte y Manualidades 2026",
+   "c": "Vitacura",
+   "d": "2026-12-21",
+   "d2": "2026-12-23",
+   "h": "10:00–17:00",
+   "l": "Vitamayor Las Tranqueras, Las Tranqueras 2566",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "46da5731ff"
+  },
+  {
    "t": "«Tilila en Navidad», Compañía Baúl Azul",
    "c": "El Bosque",
    "d": "2026-12-22",
@@ -4739,6 +5267,26 @@
    "n": "Entrada liberada.",
    "or": "muni",
    "id": "59db688b18"
+  },
+  {
+   "t": "Danza navideña inspirada en «El Cascanueces»",
+   "c": "Huechuraba",
+   "d": "2026-12-22",
+   "h": "19:00",
+   "l": "Auditorio del Centro Cultural de Huechuraba, Av. Recoleta 5660",
+   "g": true,
+   "k": "cul",
+   "tp": "Danza",
+   "o": "Corporación Cultural de Huechuraba",
+   "u": "https://corporaciondehuechuraba.cl/humor-teatro-danza-y-cine-conoce-la-cartelera-cultural-de-diciembre-en-huechuraba/",
+   "n": "Gratis con inscripción previa.",
+   "v": "verified",
+   "src": [
+    "web:corporaciondehuechuraba.cl/humor-teatro-danza-y-cine-conoce-la-cartelera-cultural-de-diciembre-en-huechuraba"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "007ff84010"
   },
   {
    "t": "«Los fantasmas de la Navidad y Scrooge»",
@@ -4809,6 +5357,26 @@
    "or": "show"
   },
   {
+   "t": "Gala Vitamayor 2026",
+   "c": "Vitacura",
+   "d": "2026-12-22",
+   "h": "20:30",
+   "l": "Av. Bicentenario 4020",
+   "g": true,
+   "k": "cul",
+   "tp": "Espectáculo",
+   "o": "Corporación Cultural de Vitacura",
+   "u": "https://vitacuracultura.cl/actividades/",
+   "v": "verified",
+   "src": [
+    "web:vitacuracultura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "b1e2a74695"
+  },
+  {
    "t": "Coro Chile Gospel en Plaza Pucará",
    "c": "Ñuñoa",
    "d": "2026-12-22",
@@ -4823,6 +5391,26 @@
    "chk": "2026-12-06",
    "id": "5819b24ccd",
    "or": "muni"
+  },
+  {
+   "t": "Cine navideño: «Mi pobre angelito»",
+   "c": "Huechuraba",
+   "d": "2026-12-23",
+   "h": "19:00",
+   "l": "Auditorio del Centro Cultural de Huechuraba, Av. Recoleta 5660",
+   "g": true,
+   "k": "fam",
+   "tp": "Cine",
+   "o": "Corporación Cultural de Huechuraba",
+   "u": "https://corporaciondehuechuraba.cl/humor-teatro-danza-y-cine-conoce-la-cartelera-cultural-de-diciembre-en-huechuraba/",
+   "n": "Gratis con inscripción previa.",
+   "v": "verified",
+   "src": [
+    "web:corporaciondehuechuraba.cl/humor-teatro-danza-y-cine-conoce-la-cartelera-cultural-de-diciembre-en-huechuraba"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "b24628364d"
   },
   {
    "t": "Concierto Navidad UC: El Mesías",
@@ -4921,6 +5509,26 @@
    "or": "show"
   },
   {
+   "t": "Presentación del Taller de Karate",
+   "c": "Paine",
+   "d": "2026-12-26",
+   "h": "10:00",
+   "l": "Centro Cultural de Paine",
+   "g": true,
+   "k": "out",
+   "tp": "Deporte",
+   "o": "Centro Cultural de Paine",
+   "u": "https://centroculturaldepaine.cl/",
+   "v": "verified",
+   "src": [
+    "web:centroculturaldepaine.cl"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "n": "Entrada liberada.",
+   "id": "72730b1261"
+  },
+  {
    "t": "Chocolate Sábado",
    "c": "Recoleta",
    "d": "2026-12-26",
@@ -4998,6 +5606,26 @@
    "chk": "2026-12-06",
    "id": "4db78454d0",
    "or": "pub"
+  },
+  {
+   "t": "Muestra del Taller Rock Matta",
+   "c": "La Granja",
+   "d": "2026-12-27",
+   "h": "19:00",
+   "l": "Espacio Matta, Av. Santa Rosa 9014",
+   "g": false,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "Corporación de Cultura de La Granja (Espacio Matta)",
+   "u": "https://www.espaciomatta.cl/web/category/cartelera/",
+   "n": "Batería, guitarra y bajo eléctrico. La cartelera no indica precio.",
+   "v": "verified",
+   "src": [
+    "web:www.espaciomatta.cl/web/category/cartelera"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "eae299fd01"
   },
   {
    "t": "Eva Ayllón, Inti-Illimani Histórico y Cuarteto Austral",

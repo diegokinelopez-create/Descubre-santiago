@@ -71,7 +71,7 @@ def detect_dates(text, today):
                     dt = date(y, mes, d)
                 except ValueError:
                     continue
-                if dt >= today - timedelta(days=31):
+                if today - timedelta(days=31) <= dt <= today + timedelta(days=200):
                     out.add(dt); break
     for m in NUM_RX.finditer(text or ""):
         d, mo, y = int(m.group(1)), int(m.group(2)), m.group(3)

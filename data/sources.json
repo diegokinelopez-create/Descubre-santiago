@@ -1667,7 +1667,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-04",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:deportes.cerronavia",
