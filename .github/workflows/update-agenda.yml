@@ -42,6 +42,8 @@ jobs:
             git reset -q --hard origin/main
             python3 scripts/update_agenda.py $FORCE || { echo "La actualización falló: se conserva la agenda anterior."; exit 1; }
             python3 scripts/geocode.py || echo "Coordenadas: error, se conserva el mapa anterior."
+            # una vez al día: enlaces de los próximos 7 días, avisos de cancelación y precios publicados
+            python3 scripts/verify_events.py $FORCE || echo "Revisión de enlaces: error, se conserva la agenda."
             git add events.json sw.js data/
             if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
             git commit -q -m "Agenda: actualización automática $(TZ=America/Santiago date '+%d-%m-%Y %H:%M')"

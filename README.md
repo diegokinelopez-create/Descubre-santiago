@@ -47,3 +47,12 @@ La agenda se mantiene sola con dos procesos que se complementan:
 
 ## Weekly update
 Replace `events.json` with the new week's file. If the site is on GitHub, the weekly scheduled task can do it automatically once it has access to the repository.
+
+### Esquema de cada actividad (versión 2)
+Documentado en `scripts/schema.py`. Se mantienen las claves cortas que usa la app y se agregan:
+- `gr` precio: gratis, pagado o desconocido ("Precio por confirmar"); `pr` precio tal como lo publica la fuente.
+- `cl` clasificación: municipal, privada, comunitaria o pública.
+- `lu`/`di` lugar y dirección por separado; `la`/`lo`/`gp` coordenadas y precisión.
+- `ext` fecha en que entró a la agenda; `est` estado; `vu`/`ve` última revisión del enlace y su resultado.
+
+`scripts/verify_events.py` corre una vez al día dentro de *Actualizar agenda*: revisa los enlaces de las actividades de los próximos 7 días, anota avisos de cancelación en `data/verify.json` para revisión y completa precios solo cuando la página propia de la actividad los publica.

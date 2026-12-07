@@ -35,6 +35,9 @@ from datetime import date, datetime, timedelta
 from difflib import SequenceMatcher
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from schema import enrich  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo("America/Santiago")
 EVENTS = os.path.join(ROOT, "events.json")
@@ -371,6 +374,13 @@ def build(title, start, end, venue, addr, price, url, desc, src, today, cancelle
     e["g"] = bool(FREE_RE.search(str(price or "")))   # precio desconocido NUNCA se marca gratis
     if src.get("category") in ("ticketera", "cartelera", "comunidad") and not FREE_RE.search(f"{t} {clean(desc, 400)}"):
         e["g"] = False                                 # en ticketeras "0" suele ser precio no informado
+    ptxt = clean(str(price or ""), 80)
+    if e["g"]:
+        e["gr"] = "gratis"
+    elif re.search(r"\$\s?[1-9]|\b[1-9]\d{0,2}\.\d{3}\b", ptxt):
+        e["gr"], e["pr"] = "pagado", ptxt
+    else:
+        e["gr"] = "desconocido"                       # sin precio publicado: se muestra "Precio por confirmar"
     e["k"], e["tp"] = k, tp
     e["o"] = src["name"]
     e["u"] = safe_url(url) or src["url"]
@@ -486,6 +496,11 @@ def merge(keep, other, conflicts):
             conflicts.append({"evento": keep.get("t"), "campo": f, "valores": [keep.get(f), other.get(f)]})
         if (not a or "confirmar" in a) and b and "confirmar" not in b:
             keep[f] = other[f]
+    # precio: un dato publicado (gratis o con valor) reemplaza a "desconocido"
+    if keep.get("gr", "desconocido") == "desconocido" and other.get("gr") in ("gratis", "pagado"):
+        keep["gr"], keep["g"] = other["gr"], other["gr"] == "gratis"
+        if other.get("pr"):
+            keep["pr"] = other["pr"]
 
 
 def run(force=False, dry=False):
@@ -578,6 +593,15 @@ def run(force=False, dry=False):
         else:
             active.append(e)
     active.sort(key=lambda e: (e["d"], e["c"], e["t"]))
+
+    # ---- 4b. esquema v2: precio en tres valores, clasificación, lugar/dirección, coordenadas, estado
+    geo = load(os.path.join(ROOT, "data", "geo.json"), {})
+    geo.update({k: v for k, v in load(os.path.join(ROOT, "data", "geo-manual.json"), {}).items() if not k.startswith("_")})
+    cats = {s["source_id"]: s.get("category", "") for s in registry["sources"]}
+    for e in active:
+        cat = next((cats[x] for x in (e.get("src") or []) if x in cats), "")
+        enrich(e, geo=geo, src_cat=cat, today=today.isoformat())
+    D["esquema"] = 2
 
     # ---- 5. salvaguarda: nunca dejar la agenda vacía o mucho más chica sin explicación
     expected = len([e for e in kept if pdate(e.get("d2") or e.get("d")) >= today])
