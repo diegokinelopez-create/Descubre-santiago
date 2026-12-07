@@ -130,12 +130,12 @@
    "web": 12,
    "instagram": 2,
    "fuentes_verificadas": 14,
-   "fuentes_web_activas": 8,
+   "fuentes_web_activas": 9,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 20,
    "actividades_municipales": 8,
    "actividades_gratuitas": 6,
-   "pistas_por_verificar": 1,
+   "pistas_por_verificar": 18,
    "errores_extraccion": [
     {
      "url": "https://www.culturallascondes.cl/",
@@ -144,6 +144,10 @@
     {
      "url": "https://www.altolascondes.cl/",
      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+    },
+    {
+     "url": "https://www.culturallascondes.cl/cursos-y-talleres-3/",
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     }
    ],
    "fuentes_restringidas": [
@@ -391,7 +395,7 @@
    "web": 4,
    "instagram": 3,
    "fuentes_verificadas": 7,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
@@ -402,6 +406,7 @@
     "https://www.mpudahuel.cl/",
     "https://www.mpudahuel.cl/noticias/",
     "https://soypudahuel.mpudahuel.cl/",
+    "https://www.mpudahuel.cl/actividades/",
     "https://www.instagram.com/mpudahuel/",
     "https://www.instagram.com/pudahuelcultura/",
     "https://www.instagram.com/deportespudahuel/"
@@ -1103,7 +1108,7 @@
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 13,
+   "pistas_por_verificar": 14,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/culturatalagante/"
