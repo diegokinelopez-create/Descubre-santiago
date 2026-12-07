@@ -1246,6 +1246,25 @@
    "or": "muni"
   },
   {
+   "t": "ARCA",
+   "c": "Independencia",
+   "d": "2026-12-10",
+   "h": "22:00",
+   "l": "Basel Venue, Av. Independencia 565",
+   "g": false,
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "The Piwke",
+   "u": "https://www.thepiwke.com/events/arca-patrick-mason-chile/",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:thepiwke.com"
+   ],
+   "chk": "2026-12-07",
+   "id": "b97158993b"
+  },
+  {
    "t": "Taller abierto: muestra de artes visuales y manualidades",
    "c": "La Reina",
    "d": "2026-12-10",
@@ -1696,6 +1715,49 @@
    "or": "pub"
   },
   {
+   "t": "Transandes \"Expedition\" 2026",
+   "c": "Lo Barnechea",
+   "d": "2026-12-11",
+   "h": "Horario por confirmar",
+   "l": "Farellones y Cordillera Central, Lo Barnechea",
+   "g": false,
+   "k": "out",
+   "tp": "Deporte",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/transandes-expedition-2026",
+   "v": "partial",
+   "n": "Falta confirmar horario en la fuente oficial.",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "717f29a33a"
+  },
+  {
+   "t": "HYROX PFT Tour Santiago · Vibra Athletic Center",
+   "c": "Padre Hurtado",
+   "d": "2026-12-11",
+   "h": "Horario por confirmar",
+   "l": "Vibra Athletic Center, Av. Padre Hurtado 16360 L5, San Bernardo, Santiago, Av. Padre Hurtado 16360 L5, Santiago",
+   "g": true,
+   "k": "cul",
+   "tp": "Recorrido patrimonial",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/hyrox-pft-santiago-vibra-athletic-center-2026",
+   "v": "partial",
+   "n": "Falta confirmar horario en la fuente oficial.",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "cc27b1bee4",
+   "u2": [
+    "https://tumeta.cl/events/hyrox-pft-tour-santiago-vibra-athletic-center-turno-2-2026"
+   ]
+  },
+  {
    "t": "Encendido de árboles navideños",
    "c": "Peñalolén",
    "d": "2026-12-11",
@@ -1998,6 +2060,26 @@
    "or": "muni"
   },
   {
+   "t": "Wodstock Chile Summer Heat 2026 - FINAL",
+   "c": "Ñuñoa",
+   "d": "2026-12-11",
+   "h": "Horario por confirmar",
+   "l": "Avenida Grecia 2001, Ñuñoa, Avenida Grecia 2001, Ñuñoa, Región Metropolitana, Chile, Ñuñoa",
+   "g": false,
+   "k": "out",
+   "tp": "Deporte",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/wodstock-chile-summer-heat-2026-final",
+   "v": "partial",
+   "n": "Falta confirmar horario en la fuente oficial.",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "c4edd3fac6"
+  },
+  {
    "t": "Ruta de la Memoria Centralina",
    "c": "Estación Central",
    "d": "2026-12-12",
@@ -2069,6 +2151,26 @@
    "tp": "Concierto",
    "id": "2f24803539",
    "or": "muni"
+  },
+  {
+   "t": "Desafío Trail Running Festival Yerba Loca 2026",
+   "c": "Lo Barnechea",
+   "d": "2026-12-12",
+   "h": "Horario por confirmar",
+   "l": "Centro del Visitante, Villa Paulina, Parque Yerba Loca (Curva 15 Camino a Farellones G-21), Lo Barnechea, Región Metropo, Curva 15 Ruta G-21, Camino a Farellones, Sector Villa Paulina, Lo Barnechea",
+   "g": false,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/desafio-trail-running-festival-yerba-loca-2026",
+   "v": "partial",
+   "n": "Falta confirmar horario en la fuente oficial.",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "f71b6ad0eb"
   },
   {
    "t": "Festival Yerba Loca",
@@ -2339,6 +2441,26 @@
    "n": "Para jóvenes de 12 a 17 años, con inscripción previa.",
    "id": "52046a396b",
    "or": "muni"
+  },
+  {
+   "t": "Puente Alto Corre en Comunidad 2026",
+   "c": "Puente Alto",
+   "d": "2026-12-12",
+   "h": "Horario por confirmar",
+   "l": "Frontis Municipal de Puente Alto, Av. Concha y Toro 1820, Puente Alto, Región Metropolitana, Av. Concha y Toro 1820, Puente Alto, Puente Alto",
+   "g": true,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/puente-alto-corre-en-comunidad-2026",
+   "v": "partial",
+   "n": "Falta confirmar horario en la fuente oficial.",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "d775fdc743"
   },
   {
    "t": "AWAKE (The Doors)",
@@ -2859,6 +2981,44 @@
    "n": "210 puestos de emprendedores y organizaciones sociales.",
    "id": "b8dc97957a",
    "or": "muni"
+  },
+  {
+   "t": "Burbujas de cuentos para despedir el año.",
+   "c": "Santiago",
+   "d": "2026-12-16",
+   "h": "16:00",
+   "l": "Biblioteca de Santiago, Matucana 151",
+   "g": false,
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Biblioteca de Santiago",
+   "u": "https://www.bibliotecasantiago.gob.cl/cartelera/burbujas-de-cuentos-para-despedir-el-ano",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:bibliotecasantiago.gob.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "8f7fd27f48"
+  },
+  {
+   "t": "De Renos y Burritos…",
+   "c": "Santiago",
+   "d": "2026-12-16",
+   "h": "16:00",
+   "l": "Biblioteca de Santiago, Matucana 151",
+   "g": false,
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Biblioteca de Santiago",
+   "u": "https://www.bibliotecasantiago.gob.cl/cartelera/de-renos-y-burritos",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:bibliotecasantiago.gob.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "ba74f3ced6"
   },
   {
    "t": "Exámenes abiertos de Danza U. de Chile",
