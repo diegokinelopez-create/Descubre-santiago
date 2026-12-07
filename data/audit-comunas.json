@@ -132,9 +132,9 @@
    "fuentes_verificadas": 12,
    "fuentes_web_activas": 8,
    "ultima_revision": "2026-12-07",
-   "actividades_futuras": 15,
-   "actividades_municipales": 3,
-   "actividades_gratuitas": 5,
+   "actividades_futuras": 20,
+   "actividades_municipales": 8,
+   "actividades_gratuitas": 6,
    "pistas_por_verificar": 1,
    "errores_extraccion": [
     {
@@ -387,10 +387,10 @@
    "cubierta": true
   },
   "Pudahuel": {
-   "fuentes_identificadas": 6,
-   "web": 3,
+   "fuentes_identificadas": 7,
+   "web": 4,
    "instagram": 3,
-   "fuentes_verificadas": 6,
+   "fuentes_verificadas": 7,
    "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,

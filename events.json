@@ -1119,17 +1119,20 @@
    "t": "Navidad Hecha a Mano en el Pueblito Los Dominicos",
    "c": "Las Condes",
    "d": "2026-12-09",
-   "d2": "2026-12-13",
+   "d2": "2026-12-20",
    "h": "Desde el 9 con el encendido del árbol (sigue hasta el 20)",
    "l": "Centro Artesanal Los Dominicos (Apoquindo 9085)",
    "g": true,
    "k": "fam",
    "o": "Corporación Cultural de Las Condes",
    "u": "https://www.culturallascondes.cl/2026/12/02/navidad-hecha-a-mano/",
-   "n": "Cuentacuentos, villancicos, conciertos, talleres y concurso de Nacimientos Chilenos.",
+   "n": "Encendido del árbol, mesa navideña, exposición de nacimientos chilenos, cuentacuentos, villancicos y talleres con entrada liberada. Los conciertos de Scalacultura son pagados.",
    "tp": "Evento de temporada",
    "id": "873c51c817",
-   "or": "muni"
+   "or": "muni",
+   "u2": [
+    "https://www.instagram.com/culturallascondes/p/DgiepUlzRkn/"
+   ]
   },
   {
    "t": "Taller Tradición en la mesa: recetas navideñas",
@@ -2080,6 +2083,26 @@
    "or": "muni"
   },
   {
+   "t": "Coro Encanta y coro infantil de Las Condes",
+   "c": "Las Condes",
+   "d": "2026-12-11",
+   "h": "20:00",
+   "l": "Anfiteatro del Centro Cultural Las Condes, Apoquindo 6570",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Las Condes",
+   "u": "https://www.instagram.com/culturallascondes/p/DgaTKGBFMeX/",
+   "n": "La agenda no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:culturallascondes"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "a7ba1bd940"
+  },
+  {
    "t": "ULTRA-MAPOCHO: cine en vivo y fiesta electrónica",
    "c": "Las Condes",
    "d": "2026-12-11",
@@ -2726,6 +2749,27 @@
    "tp": "Evento de temporada",
    "id": "ccade7bc46",
    "or": "pub"
+  },
+  {
+   "t": "Exposición «Promoción 2026»: talleres de arte de la Corporación Cultural",
+   "c": "Las Condes",
+   "d": "2026-12-12",
+   "d2": "2026-12-20",
+   "h": "Horario del Centro Cultural",
+   "l": "Centro Cultural Las Condes, Apoquindo 6570",
+   "g": false,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Corporación Cultural de Las Condes",
+   "u": "https://www.instagram.com/culturallascondes/p/DgaTKGBFMeX/",
+   "n": "La agenda no indica precio ni horario.",
+   "v": "partial",
+   "src": [
+    "ig:culturallascondes"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "3494a06454"
   },
   {
    "t": "Mercado de Verano del MUT",
@@ -4438,6 +4482,27 @@
    "or": "muni"
   },
   {
+   "t": "«Legally Blonde», el Musical Vecinal 2026",
+   "c": "Las Condes",
+   "d": "2026-12-18",
+   "d2": "2026-12-20",
+   "h": "Vie 18 19:30; sáb 19 y dom 20 12:30 y 19:30",
+   "l": "Teatro Municipal de Las Condes, Apoquindo 3384",
+   "g": true,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Corporación Cultural de Las Condes",
+   "u": "https://www.instagram.com/culturallascondes/p/Dgpw4imBtlw/",
+   "n": "Más de 80 vecinos en escena. Gratis previo canje desde el miércoles 9 de diciembre a las 10:00, solo titulares de Tarjeta Vecino Las Condes; máximo dos entradas por RUT.",
+   "v": "verified",
+   "src": [
+    "ig:culturallascondes"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "cba41d6f95"
+  },
+  {
    "t": "«El avaro de Navidad», Teatro Proarchi",
    "c": "Melipilla",
    "d": "2026-12-18",
@@ -4816,6 +4881,26 @@
    "chk": "2026-12-07",
    "or": "muni",
    "id": "9a497d22ce"
+  },
+  {
+   "t": "Concierto de Navidad en la Parroquia San Alberto Hurtado",
+   "c": "Las Condes",
+   "d": "2026-12-19",
+   "h": "20:00",
+   "l": "Parroquia San Alberto Hurtado, Las Condes",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Las Condes",
+   "u": "https://www.instagram.com/culturallascondes/p/DgaTKGBFMeX/",
+   "n": "Con el Coro Tabernáculo de Cristo y la soprano María Magdalena Rojas-Goldsack. La agenda no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:culturallascondes"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "dce78a4688"
   },
   {
    "t": "Concierto de Guitarras en Navidad, conjunto Newen",
@@ -5310,6 +5395,26 @@
    "chk": "2026-12-07",
    "or": "muni",
    "id": "007ff84010"
+  },
+  {
+   "t": "«Familias que encantan»: desde la casa directo al escenario",
+   "c": "Las Condes",
+   "d": "2026-12-22",
+   "h": "Por confirmar",
+   "l": "Teatro Municipal de Las Condes, Apoquindo 3384",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Las Condes",
+   "u": "https://www.instagram.com/culturallascondes/p/DgaTKGBFMeX/",
+   "n": "La agenda no indica hora ni precio.",
+   "v": "partial",
+   "src": [
+    "ig:culturallascondes"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "34f78c8316"
   },
   {
    "t": "«Los fantasmas de la Navidad y Scrooge»",
