@@ -1,6 +1,6 @@
 // Descubre Santiago: works offline. The app shell is cached; the weekly agenda is always fetched fresh when online.
-const CACHE = "descubre-santiago-v75";
-const SHELL = ["./", "./index.html", "./events.json", "./conciertos.json", "./manifest.webmanifest",
+const CACHE = "descubre-santiago-v76";
+const SHELL = ["./", "./index.html", "./events.json", "./conciertos.json", "./talleres.json", "./manifest.webmanifest",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png", "./icons/favicon-32.png"];
 
 self.addEventListener("install", e => {

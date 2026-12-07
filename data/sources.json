@@ -1273,7 +1273,8 @@
    "freq_hours": 12,
    "notes": null,
    "last_post_seen": null,
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:culturalestacioncentral",
@@ -1290,7 +1291,8 @@
    "freq_hours": 6,
    "notes": null,
    "last_post_seen": null,
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:maipu_cultura",
@@ -1307,7 +1309,8 @@
    "freq_hours": 6,
    "notes": null,
    "last_post_seen": null,
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:cultura.cerronavia",
@@ -1342,7 +1345,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-03",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:stgomuseos",
@@ -1376,7 +1380,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-05",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:deportesprovi",
@@ -1393,7 +1398,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-03",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:culturanunoa",
@@ -1410,7 +1416,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-03",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:nunoadeportes",
@@ -1427,7 +1434,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-01",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:culturallascondes",
@@ -1462,7 +1470,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-04",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:deportesvitacura",
@@ -1479,7 +1488,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-04",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:culturalareina",
@@ -1496,7 +1506,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-11-17",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:deporteslareina",
@@ -1513,7 +1524,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-03",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:corporacionculturallb",
@@ -1530,7 +1542,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-04",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:deporteslobarnechea",
@@ -1547,7 +1560,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-04",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:cultura_chimkowe",
@@ -1581,7 +1595,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-01",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:deporteslaflorida",
@@ -1598,7 +1613,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-02",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:deportes_cerrillos",
@@ -1633,7 +1649,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-10-09",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:pudahuelcultura",
@@ -1686,7 +1703,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026). Sin publicaciones recientes visibles.",
    "last_post_seen": "2026-03-11",
-   "status": "inactive"
+   "status": "inactive",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:ludoteca.cerronavia",
@@ -1703,7 +1721,8 @@
    "freq_hours": 24,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-04",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:fccloprado",
@@ -1738,7 +1757,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-02",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:quintanormaldeportes",
@@ -1755,7 +1775,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-05",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:culturarecoleta",
@@ -1790,7 +1811,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-11-25",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:biblioindepe",
@@ -1807,7 +1829,8 @@
    "freq_hours": 24,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-11-18",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:conchalienmovimiento",
@@ -1860,7 +1883,8 @@
    "freq_hours": 6,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-12-03",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:culturasanjoaquin",
@@ -1948,7 +1972,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-11-28",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:culturalapintana",
@@ -2109,7 +2134,8 @@
    "freq_hours": 12,
    "notes": "Candidata del listado del usuario; perfil existe y se identifica como institucional (revisado 5 dic 2026).",
    "last_post_seen": "2026-11-03",
-   "status": "restricted"
+   "status": "restricted",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "web:santiagocultura.cl",
@@ -2477,7 +2503,8 @@
    "freq_hours": 6,
    "last_post_seen": "2026-12-04",
    "status": "restricted",
-   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas."
+   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas.",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:munibuin2028",
@@ -2512,7 +2539,8 @@
    "freq_hours": 6,
    "last_post_seen": "2026-12-04",
    "status": "restricted",
-   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas."
+   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas.",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:municdt",
@@ -2583,7 +2611,8 @@
    "freq_hours": 6,
    "last_post_seen": "2026-12-04",
    "status": "restricted",
-   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas."
+   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas.",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:parquetrapichepenaflor",
@@ -2635,7 +2664,8 @@
    "freq_hours": 6,
    "last_post_seen": "2026-12-04",
    "status": "restricted",
-   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas."
+   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas.",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:muni_elmonte",
@@ -2670,7 +2700,8 @@
    "freq_hours": 6,
    "last_post_seen": "2026-12-02",
    "status": "restricted",
-   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas."
+   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas.",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:teatrocarreraelmonte",
@@ -2687,7 +2718,8 @@
    "freq_hours": 6,
    "last_post_seen": "2026-12-04",
    "status": "restricted",
-   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas."
+   "notes": "Del listado del usuario; perfil abierto el 5 dic 2026: existe, se identifica como institucional y publica en las últimas semanas.",
+   "last_checked": "2026-12-07"
   },
   {
    "source_id": "ig:muni.islademaipo",
@@ -6651,6 +6683,36 @@
    "enabled": true,
    "freq_hours": 6,
    "notes": "Descubierta el 2026-12-07 en el menú ACTIVIDADES de la web municipal. La página se arma con JavaScript: leer con navegador."
+  },
+  {
+   "source_id": "web:culturallascondes.cl/talleres",
+   "name": "Talleres de la Corporación Cultural de Las Condes",
+   "comuna": "Las Condes",
+   "province": "Santiago",
+   "category": "cultura",
+   "type": "web",
+   "url": "https://www.culturallascondes.cl/cursos-y-talleres-3/",
+   "official_status": "verified",
+   "verification_url": "https://www.culturallascondes.cl/2026/12/04/talleres-de-verano-2027/",
+   "access_method": "web_scrape_llm",
+   "enabled": true,
+   "freq_hours": 24,
+   "notes": "Talleres y cursos (pestaña Talleres). El robot no la lee por el certificado; leer con navegador."
+  },
+  {
+   "source_id": "web:agendacultural.culturallascondes.cl",
+   "name": "Agenda Cultural CLAC (Las Condes)",
+   "comuna": "Las Condes",
+   "province": "Santiago",
+   "category": "cultura",
+   "type": "web",
+   "url": "https://agendacultural.culturallascondes.cl/",
+   "official_status": "verified",
+   "verification_url": "https://agendacultural.culturallascondes.cl/",
+   "access_method": "web_scrape_llm",
+   "enabled": true,
+   "freq_hours": 24,
+   "notes": "Agenda mensual en imágenes; leer con navegador."
   }
  ],
  "priority_topics": [

@@ -1180,6 +1180,26 @@
    "or": "muni"
   },
   {
+   "t": "Concierto de Navidad del Coro Infantil y Adolescente de Maipú",
+   "c": "Maipú",
+   "d": "2026-12-09",
+   "h": "19:00",
+   "l": "Auditorio Municipal de Maipú, Alberto Llona 1899",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Maipú",
+   "u": "https://www.instagram.com/maipu_cultura/p/DgpYPuIkWUU/",
+   "n": "Inscripciones en maipuencomun.cl. La cartelera no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:maipu_cultura"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "85cbf1cb00"
+  },
+  {
    "t": "Concierto de Navidad Camerata UNAB",
    "c": "Providencia",
    "d": "2026-12-09",
@@ -1568,6 +1588,26 @@
    "id": "6d1eae0169"
   },
   {
+   "t": "Letras y Copas: literatura y vino de primavera",
+   "c": "La Reina",
+   "d": "2026-12-10",
+   "h": "19:00",
+   "l": "Biblioteca Pública de La Reina, Av. Alcalde Fernando Castillo Velasco 8580",
+   "g": false,
+   "k": "cul",
+   "tp": "Cata de vino",
+   "o": "Corporación Cultural de La Reina",
+   "u": "https://www.instagram.com/culturalareina/p/DgiVH51B9jW/",
+   "n": "Conversación y degustación guiada por Fernanda Valenzuela. La publicación no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:culturalareina"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "a33311601b"
+  },
+  {
    "t": "Taller abierto: muestra de artes visuales y manualidades",
    "c": "La Reina",
    "d": "2026-12-10",
@@ -1613,6 +1653,27 @@
    "n": "Entrada gratuita con inscripción en cclb.cl.",
    "id": "2add327818",
    "or": "muni"
+  },
+  {
+   "t": "Exposición «Mujeres que pintan a mujeres»",
+   "c": "Maipú",
+   "d": "2026-12-10",
+   "d2": "2026-12-29",
+   "h": "Inauguración 10 dic a las 11:00",
+   "l": "Mall Pumay, Av. 5 de Abril 33, segundo piso",
+   "g": false,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Municipalidad de Maipú",
+   "u": "https://www.instagram.com/maipu_cultura/p/DgpYPuIkWUU/",
+   "n": "La cartelera no indica precio ni horario de visita.",
+   "v": "partial",
+   "src": [
+    "ig:maipu_cultura"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "d4a621012e"
   },
   {
    "t": "Teatro: El Principito",
@@ -1740,7 +1801,7 @@
    "l": "Sala Metrónomo, Ernesto Pinto Lagarrigue, Recoleta, Región Metropolitana, Chile, Santiago Centro",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/lagos-santiago-2026?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -1934,7 +1995,7 @@
    "l": "Av. Bicentenario 4020",
    "g": true,
    "k": "cul",
-   "tp": "Charla",
+   "tp": "Actividad municipal",
    "o": "Corporación Cultural de Vitacura",
    "u": "https://vitacuracultura.cl/actividades/",
    "v": "verified",
@@ -1945,6 +2006,46 @@
    "or": "muni",
    "n": "Entrada liberada.",
    "id": "053a777524"
+  },
+  {
+   "t": "Encendido del árbol de Navidad en la Plaza Corte de Apelaciones",
+   "c": "Vitacura",
+   "d": "2026-12-10",
+   "h": "20:00–21:00",
+   "l": "Plaza Corte de Apelaciones, Vitacura",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Vitacura",
+   "u": "https://vitacura.cl/actividad/encendido-del-arbol-de-navidad-e-inauguracion-de-las-mejoras-en-plaza-corte-de-apelaciones/",
+   "n": "Música, actividades para distintas edades e inauguración de la plaza remodelada. Entrada liberada.",
+   "v": "verified",
+   "src": [
+    "web:vitacura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "c060a70ce7"
+  },
+  {
+   "t": "Somos Naturaleza: Por las ramas de Vitacura",
+   "c": "Vitacura",
+   "d": "2026-12-10",
+   "h": "09:00–11:00",
+   "l": "Sala Vitacura, Av. Bicentenario 3800",
+   "g": false,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Vitacura y Ladera Sur",
+   "u": "https://vitacura.cl/actividad/somos-naturaleza-por-las-ramas-de-vitacura-la-naturaleza-como-la-clave-de-nuestro-bienestar/",
+   "n": "Cierre del ciclo de charlas y lanzamiento del libro «Por las ramas de la naturaleza en Vitacura». Previa inscripción; la web no indica precio.",
+   "v": "partial",
+   "src": [
+    "web:vitacura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "dbdaf18c06"
   },
   {
    "t": "Premiación del concurso literario Pedro de Oña",
@@ -2004,7 +2105,7 @@
    "l": "Arena Hipódromo, Av. Hipodromo Chile 1715, Independencia",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/franco-el-gorila-generacion-old-school?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -2068,6 +2169,27 @@
    "or": "muni"
   },
   {
+   "t": "«Bienvenido Amor», Musical Vecinal de La Florida",
+   "c": "La Florida",
+   "d": "2026-12-11",
+   "d2": "2026-12-13",
+   "h": "Por confirmar",
+   "l": "Teatro Municipal de La Florida",
+   "g": false,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Municipalidad de La Florida",
+   "u": "https://www.instagram.com/tmlaflorida/reel/DglsvhVNmkS/",
+   "n": "27 vecinos y la Orquesta de Cámara del Teatro, con música de la Nueva Ola. Últimas tres funciones; revisa hora y entradas en @tmlaflorida.",
+   "v": "partial",
+   "src": [
+    "ig:tmlaflorida"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "fb02713533"
+  },
+  {
    "t": "Alma de Barro: festival de cerámica",
    "c": "La Reina",
    "d": "2026-12-11",
@@ -2087,7 +2209,7 @@
    "c": "Las Condes",
    "d": "2026-12-11",
    "h": "20:00",
-   "l": "Anfiteatro del Centro Cultural Las Condes, Apoquindo 6570",
+   "l": "Anfiteatro del Centro Cultural Las Condes, Nuestra Señora del Rosario 30",
    "g": false,
    "k": "cul",
    "tp": "Concierto",
@@ -2152,6 +2274,26 @@
    "n": "Entrada liberada.",
    "or": "muni",
    "id": "83a8fe2a1c"
+  },
+  {
+   "t": "Horacio Salinas y Romilio Orellana, dúo de guitarras del Sur",
+   "c": "Maipú",
+   "d": "2026-12-11",
+   "h": "19:00",
+   "l": "Casa de la Cultura de Maipú, Rinconada 2000",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Maipú",
+   "u": "https://www.instagram.com/maipu_cultura/p/DgpYPuIkWUU/",
+   "n": "La cartelera no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:maipu_cultura"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "cb165f4fde"
   },
   {
    "t": "Meli Christmas: presentación de talleres",
@@ -2358,7 +2500,7 @@
    "l": "Freedom, Recoleta 345, Recoleta",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/joey-jay-live-freedom-dic-2026?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -2702,6 +2844,46 @@
    "id": "4af4305f20"
   },
   {
+   "t": "Aliwen Cuentacuentos en la Biblioteca",
+   "c": "Independencia",
+   "d": "2026-12-12",
+   "h": "12:00",
+   "l": "Biblioteca Pública de Independencia, Profesor Zañartu 1185",
+   "g": false,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Cultura Independencia",
+   "u": "https://www.instagram.com/culturaindepe/p/Dgf_tVAuR2h/",
+   "n": "También el sábado 19 de diciembre a las 12:00. La publicación no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:culturaindepe"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "5ce33a4c8f"
+  },
+  {
+   "t": "«El libro de arte», teatro de títeres de la Compañía Teatro Esqueleto",
+   "c": "Independencia",
+   "d": "2026-12-12",
+   "h": "17:00",
+   "l": "Biblioteca Pública de Independencia, Profesor Zañartu 1185",
+   "g": false,
+   "k": "fam",
+   "tp": "Teatro",
+   "o": "Cultura Independencia",
+   "u": "https://www.instagram.com/culturaindepe/reel/DgpvzWbO-nQ/",
+   "n": "Ingreso por orden de llegada, según capacidad. La publicación no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:culturaindepe"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "e6809db19a"
+  },
+  {
    "t": "Corrida Navideña 2026 de La Cisterna",
    "c": "La Cisterna",
    "d": "2026-12-12",
@@ -2736,6 +2918,26 @@
    "or": "muni"
   },
   {
+   "t": "«Historias que nos reúnen»: lectura y kamishibai",
+   "c": "La Reina",
+   "d": "2026-12-12",
+   "h": "15:30",
+   "l": "Biblioteca Pública de La Reina, Av. Alcalde Fernando Castillo Velasco 8580",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Biblioteca Pública de La Reina y Editorial LeoLeo",
+   "u": "https://www.instagram.com/culturalareina/p/DgoBu_glDpo/",
+   "n": "Con Cecilia Acuña, a partir de «El viaje de Octavio». Entrada liberada, sin inscripción previa.",
+   "v": "verified",
+   "src": [
+    "ig:culturalareina"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "deb1dbe4c3"
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Las Condes",
    "d": "2026-12-12",
@@ -2756,7 +2958,7 @@
    "d": "2026-12-12",
    "d2": "2026-12-20",
    "h": "Horario del Centro Cultural",
-   "l": "Centro Cultural Las Condes, Apoquindo 6570",
+   "l": "Centro Cultural Las Condes, Nuestra Señora del Rosario 30",
    "g": false,
    "k": "cul",
    "tp": "Exposición",
@@ -2868,6 +3070,26 @@
    "n": "Entrada liberada.",
    "id": "60b6973031",
    "or": "muni"
+  },
+  {
+   "t": "Concierto de la Orquesta Ciudadana de Santiago",
+   "c": "Maipú",
+   "d": "2026-12-12",
+   "h": "12:00",
+   "l": "Auditorio Municipal de Maipú, Alberto Llona 1899",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Maipú",
+   "u": "https://www.instagram.com/maipu_cultura/p/DgpYPuIkWUU/",
+   "n": "Inscripciones en maipuencomun.cl. La cartelera no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:maipu_cultura"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "16b2634dd3"
   },
   {
    "t": "Parque de Juegos de Navidad",
@@ -3377,15 +3599,36 @@
    "c": "Vitacura",
    "d": "2026-12-12",
    "h": "10:00–20:00",
-   "l": "Parque Bicentenario",
+   "l": "Parque Bicentenario de Vitacura",
    "g": false,
    "k": "out",
    "o": "Municipalidad de Vitacura",
    "u": "https://vitacura.cl/actividades",
-   "n": "Entradas pagadas; descuento con Tarjeta Mi Vita.",
+   "n": "Más de 25 disciplinas, clases y exhibiciones. Entradas en TicketPlus: general $8.990; $6.293 con Tarjeta Mi Vita. Gratis para menores de 12 años vecinos.",
    "tp": "Concierto",
    "id": "0b50ae1aa5",
-   "or": "muni"
+   "or": "muni",
+   "d2": "2026-12-13"
+  },
+  {
+   "t": "Creando Navidad en familia: adornos navideños",
+   "c": "Vitacura",
+   "d": "2026-12-12",
+   "h": "10:00–11:00",
+   "l": "Casa del Encuentro, Eduardo Marquina 3942",
+   "g": false,
+   "k": "fam",
+   "tp": "Taller",
+   "o": "Municipalidad de Vitacura",
+   "u": "https://vitacura.cl/actividad/creando-navidad-en-familia/",
+   "n": "Jornada de arteterapia y creatividad. Previa inscripción; la web no indica precio.",
+   "v": "partial",
+   "src": [
+    "web:vitacura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "7be15ae8d0"
   },
   {
    "t": "Cuentacuentos: «Lita y la llave esponjosa»",
@@ -3400,6 +3643,26 @@
    "tp": "Actividad infantil",
    "id": "6d65415e6b",
    "or": "muni"
+  },
+  {
+   "t": "Coro Comunitario Chirihue",
+   "c": "Ñuñoa",
+   "d": "2026-12-12",
+   "h": "19:00",
+   "l": "Casa de la Cultura de Ñuñoa, Av. Irarrázaval 4055",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://www.instagram.com/culturanunoa/p/Dgp48NkDUL3/",
+   "n": "Temporada de Conciertos. Entrada liberada.",
+   "v": "verified",
+   "src": [
+    "ig:culturanunoa"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "aed8a1af78"
   },
   {
    "t": "Coro navideño Ciudadano CEINA",
@@ -4026,7 +4289,7 @@
    "l": "Sala Vitacura, Av. Bicentenario 3800",
    "g": true,
    "k": "cul",
-   "tp": "Charla",
+   "tp": "Actividad municipal",
    "o": "Corporación Cultural de Vitacura",
    "u": "https://vitacuracultura.cl/actividades/",
    "v": "verified",
@@ -4168,7 +4431,7 @@
    "l": "Teatro de Espacio Matta, Av. Santa Rosa 9014",
    "g": false,
    "k": "cul",
-   "tp": "Danza",
+   "tp": "Teatro",
    "o": "Universidad Academia de Humanismo Cristiano en Espacio Matta",
    "u": "https://www.espaciomatta.cl/web/category/cartelera/",
    "n": "Estudiantes de Interpretación en Danza. La cartelera no indica precio.",
@@ -4345,7 +4608,7 @@
    "l": "Epicentro, Huerfanos 786, Santiago Centro",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/ellende-thyrfing-2026-chile-epicentro-dic-2026?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -4418,7 +4681,7 @@
    "l": "Biblioteca de Vitacura, Av. San Josemaría Escrivá de Balaguer 6420",
    "g": true,
    "k": "cul",
-   "tp": "Lanzamiento o encuentro literario",
+   "tp": "Actividad municipal",
    "o": "Corporación Cultural de Vitacura",
    "u": "https://vitacuracultura.cl/actividades/",
    "v": "verified",
@@ -4441,7 +4704,7 @@
    "tp": "Teatro",
    "o": "Corporación Cultural San Francisco de El Monte",
    "u": "https://www.instagram.com/p/Dgibsjehfbc/",
-   "n": "Ticket gratuito: retirar en la Corporación Cultural San Francisco de El Monte desde el miércoles 9 de diciembre.",
+   "n": "Ticket gratuito: retíralo desde el miércoles 9 de diciembre en la Corporación Cultural San Francisco de El Monte.",
    "v": "verified",
    "id": "f98f3742c5",
    "or": "muni"
@@ -4870,7 +5133,7 @@
    "l": "Centro Cultural de Huechuraba, Av. Recoleta 5660",
    "g": true,
    "k": "cul",
-   "tp": "Danza",
+   "tp": "Teatro",
    "o": "Corporación Cultural de Huechuraba",
    "u": "https://corporaciondehuechuraba.cl/inscribete-aqui-para-los-cierre-de-talleres-culturales-de-la-corporacion-huechuraba/",
    "n": "Gratis con inscripción.",
@@ -4881,6 +5144,26 @@
    "chk": "2026-12-07",
    "or": "muni",
    "id": "9a497d22ce"
+  },
+  {
+   "t": "Villancicos del Taller de Coro de la Biblioteca",
+   "c": "Independencia",
+   "d": "2026-12-19",
+   "h": "18:00",
+   "l": "Espacio Crepusculario, Biblioteca Pública de Independencia, Profesor Zañartu 1185",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Cultura Independencia",
+   "u": "https://www.instagram.com/culturaindepe/p/DgcxNXDxcLZ/",
+   "n": "La publicación no indica precio.",
+   "v": "partial",
+   "src": [
+    "ig:culturaindepe"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "cbfdbf1a7d"
   },
   {
    "t": "Concierto de Navidad en la Parroquia San Alberto Hurtado",
@@ -4901,6 +5184,26 @@
    "chk": "2026-12-07",
    "or": "muni",
    "id": "dce78a4688"
+  },
+  {
+   "t": "Feria de Vinilos de Maipú",
+   "c": "Maipú",
+   "d": "2026-12-19",
+   "h": "10:30–18:00",
+   "l": "Mercado Municipal de Maipú, Av. Primera Transversal 2100",
+   "g": false,
+   "k": "shop",
+   "tp": "Mercado o bazar",
+   "o": "Municipalidad de Maipú",
+   "u": "https://www.instagram.com/maipu_cultura/p/DgpYPuIkWUU/",
+   "n": "La cartelera no indica si la entrada es libre.",
+   "v": "partial",
+   "src": [
+    "ig:maipu_cultura"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "5dd03950a6"
   },
   {
    "t": "Concierto de Guitarras en Navidad, conjunto Newen",
@@ -5384,7 +5687,7 @@
    "l": "Auditorio del Centro Cultural de Huechuraba, Av. Recoleta 5660",
    "g": true,
    "k": "cul",
-   "tp": "Danza",
+   "tp": "Teatro",
    "o": "Corporación Cultural de Huechuraba",
    "u": "https://corporaciondehuechuraba.cl/humor-teatro-danza-y-cine-conoce-la-cartelera-cultural-de-diciembre-en-huechuraba/",
    "n": "Gratis con inscripción previa.",
@@ -5454,7 +5757,7 @@
    "l": "Ramblas, Av. Manuel Montt 370, Providencia",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/en-sala-ramblas-morfina-suerte-de-ludopata?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -5492,7 +5795,7 @@
    "l": "Av. Bicentenario 4020",
    "g": true,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "Corporación Cultural de Vitacura",
    "u": "https://vitacuracultura.cl/actividades/",
    "v": "verified",
@@ -5519,6 +5822,26 @@
    "chk": "2026-12-06",
    "id": "5819b24ccd",
    "or": "muni"
+  },
+  {
+   "t": "Concierto navideño: Orquesta Municipal Latinoamericana y Coro Sinfónico USACH",
+   "c": "Estación Central",
+   "d": "2026-12-23",
+   "h": "19:30",
+   "l": "Parroquia Santa Cruz, Los Nogales, Pingüinos 4255",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Estación Central",
+   "u": "https://www.instagram.com/culturalestacioncentral/p/DgqIpR_vqgu/",
+   "n": "Actividad gratuita, sin inscripción previa.",
+   "v": "verified",
+   "src": [
+    "ig:culturalestacioncentral"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "c9ab52b2dc"
   },
   {
    "t": "Cine navideño: «Mi pobre angelito»",
@@ -5595,6 +5918,26 @@
    "chk": "2026-12-06",
    "id": "e9a32d8f3b",
    "or": "pub"
+  },
+  {
+   "t": "Villancicos y Misa de Navidad en el Centro Cívico",
+   "c": "Vitacura",
+   "d": "2026-12-24",
+   "h": "19:00 villancicos; 20:00 misa",
+   "l": "Atrio del Centro Cívico de Vitacura, Av. Bicentenario 3800",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Vitacura y parroquias Inmaculada Concepción y San Juan Apóstol",
+   "u": "https://vitacura.cl/actividad/villancicos-y-misa-de-navidad/",
+   "n": "Entrada liberada.",
+   "v": "verified",
+   "src": [
+    "web:vitacura.cl/actividades"
+   ],
+   "chk": "2026-12-07",
+   "or": "muni",
+   "id": "c0b8ec118e"
   },
   {
    "t": "After XMAS",
@@ -6059,7 +6402,7 @@
    "l": "Cúpula Parque O'Higgins, Fábrica 1503, Santiago Centro",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/hesse-kassel-cupula-ene-2027?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -6218,7 +6561,7 @@
    "l": "Piscina temperada Parque O'higgins, Parque O'Higgins, Santiago Centro",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/breath-float-enero-2027?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -6315,7 +6658,7 @@
    "l": "Freedom, Recoleta 345, Recoleta",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/karina-torres-en-chile?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -6353,7 +6696,7 @@
    "l": "Club Chocolate, Barrio Bellavista, Ernesto Pinto Lagarrigue 192, Barrio Bellavista, Recoleta",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/donavon-frankenreiter-club-chocolate-feb-2027?utm_medium=organic&utm_source=microformat",
    "v": "verified",
@@ -6391,7 +6734,7 @@
    "l": "Club Chocolate, Barrio Bellavista, Ernesto Pinto Lagarrigue 192, Barrio Bellavista, Recoleta",
    "g": false,
    "k": "cul",
-   "tp": "Espectáculo",
+   "tp": "Teatro",
    "o": "PuntoTicket",
    "u": "https://www.puntoticket.com/evento/cannons-2026?utm_medium=organic&utm_source=microformat",
    "v": "verified",
