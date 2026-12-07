@@ -6635,6 +6635,21 @@
    "enabled": true,
    "freq_hours": 6,
    "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias de Alhué - Actualidad Municipal y Comunal') y menciona la comuna."
+  },
+  {
+   "source_id": "web:mpudahuel.cl/actividades",
+   "name": "Actividades de Pudahuel (mpudahuel.cl/actividades)",
+   "comuna": "Pudahuel",
+   "province": "Santiago",
+   "category": "municipalidad",
+   "type": "web",
+   "url": "https://www.mpudahuel.cl/actividades/",
+   "official_status": "verified",
+   "verification_url": "https://www.mpudahuel.cl/actividades/",
+   "access_method": "web_scrape_llm",
+   "enabled": true,
+   "freq_hours": 6,
+   "notes": "Descubierta el 2026-12-07 en el menú ACTIVIDADES de la web municipal. La página se arma con JavaScript: leer con navegador."
   }
  ],
  "priority_topics": [
