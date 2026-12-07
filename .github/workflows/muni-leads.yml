@@ -1,0 +1,34 @@
+name: Pistas municipales
+
+# Revisa las webs de las 52 municipalidades y sus corporaciones 3 veces al día
+# (aprox. 08:30, 13:30 y 19:30 de Santiago) y guarda las publicaciones que anuncian
+# actividades en data/muni-leads.json para la revisión diaria.
+on:
+  schedule:
+    - cron: "33 11,16,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-agenda
+  cancel-in-progress: false
+
+jobs:
+  pistas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/muni_leads.py
+      - run: |
+          git config user.name "agenda-bot"
+          git config user.email "agenda-bot@users.noreply.github.com"
+          git add data/muni-leads.json data/muni-probe.json data/audit-comunas.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Pistas municipales $(TZ=America/Santiago date +'%d-%m-%Y %H:%M')"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 7; done

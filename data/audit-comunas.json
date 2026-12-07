@@ -1,0 +1,1283 @@
+{
+ "generado": "2026-12-07",
+ "comunas": {
+  "Santiago": {
+   "fuentes_identificadas": 43,
+   "web": 40,
+   "instagram": 3,
+   "fuentes_verificadas": 38,
+   "fuentes_web_activas": 30,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 85,
+   "actividades_municipales": 15,
+   "actividades_gratuitas": 43,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.tnch.uchile.cl/",
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+    },
+    {
+     "url": "https://www.teatrocamilohenriquez.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.viajeinmovil.cl/",
+     "error": "HTTP 522"
+    },
+    {
+     "url": "https://www.mavi.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://centroartealameda.cl/",
+     "error": "HTTP 403"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munistgo/",
+    "https://www.instagram.com/stgoculturapatrimonio/",
+    "https://www.instagram.com/stgomuseos/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.santiagocultura.cl/",
+    "https://municipal.cl/calendario/",
+    "https://teatroictus.cl/",
+    "https://teatrodelpuente.cl/",
+    "https://gam.cl/es/calendario/",
+    "https://www.tnch.uchile.cl/"
+   ],
+   "cubierta": true
+  },
+  "Providencia": {
+   "fuentes_identificadas": 24,
+   "web": 20,
+   "instagram": 4,
+   "fuentes_verificadas": 21,
+   "fuentes_web_activas": 11,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 67,
+   "actividades_municipales": 47,
+   "actividades_gratuitas": 40,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.parquemet.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.teatro-nescafe-delasartes.cl/",
+     "error": "HTTP 403"
+    },
+    {
+     "url": "https://www.lacupula.cl/",
+     "error": "HTTP 403"
+    },
+    {
+     "url": "https://www.costaneracenter.cl/",
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+    },
+    {
+     "url": "https://www.culturaprovidencia.cl/",
+     "error": "HTTP 403"
+    },
+    {
+     "url": "https://www.goethe.de/ins/cl/es/ver.cfm",
+     "error": "HTTP 403"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muniprovi/",
+    "https://www.instagram.com/didecoprovi/",
+    "https://www.instagram.com/culturaprovidencia/",
+    "https://www.instagram.com/deportesprovi/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.parquemet.cl/",
+    "https://teatrofinisterrae.cl/",
+    "https://www.teatro-nescafe-delasartes.cl/",
+    "https://www.teatrolamemoria.cl/",
+    "https://www.teatrouchile.cl/",
+    "https://www.lacupula.cl/"
+   ],
+   "cubierta": true
+  },
+  "Ñuñoa": {
+   "fuentes_identificadas": 6,
+   "web": 3,
+   "instagram": 3,
+   "fuentes_verificadas": 6,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 25,
+   "actividades_municipales": 17,
+   "actividades_gratuitas": 17,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muninunoa/",
+    "https://www.instagram.com/culturanunoa/",
+    "https://www.instagram.com/nunoadeportes/"
+   ],
+   "fuentes_alternativas": [
+    "https://teatrouc.uc.cl/",
+    "https://www.clubdejazz.cl/"
+   ],
+   "cubierta": true
+  },
+  "Las Condes": {
+   "fuentes_identificadas": 12,
+   "web": 10,
+   "instagram": 2,
+   "fuentes_verificadas": 11,
+   "fuentes_web_activas": 7,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 15,
+   "actividades_municipales": 3,
+   "actividades_gratuitas": 5,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.culturallascondes.cl/",
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+    },
+    {
+     "url": "https://www.altolascondes.cl/",
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munilascondes/",
+    "https://www.instagram.com/culturallascondes/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.tmlascondes.cl/",
+    "https://www.mut.cl/",
+    "https://www.parquearauco.cl/",
+    "https://www.apumanque.cl/",
+    "https://www.altolascondes.cl/",
+    "https://santiago.kidzania.com/"
+   ],
+   "cubierta": true
+  },
+  "Vitacura": {
+   "fuentes_identificadas": 9,
+   "web": 6,
+   "instagram": 3,
+   "fuentes_verificadas": 6,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 6,
+   "actividades_municipales": 6,
+   "actividades_gratuitas": 5,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/vitacura_/",
+    "https://www.instagram.com/vitacuracultura/",
+    "https://www.instagram.com/deportesvitacura/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.teatroc.cl/",
+    "https://www.museodelamoda.cl/",
+    "https://www.galeriapatriciaready.com/",
+    "https://vitacuracultura.cl/actividades/"
+   ],
+   "cubierta": true
+  },
+  "La Reina": {
+   "fuentes_identificadas": 8,
+   "web": 5,
+   "instagram": 3,
+   "fuentes_verificadas": 6,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 4,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 2,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munilareina/",
+    "https://www.instagram.com/culturalareina/",
+    "https://www.instagram.com/deporteslareina/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.parquesanalbertohurtado.cl/",
+    "https://culturalareina.cl/actividades/",
+    "https://culturalareina.cl/talleres/"
+   ],
+   "cubierta": true
+  },
+  "Lo Barnechea": {
+   "fuentes_identificadas": 5,
+   "web": 2,
+   "instagram": 3,
+   "fuentes_verificadas": 5,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 17,
+   "actividades_municipales": 8,
+   "actividades_gratuitas": 7,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/mlobarnechea/",
+    "https://www.instagram.com/corporacionculturallb/",
+    "https://www.instagram.com/deporteslobarnechea/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.teatrozoco.cl/"
+   ],
+   "cubierta": true
+  },
+  "Peñalolén": {
+   "fuentes_identificadas": 8,
+   "web": 6,
+   "instagram": 2,
+   "fuentes_verificadas": 6,
+   "fuentes_web_activas": 5,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 4,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 4,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/penalolen/",
+    "https://www.instagram.com/cultura_chimkowe/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.teatrocamino.cl/",
+    "https://www.chimkowe.cl/",
+    "https://www.cousinomacul.com/",
+    "https://www.aquitania.cl/"
+   ],
+   "cubierta": true
+  },
+  "La Florida": {
+   "fuentes_identificadas": 7,
+   "web": 4,
+   "instagram": 3,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 6,
+   "actividades_municipales": 6,
+   "actividades_gratuitas": 4,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.laflorida.cl",
+     "error": "URLError: <urlopen error timed out>"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munilaflorida_/",
+    "https://www.instagram.com/culturalaflorida/",
+    "https://www.instagram.com/deporteslaflorida/"
+   ],
+   "fuentes_alternativas": [
+    "https://culturalaflorida.cl/",
+    "https://www.teatrolaflorida.cl/",
+    "https://linktr.ee/culturaenlaflorida"
+   ],
+   "cubierta": false
+  },
+  "Macul": {
+   "fuentes_identificadas": 5,
+   "web": 4,
+   "instagram": 1,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_macul/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.santacarolina.cl/"
+   ],
+   "cubierta": true
+  },
+  "Maipú": {
+   "fuentes_identificadas": 5,
+   "web": 3,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 4,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 3,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_maipu/",
+    "https://www.instagram.com/maipu_cultura/"
+   ],
+   "fuentes_alternativas": [
+    "https://teatromaipu.cl/"
+   ],
+   "cubierta": true
+  },
+  "Cerrillos": {
+   "fuentes_identificadas": 4,
+   "web": 2,
+   "instagram": 2,
+   "fuentes_verificadas": 2,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_cerrillos/",
+    "https://www.instagram.com/deportes_cerrillos/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.museoaeronautico.gob.cl/"
+   ],
+   "cubierta": false
+  },
+  "Estación Central": {
+   "fuentes_identificadas": 9,
+   "web": 6,
+   "instagram": 3,
+   "fuentes_verificadas": 8,
+   "fuentes_web_activas": 5,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 6,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 3,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muniecentral/",
+    "https://www.instagram.com/culturalestacioncentral/",
+    "https://www.instagram.com/estaciondeportes/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.m100.cl/",
+    "https://www.artequin.cl/",
+    "https://www.planetariochile.cl/",
+    "https://www.usach.cl/agenda"
+   ],
+   "cubierta": true
+  },
+  "Pudahuel": {
+   "fuentes_identificadas": 6,
+   "web": 3,
+   "instagram": 3,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/mpudahuel/",
+    "https://www.instagram.com/pudahuelcultura/",
+    "https://www.instagram.com/deportespudahuel/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": false
+  },
+  "Cerro Navia": {
+   "fuentes_identificadas": 8,
+   "web": 4,
+   "instagram": 4,
+   "fuentes_verificadas": 5,
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.cerronavia.cl",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://corporacion.cerronavia.cl/redes-sociales/",
+     "error": "URLError: <urlopen error timed out>"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/cerronaviacl/",
+    "https://www.instagram.com/cultura.cerronavia/",
+    "https://www.instagram.com/deportes.cerronavia/",
+    "https://www.instagram.com/ludoteca.cerronavia/"
+   ],
+   "fuentes_alternativas": [
+    "https://corporacion.cerronavia.cl/redes-sociales/",
+    "https://cerrofem.cerronavia.cl/"
+   ],
+   "cubierta": false
+  },
+  "Lo Prado": {
+   "fuentes_identificadas": 5,
+   "web": 2,
+   "instagram": 3,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.loprado.cl",
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muniloprado/",
+    "https://www.instagram.com/fccloprado/",
+    "https://www.instagram.com/deportesloprado_oficial/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": false
+  },
+  "Quinta Normal": {
+   "fuentes_identificadas": 4,
+   "web": 2,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 3,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 3,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muniquintanormal/",
+    "https://www.instagram.com/quintanormaldeportes/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": true
+  },
+  "Recoleta": {
+   "fuentes_identificadas": 6,
+   "web": 4,
+   "instagram": 2,
+   "fuentes_verificadas": 5,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 29,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.recoleta.cl",
+     "error": "HTTP 403"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/municipalidadrecoleta/",
+    "https://www.instagram.com/culturarecoleta/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.teatrosidarte.cl/",
+    "https://clubchocolate.cl/",
+    "https://sites.google.com/recoleta.cl/escuelabiertarecoleta/p%C3%A1gina-principal"
+   ],
+   "cubierta": true
+  },
+  "Independencia": {
+   "fuentes_identificadas": 6,
+   "web": 3,
+   "instagram": 3,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 6,
+   "actividades_municipales": 3,
+   "actividades_gratuitas": 2,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_independencia/",
+    "https://www.instagram.com/culturaindepe/",
+    "https://www.instagram.com/biblioindepe/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio/"
+   ],
+   "cubierta": true
+  },
+  "Conchalí": {
+   "fuentes_identificadas": 4,
+   "web": 2,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/municipalidadconchali/",
+    "https://www.instagram.com/conchalienmovimiento/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": false
+  },
+  "Huechuraba": {
+   "fuentes_identificadas": 7,
+   "web": 6,
+   "instagram": 1,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 5,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munihuechuraba/"
+   ],
+   "fuentes_alternativas": [
+    "https://corporaciondehuechuraba.cl/cultura/",
+    "https://www.espacioriesco.cl/",
+    "https://corporaciondehuechuraba.cl/category/cultura/"
+   ],
+   "cubierta": true
+  },
+  "Quilicura": {
+   "fuentes_identificadas": 4,
+   "web": 2,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 3,
+   "actividades_municipales": 3,
+   "actividades_gratuitas": 3,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.quilicura.cl",
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muniquilicura/",
+    "https://www.instagram.com/corpo_quilicura/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": false
+  },
+  "Renca": {
+   "fuentes_identificadas": 5,
+   "web": 3,
+   "instagram": 2,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 6,
+   "actividades_municipales": 6,
+   "actividades_gratuitas": 3,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_renca/",
+    "https://www.instagram.com/culturarenca/"
+   ],
+   "fuentes_alternativas": [
+    "https://renca.cl/cultura/"
+   ],
+   "cubierta": true
+  },
+  "San Miguel": {
+   "fuentes_identificadas": 3,
+   "web": 2,
+   "instagram": 1,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 2,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/sanmiguel_cl/"
+   ],
+   "fuentes_alternativas": [
+    "https://cmsm.cl/direccion-cultura/"
+   ],
+   "cubierta": true
+  },
+  "San Joaquín": {
+   "fuentes_identificadas": 6,
+   "web": 4,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 3,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 2,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.sanjoaquin.cl",
+     "error": "HTTP 403"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munisanjoaquin/",
+    "https://www.instagram.com/culturasanjoaquin/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.teatrosanjoaquin.cl/",
+    "https://culturasanjoaquin.cl/",
+    "https://culturasanjoaquin.cl/teatro-municipal/"
+   ],
+   "cubierta": false
+  },
+  "Pedro Aguirre Cerda": {
+   "fuentes_identificadas": 3,
+   "web": 2,
+   "instagram": 1,
+   "fuentes_verificadas": 2,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/pacmunicipio/"
+   ],
+   "fuentes_alternativas": [
+    "https://munipedroaguirrecerda.gob.cl/cultura/"
+   ],
+   "cubierta": false
+  },
+  "Lo Espejo": {
+   "fuentes_identificadas": 5,
+   "web": 3,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muniloespejo/",
+    "https://www.instagram.com/culturaloespejo/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.loespejo.cl/talleres-cultura/"
+   ],
+   "cubierta": true
+  },
+  "La Cisterna": {
+   "fuentes_identificadas": 7,
+   "web": 4,
+   "instagram": 3,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni.lacisterna/",
+    "https://www.instagram.com/culturaenlacisterna/",
+    "https://www.instagram.com/deportes_cisterna/"
+   ],
+   "fuentes_alternativas": [
+    "https://cisterna.cl/paginas/oficina-de-deportes",
+    "https://www.cisterna.cl/paginas/casa-de-la-cultura-victor-jara"
+   ],
+   "cubierta": false
+  },
+  "San Ramón": {
+   "fuentes_identificadas": 4,
+   "web": 2,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/municipalidadsanramon/",
+    "https://www.instagram.com/deportessanramon/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": true
+  },
+  "La Granja": {
+   "fuentes_identificadas": 6,
+   "web": 5,
+   "instagram": 1,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.municipalidadlagranja.cl/",
+     "error": "HTTP 403"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_lagranja/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.espaciomatta.cl/",
+    "https://mim.cl/",
+    "https://www.espaciomatta.cl/web/category/cartelera/",
+    "https://www.espaciomatta.cl/web/category/noticias/"
+   ],
+   "cubierta": false
+  },
+  "La Pintana": {
+   "fuentes_identificadas": 5,
+   "web": 3,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 2,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munilapintana/",
+    "https://www.instagram.com/culturalapintana/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.culturapintana.cl/"
+   ],
+   "cubierta": true
+  },
+  "El Bosque": {
+   "fuentes_identificadas": 4,
+   "web": 3,
+   "instagram": 1,
+   "fuentes_verificadas": 2,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munielbosque/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": true
+  },
+  "Puente Alto": {
+   "fuentes_identificadas": 6,
+   "web": 4,
+   "instagram": 2,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 5,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 3,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/mpuentealto/",
+    "https://www.instagram.com/cultura_puentealto/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.culturapuentealto.cl/"
+   ],
+   "cubierta": true
+  },
+  "Pirque": {
+   "fuentes_identificadas": 6,
+   "web": 5,
+   "instagram": 1,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://conchaytoro.com/turismo/",
+     "error": "HTTP 404"
+    },
+    {
+     "url": "https://www.harasdepirque.com/",
+     "error": "URLError: <urlopen error timed out>"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munipirque/"
+   ],
+   "fuentes_alternativas": [
+    "https://conchaytoro.com/turismo/",
+    "https://www.harasdepirque.com/"
+   ],
+   "cubierta": true
+  },
+  "San José de Maipo": {
+   "fuentes_identificadas": 3,
+   "web": 2,
+   "instagram": 1,
+   "fuentes_verificadas": 2,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munisanjosedemaipo/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": true
+  },
+  "Colina": {
+   "fuentes_identificadas": 4,
+   "web": 3,
+   "instagram": 1,
+   "fuentes_verificadas": 2,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 4,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/colinacultura/"
+   ],
+   "fuentes_alternativas": [
+    "https://colinacultura.cl/",
+    "https://colinacultura.cl/category/agenda/"
+   ],
+   "cubierta": true
+  },
+  "Lampa": {
+   "fuentes_identificadas": 7,
+   "web": 4,
+   "instagram": 3,
+   "fuentes_verificadas": 6,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_lampa/",
+    "https://www.instagram.com/cultura_lampa/",
+    "https://www.instagram.com/deportelampa/"
+   ],
+   "fuentes_alternativas": [
+    "https://culturalampa.cl/",
+    "https://www.deportelampa.cl/"
+   ],
+   "cubierta": true
+  },
+  "Tiltil": {
+   "fuentes_identificadas": 2,
+   "web": 1,
+   "instagram": 1,
+   "fuentes_verificadas": 1,
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 4,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/centroculturaltiltil/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": false
+  },
+  "San Bernardo": {
+   "fuentes_identificadas": 4,
+   "web": 2,
+   "instagram": 2,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.sanbernardo.cl",
+     "error": "HTTP 403"
+    },
+    {
+     "url": "https://www.sanbernardo.cl/cultura-y-turismo/",
+     "error": "HTTP 403"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/sanbernardocl/",
+    "https://www.instagram.com/culturasanbernardo/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.sanbernardo.cl/cultura-y-turismo/"
+   ],
+   "cubierta": false
+  },
+  "Buin": {
+   "fuentes_identificadas": 10,
+   "web": 8,
+   "instagram": 2,
+   "fuentes_verificadas": 7,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 2,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.buin.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://dideco.buin.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.santarita.com/turismo/",
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munibuin2028/",
+    "https://www.instagram.com/deportebuin/"
+   ],
+   "fuentes_alternativas": [
+    "https://dideco.buin.cl/",
+    "https://www.centroculturalmaipo.cl/",
+    "https://www.arteyculturabuin.cl/",
+    "https://www.buinzoo.cl/",
+    "https://www.santarita.com/turismo/",
+    "https://www.carmen.com/"
+   ],
+   "cubierta": true
+  },
+  "Paine": {
+   "fuentes_identificadas": 4,
+   "web": 3,
+   "instagram": 1,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 2,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 2,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/centroculturalpaine/"
+   ],
+   "fuentes_alternativas": [
+    "https://centroculturaldepaine.cl/",
+    "https://www.perezcruz.com/"
+   ],
+   "cubierta": true
+  },
+  "Calera de Tango": {
+   "fuentes_identificadas": 5,
+   "web": 4,
+   "instagram": 1,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/municdt/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.caleradetango.cl/oficina-de-deportes"
+   ],
+   "cubierta": false
+  },
+  "Talagante": {
+   "fuentes_identificadas": 4,
+   "web": 3,
+   "instagram": 1,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 2,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/culturatalagante/"
+   ],
+   "fuentes_alternativas": [
+    "https://culturatalagante.cl/cartelera/",
+    "https://www.undurraga.cl/"
+   ],
+   "cubierta": true
+  },
+  "Peñaflor": {
+   "fuentes_identificadas": 8,
+   "web": 4,
+   "instagram": 4,
+   "fuentes_verificadas": 7,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/munipenaflor/",
+    "https://www.instagram.com/espacio_penaflor/",
+    "https://www.instagram.com/corpodeportes.penaflor/",
+    "https://www.instagram.com/parquetrapichepenaflor/"
+   ],
+   "fuentes_alternativas": [
+    "https://penaflor.cl/espacio-penaflor/",
+    "https://corporaciondeportes.penaflor.cl/"
+   ],
+   "cubierta": true
+  },
+  "Padre Hurtado": {
+   "fuentes_identificadas": 7,
+   "web": 5,
+   "instagram": 2,
+   "fuentes_verificadas": 5,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 1,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 1,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_mph/",
+    "https://www.instagram.com/deportesmph/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.odfjellvineyards.cl/"
+   ],
+   "cubierta": true
+  },
+  "El Monte": {
+   "fuentes_identificadas": 5,
+   "web": 2,
+   "instagram": 3,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 2,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 2,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_elmonte/",
+    "https://www.instagram.com/culturasenderos/",
+    "https://www.instagram.com/teatrocarreraelmonte/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": true
+  },
+  "Isla de Maipo": {
+   "fuentes_identificadas": 5,
+   "web": 4,
+   "instagram": 1,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://www.tarapaca.cl/",
+     "error": "HTTP 429"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni.islademaipo/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.demartino.cl/",
+    "https://www.tarapaca.cl/"
+   ],
+   "cubierta": false
+  },
+  "Melipilla": {
+   "fuentes_identificadas": 5,
+   "web": 3,
+   "instagram": 2,
+   "fuentes_verificadas": 2,
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 5,
+   "actividades_municipales": 5,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [
+    {
+     "url": "https://melipilla.cl/cultura/",
+     "error": "HTTP 403"
+    }
+   ],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/melipillacultura/",
+    "https://www.instagram.com/munimelipilladeportes/"
+   ],
+   "fuentes_alternativas": [
+    "https://melipilla.cl/cultura/"
+   ],
+   "cubierta": false
+  },
+  "Curacaví": {
+   "fuentes_identificadas": 5,
+   "web": 4,
+   "instagram": 1,
+   "fuentes_verificadas": 2,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/municuracavi/"
+   ],
+   "fuentes_alternativas": [
+    "https://municipalidadcuracavi.cl/deporte-cultura-y-tiempo-libre/"
+   ],
+   "cubierta": false
+  },
+  "María Pinto": {
+   "fuentes_identificadas": 2,
+   "web": 1,
+   "instagram": 1,
+   "fuentes_verificadas": 1,
+   "fuentes_web_activas": 1,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_mariapinto/"
+   ],
+   "fuentes_alternativas": [],
+   "cubierta": false
+  },
+  "San Pedro": {
+   "fuentes_identificadas": 4,
+   "web": 3,
+   "instagram": 1,
+   "fuentes_verificadas": 4,
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/sanpedromuni/"
+   ],
+   "fuentes_alternativas": [
+    "https://www.munisanpedro.cl/cultura/",
+    "https://www.munisanpedro.cl/turismo/"
+   ],
+   "cubierta": false
+  },
+  "Alhué": {
+   "fuentes_identificadas": 4,
+   "web": 3,
+   "instagram": 1,
+   "fuentes_verificadas": 3,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-07",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 0,
+   "errores_extraccion": [],
+   "fuentes_restringidas": [
+    "https://www.instagram.com/muni_alhue/"
+   ],
+   "fuentes_alternativas": [
+    "https://municipalidadalhue.cl/portal/category/cultura/"
+   ],
+   "cubierta": false
+  }
+ },
+ "resumen": {
+  "comunas": 52,
+  "con_actividades": 40,
+  "con_fuente_web_activa": 44,
+  "sin_actividades": [
+   "Cerrillos",
+   "Pudahuel",
+   "Conchalí",
+   "Pedro Aguirre Cerda",
+   "La Cisterna",
+   "La Granja",
+   "Calera de Tango",
+   "Isla de Maipo",
+   "Curacaví",
+   "María Pinto",
+   "San Pedro",
+   "Alhué"
+  ]
+ }
+}
