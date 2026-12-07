@@ -353,5 +353,49 @@ def audit(reg, events, L, P, today):
                                 "sin_actividades": [c for c, v in out.items() if not v["actividades_futuras"]]}})
 
 
+
+
+def page_text(html):
+    m = re.search(r"<(article|main)\b.*?</\1>", html, re.S | re.I)
+    h = m.group(0) if m and len(m.group(0)) > 800 else html
+    h = re.sub(r"<(script|style|nav|header|footer|noscript|svg)\b.*?</\1>", " ", h, flags=re.S | re.I)
+    imgs = re.findall(r'<img[^>]+(?:alt)="([^"]{8,})"', h, re.I)
+    h = re.sub(r"<(br|p|div|li|h\d|tr)\b", "\n<", h, flags=re.I)
+    t = re.sub(r"<[^>]+>", " ", h)
+    import html as H
+    t = H.unescape(t)
+    t = "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in t.splitlines())
+    t = re.sub(r"\n{3,}", "\n\n", t)
+    return t.strip()[:9000] + ("\n[imágenes: " + " | ".join(imgs[:8]) + "]" if imgs else "")
+
+
+def dump(outdir, extra=None):
+    """Guarda el texto de cada pista nueva y de cada página de agenda (para la revisión con Claude)."""
+    os.makedirs(outdir, exist_ok=True)
+    L = UA.load(LEADS, {"leads": {}})
+    reg = UA.load(UA.SOURCES, {"sources": []})
+    todo = [(l["comuna"], l["link"], l["title"]) for l in L["leads"].values() if l["status"] == "new"]
+    todo += [(s["comuna"], s["url"], s["name"]) for s in reg["sources"] if s.get("type") == "web" and s.get("enabled")
+             and s.get("province") != "Región Metropolitana"]
+    for x in extra or []:
+        todo.append(x)
+
+    def one(i_x):
+        i, (com, url, title) = i_x
+        try:
+            code, final, ct, page = UA.fetch(url)
+            body = page_text(page)
+        except Exception as ex:
+            body = "ERROR " + (type(ex).__name__ + ": " + str(ex))[:200]
+        with open(os.path.join(outdir, f"{i:04d}.txt"), "w", encoding="utf-8") as f:
+            f.write(f"COMUNA: {com}\nURL: {url}\nTITULO: {title}\n\n{body}\n")
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        list(ex.map(one, enumerate(todo)))
+    print(f"{len(todo)} páginas guardadas en {outdir}")
+
+
 if __name__ == "__main__":
-    run(offline="--offline" in sys.argv)
+    if "--dump" in sys.argv:
+        dump(sys.argv[sys.argv.index("--dump") + 1])
+    else:
+        run(offline="--offline" in sys.argv)

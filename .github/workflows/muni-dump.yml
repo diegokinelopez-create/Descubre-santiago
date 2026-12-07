@@ -1,0 +1,19 @@
+name: Textos de pistas municipales
+# Descarga el texto de las pistas nuevas y de las páginas municipales para revisarlas
+# (se guarda como artefacto del workflow por 3 días; no se publica en la web).
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/muni_leads.py --dump textos
+      - uses: actions/upload-artifact@v4
+        with: { name: textos, path: textos, retention-days: 3 }
