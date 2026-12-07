@@ -6,12 +6,12 @@
    "web": 40,
    "instagram": 3,
    "fuentes_verificadas": 38,
-   "fuentes_web_activas": 30,
+   "fuentes_web_activas": 32,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 85,
    "actividades_municipales": 15,
    "actividades_gratuitas": 43,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 12,
    "errores_extraccion": [
     {
      "url": "https://www.tnch.uchile.cl/",
@@ -54,12 +54,12 @@
    "web": 20,
    "instagram": 4,
    "fuentes_verificadas": 21,
-   "fuentes_web_activas": 11,
+   "fuentes_web_activas": 13,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 67,
    "actividades_municipales": 47,
    "actividades_gratuitas": 40,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 16,
    "errores_extraccion": [
     {
      "url": "https://www.parquemet.cl/",
@@ -130,16 +130,16 @@
    "web": 10,
    "instagram": 2,
    "fuentes_verificadas": 11,
-   "fuentes_web_activas": 7,
+   "fuentes_web_activas": 8,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 15,
    "actividades_municipales": 3,
    "actividades_gratuitas": 5,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [
     {
      "url": "https://www.culturallascondes.cl/",
-     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
      "url": "https://www.altolascondes.cl/",
@@ -165,12 +165,12 @@
    "web": 6,
    "instagram": 3,
    "fuentes_verificadas": 6,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 6,
    "actividades_municipales": 6,
    "actividades_gratuitas": 5,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 9,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/vitacura_/",
@@ -190,7 +190,7 @@
    "web": 5,
    "instagram": 3,
    "fuentes_verificadas": 6,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 5,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 4,
    "actividades_municipales": 4,
@@ -219,7 +219,7 @@
    "actividades_futuras": 17,
    "actividades_municipales": 8,
    "actividades_gratuitas": 7,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/mlobarnechea/",
@@ -236,12 +236,12 @@
    "web": 6,
    "instagram": 2,
    "fuentes_verificadas": 6,
-   "fuentes_web_activas": 5,
+   "fuentes_web_activas": 6,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 4,
    "actividades_municipales": 4,
    "actividades_gratuitas": 4,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/penalolen/",
@@ -270,9 +270,22 @@
     {
      "url": "https://www.laflorida.cl",
      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://culturalaflorida.cl/",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+     "url": "https://www.teatrolaflorida.cl/",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+     "url": "https://linktr.ee/culturaenlaflorida",
+     "error": "bloqueado por robots.txt"
     }
    ],
    "fuentes_restringidas": [
+    "https://linktr.ee/culturaenlaflorida",
     "https://www.instagram.com/munilaflorida_/",
     "https://www.instagram.com/culturalaflorida/",
     "https://www.instagram.com/deporteslaflorida/"
@@ -289,12 +302,12 @@
    "web": 4,
    "instagram": 1,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 2,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 11,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_macul/"
@@ -309,7 +322,7 @@
    "web": 3,
    "instagram": 2,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 4,
    "actividades_municipales": 4,
@@ -317,6 +330,8 @@
    "pistas_por_verificar": 0,
    "errores_extraccion": [],
    "fuentes_restringidas": [
+    "https://www.municipalidadmaipu.cl",
+    "https://www.municipalidadmaipu.cl/noticias",
     "https://www.instagram.com/muni_maipu/",
     "https://www.instagram.com/maipu_cultura/"
    ],
@@ -351,12 +366,12 @@
    "web": 6,
    "instagram": 3,
    "fuentes_verificadas": 8,
-   "fuentes_web_activas": 5,
+   "fuentes_web_activas": 6,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 6,
    "actividades_municipales": 4,
    "actividades_gratuitas": 3,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muniecentral/",
@@ -376,7 +391,7 @@
    "web": 3,
    "instagram": 3,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
@@ -384,6 +399,9 @@
    "pistas_por_verificar": 0,
    "errores_extraccion": [],
    "fuentes_restringidas": [
+    "https://www.mpudahuel.cl/",
+    "https://www.mpudahuel.cl/noticias/",
+    "https://soypudahuel.mpudahuel.cl/",
     "https://www.instagram.com/mpudahuel/",
     "https://www.instagram.com/pudahuelcultura/",
     "https://www.instagram.com/deportespudahuel/"
@@ -410,6 +428,14 @@
     {
      "url": "https://corporacion.cerronavia.cl/redes-sociales/",
      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://corporacion.cerronavia.cl/eventos/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://cerrofem.cerronavia.cl/",
+     "error": "URLError: <urlopen error timed out>"
     }
    ],
    "fuentes_restringidas": [
@@ -429,16 +455,16 @@
    "web": 2,
    "instagram": 3,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 0,
+   "fuentes_web_activas": 1,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 5,
    "errores_extraccion": [
     {
      "url": "https://www.loprado.cl",
-     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lo"
     }
    ],
    "fuentes_restringidas": [
@@ -447,14 +473,14 @@
     "https://www.instagram.com/deportesloprado_oficial/"
    ],
    "fuentes_alternativas": [],
-   "cubierta": false
+   "cubierta": true
   },
   "Quinta Normal": {
    "fuentes_identificadas": 4,
    "web": 2,
    "instagram": 2,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 3,
    "actividades_municipales": 2,
@@ -462,6 +488,8 @@
    "pistas_por_verificar": 0,
    "errores_extraccion": [],
    "fuentes_restringidas": [
+    "https://www.quintanormal.cl",
+    "https://www.quintanormal.cl/noticias",
     "https://www.instagram.com/muniquintanormal/",
     "https://www.instagram.com/quintanormaldeportes/"
    ],
@@ -473,16 +501,16 @@
    "web": 4,
    "instagram": 2,
    "fuentes_verificadas": 5,
-   "fuentes_web_activas": 2,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 29,
    "actividades_municipales": 2,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [
     {
      "url": "https://www.recoleta.cl",
-     "error": "HTTP 403"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     }
    ],
    "fuentes_restringidas": [
@@ -501,12 +529,12 @@
    "web": 3,
    "instagram": 3,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 6,
    "actividades_municipales": 3,
    "actividades_gratuitas": 2,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 6,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_independencia/",
@@ -528,8 +556,13 @@
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
-   "errores_extraccion": [],
+   "pistas_por_verificar": 1,
+   "errores_extraccion": [
+    {
+     "url": "https://conchalienmovimiento.cl/",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/municipalidadconchali/",
     "https://www.instagram.com/conchalienmovimiento/"
@@ -542,12 +575,12 @@
    "web": 6,
    "instagram": 1,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 6,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 5,
    "actividades_municipales": 4,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 5,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munihuechuraba/"
@@ -573,7 +606,11 @@
    "errores_extraccion": [
     {
      "url": "https://www.quilicura.cl",
-     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+     "url": "https://ww2.muniquilicura.cl/",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     }
    ],
    "fuentes_restringidas": [
@@ -588,14 +625,15 @@
    "web": 3,
    "instagram": 2,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 2,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 6,
    "actividades_municipales": 6,
    "actividades_gratuitas": 3,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 5,
    "errores_extraccion": [],
    "fuentes_restringidas": [
+    "https://somosrenca.cl",
     "https://www.instagram.com/muni_renca/",
     "https://www.instagram.com/culturarenca/"
    ],
@@ -614,7 +652,7 @@
    "actividades_futuras": 2,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 6,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/sanmiguel_cl/"
@@ -629,7 +667,7 @@
    "web": 4,
    "instagram": 2,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 0,
+   "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 3,
    "actividades_municipales": 2,
@@ -638,7 +676,7 @@
    "errores_extraccion": [
     {
      "url": "https://www.sanjoaquin.cl",
-     "error": "HTTP 403"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     }
    ],
    "fuentes_restringidas": [
@@ -650,19 +688,19 @@
     "https://culturasanjoaquin.cl/",
     "https://culturasanjoaquin.cl/teatro-municipal/"
    ],
-   "cubierta": false
+   "cubierta": true
   },
   "Pedro Aguirre Cerda": {
    "fuentes_identificadas": 3,
    "web": 2,
    "instagram": 1,
    "fuentes_verificadas": 2,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 6,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/pacmunicipio/"
@@ -677,12 +715,12 @@
    "web": 3,
    "instagram": 2,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muniloespejo/",
@@ -698,12 +736,12 @@
    "web": 4,
    "instagram": 3,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 8,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni.lacisterna/",
@@ -721,12 +759,12 @@
    "web": 2,
    "instagram": 2,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/municipalidadsanramon/",
@@ -740,16 +778,16 @@
    "web": 5,
    "instagram": 1,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 2,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [
     {
      "url": "https://www.municipalidadlagranja.cl/",
-     "error": "HTTP 403"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     }
    ],
    "fuentes_restringidas": [
@@ -768,12 +806,12 @@
    "web": 3,
    "instagram": 2,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munilapintana/",
@@ -789,12 +827,12 @@
    "web": 3,
    "instagram": 1,
    "fuentes_verificadas": 2,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 9,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munielbosque/"
@@ -807,12 +845,12 @@
    "web": 4,
    "instagram": 2,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 2,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 5,
    "actividades_municipales": 4,
    "actividades_gratuitas": 3,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/mpuentealto/",
@@ -828,12 +866,12 @@
    "web": 5,
    "instagram": 1,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 7,
    "errores_extraccion": [
     {
      "url": "https://conchaytoro.com/turismo/",
@@ -858,12 +896,12 @@
    "web": 2,
    "instagram": 1,
    "fuentes_verificadas": 2,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 11,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munisanjosedemaipo/"
@@ -876,12 +914,12 @@
    "web": 3,
    "instagram": 1,
    "fuentes_verificadas": 2,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 4,
    "actividades_municipales": 4,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/colinacultura/"
@@ -897,14 +935,16 @@
    "web": 4,
    "instagram": 3,
    "fuentes_verificadas": 6,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
+    "https://culturalampa.cl/",
+    "https://www.deportelampa.cl/",
     "https://www.instagram.com/muni_lampa/",
     "https://www.instagram.com/cultura_lampa/",
     "https://www.instagram.com/deportelampa/"
@@ -920,18 +960,18 @@
    "web": 1,
    "instagram": 1,
    "fuentes_verificadas": 1,
-   "fuentes_web_activas": 0,
+   "fuentes_web_activas": 1,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 4,
    "actividades_municipales": 4,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/centroculturaltiltil/"
    ],
    "fuentes_alternativas": [],
-   "cubierta": false
+   "cubierta": true
   },
   "San Bernardo": {
    "fuentes_identificadas": 4,
@@ -947,11 +987,11 @@
    "errores_extraccion": [
     {
      "url": "https://www.sanbernardo.cl",
-     "error": "HTTP 403"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
      "url": "https://www.sanbernardo.cl/cultura-y-turismo/",
-     "error": "HTTP 403"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     }
    ],
    "fuentes_restringidas": [
@@ -973,7 +1013,7 @@
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [
     {
      "url": "https://www.buin.cl/",
@@ -986,6 +1026,10 @@
     {
      "url": "https://www.santarita.com/turismo/",
      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+    },
+    {
+     "url": "https://teatro.buin.cl/",
+     "error": "URLError: <urlopen error timed out>"
     }
    ],
    "fuentes_restringidas": [
@@ -1012,9 +1056,15 @@
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 2,
-   "pistas_por_verificar": 0,
-   "errores_extraccion": [],
+   "pistas_por_verificar": 11,
+   "errores_extraccion": [
+    {
+     "url": "https://www.paine.cl/sala-de-prensa/",
+     "error": "bloqueado por robots.txt"
+    }
+   ],
    "fuentes_restringidas": [
+    "https://www.paine.cl/sala-de-prensa/",
     "https://www.instagram.com/centroculturalpaine/"
    ],
    "fuentes_alternativas": [
@@ -1028,12 +1078,12 @@
    "web": 4,
    "instagram": 1,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/municdt/"
@@ -1048,12 +1098,12 @@
    "web": 3,
    "instagram": 1,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 2,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 14,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/culturatalagante/"
@@ -1069,12 +1119,12 @@
    "web": 4,
    "instagram": 4,
    "fuentes_verificadas": 7,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 10,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munipenaflor/",
@@ -1093,12 +1143,12 @@
    "web": 5,
    "instagram": 2,
    "fuentes_verificadas": 5,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 5,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 0,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 15,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_mph/",
@@ -1114,12 +1164,12 @@
    "web": 2,
    "instagram": 3,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 2,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 2,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_elmonte/",
@@ -1134,12 +1184,12 @@
    "web": 4,
    "instagram": 1,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 2,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 8,
    "errores_extraccion": [
     {
      "url": "https://www.tarapaca.cl/",
@@ -1169,7 +1219,15 @@
    "errores_extraccion": [
     {
      "url": "https://melipilla.cl/cultura/",
-     "error": "HTTP 403"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+     "url": "https://melipilla.cl/noticias/",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+     "url": "https://melipilla.cl/categorias/noticias/",
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     }
    ],
    "fuentes_restringidas": [
@@ -1186,7 +1244,7 @@
    "web": 4,
    "instagram": 1,
    "fuentes_verificadas": 2,
-   "fuentes_web_activas": 1,
+   "fuentes_web_activas": 4,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
@@ -1211,7 +1269,7 @@
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_mariapinto/"
@@ -1229,7 +1287,7 @@
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/sanpedromuni/"
@@ -1245,12 +1303,12 @@
    "web": 3,
    "instagram": 1,
    "fuentes_verificadas": 3,
-   "fuentes_web_activas": 2,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 8,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_alhue/"
@@ -1264,7 +1322,7 @@
  "resumen": {
   "comunas": 52,
   "con_actividades": 40,
-  "con_fuente_web_activa": 44,
+  "con_fuente_web_activa": 47,
   "sin_actividades": [
    "Cerrillos",
    "Pudahuel",
