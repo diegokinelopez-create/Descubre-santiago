@@ -1,0 +1,55 @@
+COMUNA: Paine
+URL: https://centroculturaldepaine.cl/index.php?pag=PAG0000011
+TITULO: Talleres de música
+
+Centro Cultural Paine
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+Talleres de música
+
+INSCRIPCIONES AQUI
+-->
+
+Canto
+
+<>Profesor: Bastián Riveros
+<>
+Edad: desde 9 años
+<>
+Día: Martes de 19:00 a 20:30 hrs.
+<>
+Valor: $25.000 mensual
+<>
+
+Guitarra acústica
+
+<>Profesor: Bastián Riveros
+<>
+Edad: desde 9 años
+<>
+Día: Miércoles de 19:00 a 20:00 hrs.
+<>
+Valor: $25.000 mensual
+<>
+
+Violín
+
+<>Profesora: Belén Araya Castillo
+<>
+Edad: de 7 a 18 años
+<>
+Viernes de 18:00 a 19:30 hrs.
+<>
+Valor: $27.000 mensual
+
+Piano
+
+<>Profesor: Nicolás Reyes
+<>
+Edad: desde 8 años
+<>
+Día: Jueves de 16:00 a 17:00 hrs.
+<>
+Valor: $27.000 mensual
+<>

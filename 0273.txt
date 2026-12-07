@@ -1,0 +1,5 @@
+COMUNA: Cerro Navia
+URL: https://corporacion.cerronavia.cl/redes-sociales/
+TITULO: Web cultural de Cerro Navia
+
+ERROR URLError: <urlopen error timed out>

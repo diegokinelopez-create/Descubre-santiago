@@ -1,0 +1,5 @@
+COMUNA: Talagante
+URL: https://culturatalagante.cl/cartelera/
+TITULO: Web cultural de Talagante
+
+ERROR URLError: <urlopen error timed out>

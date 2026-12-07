@@ -1,0 +1,7 @@
+COMUNA: Peñaflor
+URL: https://penaflor.cl/espacio-penaflor/
+TITULO: Web cultural de Peñaflor
+
+<>Espacio Peñaflor promueve una visión integradora de las artes y la cultura en beneficio de los habitantes de Peñaflor,
+
+invitando a participar a todos los actores de la comunidad a aprovechar esta instancia de encuentro, integración e inclusión.

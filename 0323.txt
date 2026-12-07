@@ -1,0 +1,5 @@
+COMUNA: Quilicura
+URL: https://ww2.muniquilicura.cl/
+TITULO: Web municipal de Quilicura (ww2.muniquilicura.cl)
+
+ERROR HTTPError: HTTP Error 403: Forbidden

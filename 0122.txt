@@ -1,0 +1,5 @@
+COMUNA: Talagante
+URL: https://culturatalagante.cl/sumate-a-la-jornada-de-participacion-pladeco/
+TITULO: Súmate a la Jornada de Participación PLADECO
+
+ERROR URLError: <urlopen error timed out>

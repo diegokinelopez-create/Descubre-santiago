@@ -1,0 +1,5 @@
+COMUNA: Buin
+URL: https://teatro.buin.cl/
+TITULO: Cultura de Buin (teatro.buin.cl)
+
+ERROR URLError: <urlopen error timed out>

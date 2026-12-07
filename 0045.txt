@@ -1,0 +1,72 @@
+COMUNA: Macul
+URL: https://www.munimacul.cl/portalnv/index.php/dir-de-obras-municipales-dom/
+TITULO: Dir. de Obras Municipales DOM
+
+DIRECCIÓN DE OBRAS MUNICIPALES / DOM
+
+<> Artículo 137: La Dirección de Obras Municipales es una unidad que depende directamente del Alcalde y tiene a su cargo los siguientes Departamentos y Oficinas:
+<> 1. Departamento de Edificación
+2. Departamento de Construcción
+3. Departamento de Fiscalización de Obras
+4. Departamento de Urbanismo
+5. Oficina Convenio Muicipal con el Servicio de Impuestos Internos
+6. Departamento de Gestión Técnica y Archvística
+6.1 Sección de Archivos y Atención de Público
+<> Artículo 138: El objetivo de la Dirección de Obras Municipales ese velar por el cumplimiento de las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, del Plan Regulador Comunal y de las ordenanzas correspondientes, así como velar por el cumplimiento de las obras llevadas por el municipio mediante licitaciones públicas.
+<> Artículo 139: La Dirección de Obras Municipales tendrá las siguientes funciones:
+<>     – Dirigir, planificar, organizar, coordinar y controlar el cumplimiento de las funciones de la dirección contempladas en el Art. 24 de la Ley Nº18.695 que se indican a continuación, y aquellas que fijen Leyes especiales.
+<>     – Velar por el cumplimiento de las disposiciones de la Ley General de Urbanismo y Construcción, del Plan Regulador Comunal y de las ordenanzas correspondientes, para cuyo efecto gozará de las siguientes atribuciones específicas:
+<>a) Dar aprobación a las subdivisiones, fusiones, modificación y rectificación de deslindes de predios, y otros.
+<>b) Dar aprobación a los proyectos de obras de urbanización y de construcción en general que se efectúen en la Comuna. Ellas incluyen tanto las obras nuevas como ampliaciones, transformaciones y otras que determinen las Leyes y reglamentos.
+<>c) Otorgar los permisos de edificación de las obras señaladas en el número anterior;
+<>d) Fiscalizar la ejecución de dichas obras hasta el momento de su recepción; y
+<>e) Recibir las obras ya citadas y autorizar su uso.
+<>f) Realizar tareas de inspección sobre las obras en uso, a fin de verificar el cumplimiento de las disposiciones legales y técnicas que las rijan.
+<>g) Aplicar normas ambientales relacionadas con obras de construcción y urbanización.
+<>h) Confeccionar y mantener actualizado el catastro de las obras de urbanización, edificación fusiones, subdivisiones, publicidad y otras, realizadas en la Comuna.
+<>i) Dirigir las construcciones que sean de responsabilidad municipal, ejecutadas directamente a través de terceros.
+<>j) Aplicar las normas generales sobre construcción y urbanización.
+<>k) Coordinar y mantener relación con todos aquellos organismos públicos y privados en materias de urbanismo y construcción.
+<>l) Cumplir todas aquellas funciones que la Ley o el Alcalde le encomiende.
+<> 1) Departamento de Edificación
+<> Artículo 140: El Departamento de Edificación tiene por finalidad comprobar que los proyectos de construcciones y edificaciones en general, se realicen conforme a las disposiciones legales y reglamentarias vigentes.
+<> Artículo 141: El Departamento de Edificación tiene las siguientes funciones:
+<>a) Estudiar y verificar el estricto cumplimiento de las disposiciones legales y reglamentarias en los proyectos y anteproyectos de obras de construcción.
+<>b) Revisar los proyectos de construcción en general que se realicen en la Comuna, incluyendo obras nuevas, ampliaciones, modificaciones de proyectos, obras menores y otras que determinen las Leyes y reglamentos.
+<>c) Proponer los permisos y certificados que debe otorgar el/la director/a de Obras;
+<>d) Calcular los derechos municipales a cobrar a los propietarios por la ejecución de obras de edificación, alteración u otras.
+<>e) Inspeccionar las obras de edificación cuando la Dirección lo determine.
+<>f) Revisar solicitudes respecto a la Ley de Copropiedad Inmobiliaria.
+<>g) Realizar informes de permisos de edificación, ampliación, obra menor, anteproyecto, recepción definitiva, resoluciones, fusiones y subdivisiones, certificados de regularización y de copropiedad inmobiliaria, otorgados por la Dirección de Obras Municipales.
+<>h) Iniciar trámite administrativo sobre solicitudes de devoluciones de pagos, relativos a expedientes que no obtuvieron permiso de edificación.
+<> 2) Departamento de Construcción
+<> Artículo 142: El Departamento de Construcción tiene por finalidad velar por la correcta ejecución de obras; la mantención y gestionar la reparación de obras viales, supervisión de proyectos, mantener catastro de obras viales para su envío al Gobierno Regional Metropolitano, para elaboración de proyectos de mantención o reparación, supervisión de proyectos, inspección ante un tercero para mantención y reparación de alumbrado público, y del mobiliario urbano que le corresponda, y velar por el cumplimiento de normas legales y reglamentarias que regulan las ocupaciones y rupturas en bienes nacionales de uso público.
+<> Artículo 143: El Departamento de Construcción tiene las siguientes funciones:
+<>a) Mantener un archivo técnico clasificado y actualizado con los expedientes en que la Dirección de Obras interviene como unidad técnica y obras municipales en general.
+<>b) Programar y coordinar todas las obras de construcción y de pavimentación de aceras y calzadas de la Comuna.
+<>c) Solicitar, analizar e informar presupuestos o cotizaciones para la contratación directa de obras o proyectos, cuando corresponda.
+<>d) Apoyar a la Secretaría Comunal de Planificación en la preparación de Proyectos y Bases para licitaciones.
+<>e) Evaluar e informar las ofertas presentadas en las propuestas que se llamen con ocasión del cumplimiento de sus funciones.
+<>f) Dirigir las construcciones que sean de responsabilidad municipal, ejecutadas directamente a través de terceros.
+<>g) Fiscalizar la correcta mantención de las obras de pavimentación en aceras y calzadas, de iluminación y del mobiliario urbano que le corresponda.
+<>h) Inspeccionar las obras contratadas por la Municipalidad, fiscalizando su ejecución y construcción desde su inicio, hasta el momento de su recepción definitiva, efectuando las visitas a terreno que sean necesarias y cumpliendo todas aquellas tareas asociadas al control administrativo y técnico de los contratos a su cargo.
+<>i) Establecer la coordinación general del Municipio con los servicios de utilidad pública en aquellas materias que deben resolverse en conjunto, que afecten los bienes nacionales de uso público, tales como: instalación de líneas distribuidoras, canalizaciones subterráneas, etc.
+<>j) Otorgar permisos de ocupación de espacios públicos y efectuar el respectivo cálculo de derechos
+<>k) Fiscalizar el cumplimiento de las condiciones de los permisos de ocupación de espacios públicos.
+<>l) Proporcionar el material técnico necesario para los llamados a propuestas para la ejecución de proyectos de construcción derivados del Plan de Inversiones.
+<> 3) Departamento de Urbanismo
+<> Artículo 144: El Departamento de Urbanismo tiene por finalidad velar por el cumplimiento de la planificación urbana comunal y de las normas legales y reglamentarias vigentes en materia de urbanismo.
+<> Artículo 145: El Departamento de Urbanismo tiene las siguientes funciones:
+<>a) Revisar el cumplimiento de las disposiciones de la Ley General de Urbanismo y Construcciones, del Plan Regulador Comunal y Metropolitano y sus ordenanzas en Subdivisiones, Loteos, divisiones afectas, modificación y rectificación de deslindes y Urbanizaciones de la Comuna.
+<>b) Asesorar técnicamente al Alcalde y demás unidades municipales a requerimiento de éstas en materia de urbanización comunal.
+<>c) Proponer, medidas relacionadas con la vialidad urbana, y en general con todos los espacios públicos de la Comuna, para el desarrollo urbano de la comuna, a través de la comisión urbana.
+<>d) Proponer la asignación de nombres a nuevos pasajes, calles y espacios públicos.
+<>e) Verificar los estudios y trámites que requieran las expropiaciones que se ordenen por aplicación del Plan Regulador, dentro de los plazos que establezca la Secretaría Comunal de Planificación en función del Plan Anual de Inversiones.
+<>f) Velar por la conservación del patrimonio urbano.
+<>g) Formar y mantener actualizado el catastro con toda la información territorial permanente.
+<>h) Otorgar los certificados de Informes Previos, de línea, de números de expropiación y otros que determinen las Leyes y ordenanzas.
+<>i) Apoyar la gestión municipal mediante la información catastral y analítica de la realidad urbana.
+<>j) Revisar los proyectos de propaganda y elementos publicitarios a colocar en bienes nacionales de uso público y en propiedad privada.
+<>k) Revisar e informar sobre los proyectos de tratamiento de espacio público, junto a la comisión urbana.
+<>l) Revisar e informar sobre los estudios de Informes de Mitigación de Impacto Vial (IMIV) e informe vial básico, en conjunto con la Dirección de Tránsito y Transporte Público del Municipio y con la comisión urbana.
+<>m) Revisar e informar sobre avisos y soli

@@ -1,0 +1,5 @@
+COMUNA: Recoleta
+URL: https://sites.google.com/recoleta.cl/escuelabiertarecoleta/página-principal/área-temática/cultura-urbana-y-artes-carnavaleras
+TITULO: Cultura Urbana y Artes Carnavaleras
+
+ERROR UnicodeEncodeError: 'ascii' codec can't encode character '\xe1' in position 40: ordinal not in range(128)

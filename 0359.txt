@@ -1,0 +1,5 @@
+COMUNA: Melipilla
+URL: https://melipilla.cl/categorias/noticias/
+TITULO: Web municipal de Melipilla (melipilla.cl/categorias/noticias)
+
+ERROR HTTPError: HTTP Error 403: Forbidden

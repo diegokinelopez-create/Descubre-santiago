@@ -1,0 +1,5 @@
+COMUNA: Talagante
+URL: https://www.munitalagante.cl/post/alcalde-sebastián-rosas-destacó-la-importancia-de-la-pequeña-agricultura-familiar-en-talagante-duran
+TITULO: ALCALDE SEBASTIÁN ROSAS DESTACÓ LA IMPORTANCIA DE LA PEQUEÑA AGRICULTURA FAMILIAR EN TALAGANTE DURANTE ENTREGA DE RECURSOS
+
+ERROR UnicodeEncodeError: 'ascii' codec can't encode character '\xe1' in position 25: ordinal not in range(128)

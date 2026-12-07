@@ -1,0 +1,5 @@
+COMUNA: Talagante
+URL: https://culturatalagante.cl/asi-finalizamos-la-expo-tattoo-2026/
+TITULO: ¡Así finalizamos la Expo Tattoo 2026!
+
+ERROR URLError: <urlopen error timed out>

@@ -1,0 +1,5 @@
+COMUNA: Buin
+URL: https://www.buin.cl/
+TITULO: Web municipal de Buin
+
+ERROR URLError: <urlopen error timed out>

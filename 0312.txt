@@ -1,0 +1,5 @@
+COMUNA: Cerro Navia
+URL: https://corporacion.cerronavia.cl/eventos/
+TITULO: Web municipal de Cerro Navia (corporacion.cerronavia.cl/eventos)
+
+ERROR URLError: <urlopen error timed out>

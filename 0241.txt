@@ -1,0 +1,5 @@
+COMUNA: San Bernardo
+URL: https://www.sanbernardo.cl
+TITULO: Web municipal de San Bernardo
+
+ERROR HTTPError: HTTP Error 403: Forbidden

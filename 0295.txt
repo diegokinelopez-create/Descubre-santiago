@@ -1,0 +1,453 @@
+COMUNA: Santiago
+URL: https://www.munistgo.cl/deporte/
+TITULO: Deportes de Santiago (munistgo.cl/deporte)
+
+Deporte – Ilustre Municipalidad de Santiago
+
+-->
+
+<>
+-->
+
+La Subdirección de Deportes y Recreación de la Municipalidad de Santiago tiene como por objetivo crear óptimas condiciones para que los vecinos, vecinas y usuario/as, de la comuna de Santiago, participen en programas de activación física, ofreciendo alternativas concretas para la buena utilización del tiempo libre, con un programa anual en distintas áreas del deporte.
+
+<>En complemento de lo anterior ofrece, para toda la familia, actividades recreativas gratuitas plazas, parques y establecimientos deportivos de la comuna.
+
+<>Recintos Deportivos
+
+Dirección: Interior Parque O’Higgins (entrada por Rondizzoni).
+
+Teléfonos: 22 386 7394 – 22 386 7395 – 22 386 7396- 22 386 7397 – 22 386 7398 – 22 386 7399
+
+Email: deportes@munistgo.cl
+
+<> Recintos deportivos administrados por la Subdirección de Deportes y Recreación
+
+<>
+
+Gimnasio Santiago
+
+Calle Santiago 1368
+
+Asociación Vecinal 10/11
+
+Barrio Viel
+
+Ubicación | 2 2554 35 23
+
+<>
+
+Multicancha Arauco
+
+Av. El Mirador con Manuel de Amat
+
+Asociación Vecinal 9/4
+
+Barrio San Eugenio
+
+Ubicación | 2 2683 80 60
+
+<>
+
+Multicancha Copiapó
+
+Calle Copiapó 1342
+
+Asociación Vecinal 8/6
+
+Barrio San Diego
+
+Ubicación | 2 2672 90 97
+
+<>
+
+Multicancha Diez de Julio
+
+Calle 10 de Julio H. 760
+
+Asociación Vecinal 8/2
+
+Barrio San Diego
+
+Ubicación | 2 2665 72 74
+
+<>
+
+Multicancha Franklin
+
+Calle Franklin 1379
+
+Asociación Vecinal 10/13
+
+Barrio Huemul
+
+Ubicación | 2 2551 70 333
+
+<>
+
+Multicancha Fresia
+
+Calle Espiñeira entre Bascuñan y San Alfonso
+
+Asociación Vecinal 9/6
+
+Barrio San Vicente
+
+Ubicación | 2 2386 73 94
+
+<>
+
+Multicancha Jorge Montt
+
+Calle Bascuñán Guerrero 2181
+
+Asociación Vecinal 9/2
+
+Barrio San Eugenio
+
+Ubicación | 2 2683 66 75
+
+<>
+
+Multicancha Pedro Montt
+
+Calle Las Azucenas 1963
+
+Asociación Vecinal 9/2
+
+Barrio San Eugenio
+
+Ubicación | 2 2551 23 61
+
+<>
+
+Multicancha Santo Domingo
+
+Calle Santo Domingo 2014
+
+Asociación Vecinal 2/5
+
+Barrio Brasil
+
+Ubicación | 2 2698 03 09
+
+<>
+
+Multicancha Sotomayor
+
+Calle Rafael Sotomayor 97
+
+Asociación Vecinal 3/4
+
+Barrio Yungay
+
+Ubicación | 2 2682 61 45
+
+<>
+
+Multicancha Zenteno
+
+Calle Zenteno 826
+
+Asociación Vecinal 8/6
+
+Barrio San Diego
+
+Ubicación | 2 2672 44 82
+
+<>
+
+Patinódromo Municipal
+
+Av. Gral. Rondizonni 1859 Interior Parque O´Higgins
+
+Asociación Vecinal 10/14
+
+Barrio Judicial
+
+Ubicación | 2 2386 73 94
+
+<>
+
+Piscina Parque O’Higgins
+
+Av. Gral Rondizonni 1859 Interior Parque O´Higgins
+
+Asociación Vecinal 10/14
+
+Barrio Viel
+
+Ubicación | 2 2386 73 94
+
+<>
+
+Piscina Parque Quinta Normal
+
+Calle Las Palmeras Interior Parque Quinta Normal
+
+Asociación Vecinal 3/7
+
+Barrio Viel
+
+Ubicación | 2 2386 73 94 (Temporalmente sin atención)
+
+<>
+
+Recinto José Manuel López
+
+Calle Santa Elena 1675
+
+Asociación Vecinal 10/1
+
+Barrio Santa Elena
+
+Ubicación | 2 2551 80 11
+
+<> Recintos deportivos administrados por la Dirección de Desarrollo Comunitario
+
+<>
+
+Recinto Carol Urzúa
+
+Santa Rosa 1727
+
+Asociación Vecinal 10/9
+
+Barrio Bogotá
+
+Ubicación | 2 2551 76 16
+
+<> Recintos deportivos administrados por la Corporación para el Desarrollo de Santiago (Cordesan)
+
+<>
+
+Cancha Bernardo Yadlín
+
+Calle Los Algarrobos 2172
+
+Asociación Vecinal 10/13
+
+Barrio Huemul
+
+Ubicación | 9 9701 61 74
+
+<>
+
+Canchas Parque Centenario
+
+Av. Centenario 2646
+
+Asociación Vecinal 9/2
+
+Barrio San Eugenio
+
+Ubicación | 2 2555 69 58
+
+<>
+
+Canchas Parque O´Higgins
+
+Av. General Rondizonni 1859 Interior Parque O´Higgins
+
+Asociación Vecinal 10/14
+
+Barrio Judicial
+
+Ubicación | 2 2673 0 54 | 2 2556 85 18
+
+<>
+
+Centro Deportivo Parque De Los Reyes
+
+Av. Presidente Balmaceda con Av. Ricardo Cumming
+
+Asociación Vecinal 2/3
+
+Barrio Panamá
+
+Ubicación | 2 2688 39 31
+
+<>
+
+Multicancha Molina
+
+Calle Abate Molina 666
+
+Asociación Vecinal 9/3
+
+Barrio Universitario
+
+Ubicación | 9 9649 60 20
+
+<>
+
+Multicancha Santa Isabel
+
+Av. Santa Isabel 128
+
+Asociación Vecinal 7/5
+
+Barrio Santa Isabel
+
+Ubicación | 9 9735 65 45
+
+<>
+
+Piscina Temperada
+
+Av. General Rondizonni 1859 Interior Parque O´Higgins
+
+Asociación Vecinal 10/14
+
+Barrio Judicial
+
+Ubicación | 2 2592 15 90
+
+<> Recintos deportivos administrados por Organizaciones Deportivas
+
+<>
+
+Canchas De Tenis Municipal Parque O´Higgins
+
+Av. General Rondizonni 1859 Interior Parque O´Higgins
+
+Asociación Vecinal 10/14
+
+Barrio Judicial
+
+Administrado por «Club de Tenis Municipal»
+
+Ubicación | 2 2555 67 61
+
+<>
+
+Canchas de Tenis Parque O´Higgins
+
+Av. El Parque 1080
+
+Asociación Vecinal 10/14
+
+Barrio Judicial
+
+Administrado por «Club de Tenis de Santiago»
+
+Ubicación | 2 2698 66 07
+
+<>
+
+Canchas de Tenis Parque Quinta Normal
+
+Av. Portales 3989 Interior Parque Quinta Normal
+
+Asociación Vecinal 3/7
+
+Barrio Yungay
+
+Administrado por «Club de Tenis Universidad de Chile»
+
+Ubicación | 2 2977 19 37
+
+<>
+
+Canchas De Tenis Parque Quinta Normal
+
+Av. Diego Portales 3501
+
+Asociación Vecinal 3/7
+
+Barrio Yungay
+
+Administrado por «Club Mundial Lawn Tennis»
+
+Ubicación | 2 2681 45 79
+
+<>
+
+Estadio Universitario
+
+Av. Portales 3625 Interior Parque Quinta Normal
+
+Asociación Vecinal 3/7
+
+Barrio Yungay
+
+Administrado por «Univerdad de Chile»
+
+Ubicación | 6632 53 80
+
+<> Recintos deportivos administrados por Juntas de Vecinos
+
+<>
+
+Multicancha Bandejón Pedro Montt
+
+Av. Pedro Montt entre Calle Álamos y Calle Fábrica
+
+Asociación Vecinal 10/14
+
+Barrio Judicial
+
+Administrado por Junta de Vecinos 14 / 10 AV
+
+Ubicación | 9 6215 51 78
+
+<>
+
+Multicancha Arsenales De Guerra
+
+Av. Manuel Rodríguez Sur con Calle Domeyko
+
+Asociación Vecinal 8/8
+
+Barrio Ejército
+
+Administrado por Junta de Vecinos 8 / 8 AV
+
+Ubicación
+
+<> Recintos deportivos administrados por Adm. Parque O’Higgins
+
+<>
+
+Skate Park Parque O’Higgins
+
+Av. General Rondizonni 1859 Interior Parque O´Higgins
+
+Asociación Vecinal 10/14
+
+Barrio Judicial
+
+Ubicación | 2 2386 73 94
+
+<>
+
+Núcleo de Básquetbol
+
+Av. General Rondizonni 1859 Interior Parque O´Higgins
+
+Asociación Vecinal 10/14
+
+Barrio Ejército
+
+Ubicación | 2 2386 73 94
+
+-->
+
+<>
+<>
+
+‹
+›
+
+Accesibilidad
+Aumentar texto
+Reducir texto
+Alto contraste
+Fondo claro
+Contraste negativo
+Modo oscuro
+Escala de grises
+Fuente legible
+Subrayar enlaces
+Pausar animaciones
+Restablecer

@@ -1,0 +1,5 @@
+COMUNA: Quilicura
+URL: https://www.quilicura.cl
+TITULO: Web municipal de Quilicura
+
+ERROR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>

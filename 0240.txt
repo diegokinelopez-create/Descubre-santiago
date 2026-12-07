@@ -1,0 +1,5 @@
+COMUNA: La Florida
+URL: https://www.laflorida.cl
+TITULO: Web municipal de La Florida
+
+ERROR URLError: <urlopen error timed out>

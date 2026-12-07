@@ -1,0 +1,5 @@
+COMUNA: Cerro Navia
+URL: https://www.cerronavia.cl
+TITULO: Web municipal de Cerro Navia
+
+ERROR URLError: <urlopen error timed out>

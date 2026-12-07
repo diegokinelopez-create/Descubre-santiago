@@ -1,0 +1,5 @@
+COMUNA: Buin
+URL: https://dideco.buin.cl/
+TITULO: Web dideco de Buin
+
+ERROR URLError: <urlopen error timed out>

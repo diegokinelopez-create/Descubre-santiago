@@ -1,0 +1,326 @@
+COMUNA: María Pinto
+URL: https://www.mpinto.cl/
+TITULO: Web municipal de María Pinto (mpinto.cl)
+
+no se abre y la portada queda igual. Para retirarlo, borrar
+este bloque: portal.js no hace nada si no lo encuentra. -->
+
+×
+
+Conocer SOSAFE (se abre en una pestaña nueva)
+
+Ilustre Municipalidad de María Pinto
+
+Feria Navideña María Pinto 2026: postulación abierta
+
+(se abre en una pestaña nueva)
+
+Postulación del 16 al 26 de noviembre · Feria del 14 al 24 de diciembre en la Plaza de Armas
+Postular en línea (se abre en una pestaña nueva)
+
+Llegó SOSAFE a María Pinto: más conectados, más seguros
+
+(se abre en una pestaña nueva)
+
+Alerta a Carabineros · Vecinos conectados · Monitoreo 24/7
+Conocer SOSAFE (se abre en una pestaña nueva)
+
+Ordenanza de Derechos y Tasas que regirá para el 2027
+
+(se abre en una pestaña nueva)
+
+Decreto 741 · Derechos municipales por concesiones, permisos y servicios 2027
+Descargar ordenanza (se abre en una pestaña nueva)
+
+Registro Social de Hogares: tu portal de servicios y Calificación Socioeconómica
+
+(se abre en una pestaña nueva)
+
+Cartola Hogar, trámites y Calificación Socioeconómica en línea con ClaveÚnica
+Ir a Ventanilla Única Social (se abre en una pestaña nueva)
+
+Pago del permiso de circulación
+
+En línea las 24 horas, o presencial de lunes a viernes de 8:30 a 14:00
+Pagar en línea
+
+Nueva ordenanza: alcantarillado y aguas lluvias
+
+(se abre en una pestaña nueva)
+
+Decreto 257 · Vigente en toda la comuna
+Descargar ordenanza (se abre en una pestaña nueva)
+
+Ordenanza de cierre de pasajes y protección comunitaria
+
+(se abre en una pestaña nueva)
+
+Decreto 256 · Sectores urbanos y rurales
+Descargar ordenanza (se abre en una pestaña nueva)
+
+‹
+›
+
+<>
+
+Pago permiso
+<>de circulación Vecino Digital
+
+<>
+
+OIRS Consultas y reclamos
+
+<>
+
+Actas del
+<>Concejo Ver listado
+
+<>
+
+Instructivo
+<>de pagos Descargar
+
+<>
+
+DOM
+<>Digital Ingresar expediente
+
+<>
+
+Concursos
+<>públicos Llamados vigentes
+
+<>
+
+Oficios Oficio N.º 44 (se abre en una pestaña nueva)
+
+<>
+
+Ordenanzas
+<>municipales Derechos municipales
+
+<>
+
+Ordenanza derechos
+<>municipales 2027 Decreto 741 (se abre en una pestaña nueva)
+
+<> PLADECO Tomo I y Tomo II
+
+<> Centro de las Mujeres Apoyo social, legal y psicológico
+
+<> Juzgado de Policía Local Escritos y solicitudes
+
+<> Horario de buses Recorridos de acercamiento
+
+<> Pagar seguro
+<>obligatorio (SOAP) ➔
+
+<> Formularios
+<>FONDEVE 2026 ➔
+
+<> Reserva de hora de
+<>licencia de conducir ➔
+
+<> Cuenta
+<>Pública 2025 ➔
+
+Trámites y servicios municipales
+
+¿Qué necesita hacer?
+
+Escriba el trámite, el documento o el problema. Le mostramos qué necesita, dónde se hace y por qué canal.
+
+Buscar un trámite o servicio municipal
+
+✕
+
+Lo más pedido:
+
+<> Permiso de circulación
+
+<> Licencia de conducir
+
+<> Fosa séptica
+
+<> FONDEVE
+
+<> Permiso de edificación
+
+<> Carro de arrastre
+
+Trámites y servicios
+
+Todos
+Tránsito
+Obras
+Operaciones
+Comunitarias
+Juzgado
+Municipalidad
+
+<>Permiso de circulación
+
+Pago anual obligatorio. Automóviles entre febrero y el 31 de marzo; taxis y buses entre el 2 y el 31 de mayo; camiones y vehículos de carga en septiembre.
+
+Renovación: permiso anterior, SOAP vigente, revisión técnica o certificado de gases, y multas al día. Todo impreso. Vehículo nuevo: factura e inscripción en el Registro Civil, SOAP y homologación, solo presencial.
+
+En línea Presencial Tránsito
+Pagar en Vecino Digital
+
+<>Licencia de conducir
+
+Primera licencia, renovación, duplicado y licencias especiales clase D-F. Reserve hora 60 días antes del vencimiento. Atención en Av. Francisco Costabal 78, de lunes a viernes de 8:30 a 14:00.
+
+Necesita: cédula de identidad, hoja de vida del conductor con domicilio en María Pinto y la última licencia (salvo primera licencia). Examen teórico martes y jueves de 15:00 a 17:00, según citación.
+
+Con hora Tránsito
+Ver requisitos y formularios
+
+<>Carros de arrastre y remolques (REMUCAR)
+
+Inscripción en el registro comunal de carros con peso máximo de 3.800 kilos. Se entrega placa patente permanente y padrón. Inscripción: 0,5 UTM; duplicado de padrón o modificación: 0,1 UTM.
+
+Necesita: factura o declaración jurada ante notario si el carro es hechizo, indicando marca, color, capacidad de carga, ejes, ruedas y año; más cédula de identidad del propietario con domicilio en la comuna.
+
+Presencial Tránsito
+Ver requisitos
+
+<>Declaración de vehículo fuera de circulación
+
+Declare que su vehículo no está en uso para acogerse a la exención de pago del permiso del período.
+
+Necesita: el formulario de exención de pago y el formulario de la Ley 18.440, ambos descargables y firmados.
+
+Formulario Tránsito
+Descargar formularios
+
+<>Recorridos y horarios de buses
+
+Frecuencias y paraderos de los buses de acercamiento que conectan las localidades de la comuna.
+
+Necesita: nada, es información pública.
+
+En línea Tránsito
+Ver recorridos (se abre en una pestaña nueva)
+
+<>Permiso de edificación
+
+Autorización para construir, ampliar o regularizar una edificación. El manual de ingreso detalla el expediente completo que pide la Dirección de Obras.
+
+Necesita: planos firmados por profesional competente y el expediente que indica el manual de ingreso.
+
+Presencial Obras (DOM)
+Descargar manual de permiso (se abre en una pestaña nueva)
+
+<>Recepción final de obra
+
+Certifica que la construcción se ejecutó conforme al permiso otorgado. El manual de recepción lista los documentos exigidos.
+
+Necesita: permiso de edificación, planos finales e informe del profesional a cargo.
+
+Presencial Obras (DOM)
+Descargar manual de recepción (se abre en una pestaña nueva)
+
+<>Cambio de profesional a cargo
+
+Solicitud de acta para reemplazar al profesional responsable de una obra en trámite.
+
+Necesita: el formulario de solicitud firmado por el profesional saliente y el entrante.
+
+Formulario Obras (DOM)
+Descargar solicitud (se abre en una pestaña nueva)
+
+<>DOM Digital
+
+Plataforma en línea para ingresar y seguir expedientes de la Dirección de Obras sin ir al municipio.
+
+Necesita: cuenta en la plataforma y el expediente digitalizado.
+
+En línea Obras (DOM)
+Entrar a DOM Digital
+
+<>Beneficios de vivienda
+
+Guía de los beneficios del Ministerio de Vivienda y glosario de la Oficina de Vivienda municipal, para saber a qué subsidio postular.
+
+Necesita: nada para informarse; cada beneficio tiene sus propios requisitos.
+
+En línea Obras (DOM)
+Ver beneficios (se abre en una pestaña nueva)
+
+<>Fosa séptica
+
+Orientación sobre el uso y la mantención de fosas sépticas en viviendas sin alcantarillado. Se recomienda vaciarla y limpiarla cada uno o dos años, antes de que se llene.
+
+Recuerde: no arroje sólidos, papeles, toallas higiénicas ni pañales por el inodoro; dañan el funcionamiento del sistema.
+
+Presencial Operaciones (DOE)
+Ver información
+
+<>FONDEVE 2026
+
+Fondo de Desarrollo Vecinal para organizaciones con personalidad jurídica vigente. Bases, formularios 1, 2 y 5, plan de trabajo, calendario y formato de acta.
+
+Necesita: personalidad jurídica vigente, directorio actualizado y el proyecto presentado en los formularios oficiales.
+
+Formularios O. comunitarias
+Ver bases y formularios
+
+<>Elección de directorio
+
+Calendario y estado de las elecciones de directorio de las organizaciones comunitarias de la comuna.
+
+Necesita: personalidad jurídica vigente y aviso al municipio con la antelación que fija la ley.
+
+En línea O. comunitarias
+Ver calendario
+
+<>Elecciones COSOC 2026-2030
+
+Convocatoria a las elecciones del Consejo Comunal de Organizaciones de la Sociedad Civil para el período 2026-2030, según el Decreto N.º 563.
+
+Necesita: ser una organización de la comuna con personalidad jurídica vigente.
+
+En línea O. comunitarias
+Ver convocatoria
+
+<>Escritos y solicitudes al Juzgado
+
+Veinte formularios para presentar ante el Juzgado de Policía Local: cambio de domicilio, nuevo día y hora, lista de testigos, prescripción, reconsideración de multa, devolución de licencia o vehículo, trabajos comunitarios y más.
+
+Necesita: el número de causa o del parte, y su cédula de identidad.
+
+Formularios Juzgado de Policía Local
+Ver formularios
+
+<>OIRS · Consultas y reclamos
+
+Oficina de Informaciones, Reclamos y Sugerencias. Ingrese consultas, reclamos, sugerencias o felicitaciones y reciba respuesta del municipio.
+
+Necesita: sus datos de contacto y el detalle de la solicitud.
+
+En línea Municipalidad
+Ingresar solicitud
+
+<>Centro de las Mujeres
+
+Primera acogida, orientación y acompañamiento social, legal y psicológico a víctimas y sobrevivientes de violencia de género. No es requisito haber denunciado.
+
+Atención: lunes a jueves de 8:30 a 18:00 y viernes de 8:30 a 14:00. Escriba a cdm@mpinto.cl o llame al +56 9 5407 2671, que también recibe WhatsApp.
+
+Presencial Municipalidad
+Ver información
+
+<>Concursos públicos
+
+Llamados vigentes para cargos municipales, con las bases aprobadas y el cronograma de cada concurso.
+
+Necesita: revisar las bases del cargo y presentar los antecedentes dentro del plazo del cronograma.
+
+En línea Municipalidad
+Ver llamados vigentes
+
+<>Ordenanzas municipales
+
+Ordenanza de derechos municipales y las ordenanzas vigentes sobre gestión hídrica, patentes CIPA y microempresa familiar, alcantarillado y cierre de p
+[imágenes: ¡Más conectados, más seguros! Llegó SOSAFE a nuestra comuna: una herramienta pensada para mantenernos más conectados y seguros en María Pinto. Descarga la app y sé parte de una comuna más segura. Alerta a Carabineros, vecinos conectados, monitoreo 24/7, cámaras con IA y alarma. | Feria Navideña 2026 de María Pinto: apoyemos el emprendimiento local y disfrutemos en familia. | María Pinto, #MejorComunaRural: ¡Más conectados, más seguros! Llegó SOSAFE a nuestra comuna. Una herramienta pensada para mantenernos más conectados y seguros en María Pinto. Alerta a Carabineros, vecinos conectados, monitoreo 24/7, cámaras IA y alarma. | Municipalidad de María Pinto, #MejorComunaRural: Ordenanza de Derechos y Tasas que regirá para el 2027. | Municipalidad de María Pinto. Registro Social de Hogares: tu portal de servicios y Calificación Socioeconómica. Cartola Hogar, Trámites en línea, Calificación Socioeconómica e Ingreso con ClaveÚnica: ingresa con ClaveÚnica. | Paga tu permiso de circulación en María Pinto y contribuye al desarrollo de nuestra comuna: hazlo en línea o presencial. Pago presencial de lunes a viernes de 8:30 a 14:00. Pago en línea disponible las 24 horas. Fechas claves: ver el calendario por tipo de vehículo. | Nueva ordenanza municipal de María Pinto: alcantarillado, aguas lluvias y medio ambiente. Sistema de alcantarillado: conexión y mantención, prohibidos los vertidos ilegales. Manejo de aguas lluvias: uso adecuado de bajadas de agua y prevención de inundaciones urbanas. Protección ambiental: cuidado de cauces y sumideros, sanciones por contaminación. Decreto 257, vigente en toda la comuna. Juntos cuidamos nuestra comuna. | Ordenanza de cierre de pasajes y medidas de protección, María Pinto. Normativa que busca entregar mayor seguridad y tranquilidad en nuestros barrios, a través de la instalación de cierres, accesos controlados y medidas de protección comunitaria. ¿Qué contempla? Instalación de cierres: normativas para rejas, portones y control de acceso, requisitos y diseño. Medidas de protección: sistemas de seguridad comunitaria, alarmas y cámaras. Gestión comunitaria: acuerdos de vecinos, comités de seguridad y horarios. Decreto 256, sectores urbanos y rurales. Más seguridad, mejor calidad de vida. ¡Juntos construimos barrios más seguros!]

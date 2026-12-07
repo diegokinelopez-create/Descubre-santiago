@@ -1,0 +1,5 @@
+COMUNA: Talagante
+URL: https://culturatalagante.cl/con-profundo-pesar-despedimos-a-nuestra-querida-companera-maria-carolina-highet-garcia-q-e-p-d/
+TITULO: Con profundo pesar despedimos a nuestra querida compañera María Carolina Highet García (Q.E.P.D.).
+
+ERROR URLError: <urlopen error timed out>

@@ -1,0 +1,5 @@
+COMUNA: Paine
+URL: https://www.paine.cl/sala-de-prensa/
+TITULO: Web municipal de Paine (paine.cl/sala-de-prensa)
+
+ERROR PermissionError: bloqueado por robots.txt

@@ -1,0 +1,5 @@
+COMUNA: Las Condes
+URL: https://www.culturallascondes.cl/
+TITULO: Web municipal de Las Condes
+
+ERROR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>

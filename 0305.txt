@@ -1,0 +1,5 @@
+COMUNA: La Florida
+URL: https://linktr.ee/culturaenlaflorida
+TITULO: Cultura de La Florida (linktr.ee/culturaenlaflorida)
+
+ERROR PermissionError: bloqueado por robots.txt

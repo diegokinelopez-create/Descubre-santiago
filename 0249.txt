@@ -1,0 +1,5 @@
+COMUNA: San Joaquín
+URL: https://www.sanjoaquin.cl
+TITULO: Web municipal de San Joaquín
+
+ERROR HTTPError: HTTP Error 403: Forbidden
