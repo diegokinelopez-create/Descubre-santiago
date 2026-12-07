@@ -854,6 +854,22 @@
    "or": "pub"
   },
   {
+   "t": "Feria Navideña de Independencia",
+   "c": "Independencia",
+   "d": "2026-12-08",
+   "h": "Dom–jue 18:00–23:00; vie–sáb 18:00–00:00",
+   "l": "Calle Soberanía entre Gamero y Salomón Sack",
+   "g": false,
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Independencia",
+   "u": "https://www.instagram.com/muni_independencia/reel/DgnyThARbBf/",
+   "v": "verified",
+   "d2": "2026-12-24",
+   "n": "250 emprendedores. Del 5 al 24 de diciembre; 21, 22 y 23 hasta las 00:00.",
+   "or": "muni"
+  },
+  {
    "t": "Gala de la Escuela de Formación Artística y Cultural (EFAC)",
    "c": "Buin",
    "d": "2026-12-09",
@@ -1212,6 +1228,36 @@
    "o": "Municipalidad de Ñuñoa",
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
    "id": "bf7ca64dd6",
+   "or": "muni"
+  },
+  {
+   "t": "Homenaje al poeta Marcos Ana",
+   "c": "Recoleta",
+   "d": "2026-12-09",
+   "h": "18:00",
+   "l": "Centro Cultural de Recoleta, Inocencia 2711",
+   "g": false,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Recoleta",
+   "u": "https://www.instagram.com/municipalidadrecoleta/p/DgiXxuvhE4_/",
+   "v": "verified",
+   "n": "Abierto a toda la comunidad; la publicación no indica costo.",
+   "or": "muni"
+  },
+  {
+   "t": "Encendido del árbol de Navidad de La Pintana",
+   "c": "La Pintana",
+   "d": "2026-12-09",
+   "h": "Desde las 19:30",
+   "l": "Av. Santa Rosa entre Baldomero Lillo y Av. Gabriela",
+   "g": false,
+   "k": "plaza",
+   "tp": "Celebración comunal",
+   "o": "Municipalidad de La Pintana",
+   "u": "https://www.instagram.com/munilapintana/p/DglZxepTs5D/",
+   "v": "partial",
+   "n": "Hora aproximada según el corte de tránsito (19:30 a 23:30).",
    "or": "muni"
   },
   {
@@ -2080,6 +2126,51 @@
    "id": "c4edd3fac6"
   },
   {
+   "t": "Encendido del árbol de Navidad de Recoleta",
+   "c": "Recoleta",
+   "d": "2026-12-11",
+   "h": "19:00 (encendido 21:30)",
+   "l": "Plaza San Alberto, Av. Recoleta 2774",
+   "g": false,
+   "k": "plaza",
+   "tp": "Celebración comunal",
+   "o": "Municipalidad de Recoleta",
+   "u": "https://www.instagram.com/municipalidadrecoleta/reel/Dgm6ZyVh0ac/",
+   "v": "verified",
+   "n": "La publicación no indica costo.",
+   "or": "muni"
+  },
+  {
+   "t": "Teatro «El amor no tiene edad», con el grupo de personas mayores Los de Antaño",
+   "c": "Macul",
+   "d": "2026-12-11",
+   "h": "19:00",
+   "l": "Auditorio CIAM, Av. Quilín 3675",
+   "g": true,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Municipalidad de Macul",
+   "u": "https://www.instagram.com/muni_macul/p/DgoIIvutl8W/",
+   "v": "verified",
+   "n": "Entrada liberada.",
+   "or": "muni"
+  },
+  {
+   "t": "Encendido del árbol de Navidad de San José de Maipo",
+   "c": "San José de Maipo",
+   "d": "2026-12-11",
+   "h": "19:00–21:30",
+   "l": "Frontis Municipal de San José de Maipo",
+   "g": false,
+   "k": "plaza",
+   "tp": "Celebración comunal",
+   "o": "Municipalidad de San José de Maipo",
+   "u": "https://www.instagram.com/munisanjosedemaipo/p/DgdbfMRvj3C/",
+   "v": "verified",
+   "n": "Buzón de cartas al Viejito Pascuero y concursos. La publicación no indica costo.",
+   "or": "muni"
+  },
+  {
    "t": "Ruta de la Memoria Centralina",
    "c": "Estación Central",
    "d": "2026-12-12",
@@ -2679,6 +2770,21 @@
    "or": "muni"
   },
   {
+   "t": "Día de los Derechos Humanos: danza «Los Ruegos» y música en vivo",
+   "c": "San Joaquín",
+   "d": "2026-12-12",
+   "h": "20:00",
+   "l": "Sitio de Memoria 3 y 4 Álamos, Canadá 5359",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Municipalidad de San Joaquín",
+   "u": "https://www.instagram.com/munisanjoaquin/p/DgnixdIRExv/",
+   "v": "verified",
+   "n": "Compañía Movimiento, Carlos Legüero y La Chinganera. Entrada liberada con inscripción previa en culturasanjoaquin.cl.",
+   "or": "muni"
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Peñalolén",
    "d": "2026-12-13",
@@ -2777,6 +2883,21 @@
    "or": "pub"
   },
   {
+   "t": "Corrida Familiar KM 0",
+   "c": "La Florida",
+   "d": "2026-12-13",
+   "h": "",
+   "l": "Estadio Bicentenario Municipal de La Florida",
+   "g": false,
+   "k": "fam",
+   "tp": "Corrida o cicletada",
+   "o": "Deportes La Florida",
+   "u": "https://www.instagram.com/deporteslaflorida/p/DfPmBCrNSzm/",
+   "v": "partial",
+   "n": "Distancias 3K y 5K. Hora e inscripción: revisa @deporteslaflorida.",
+   "or": "muni"
+  },
+  {
    "t": "Mercado Encantado",
    "c": "Providencia",
    "d": "2026-12-14",
@@ -2806,6 +2927,21 @@
    "chk": "2026-12-06",
    "n": "Parte del programa gratuito de Navidad; revisa si requiere retiro de entradas.",
    "id": "308b8dff30",
+   "or": "muni"
+  },
+  {
+   "t": "Fiesta de Navidad en Renca",
+   "c": "Renca",
+   "d": "2026-12-14",
+   "h": "20:00",
+   "l": "Parque de la Alegría, Av. Presidente Salvador Allende 5500",
+   "g": false,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Renca",
+   "u": "https://www.instagram.com/muni_renca/p/Dgm6qTER3wE/",
+   "v": "verified",
+   "n": "Orquesta Juvenil de Renca, circo «Dulce Navidad», food trucks y visita del Viejito Pascuero. Se pide Tarjeta Vecino (gratuita, en la App Somos Renca).",
    "or": "muni"
   },
   {
@@ -3626,6 +3762,21 @@
    "or": "show"
   },
   {
+   "t": "Aniversario de Pirque: Los Viking's 5, GEPE y más",
+   "c": "Pirque",
+   "d": "2026-12-18",
+   "h": "19:30",
+   "l": "Estadio Municipal de Pirque",
+   "g": true,
+   "k": "top",
+   "tp": "Aniversario comunal",
+   "o": "Municipalidad de Pirque",
+   "u": "https://www.instagram.com/munipirque/p/DgpennvCQcB/",
+   "v": "verified",
+   "n": "También Las Zorzalitas, Renata Leal y Grupo Origen con Alexis Venegas. Entrada gratuita.",
+   "or": "muni"
+  },
+  {
    "t": "Crave en Parque de los gasómetros",
    "c": "Estación Central",
    "d": "2026-12-19",
@@ -3908,6 +4059,36 @@
    "or": "muni"
   },
   {
+   "t": "Feria Freak navideña",
+   "c": "Estación Central",
+   "d": "2026-12-20",
+   "h": "12:00–19:00",
+   "l": "Estadio Las Rejas, Los Maitenes 5820",
+   "g": false,
+   "k": "shop",
+   "tp": "Feria de emprendimiento",
+   "o": "Municipalidad de Estación Central",
+   "u": "https://www.instagram.com/muniecentral/p/Dgps9QeERZA/",
+   "v": "verified",
+   "n": "140 emprendedores, zona retro, Just Dance, K-Pop, food trucks. La publicación no indica costo.",
+   "or": "muni"
+  },
+  {
+   "t": "Recorrido del Viejito Pascuero por Ñuñoa",
+   "c": "Ñuñoa",
+   "d": "2026-12-20",
+   "h": "",
+   "l": "Desde la Municipalidad de Ñuñoa hasta el Estadio Nacional",
+   "g": false,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.instagram.com/muninunoa/p/Dgh1QngkaJe/",
+   "v": "partial",
+   "n": "Horario en nunoa.cl.",
+   "or": "muni"
+  },
+  {
    "t": "Concierto Sacred Emmuzikal Vocale",
    "c": "Santiago",
    "d": "2026-12-21",
@@ -4039,6 +4220,21 @@
    "v": "verified",
    "chk": "2026-12-06",
    "id": "5819b24ccd",
+   "or": "muni"
+  },
+  {
+   "t": "«Tilila en Navidad», Compañía Baúl Azul",
+   "c": "El Bosque",
+   "d": "2026-12-22",
+   "h": "19:30",
+   "l": "Casa de la Cultura Anselmo Cádiz, Gran Avenida José Miguel Carrera 12552-B",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Red Cultura El Bosque",
+   "u": "https://www.instagram.com/redculturaelbosque/p/DgptfBehuVJ/",
+   "v": "verified",
+   "n": "Entrada liberada.",
    "or": "muni"
   },
   {
