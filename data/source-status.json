@@ -6,18 +6,18 @@
    "name": "Web municipal de El Bosque",
    "comuna": "El Bosque",
    "url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
-    "final_url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos/",
+    "final_url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
     "title": "Cartelera de Eventos archivos - Ilustre Municipalidad de El Bosque",
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:somosrenca.cl": {
    "consecutive_failures": 0,
@@ -25,9 +25,9 @@
    "name": "Web municipal de Renca",
    "comuna": "Renca",
    "url": "https://somosrenca.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -36,7 +36,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:vitacuracultura.cl": {
    "consecutive_failures": 0,
@@ -44,9 +44,9 @@
    "name": "Web municipal de Vitacura",
    "comuna": "Vitacura",
    "url": "https://vitacuracultura.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -55,18 +55,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:culturallascondes.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de Las Condes",
    "comuna": "Las Condes",
    "url": "https://www.culturallascondes.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:munistgo.cl": {
    "consecutive_failures": 0,
@@ -74,9 +74,9 @@
    "name": "Web municipal de Santiago",
    "comuna": "Santiago",
    "url": "https://www.munistgo.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -85,7 +85,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:providencia.cl/provi/site/edic/base/port/actividades.html": {
    "consecutive_failures": 0,
@@ -93,9 +93,9 @@
    "name": "Web municipal de Providencia",
    "comuna": "Providencia",
    "url": "https://providencia.cl/provi/site/edic/base/port/actividades.html",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -104,7 +104,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:disfrutanunoa.cl/panoramas": {
    "consecutive_failures": 0,
@@ -112,9 +112,9 @@
    "name": "Web municipal de Ñuñoa",
    "comuna": "Ñuñoa",
    "url": "https://disfrutanunoa.cl/panoramas",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -123,7 +123,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:culturalareina.cl": {
    "consecutive_failures": 0,
@@ -131,9 +131,9 @@
    "name": "Web municipal de La Reina",
    "comuna": "La Reina",
    "url": "http://www.culturalareina.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -142,18 +142,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:recoleta.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de Recoleta",
    "comuna": "Recoleta",
    "url": "https://www.recoleta.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:lobarnechea.cl/eventos": {
    "consecutive_failures": 0,
@@ -161,9 +161,9 @@
    "name": "Web municipal de Lo Barnechea",
    "comuna": "Lo Barnechea",
    "url": "https://lobarnechea.cl/eventos/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -172,7 +172,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:penalolen.cl": {
    "consecutive_failures": 0,
@@ -180,9 +180,9 @@
    "name": "Web municipal de Peñalolén",
    "comuna": "Peñalolén",
    "url": "https://www.penalolen.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -191,7 +191,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:mpuentealto.cl": {
    "consecutive_failures": 0,
@@ -199,9 +199,9 @@
    "name": "Web municipal de Puente Alto",
    "comuna": "Puente Alto",
    "url": "https://www.mpuentealto.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -210,7 +210,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:municipalidadmaipu.cl": {
    "consecutive_failures": 0,
@@ -218,9 +218,9 @@
    "name": "Web municipal de Maipú",
    "comuna": "Maipú",
    "url": "https://www.municipalidadmaipu.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -229,7 +229,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:quintanormal.cl": {
    "consecutive_failures": 0,
@@ -237,9 +237,9 @@
    "name": "Web municipal de Quinta Normal",
    "comuna": "Quinta Normal",
    "url": "https://www.quintanormal.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -248,7 +248,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:ecentral.cl": {
    "consecutive_failures": 0,
@@ -256,9 +256,9 @@
    "name": "Web municipal de Estación Central",
    "comuna": "Estación Central",
    "url": "https://www.ecentral.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -267,7 +267,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:huechuraba.cl": {
    "consecutive_failures": 0,
@@ -275,9 +275,9 @@
    "name": "Web municipal de Huechuraba",
    "comuna": "Huechuraba",
    "url": "https://www.huechuraba.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -286,7 +286,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:munimacul.cl": {
    "consecutive_failures": 0,
@@ -294,9 +294,9 @@
    "name": "Web municipal de Macul",
    "comuna": "Macul",
    "url": "https://www.munimacul.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -305,29 +305,29 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:laflorida.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de La Florida",
    "comuna": "La Florida",
    "url": "https://www.laflorida.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:sanbernardo.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de San Bernardo",
    "comuna": "San Bernardo",
    "url": "https://www.sanbernardo.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:pintana.cl": {
    "consecutive_failures": 0,
@@ -335,9 +335,9 @@
    "name": "Web municipal de La Pintana",
    "comuna": "La Pintana",
    "url": "https://www.pintana.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -346,7 +346,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:independencia.cl": {
    "consecutive_failures": 0,
@@ -354,9 +354,9 @@
    "name": "Web municipal de Independencia",
    "comuna": "Independencia",
    "url": "https://www.independencia.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -365,18 +365,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:quilicura.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de Quilicura",
    "comuna": "Quilicura",
    "url": "https://www.quilicura.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:conchali.cl": {
    "consecutive_failures": 0,
@@ -384,9 +384,9 @@
    "name": "Web municipal de Conchalí",
    "comuna": "Conchalí",
    "url": "https://www.conchali.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -395,7 +395,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:cisterna.cl": {
    "consecutive_failures": 0,
@@ -403,9 +403,9 @@
    "name": "Web municipal de La Cisterna",
    "comuna": "La Cisterna",
    "url": "https://www.cisterna.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -414,40 +414,40 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:sanjoaquin.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de San Joaquín",
    "comuna": "San Joaquín",
    "url": "https://www.sanjoaquin.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:cerronavia.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de Cerro Navia",
    "comuna": "Cerro Navia",
    "url": "https://www.cerronavia.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:loprado.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de Lo Prado",
    "comuna": "Lo Prado",
    "url": "https://www.loprado.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:loespejo.cl": {
    "consecutive_failures": 0,
@@ -455,9 +455,9 @@
    "name": "Web municipal de Lo Espejo",
    "comuna": "Lo Espejo",
    "url": "https://www.loespejo.cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -466,7 +466,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:mcerrillos.cl": {
    "consecutive_failures": 0,
@@ -474,9 +474,9 @@
    "name": "Web municipal de Cerrillos",
    "comuna": "Cerrillos",
    "url": "https://mcerrillos.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -485,7 +485,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:munipedroaguirrecerda.gob.cl": {
    "consecutive_failures": 0,
@@ -493,9 +493,9 @@
    "name": "Web municipal de Pedro Aguirre Cerda",
    "comuna": "Pedro Aguirre Cerda",
    "url": "https://munipedroaguirrecerda.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -504,7 +504,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:municipalidadsanramon.cl": {
    "consecutive_failures": 0,
@@ -512,9 +512,9 @@
    "name": "Web municipal de San Ramón",
    "comuna": "San Ramón",
    "url": "https://municipalidadsanramon.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -523,18 +523,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:municipalidadlagranja.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de La Granja",
    "comuna": "La Granja",
    "url": "https://www.municipalidadlagranja.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:pirque.cl": {
    "consecutive_failures": 0,
@@ -542,9 +542,9 @@
    "name": "Web municipal de Pirque",
    "comuna": "Pirque",
    "url": "https://www.pirque.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -553,7 +553,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:sanjosedemaipo.cl": {
    "consecutive_failures": 0,
@@ -561,9 +561,9 @@
    "name": "Web municipal de San José de Maipo",
    "comuna": "San José de Maipo",
    "url": "https://www.sanjosedemaipo.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -572,7 +572,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:santiagocultura.cl": {
    "consecutive_failures": 0,
@@ -580,9 +580,9 @@
    "name": "Web cultural de Santiago",
    "comuna": "Santiago",
    "url": "https://www.santiagocultura.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -591,7 +591,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:renca.cl/cultura": {
    "consecutive_failures": 0,
@@ -599,9 +599,9 @@
    "name": "Web cultural de Renca",
    "comuna": "Renca",
    "url": "https://renca.cl/cultura/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -610,7 +610,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:corporaciondehuechuraba.cl/cultura": {
    "consecutive_failures": 0,
@@ -618,9 +618,9 @@
    "name": "Web cultural de Huechuraba",
    "comuna": "Huechuraba",
    "url": "https://corporaciondehuechuraba.cl/cultura/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -629,7 +629,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:cmsm.cl/direccion-cultura": {
    "consecutive_failures": 0,
@@ -637,9 +637,9 @@
    "name": "Web cultural de San Miguel",
    "comuna": "San Miguel",
    "url": "https://cmsm.cl/direccion-cultura/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -651,7 +651,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:espaciomatta.cl": {
    "consecutive_failures": 0,
@@ -659,9 +659,9 @@
    "name": "Web cultural de La Granja",
    "comuna": "La Granja",
    "url": "https://www.espaciomatta.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -670,7 +670,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:culturapuentealto.cl": {
    "consecutive_failures": 0,
@@ -678,9 +678,9 @@
    "name": "Web cultural de Puente Alto",
    "comuna": "Puente Alto",
    "url": "https://www.culturapuentealto.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -689,7 +689,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:colinacultura.cl": {
    "consecutive_failures": 0,
@@ -697,9 +697,9 @@
    "name": "Web cultural de Colina",
    "comuna": "Colina",
    "url": "https://colinacultura.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -711,7 +711,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:centroculturaldepaine.cl": {
    "consecutive_failures": 0,
@@ -719,9 +719,9 @@
    "name": "Web cultural de Paine",
    "comuna": "Paine",
    "url": "https://centroculturaldepaine.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -730,7 +730,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:culturatalagante.cl/cartelera": {
    "consecutive_failures": 0,
@@ -738,9 +738,9 @@
    "name": "Web cultural de Talagante",
    "comuna": "Talagante",
    "url": "https://culturatalagante.cl/cartelera/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -749,29 +749,29 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:melipilla.cl/cultura": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web cultural de Melipilla",
    "comuna": "Melipilla",
    "url": "https://melipilla.cl/cultura/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:sanbernardo.cl/cultura-y-turismo": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web cultural de San Bernardo",
    "comuna": "San Bernardo",
    "url": "https://www.sanbernardo.cl/cultura-y-turismo/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:penaflor.cl/espacio-penaflor": {
    "consecutive_failures": 0,
@@ -779,9 +779,9 @@
    "name": "Web cultural de Peñaflor",
    "comuna": "Peñaflor",
    "url": "https://penaflor.cl/espacio-penaflor/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -790,7 +790,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:munisanpedro.cl/cultura": {
    "consecutive_failures": 0,
@@ -798,9 +798,9 @@
    "name": "Web cultural de San Pedro",
    "comuna": "San Pedro",
    "url": "https://www.munisanpedro.cl/cultura/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -809,7 +809,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:municipalidadalhue.cl/portal/category/cultura": {
    "consecutive_failures": 0,
@@ -817,9 +817,9 @@
    "name": "Web cultural de Alhué",
    "comuna": "Alhué",
    "url": "https://municipalidadalhue.cl/portal/category/cultura/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -828,18 +828,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:corporacion.cerronavia.cl/redes-sociales": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web cultural de Cerro Navia",
    "comuna": "Cerro Navia",
    "url": "https://corporacion.cerronavia.cl/redes-sociales/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:lampa.cl": {
    "consecutive_failures": 0,
@@ -847,9 +847,9 @@
    "name": "Web municipal de Lampa",
    "comuna": "Lampa",
    "url": "https://www.lampa.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -858,7 +858,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:mph.cl": {
    "consecutive_failures": 0,
@@ -885,9 +885,9 @@
    "name": "Web municipal de El Monte",
    "comuna": "El Monte",
    "url": "https://munielmonte.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -896,7 +896,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:islademaipo.cl": {
    "consecutive_failures": 0,
@@ -904,9 +904,9 @@
    "name": "Web municipal de Isla de Maipo",
    "comuna": "Isla de Maipo",
    "url": "https://www.islademaipo.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -915,7 +915,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:municipalidadcuracavi.cl": {
    "consecutive_failures": 0,
@@ -923,9 +923,9 @@
    "name": "Web municipal de Curacaví",
    "comuna": "Curacaví",
    "url": "https://municipalidadcuracavi.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -937,7 +937,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:mpinto.cl": {
    "consecutive_failures": 0,
@@ -959,15 +959,15 @@
    "next_check": "2026-12-05T21:28-03:00"
   },
   "web:buin.cl": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "events_found": 0,
    "name": "Web municipal de Buin",
    "comuna": "Buin",
    "url": "https://www.buin.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:caleradetango.cl": {
    "consecutive_failures": 0,
@@ -975,9 +975,9 @@
    "name": "Web municipal de Calera de Tango",
    "comuna": "Calera de Tango",
    "url": "https://www.caleradetango.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -986,7 +986,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "ig:munistgo": {
    "name": "Municipalidad de Santiago",
@@ -1589,9 +1589,9 @@
    "name": "Web municipal de Pudahuel",
    "comuna": "Pudahuel",
    "url": "https://www.mpudahuel.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1600,7 +1600,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:web.sanmiguel.cl": {
    "consecutive_failures": 0,
@@ -1608,9 +1608,9 @@
    "name": "Web municipal de San Miguel",
    "comuna": "San Miguel",
    "url": "https://web.sanmiguel.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1619,7 +1619,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:culturalampa.cl": {
    "consecutive_failures": 0,
@@ -1627,9 +1627,9 @@
    "name": "Web cultura de Lampa",
    "comuna": "Lampa",
    "url": "https://culturalampa.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1638,7 +1638,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:deportelampa.cl": {
    "consecutive_failures": 0,
@@ -1646,9 +1646,9 @@
    "name": "Web deportes de Lampa",
    "comuna": "Lampa",
    "url": "https://www.deportelampa.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1657,18 +1657,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:dideco.buin.cl": {
-   "consecutive_failures": 9,
+   "consecutive_failures": 10,
    "events_found": 0,
    "name": "Web dideco de Buin",
    "comuna": "Buin",
    "url": "https://dideco.buin.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:centroculturalmaipo.cl": {
    "consecutive_failures": 0,
@@ -1676,11 +1676,11 @@
    "name": "Web cultura de Buin",
    "comuna": "Buin",
    "url": "https://www.centroculturalmaipo.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
    "last_error": null,
-   "next_check": "2026-12-07T18:17-03:00",
-   "last_success": "2026-12-07T12:17-03:00",
+   "next_check": "2026-12-07T18:44-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "info": {
     "http": 200,
     "final_url": "https://www.centroculturalmaipo.cl/",
@@ -1695,9 +1695,9 @@
    "name": "Web cultura de Buin",
    "comuna": "Buin",
    "url": "https://www.arteyculturabuin.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1706,7 +1706,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:caleradetango.cl/oficina-de-deportes": {
    "consecutive_failures": 0,
@@ -1714,9 +1714,9 @@
    "name": "Web deportes de Calera de Tango",
    "comuna": "Calera de Tango",
    "url": "https://www.caleradetango.cl/oficina-de-deportes",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1725,7 +1725,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:corporacioncaleradetango.cl": {
    "consecutive_failures": 0,
@@ -1733,9 +1733,9 @@
    "name": "Web municipalidad de Calera de Tango",
    "comuna": "Calera de Tango",
    "url": "https://www.corporacioncaleradetango.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1744,7 +1744,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:penaflor.cl": {
    "consecutive_failures": 0,
@@ -1752,9 +1752,9 @@
    "name": "Web municipalidad de Peñaflor",
    "comuna": "Peñaflor",
    "url": "https://penaflor.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1763,7 +1763,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:corporaciondeportes.penaflor.cl": {
    "consecutive_failures": 0,
@@ -1771,9 +1771,9 @@
    "name": "Web deportes de Peñaflor",
    "comuna": "Peñaflor",
    "url": "https://corporaciondeportes.penaflor.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1782,7 +1782,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:portal.mph.cl": {
    "consecutive_failures": 0,
@@ -1790,9 +1790,9 @@
    "name": "Web municipalidad de Padre Hurtado",
    "comuna": "Padre Hurtado",
    "url": "https://portal.mph.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1801,7 +1801,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:cmdpadrehurtado.cl": {
    "consecutive_failures": 0,
@@ -1809,9 +1809,9 @@
    "name": "Web municipalidad de Padre Hurtado",
    "comuna": "Padre Hurtado",
    "url": "https://www.cmdpadrehurtado.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1820,7 +1820,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:munisanpedro.gob.cl": {
    "consecutive_failures": 0,
@@ -1828,9 +1828,9 @@
    "name": "Web municipalidad de San Pedro",
    "comuna": "San Pedro",
    "url": "https://www.munisanpedro.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1839,7 +1839,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:munisanpedro.cl/turismo": {
    "consecutive_failures": 0,
@@ -1847,9 +1847,9 @@
    "name": "Web turismo de San Pedro",
    "comuna": "San Pedro",
    "url": "https://www.munisanpedro.cl/turismo/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1858,7 +1858,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "web:municipalidadalhue.cl": {
    "consecutive_failures": 0,
@@ -1866,9 +1866,9 @@
    "name": "Web municipalidad de Alhué",
    "comuna": "Alhué",
    "url": "https://www.municipalidadalhue.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1877,7 +1877,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-07T18:17-03:00"
+   "next_check": "2026-12-07T18:44-03:00"
   },
   "ig:muni_lampa": {
    "name": "Municipalidad de Lampa",
@@ -2025,9 +2025,9 @@
    "name": "PuntoTicket",
    "comuna": "RM",
    "url": "https://www.puntoticket.com/todos",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2038,7 +2038,7 @@
      "follow:46/60"
     ]
    },
-   "next_check": "2026-12-08T00:17-03:00"
+   "next_check": "2026-12-08T00:44-03:00"
   },
   "web:ticketplus.cl": {
    "consecutive_failures": 0,
@@ -2109,9 +2109,9 @@
    "name": "Passline",
    "comuna": "RM",
    "url": "https://www.passline.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2120,29 +2120,29 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:ticketmaster.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Ticketmaster Chile",
    "comuna": "RM",
    "url": "https://www.ticketmaster.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:ticketmaster.cl/page/artes-y-teatro": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Ticketmaster Artes y Teatro",
    "comuna": "RM",
    "url": "https://www.ticketmaster.cl/page/artes-y-teatro",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:feverup.com/es/santiago": {
    "consecutive_failures": 0,
@@ -2150,9 +2150,9 @@
    "name": "Fever Santiago",
    "comuna": "RM",
    "url": "https://feverup.com/es/santiago",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2161,18 +2161,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:eventbrite.cl/d/chile--santiago/events": {
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "events_found": 0,
    "name": "Eventbrite Santiago",
    "comuna": "RM",
    "url": "https://www.eventbrite.cl/d/chile--santiago/events/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 405",
-   "next_check": "2026-12-14T12:17-03:00",
+   "next_check": "2026-12-14T12:44-03:00",
    "last_success": "2026-12-06T13:32-03:00",
    "info": {
     "http": 200,
@@ -2209,9 +2209,9 @@
    "name": "Welcu",
    "comuna": "RM",
    "url": "https://welcu.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2220,7 +2220,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:portaldisc.com": {
    "consecutive_failures": 0,
@@ -2228,9 +2228,9 @@
    "name": "PortalDisc",
    "comuna": "RM",
    "url": "https://portaldisc.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2239,7 +2239,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:comedypass.online/cartelera": {
    "consecutive_failures": 0,
@@ -2247,9 +2247,9 @@
    "name": "ComedyPass",
    "comuna": "RM",
    "url": "https://comedypass.online/cartelera/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2258,7 +2258,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:telonticket.cl": {
    "consecutive_failures": 0,
@@ -2282,26 +2282,26 @@
    "next_check": "2026-12-07T13:32-03:00"
   },
   "web:joinnus.com/CL": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Joinnus Chile",
    "comuna": "RM",
    "url": "https://www.joinnus.com/CL",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 503",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:ticketpro.cl": {
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "events_found": 0,
    "name": "Ticketpro",
    "comuna": "RM",
    "url": "https://www.ticketpro.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00",
+   "next_check": "2026-12-14T12:44-03:00",
    "last_success": "2026-12-06T13:32-03:00",
    "info": {
     "http": 200,
@@ -2317,9 +2317,9 @@
    "name": "Eventrid",
    "comuna": "RM",
    "url": "https://www.eventrid.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2328,7 +2328,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:jaranax.com/eventos/region-metropolitana-de-santiago": {
    "consecutive_failures": 0,
@@ -2420,9 +2420,9 @@
    "name": "AI Tickets",
    "comuna": "RM",
    "url": "https://aitickets.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2431,7 +2431,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:veamos.cl/agenda/teatro": {
    "consecutive_failures": 0,
@@ -2439,9 +2439,9 @@
    "name": "Veamos Teatro",
    "comuna": "RM",
    "url": "https://veamos.cl/agenda/teatro",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2450,15 +2450,15 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:planificate.cl": {
-   "consecutive_failures": 3,
+   "consecutive_failures": 4,
    "events_found": 0,
    "name": "Planifícate",
    "comuna": "RM",
    "url": "https://www.planificate.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_success": "2026-12-06T15:36-03:00",
    "last_error": "HTTP 502",
@@ -2469,7 +2469,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:articaescena.cl/cartelera": {
    "consecutive_failures": 0,
@@ -2477,9 +2477,9 @@
    "name": "Ártica Escena",
    "comuna": "RM",
    "url": "https://articaescena.cl/cartelera",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2488,7 +2488,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:konolive.cl": {
    "consecutive_failures": 0,
@@ -2496,9 +2496,9 @@
    "name": "KonoLive",
    "comuna": "RM",
    "url": "https://www.konolive.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2507,7 +2507,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:finde.latercera.com": {
    "consecutive_failures": 0,
@@ -2515,9 +2515,9 @@
    "name": "Finde La Tercera",
    "comuna": "RM",
    "url": "https://finde.latercera.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2526,18 +2526,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:chilecultura.gob.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Chile Cultura",
    "comuna": "RM",
    "url": "https://chilecultura.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:chilepatrimonios.gob.cl": {
    "consecutive_failures": 0,
@@ -2545,9 +2545,9 @@
    "name": "Chile Patrimonios",
    "comuna": "RM",
    "url": "https://www.chilepatrimonios.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2556,7 +2556,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:santiagoturismo.cl": {
    "consecutive_failures": 0,
@@ -2564,9 +2564,9 @@
    "name": "Santiago Turismo",
    "comuna": "RM",
    "url": "https://www.santiagoturismo.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2575,7 +2575,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:disfrutasantiago.cl": {
    "consecutive_failures": 0,
@@ -2583,9 +2583,9 @@
    "name": "Disfruta Santiago",
    "comuna": "RM",
    "url": "https://disfrutasantiago.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2596,7 +2596,7 @@
      "jsonld"
     ]
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:visitsantiago.org": {
    "consecutive_failures": 0,
@@ -2604,9 +2604,9 @@
    "name": "Visit Santiago",
    "comuna": "RM",
    "url": "https://visitsantiago.org/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2615,7 +2615,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:hoyteatro.cl/cartelera": {
    "consecutive_failures": 0,
@@ -2623,9 +2623,9 @@
    "name": "Hoy Teatro",
    "comuna": "RM",
    "url": "https://www.hoyteatro.cl/cartelera/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2634,18 +2634,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:parquemet.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Parquemet",
    "comuna": "Providencia",
    "url": "https://www.parquemet.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:vitacura.cl/actividades": {
    "consecutive_failures": 0,
@@ -2653,9 +2653,9 @@
    "name": "Agenda Vitacura",
    "comuna": "Vitacura",
    "url": "https://vitacura.cl/actividades/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2664,7 +2664,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:parquesanalbertohurtado.cl": {
    "consecutive_failures": 0,
@@ -2672,9 +2672,9 @@
    "name": "Parque Padre Hurtado",
    "comuna": "La Reina",
    "url": "https://www.parquesanalbertohurtado.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2683,18 +2683,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:asociacionparquecordillera.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Asociación Parque Cordillera",
    "comuna": "RM",
    "url": "https://asociacionparquecordillera.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:ind.cl": {
    "consecutive_failures": 0,
@@ -2702,9 +2702,9 @@
    "name": "Instituto Nacional de Deportes",
    "comuna": "RM",
    "url": "https://ind.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2713,7 +2713,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:ciclorecreovia.cl": {
    "consecutive_failures": 0,
@@ -2721,9 +2721,9 @@
    "name": "CicloRecreoVía",
    "comuna": "RM",
    "url": "https://www.ciclorecreovia.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2732,7 +2732,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:pasesparques.cl": {
    "consecutive_failures": 0,
@@ -2740,9 +2740,9 @@
    "name": "Pases Parques",
    "comuna": "RM",
    "url": "https://www.pasesparques.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2751,7 +2751,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:lascondes.cl": {
    "consecutive_failures": 0,
@@ -2759,9 +2759,9 @@
    "name": "Municipalidad de Las Condes",
    "comuna": "Las Condes",
    "url": "https://www.lascondes.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2770,7 +2770,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:lareina.cl": {
    "consecutive_failures": 0,
@@ -2778,9 +2778,9 @@
    "name": "Municipalidad de La Reina",
    "comuna": "La Reina",
    "url": "https://www.lareina.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2789,7 +2789,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatrofinisterrae.cl": {
    "consecutive_failures": 0,
@@ -2797,9 +2797,9 @@
    "name": "Teatro Finis Terrae",
    "comuna": "Providencia",
    "url": "https://teatrofinisterrae.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2811,7 +2811,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatromori.com": {
    "consecutive_failures": 0,
@@ -2819,9 +2819,9 @@
    "name": "Centro Mori",
    "comuna": "RM",
    "url": "https://teatromori.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2830,7 +2830,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:municipal.cl/calendario": {
    "consecutive_failures": 0,
@@ -2838,9 +2838,9 @@
    "name": "Teatro Municipal de Santiago",
    "comuna": "Santiago",
    "url": "https://municipal.cl/calendario/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2852,7 +2852,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:tmlascondes.cl": {
    "consecutive_failures": 0,
@@ -2860,9 +2860,9 @@
    "name": "Teatro Municipal de Las Condes",
    "comuna": "Las Condes",
    "url": "https://www.tmlascondes.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2873,18 +2873,18 @@
      "follow:7/19"
     ]
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatro-nescafe-delasartes.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Teatro NESCAFÉ de las Artes",
    "comuna": "Providencia",
    "url": "https://www.teatro-nescafe-delasartes.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:teatrouc.uc.cl": {
    "consecutive_failures": 0,
@@ -2892,9 +2892,9 @@
    "name": "Teatro UC",
    "comuna": "Ñuñoa",
    "url": "https://teatrouc.uc.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2907,7 +2907,7 @@
     ],
     "tribe_raw": 5
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatroictus.cl": {
    "consecutive_failures": 0,
@@ -2915,9 +2915,9 @@
    "name": "Teatro Ictus",
    "comuna": "Santiago",
    "url": "https://teatroictus.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2926,7 +2926,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatrodelpuente.cl": {
    "consecutive_failures": 0,
@@ -2934,9 +2934,9 @@
    "name": "Teatro del Puente",
    "comuna": "Santiago",
    "url": "https://teatrodelpuente.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2945,7 +2945,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:m100.cl": {
    "consecutive_failures": 0,
@@ -2953,9 +2953,9 @@
    "name": "Matucana 100",
    "comuna": "Estación Central",
    "url": "https://www.m100.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2964,7 +2964,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:gam.cl/es/calendario": {
    "consecutive_failures": 0,
@@ -2972,9 +2972,9 @@
    "name": "GAM",
    "comuna": "Santiago",
    "url": "https://gam.cl/es/calendario/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -2983,7 +2983,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatroamil.cl": {
    "consecutive_failures": 0,
@@ -2991,9 +2991,9 @@
    "name": "Teatro a Mil",
    "comuna": "RM",
    "url": "https://www.teatroamil.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3002,7 +3002,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:redsalasdeteatro.cl": {
    "consecutive_failures": 0,
@@ -3010,9 +3010,9 @@
    "name": "Red Salas de Teatro",
    "comuna": "RM",
    "url": "https://redsalasdeteatro.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3021,7 +3021,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatrozoco.cl": {
    "consecutive_failures": 0,
@@ -3029,9 +3029,9 @@
    "name": "Teatro Zoco",
    "comuna": "Lo Barnechea",
    "url": "https://www.teatrozoco.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3040,29 +3040,29 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:tnch.uchile.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Teatro Nacional Chileno",
    "comuna": "Santiago",
    "url": "https://www.tnch.uchile.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:teatrocamilohenriquez.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Teatro Camilo Henríquez",
    "comuna": "Santiago",
    "url": "https://www.teatrocamilohenriquez.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:teatrolamemoria.cl": {
    "consecutive_failures": 0,
@@ -3070,9 +3070,9 @@
    "name": "Teatro La Memoria",
    "comuna": "Providencia",
    "url": "https://www.teatrolamemoria.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3081,7 +3081,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatrosidarte.cl": {
    "consecutive_failures": 0,
@@ -3089,9 +3089,9 @@
    "name": "Teatro Sidarte",
    "comuna": "Recoleta",
    "url": "https://www.teatrosidarte.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3100,7 +3100,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatrocamino.cl": {
    "consecutive_failures": 0,
@@ -3108,9 +3108,9 @@
    "name": "Teatro Camino",
    "comuna": "Peñalolén",
    "url": "https://www.teatrocamino.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3119,7 +3119,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatroaleph.cl": {
    "consecutive_failures": 0,
@@ -3127,9 +3127,9 @@
    "name": "Teatro Aleph",
    "comuna": "Santiago",
    "url": "https://www.teatroaleph.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3142,18 +3142,18 @@
     ],
     "tribe_raw": 1
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:lacupula.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Teatro La Cúpula",
    "comuna": "Providencia",
    "url": "https://www.lacupula.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:teatrocariola.cl": {
    "consecutive_failures": 0,
@@ -3161,9 +3161,9 @@
    "name": "Teatro Cariola",
    "comuna": "Santiago",
    "url": "https://www.teatrocariola.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3172,7 +3172,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:teatrocaupolican.cl": {
    "consecutive_failures": 0,
@@ -3180,9 +3180,9 @@
    "name": "Teatro Caupolicán",
    "comuna": "Santiago",
    "url": "https://teatrocaupolican.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3191,18 +3191,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:viajeinmovil.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Teatro Viajeinmóvil",
    "comuna": "Santiago",
    "url": "https://www.viajeinmovil.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 522",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:ceina.cl": {
    "consecutive_failures": 0,
@@ -3210,9 +3210,9 @@
    "name": "Centro Cultural CEINA",
    "comuna": "Santiago",
    "url": "https://www.ceina.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3221,7 +3221,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:chimkowe.cl": {
    "consecutive_failures": 0,
@@ -3229,9 +3229,9 @@
    "name": "Centro Cultural Chimkowe",
    "comuna": "Peñalolén",
    "url": "https://www.chimkowe.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3240,7 +3240,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:elhonestomike.cl": {
    "consecutive_failures": 0,
@@ -3248,9 +3248,9 @@
    "name": "El Honesto Mike",
    "comuna": "RM",
    "url": "https://www.elhonestomike.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3259,7 +3259,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:risaycomedia.com": {
    "consecutive_failures": 0,
@@ -3288,9 +3288,9 @@
    "name": "Casa Comedia",
    "comuna": "Providencia",
    "url": "https://www.puntoticket.com/casa-comedia",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3299,7 +3299,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:ignaciosocias.com": {
    "consecutive_failures": 0,
@@ -3307,9 +3307,9 @@
    "name": "Ignacio Socías",
    "comuna": "RM",
    "url": "https://ignaciosocias.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3318,7 +3318,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:santanderarena.cl": {
    "consecutive_failures": 0,
@@ -3326,9 +3326,9 @@
    "name": "Santander Arena",
    "comuna": "Santiago",
    "url": "https://www.santanderarena.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3337,7 +3337,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:movistararena.cl": {
    "consecutive_failures": 0,
@@ -3345,9 +3345,9 @@
    "name": "Movistar Arena (sitio anterior)",
    "comuna": "Santiago",
    "url": "https://www.movistararena.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3356,7 +3356,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:clubchocolate.cl": {
    "consecutive_failures": 0,
@@ -3364,9 +3364,9 @@
    "name": "Club Chocolate",
    "comuna": "Recoleta",
    "url": "https://clubchocolate.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3377,7 +3377,7 @@
      "jsonld"
     ]
    },
-   "next_check": "2026-12-08T00:17-03:00"
+   "next_check": "2026-12-08T00:44-03:00"
   },
   "web:theloniouschile.com": {
    "consecutive_failures": 0,
@@ -3385,9 +3385,9 @@
    "name": "Thelonious",
    "comuna": "Santiago",
    "url": "https://theloniouschile.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3396,7 +3396,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:clubdejazz.cl": {
    "consecutive_failures": 0,
@@ -3404,9 +3404,9 @@
    "name": "Club de Jazz de Santiago",
    "comuna": "Ñuñoa",
    "url": "https://www.clubdejazz.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3415,7 +3415,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:piknic.cl": {
    "consecutive_failures": 0,
@@ -3423,9 +3423,9 @@
    "name": "Piknic Électronik",
    "comuna": "RM",
    "url": "https://www.piknic.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3434,7 +3434,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:dgmedios.com": {
    "consecutive_failures": 0,
@@ -3442,9 +3442,9 @@
    "name": "DG Medios",
    "comuna": "RM",
    "url": "https://dgmedios.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3453,7 +3453,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:thepiwke.com": {
    "consecutive_failures": 0,
@@ -3461,9 +3461,9 @@
    "name": "The Piwke",
    "comuna": "RM",
    "url": "https://www.thepiwke.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3474,7 +3474,7 @@
      "follow:1/2"
     ]
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:songkick.com/es/metro-areas/27726-chile-santiago": {
    "consecutive_failures": 0,
@@ -3482,9 +3482,9 @@
    "name": "Songkick Santiago",
    "comuna": "RM",
    "url": "https://www.songkick.com/es/metro-areas/27726-chile-santiago",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3493,18 +3493,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:ra.co/events/cl/santiago": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Resident Advisor Santiago",
    "comuna": "RM",
    "url": "https://ra.co/events/cl/santiago",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:lotus.cl": {
    "consecutive_failures": 0,
@@ -3512,9 +3512,9 @@
    "name": "Lotus",
    "comuna": "RM",
    "url": "https://www.lotus.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3523,7 +3523,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:bizarro.cl": {
    "consecutive_failures": 0,
@@ -3531,9 +3531,9 @@
    "name": "Bizarro",
    "comuna": "RM",
    "url": "https://www.bizarro.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3542,7 +3542,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:lollapaloozacl.com": {
    "consecutive_failures": 0,
@@ -3550,9 +3550,9 @@
    "name": "Lollapalooza Chile",
    "comuna": "RM",
    "url": "https://www.lollapaloozacl.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3561,7 +3561,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:espacioriesco.cl": {
    "consecutive_failures": 0,
@@ -3569,9 +3569,9 @@
    "name": "Espacio Riesco",
    "comuna": "Huechuraba",
    "url": "https://www.espacioriesco.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3580,7 +3580,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:estacionmapocho.cl": {
    "consecutive_failures": 0,
@@ -3588,9 +3588,9 @@
    "name": "Centro Cultural Estación Mapocho",
    "comuna": "Santiago",
    "url": "https://www.estacionmapocho.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3599,7 +3599,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:blondie.cl": {
    "consecutive_failures": 0,
@@ -3607,9 +3607,9 @@
    "name": "Blondie",
    "comuna": "Santiago",
    "url": "https://www.blondie.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3618,7 +3618,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:bazared.cl": {
    "consecutive_failures": 0,
@@ -3626,9 +3626,9 @@
    "name": "Bazar ED",
    "comuna": "RM",
    "url": "https://www.bazared.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3637,7 +3637,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:fondaschile.cl": {
    "consecutive_failures": 0,
@@ -3645,9 +3645,9 @@
    "name": "Fondas Chile",
    "comuna": "RM",
    "url": "https://www.fondaschile.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3656,7 +3656,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:munistgo.cl/eligepyme": {
    "consecutive_failures": 0,
@@ -3664,9 +3664,9 @@
    "name": "Elige Pyme Santiago",
    "comuna": "Santiago",
    "url": "https://www.munistgo.cl/eligepyme/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3675,7 +3675,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:puroDiseno.cl": {
    "consecutive_failures": 0,
@@ -3683,9 +3683,9 @@
    "name": "Feria Puro Diseño",
    "comuna": "RM",
    "url": "https://www.puroDiseno.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3694,7 +3694,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:chaco.cl": {
    "consecutive_failures": 0,
@@ -3702,9 +3702,9 @@
    "name": "Feria Ch.ACO",
    "comuna": "RM",
    "url": "https://www.chaco.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3713,7 +3713,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:expovino.cl": {
    "consecutive_failures": 0,
@@ -3721,9 +3721,9 @@
    "name": "ExpoVino",
    "comuna": "RM",
    "url": "https://www.expovino.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3732,7 +3732,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:camaradellibro.cl": {
    "consecutive_failures": 0,
@@ -3740,9 +3740,9 @@
    "name": "Cámara del Libro (FILSA)",
    "comuna": "RM",
    "url": "https://www.camaradellibro.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3751,7 +3751,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:festigame.cl": {
    "consecutive_failures": 0,
@@ -3759,9 +3759,9 @@
    "name": "FestiGame",
    "comuna": "RM",
    "url": "https://www.festigame.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3770,7 +3770,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:mut.cl": {
    "consecutive_failures": 0,
@@ -3778,9 +3778,9 @@
    "name": "MUT",
    "comuna": "Las Condes",
    "url": "https://www.mut.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3789,7 +3789,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:parquearauco.cl": {
    "consecutive_failures": 0,
@@ -3797,9 +3797,9 @@
    "name": "Parque Arauco",
    "comuna": "Las Condes",
    "url": "https://www.parquearauco.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3808,7 +3808,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:mallplaza.com/cl": {
    "consecutive_failures": 0,
@@ -3816,9 +3816,9 @@
    "name": "Mallplaza",
    "comuna": "RM",
    "url": "https://www.mallplaza.com/cl",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3827,7 +3827,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:espaciourbano.cl": {
    "consecutive_failures": 0,
@@ -3835,9 +3835,9 @@
    "name": "Espacio Urbano",
    "comuna": "RM",
    "url": "https://www.espaciourbano.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3846,7 +3846,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:apumanque.cl": {
    "consecutive_failures": 0,
@@ -3854,9 +3854,9 @@
    "name": "Apumanque",
    "comuna": "Las Condes",
    "url": "https://www.apumanque.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3865,29 +3865,29 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:costaneracenter.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Costanera Center",
    "comuna": "Providencia",
    "url": "https://www.costaneracenter.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:altolascondes.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Alto Las Condes",
    "comuna": "Las Condes",
    "url": "https://www.altolascondes.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:patiobellavista.cl": {
    "consecutive_failures": 0,
@@ -3895,9 +3895,9 @@
    "name": "Patio Bellavista",
    "comuna": "Providencia",
    "url": "https://www.patiobellavista.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3906,7 +3906,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:mnba.gob.cl": {
    "consecutive_failures": 0,
@@ -3914,9 +3914,9 @@
    "name": "Museo Nacional de Bellas Artes",
    "comuna": "Santiago",
    "url": "https://www.mnba.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3927,7 +3927,7 @@
      "follow:8/9"
     ]
    },
-   "next_check": "2026-12-09T12:17-03:00"
+   "next_check": "2026-12-09T12:44-03:00"
   },
   "web:cclm.cl": {
    "consecutive_failures": 0,
@@ -3935,9 +3935,9 @@
    "name": "Centro Cultural La Moneda",
    "comuna": "Santiago",
    "url": "https://www.cclm.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3946,7 +3946,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:mac.uchile.cl": {
    "consecutive_failures": 0,
@@ -3954,9 +3954,9 @@
    "name": "Museo de Arte Contemporáneo",
    "comuna": "Santiago",
    "url": "https://mac.uchile.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3965,7 +3965,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:museo.precolombino.cl": {
    "consecutive_failures": 0,
@@ -3973,9 +3973,9 @@
    "name": "Museo Precolombino",
    "comuna": "Santiago",
    "url": "https://museo.precolombino.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -3984,7 +3984,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:mmdh.cl": {
    "consecutive_failures": 0,
@@ -3992,9 +3992,9 @@
    "name": "Museo de la Memoria",
    "comuna": "Santiago",
    "url": "https://mmdh.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4003,7 +4003,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:mim.cl": {
    "consecutive_failures": 0,
@@ -4011,9 +4011,9 @@
    "name": "Museo Interactivo Mirador",
    "comuna": "La Granja",
    "url": "https://mim.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4022,7 +4022,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:museovioletaparra.cl": {
    "consecutive_failures": 0,
@@ -4030,9 +4030,9 @@
    "name": "Museo Violeta Parra",
    "comuna": "Santiago",
    "url": "https://www.museovioletaparra.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4041,7 +4041,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:ccesantiago.cl": {
    "consecutive_failures": 0,
@@ -4049,9 +4049,9 @@
    "name": "Centro Cultural de España",
    "comuna": "Providencia",
    "url": "https://ccesantiago.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4060,7 +4060,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:bibliotecasantiago.gob.cl": {
    "consecutive_failures": 0,
@@ -4068,9 +4068,9 @@
    "name": "Biblioteca de Santiago",
    "comuna": "Santiago",
    "url": "https://www.bibliotecasantiago.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4081,7 +4081,7 @@
      "follow:7/8"
     ]
    },
-   "next_check": "2026-12-09T12:17-03:00"
+   "next_check": "2026-12-09T12:44-03:00"
   },
   "web:bibliotecanacional.gob.cl": {
    "consecutive_failures": 0,
@@ -4089,9 +4089,9 @@
    "name": "Biblioteca Nacional",
    "comuna": "Santiago",
    "url": "https://www.bibliotecanacional.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4102,7 +4102,7 @@
      "follow:2/4"
     ]
    },
-   "next_check": "2026-12-09T12:17-03:00"
+   "next_check": "2026-12-09T12:44-03:00"
   },
   "web:mhn.gob.cl": {
    "consecutive_failures": 0,
@@ -4110,9 +4110,9 @@
    "name": "Museo Histórico Nacional",
    "comuna": "Santiago",
    "url": "https://www.mhn.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4123,7 +4123,7 @@
      "follow:2/5"
     ]
    },
-   "next_check": "2026-12-09T12:17-03:00"
+   "next_check": "2026-12-09T12:44-03:00"
   },
   "web:mnhn.gob.cl": {
    "consecutive_failures": 0,
@@ -4131,9 +4131,9 @@
    "name": "Museo Nacional de Historia Natural",
    "comuna": "Santiago",
    "url": "https://www.mnhn.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4144,29 +4144,29 @@
      "follow:3/4"
     ]
    },
-   "next_check": "2026-12-09T12:17-03:00"
+   "next_check": "2026-12-09T12:44-03:00"
   },
   "web:mavi.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "MAVI UC",
    "comuna": "Santiago",
    "url": "https://www.mavi.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:culturaprovidencia.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Fundación Cultural de Providencia",
    "comuna": "Providencia",
    "url": "https://www.culturaprovidencia.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:artequin.cl": {
    "consecutive_failures": 0,
@@ -4174,9 +4174,9 @@
    "name": "Museo Artequin",
    "comuna": "Estación Central",
    "url": "https://www.artequin.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4185,7 +4185,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:museodelamoda.cl": {
    "consecutive_failures": 0,
@@ -4193,9 +4193,9 @@
    "name": "Museo de la Moda",
    "comuna": "Vitacura",
    "url": "https://www.museodelamoda.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4204,7 +4204,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:cinetecanacional.gob.cl": {
    "consecutive_failures": 0,
@@ -4212,9 +4212,9 @@
    "name": "Cineteca Nacional",
    "comuna": "Santiago",
    "url": "https://cinetecanacional.gob.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4225,7 +4225,7 @@
      "follow:26/1"
     ]
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:normandie.cl": {
    "consecutive_failures": 0,
@@ -4233,9 +4233,9 @@
    "name": "Cine Arte Normandie",
    "comuna": "Santiago",
    "url": "https://normandie.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4244,18 +4244,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:centroartealameda.cl": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Centro Arte Alameda",
    "comuna": "Santiago",
    "url": "https://centroartealameda.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:inedit.cl": {
    "consecutive_failures": 0,
@@ -4263,9 +4263,9 @@
    "name": "In-Edit",
    "comuna": "RM",
    "url": "https://www.inedit.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4274,7 +4274,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:sanfic.com": {
    "consecutive_failures": 0,
@@ -4282,9 +4282,9 @@
    "name": "SANFIC",
    "comuna": "RM",
    "url": "https://sanfic.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4293,7 +4293,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:fantasilandia.cl": {
    "consecutive_failures": 0,
@@ -4301,9 +4301,9 @@
    "name": "Fantasilandia",
    "comuna": "Santiago",
    "url": "https://www.fantasilandia.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4312,7 +4312,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:santiago.kidzania.com": {
    "consecutive_failures": 0,
@@ -4320,9 +4320,9 @@
    "name": "KidZania",
    "comuna": "Las Condes",
    "url": "https://santiago.kidzania.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4331,7 +4331,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:skycostanera.cl": {
    "consecutive_failures": 0,
@@ -4339,9 +4339,9 @@
    "name": "Sky Costanera",
    "comuna": "Providencia",
    "url": "https://www.skycostanera.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4350,7 +4350,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:telefericoonline.cl": {
    "consecutive_failures": 0,
@@ -4358,9 +4358,9 @@
    "name": "Teleférico Santiago",
    "comuna": "Providencia",
    "url": "https://telefericoonline.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4369,7 +4369,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:planetariochile.cl": {
    "consecutive_failures": 0,
@@ -4377,9 +4377,9 @@
    "name": "Planetario USACH",
    "comuna": "Estación Central",
    "url": "https://www.planetariochile.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4388,7 +4388,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:corre.cl/RM": {
    "consecutive_failures": 0,
@@ -4396,9 +4396,9 @@
    "name": "Corre.cl",
    "comuna": "RM",
    "url": "https://corre.cl/RM",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4407,7 +4407,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:andestrail.cl/region/metropolitana": {
    "consecutive_failures": 0,
@@ -4415,9 +4415,9 @@
    "name": "Andes Trail",
    "comuna": "RM",
    "url": "https://www.andestrail.cl/region/metropolitana/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4426,7 +4426,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:espaciorunner.cl": {
    "consecutive_failures": 0,
@@ -4434,9 +4434,9 @@
    "name": "Espacio Runner",
    "comuna": "RM",
    "url": "https://espaciorunner.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4445,7 +4445,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:tumeta.cl": {
    "consecutive_failures": 0,
@@ -4453,9 +4453,9 @@
    "name": "TuMeta",
    "comuna": "RM",
    "url": "https://tumeta.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4466,7 +4466,7 @@
      "follow:6/11"
     ]
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:cronolap.cl": {
    "consecutive_failures": 0,
@@ -4474,9 +4474,9 @@
    "name": "Cronolap",
    "comuna": "RM",
    "url": "https://www.cronolap.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4485,29 +4485,29 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:conchaytoro.com/turismo": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Viña Concha y Toro",
    "comuna": "Pirque",
    "url": "https://conchaytoro.com/turismo/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "unavailable",
    "last_error": "HTTP 404",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:santarita.com/turismo": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Viña Santa Rita",
    "comuna": "Buin",
    "url": "https://www.santarita.com/turismo/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:undurraga.cl": {
    "consecutive_failures": 0,
@@ -4515,9 +4515,9 @@
    "name": "Viña Undurraga",
    "comuna": "Talagante",
    "url": "https://www.undurraga.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4526,7 +4526,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:cousinomacul.com": {
    "consecutive_failures": 0,
@@ -4534,9 +4534,9 @@
    "name": "Viña Cousiño Macul",
    "comuna": "Peñalolén",
    "url": "https://www.cousinomacul.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4545,7 +4545,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:aquitania.cl": {
    "consecutive_failures": 0,
@@ -4553,9 +4553,9 @@
    "name": "Viña Aquitania",
    "comuna": "Peñalolén",
    "url": "https://www.aquitania.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4564,7 +4564,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:santacarolina.cl": {
    "consecutive_failures": 0,
@@ -4572,9 +4572,9 @@
    "name": "Viña Santa Carolina",
    "comuna": "Macul",
    "url": "https://www.santacarolina.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4583,18 +4583,18 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:harasdepirque.com": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Viña Haras de Pirque",
    "comuna": "Pirque",
    "url": "https://www.harasdepirque.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "URLError: <urlopen error timed out>",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:perezcruz.com": {
    "consecutive_failures": 0,
@@ -4602,9 +4602,9 @@
    "name": "Viña Pérez Cruz",
    "comuna": "Paine",
    "url": "https://www.perezcruz.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4613,7 +4613,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:demartino.cl": {
    "consecutive_failures": 0,
@@ -4621,9 +4621,9 @@
    "name": "Viña De Martino",
    "comuna": "Isla de Maipo",
    "url": "https://www.demartino.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4632,18 +4632,18 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:tarapaca.cl": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "events_found": 0,
    "name": "Viña Tarapacá",
    "comuna": "Isla de Maipo",
    "url": "https://www.tarapaca.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
-   "status": "active",
-   "last_error": null,
-   "next_check": "2026-12-08T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
+   "status": "error",
+   "last_error": "HTTP 429",
+   "next_check": "2026-12-09T12:44-03:00",
    "last_success": "2026-12-07T12:17-03:00",
    "info": {
     "http": 200,
@@ -4659,9 +4659,9 @@
    "name": "Viña Odfjell",
    "comuna": "Padre Hurtado",
    "url": "https://www.odfjellvineyards.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4670,7 +4670,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:carmen.com": {
    "consecutive_failures": 0,
@@ -4678,9 +4678,9 @@
    "name": "Viña Carmen",
    "comuna": "Buin",
    "url": "https://www.carmen.com/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4689,7 +4689,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:uchile.cl/agenda": {
    "consecutive_failures": 0,
@@ -4697,9 +4697,9 @@
    "name": "Universidad de Chile",
    "comuna": "RM",
    "url": "https://www.uchile.cl/agenda",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4708,7 +4708,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:uc.cl/agenda": {
    "consecutive_failures": 0,
@@ -4716,9 +4716,9 @@
    "name": "Universidad Católica",
    "comuna": "RM",
    "url": "https://www.uc.cl/agenda",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4727,7 +4727,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:usach.cl/agenda": {
    "consecutive_failures": 0,
@@ -4735,9 +4735,9 @@
    "name": "USACH",
    "comuna": "Estación Central",
    "url": "https://www.usach.cl/agenda",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4746,7 +4746,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:udp.cl/agenda": {
    "consecutive_failures": 0,
@@ -4754,9 +4754,9 @@
    "name": "Universidad Diego Portales",
    "comuna": "Santiago",
    "url": "https://www.udp.cl/agenda/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4765,7 +4765,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:uft.cl/agenda": {
    "consecutive_failures": 0,
@@ -4796,9 +4796,9 @@
    "name": "Instituto Francés",
    "comuna": "Providencia",
    "url": "https://www.institutofrances.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4807,18 +4807,18 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:goethe.de/ins/cl/es/ver.cfm": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "events_found": 0,
    "name": "Goethe-Institut Santiago",
    "comuna": "Providencia",
    "url": "https://www.goethe.de/ins/cl/es/ver.cfm",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "error",
    "last_error": "HTTP 403",
-   "next_check": "2026-12-14T12:17-03:00"
+   "next_check": "2026-12-14T12:44-03:00"
   },
   "web:iicsantiago.esteri.it/es": {
    "consecutive_failures": 0,
@@ -4826,9 +4826,9 @@
    "name": "Instituto Italiano de Cultura",
    "comuna": "Providencia",
    "url": "https://iicsantiago.esteri.it/es/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4837,7 +4837,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   },
   "web:das.uchile.cl": {
    "consecutive_failures": 0,
@@ -4845,9 +4845,9 @@
    "name": "Observatorio Astronómico Nacional (Cerro Calán)",
    "comuna": "Las Condes",
    "url": "https://www.das.uchile.cl/",
-   "last_check": "2026-12-07T12:17-03:00",
+   "last_check": "2026-12-07T12:44-03:00",
    "status": "active",
-   "last_success": "2026-12-07T12:17-03:00",
+   "last_success": "2026-12-07T12:44-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4856,10 +4856,18 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T12:17-03:00"
+   "next_check": "2026-12-08T12:44-03:00"
   }
  },
  "runs": [
+  {
+   "fecha": "2026-12-07T12:44-03:00",
+   "fuentes_consultadas": 215,
+   "fuentes_ok": 176,
+   "eventos_nuevos": 8,
+   "archivados": 0,
+   "eventos_activos": 336
+  },
   {
    "fecha": "2026-12-07T12:17-03:00",
    "fuentes_consultadas": 215,
@@ -5005,11 +5013,11 @@
    "eventos_activos": 188
   }
  ],
- "last_run": "2026-12-07T12:17-03:00",
+ "last_run": "2026-12-07T12:44-03:00",
  "last_summary": {
-  "fecha": "2026-12-07T12:17-03:00",
+  "fecha": "2026-12-07T12:44-03:00",
   "fuentes_consultadas": 215,
-  "fuentes_ok": 177,
+  "fuentes_ok": 176,
   "fuentes_con_datos_estructurados": 19,
   "eventos_encontrados": 161,
   "eventos_nuevos": 8,
@@ -5178,26 +5186,17 @@
     ]
    }
   ],
-  "eventos_activos": 301,
-  "comunas_con_eventos": 31,
+  "eventos_activos": 336,
+  "comunas_con_eventos": 40,
   "comunas_sin_eventos": [
    "Cerrillos",
    "Pudahuel",
-   "Lo Prado",
    "Conchalí",
    "Pedro Aguirre Cerda",
    "La Cisterna",
    "La Granja",
-   "Colina",
-   "Lampa",
-   "Tiltil",
-   "San Bernardo",
-   "Paine",
    "Calera de Tango",
-   "Talagante",
-   "Peñaflor",
    "Isla de Maipo",
-   "Melipilla",
    "Curacaví",
    "María Pinto",
    "San Pedro",
