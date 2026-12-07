@@ -3060,7 +3060,7 @@
    "title": "Página de agenda: CARTELERA – espaciomatta",
    "link": "https://www.espaciomatta.cl/web/category/cartelera/",
    "pub": null,
-   "excerpt": "Menciona 6 fechas próximas",
+   "excerpt": "Menciona 4 fechas próximas",
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
@@ -3389,6 +3389,42 @@
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
    "status": "new"
+  },
+  "https://portal.mph.cl/?p=20516": {
+   "comuna": "Padre Hurtado",
+   "source_id": "web:portal.mph.cl",
+   "title": "LA FAMILIA PADREHURTADINA DESPIDIÓ EL VERANO 2024 EN EL SECTOR DE SANTA MÓNICA",
+   "link": "https://portal.mph.cl/?p=20516",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "status": "new"
+  },
+  "https://portal.mph.cl/?p=20129": {
+   "comuna": "Padre Hurtado",
+   "source_id": "web:portal.mph.cl",
+   "title": "POSTULACIONES ABIERTAS PARA EL “FESTIVAL DE LA VOZ FEMENINA”",
+   "link": "https://portal.mph.cl/?p=20129",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "status": "new"
+  },
+  "https://portal.mph.cl/?p=26860": {
+   "comuna": "Padre Hurtado",
+   "source_id": "web:portal.mph.cl",
+   "title": "CIENTOS DE PADREHURTADINOS PARTICIPARON DE LA TERCERA EDICIÓN DE LA CORRIDA “SALUD EN MOVIMIENTO”",
+   "link": "https://portal.mph.cl/?p=26860",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "status": "new"
   }
  },
  "pendientes_por_revisar": [
@@ -3521,8 +3557,11 @@
   "https://portal.mph.cl/?p=21951",
   "https://portal.mph.cl/?p=33943",
   "https://www.munielmonte.cl/NoticiasDiciembre2026_4.html",
-  "https://www.mpinto.cl/horario-buses/"
+  "https://www.mpinto.cl/horario-buses/",
+  "https://portal.mph.cl/?p=20516",
+  "https://portal.mph.cl/?p=20129",
+  "https://portal.mph.cl/?p=26860"
  ],
- "actualizado": "2026-12-07T15:40-03:00",
+ "actualizado": "2026-12-07T15:46-03:00",
  "nota": "Pistas detectadas automáticamente en webs municipales. status: new (por revisar), added (ya está en la agenda), discarded (no es panorama), past (ya ocurrió). La revisión diaria de Claude abre cada pista nueva, confirma fecha, hora, lugar y precio, y solo entonces crea el evento."
 }

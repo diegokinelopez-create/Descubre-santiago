@@ -366,13 +366,18 @@
    "web": 6,
    "instagram": 3,
    "fuentes_verificadas": 8,
-   "fuentes_web_activas": 6,
+   "fuentes_web_activas": 5,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 7,
    "actividades_municipales": 5,
    "actividades_gratuitas": 3,
    "pistas_por_verificar": 2,
-   "errores_extraccion": [],
+   "errores_extraccion": [
+    {
+     "url": "https://www.ecentral.cl/noticias/",
+     "error": "URLError: <urlopen error timed out>"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/muniecentral/",
     "https://www.instagram.com/culturalestacioncentral/",
@@ -866,7 +871,7 @@
    "web": 5,
    "instagram": 1,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 1,
    "ultima_revision": "2026-12-07",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
@@ -879,6 +884,14 @@
     },
     {
      "url": "https://www.harasdepirque.com/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.pirque.cl/actividades-del-mes/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.pirque.cl/noticias/",
      "error": "URLError: <urlopen error timed out>"
     }
    ],
@@ -1148,7 +1161,7 @@
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 9,
+   "pistas_por_verificar": 12,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_mph/",
