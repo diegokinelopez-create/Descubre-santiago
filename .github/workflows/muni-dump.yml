@@ -1,10 +1,10 @@
 name: Textos de pistas municipales
-# Descarga el texto de las pistas nuevas y de las páginas municipales para revisarlas
-# (se guarda como artefacto del workflow por 3 días; no se publica en la web).
+# Descarga el texto de las pistas nuevas y de las páginas municipales para revisarlas.
+# Se guarda en la rama "revision-textos" (se reemplaza en cada ejecución; no se publica en la web).
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   dump:
     runs-on: ubuntu-latest
@@ -14,6 +14,11 @@ jobs:
         with: { fetch-depth: 1 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python scripts/muni_leads.py --dump textos
-      - uses: actions/upload-artifact@v4
-        with: { name: textos, path: textos, retention-days: 3 }
+      - run: python scripts/muni_leads.py --dump /tmp/textos
+      - run: |
+          cd /tmp/textos
+          git init -q -b revision-textos
+          git config user.name "agenda-bot"
+          git config user.email "agenda-bot@users.noreply.github.com"
+          git add -A && git commit -qm "Textos para revisión $(date -u +%FT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" revision-textos
