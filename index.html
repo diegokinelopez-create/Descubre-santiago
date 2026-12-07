@@ -130,9 +130,13 @@ html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
 #hero .par{will-change:transform}
 @media(max-width:600px){.hills{height:auto;aspect-ratio:3/1}}
 .tabs{background:var(--indbg);border-top:1px solid #ffffff22}
-.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:6px;padding-bottom:0}
-.tabs a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 16px;color:#cfd7ff;text-decoration:none;font-weight:600;border-radius:10px 10px 0 0}
-.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+.tabs .wrap{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px;padding-top:12px;padding-bottom:14px}
+.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:76px;padding:10px 6px;color:#e3e8ff;text-decoration:none;font-weight:700;font-size:14px;line-height:1.2;text-align:center;border-radius:16px;background:#ffffff12;border:1px solid #ffffff24}
+.tabs a i{font-style:normal;font-size:24px;line-height:1;transition:transform .2s cubic-bezier(.2,.7,.2,1)}
+.tabs a:hover{background:#ffffff22;transform:translateY(-2px)}.tabs a:hover i{transform:scale(1.12)}
+.tabs a[aria-current=page]{background:var(--bg);color:var(--ink);border-color:transparent;box-shadow:0 10px 22px -12px rgb(0 0 0 / .55)}
+@media(max-width:1180px){.tabs .wrap{gap:7px}.tabs a{font-size:12.5px;min-height:70px;padding:8px 4px}.tabs a i{font-size:21px}}
+@media(min-width:701px){#quick>.qh:first-child,#quick>.qk{display:none}}
 </style>
 <header class="top">
   <div class="wrap">
@@ -222,14 +226,14 @@ html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
     <g><use href="#tree" x="430" y="272"/><use href="#tree" x="486" y="276"/></g>
   </svg><button type="button" class="wxpill" id="wxpill" aria-expanded="false" aria-controls="wxpan" hidden></button><div class="wxpan" id="wxpan" role="dialog" aria-label="Clima" hidden></div></div>
   <nav class="tabs" aria-label="Secciones"><div class="wrap">
-    <a href="#inicio" data-v="inicio"><span class="es">Inicio</span><span class="en">Home</span></a>
-    <a href="#semana" data-v="semana"><span class="es">Actividades</span><span class="en">Activities</span></a>
-    <a href="#comer" data-v="comer"><span class="es">Restaurantes y cafés</span><span class="en">Food & coffee</span></a>
-    <a href="#lugares" data-v="lugares"><span class="es">Lugares</span><span class="en">Places</span></a>
-    <a href="#museos" data-v="museos"><span class="es">Museos</span><span class="en">Museums</span></a><a href="#escapadas" data-v="escapadas"><span class="es">Naturaleza</span><span class="en">Nature</span></a>
-    <a href="#mapa" data-v="mapa"><span class="es">Mapa</span><span class="en">Map</span></a>
-    <a href="#tips" data-v="tips"><span class="es">Tips</span><span class="en">Tips</span></a>
-    <a href="#shows" data-v="shows"><span class="es">Espectáculos</span><span class="en">Shows</span></a>
+    <a href="#inicio" data-v="inicio"><i aria-hidden="true">🏠</i><span class="es">Inicio</span><span class="en">Home</span></a>
+    <a href="#semana" data-v="semana"><i aria-hidden="true">🎉</i><span class="es">Actividades</span><span class="en">Activities</span></a>
+    <a href="#comer" data-v="comer"><i aria-hidden="true">🍽️</i><span class="es">Restaurantes y cafés</span><span class="en">Food & coffee</span></a>
+    <a href="#lugares" data-v="lugares"><i aria-hidden="true">🏛️</i><span class="es">Lugares</span><span class="en">Places</span></a>
+    <a href="#museos" data-v="museos"><i aria-hidden="true">🖼️</i><span class="es">Museos</span><span class="en">Museums</span></a><a href="#escapadas" data-v="escapadas"><i aria-hidden="true">🥾</i><span class="es">Naturaleza</span><span class="en">Nature</span></a>
+    <a href="#mapa" data-v="mapa"><i aria-hidden="true">🗺️</i><span class="es">Mapa</span><span class="en">Map</span></a>
+    <a href="#tips" data-v="tips"><i aria-hidden="true">💡</i><span class="es">Tips</span><span class="en">Tips</span></a>
+    <a href="#shows" data-v="shows"><i aria-hidden="true">🎭</i><span class="es">Espectáculos</span><span class="en">Shows</span></a>
   </div></nav>
 </header>
 
@@ -599,7 +603,7 @@ footer .wrap{padding-top:18px;padding-bottom:28px}
 </style>
 <nav class="bnav" aria-label="Secciones"><a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span class="es">Inicio</span><span class="en">Home</span></a><a href="#semana" data-v="semana"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="es">Actividades</span><span class="en">Activities</span></a><a href="#comer" data-v="comer"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M17 21V3c-2 1-3 4-3 7h3"/></svg><span class="es">Comer</span><span class="en">Food</span></a><a href="#lugares" data-v="lugares"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="es">Lugares</span><span class="en">Places</span></a><a href="#escapadas" data-v="escapadas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span class="es">Naturaleza</span><span class="en">Nature</span></a><a class="bx" href="#mapa" data-v="mapa"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg><span class="es">Mapa</span><span class="en">Map</span></a><a class="bx" href="#tips" data-v="tips"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><span>Tips</span></a><a href="#shows" data-v="shows"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span class="es">Espectáculos</span><span class="en">Shows</span></a><button type="button" class="bmore" id="bmore" aria-expanded="false" aria-controls="bmenu"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg><span class="es">Más</span><span class="en">More</span></button></nav>
 <div class="bmenu" id="bmenu" hidden><a href="#mapa" data-v="mapa">🗺️ <span class="es">Mapa de actividades</span><span class="en">Activities map</span></a><a href="#tips" data-v="tips">🧭 <span class="es">Tips: metro, aeropuerto e itinerarios</span><span class="en">Tips: metro, airport and itineraries</span></a></div>
-<footer><div class="wrap"><span class="es">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales, y los conciertos dos veces por semana; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. Fotos: Wikipedia / Wikimedia Commons.</span><span class="en">Descubre Santiago · The agenda is updated every week with activities published by the municipalities and local media, and concerts twice a week; each item links to its source, which is usually in Spanish. Times, prices and capacity can change: check before you go. Photos: Wikipedia / Wikimedia Commons.</span> <span id="ver">v. 7 dic 2026, 16:45</span></div></footer>
+<footer><div class="wrap"><span class="es">Descubre Santiago · La agenda se actualiza cada semana con actividades publicadas por las municipalidades y medios locales, y los conciertos dos veces por semana; cada actividad enlaza a su fuente. Horarios, precios y cupos pueden cambiar: confirma antes de ir. Fotos: Wikipedia / Wikimedia Commons.</span><span class="en">Descubre Santiago · The agenda is updated every week with activities published by the municipalities and local media, and concerts twice a week; each item links to its source, which is usually in Spanish. Times, prices and capacity can change: check before you go. Photos: Wikipedia / Wikimedia Commons.</span> <span id="ver">v. 7 dic 2026, 18:15</span></div></footer>
 
 <script>
 {
