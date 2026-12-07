@@ -50,7 +50,7 @@ NOT_ACT = re.compile(
     r"seguridad p[uú]blica|detenid|carabineros|incendio|emergencia|alerta|obituario|condolencia|"
     r"elecci[oó]n|candidat|plebiscito|reuni[oó]n con|firma convenio|convenio con|transparencia|"
     r"recolecci[oó]n de basura|retiro de (voluminosos|escombros)|pavimentaci|obras viales", re.I)
-DATE_RX = re.compile(r"\b(\d{1,2})(?:\s*(?:y|al|-|–|,)\s*\d{1,2})*\s+de\s+(" + "|".join(MESES) + r")\b", re.I)
+DATE_RX = re.compile(r"\b(\d{1,2})(?:(?:\s*(?:y|al|-|–|,)\s*|\s+)\d{1,2})*\s+de\s+(" + "|".join(MESES) + r")\b", re.I)
 NUM_RX = re.compile(r"\b(\d{1,2})[/.-](\d{1,2})(?:[/.-](\d{2,4}))?\b")
 
 
@@ -73,7 +73,7 @@ def detect_dates(text, today):
                     continue
                 if dt >= today - timedelta(days=31):
                     out.add(dt); break
-    for m in NUM_RX.finditer(t):
+    for m in NUM_RX.finditer(text or ""):
         d, mo, y = int(m.group(1)), int(m.group(2)), m.group(3)
         if not (1 <= mo <= 12):
             continue
