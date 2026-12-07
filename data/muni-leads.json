@@ -3562,6 +3562,6 @@
   "https://portal.mph.cl/?p=20129",
   "https://portal.mph.cl/?p=26860"
  ],
- "actualizado": "2026-12-07T16:15-03:00",
+ "actualizado": "2026-12-07T18:42-03:00",
  "nota": "Pistas detectadas automáticamente en webs municipales. status: new (por revisar), added (ya está en la agenda), discarded (no es panorama), past (ya ocurrió). La revisión diaria de Claude abre cada pista nueva, confirma fecha, hora, lugar y precio, y solo entonces crea el evento."
 }

@@ -3024,6 +3024,26 @@
    "id": "f71b6ad0eb"
   },
   {
+   "t": "Desafío Trail Running Parque Yerba Loca",
+   "c": "Lo Barnechea",
+   "d": "2026-12-12",
+   "h": "08:00",
+   "l": "Parque Yerba Loca, Centro del Visitante (Curva 15, Camino a Farellones)",
+   "g": false,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Lo Barnechea Servicios y Parque Yerba Loca (Outlife)",
+   "u": "https://corre.cl/evento/12401",
+   "n": "3 km (niños), 7 y 12 km. 3 km: $15.000 ($10.000 con Tarjeta Club Preferente); 7 km: $20.000 ($15.000). Cupos: 200. Bus de acercamiento desde el Gimnasio Municipal.",
+   "v": "verified",
+   "or": "muni",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "fb59cb80c1"
+  },
+  {
    "t": "Festival Yerba Loca",
    "c": "Lo Barnechea",
    "d": "2026-12-12",
@@ -3724,7 +3744,7 @@
    "t": "Corrida Familiar KM 0",
    "c": "La Florida",
    "d": "2026-12-13",
-   "h": "",
+   "h": "07:30",
    "l": "Estadio Bicentenario Municipal de La Florida",
    "g": false,
    "k": "fam",
@@ -3734,7 +3754,10 @@
    "v": "partial",
    "n": "Distancias 3K y 5K. Hora e inscripción: revisa @deporteslaflorida.",
    "or": "muni",
-   "id": "b2a5a69227"
+   "id": "b2a5a69227",
+   "u2": [
+    "https://corre.cl/evento/12350"
+   ]
   },
   {
    "t": "Muestra de talleres de la Orquesta Sinfónica de La Granja",
@@ -3836,6 +3859,26 @@
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
    "id": "7d54304f6c",
    "or": "muni"
+  },
+  {
+   "t": "Smart Fit Run 2026",
+   "c": "Ñuñoa",
+   "d": "2026-12-13",
+   "h": "08:30",
+   "l": "Pista Atlética Mario Recordón, Parque Deportivo Estadio Nacional",
+   "g": false,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Smart Fit y World Centric Group",
+   "u": "https://corre.cl/evento/12227",
+   "n": "3, 5 y 10 km. Desde $23.000 más cargos (estudiantes $18.000). Retiro de kits viernes 11 y sábado 12, de 10:00 a 20:00, en el mismo lugar. Inscripción en smartfitrun.cl.",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "aa115e661f"
   },
   {
    "t": "Smart Fit Run 2026 (3K, 5K y 10K)",
@@ -5222,6 +5265,26 @@
    "id": "c78171d4a8"
   },
   {
+   "t": "Sunset Running Clínica Maitenes",
+   "c": "Melipilla",
+   "d": "2026-12-19",
+   "h": "18:00",
+   "l": "Clínica Maitenes, Caletera Autopista del Sol km 70, Melipilla",
+   "g": false,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Productora EPWorkout",
+   "u": "https://corre.cl/evento/12414",
+   "n": "500 m, 1,5, 5 y 10 km. Desde $10.000 según etapa de inscripción. Cupos: 300.",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "d3d5f6404a"
+  },
+  {
    "t": "«¡El Viejito Pascuero desapareció!»",
    "c": "Paine",
    "d": "2026-12-19",
@@ -5520,6 +5583,26 @@
    "n": "140 emprendedores, zona retro, Just Dance, K-Pop, food trucks. La publicación no indica costo.",
    "or": "muni",
    "id": "bd91cab559"
+  },
+  {
+   "t": "Desafío Trail Running ParqueMet",
+   "c": "Providencia",
+   "d": "2026-12-20",
+   "h": "07:00 (largadas por grupos)",
+   "l": "Parque Metropolitano, Av. Pedro de Valdivia Norte s/n",
+   "g": false,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "HuellaSports y Caja Los Andes",
+   "u": "https://corre.cl/evento/11777",
+   "n": "5 km $12.000, 10 km $20.000 y 23 km $30.000 (hasta la cumbre del Cerro El Carbón). Cupos: 1.000. Inscripción en huellasports.cl.",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "59110dd08c"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -6000,6 +6083,26 @@
    "id": "72730b1261"
   },
   {
+   "t": "Gran Corrida Nocturna de Puente Alto",
+   "c": "Puente Alto",
+   "d": "2026-12-26",
+   "h": "16:00",
+   "l": "Frente a la Municipalidad de Puente Alto, Av. Concha y Toro 1820",
+   "g": true,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Corporación Municipal de Deportes de Puente Alto",
+   "u": "https://corre.cl/evento/12378",
+   "n": "3,5 km familiar y 7 km competitivo. Inscripción gratuita en deportespuentealto.cl. Cupos: 2.500.",
+   "v": "verified",
+   "or": "muni",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "27a1d463c6"
+  },
+  {
    "t": "Chocolate Sábado",
    "c": "Recoleta",
    "d": "2026-12-26",
@@ -6077,6 +6180,26 @@
    "chk": "2026-12-06",
    "id": "4db78454d0",
    "or": "pub"
+  },
+  {
+   "t": "Thund3r Hybrid Ironside",
+   "c": "Ñuñoa",
+   "d": "2026-12-26",
+   "h": "08:00",
+   "l": "Estadio Nacional, Centro de Deportes de Contacto",
+   "g": false,
+   "k": "out",
+   "tp": "Deporte",
+   "o": "Thund3r Events",
+   "u": "https://corre.cl/evento/12181",
+   "n": "Carrera híbrida: 8 vueltas de trote con estación de ejercicio (4 y 6,4 km). Individual $75.000; dupla $130.000. Cupos: 800.",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "cb5c67b3a2"
   },
   {
    "t": "Muestra del Taller Rock Matta",
@@ -6222,6 +6345,26 @@
    "chk": "2026-12-06",
    "id": "b31520877d",
    "or": "pub"
+  },
+  {
+   "t": "San Silvestre Pomaire",
+   "c": "Melipilla",
+   "d": "2026-12-31",
+   "h": "10:00",
+   "l": "Gimnasio de Pomaire, Pomaire",
+   "g": true,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Artesanos en Greda Tradicional de Pomaire",
+   "u": "https://corre.cl/evento/11898",
+   "n": "8,5 km, desde 9 años. Gratis; inscripción por correo o WhatsApp (datos en la fuente). Cupos: 250.",
+   "v": "partial",
+   "or": "pub",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "13a2f4c1db"
   },
   {
    "t": "AÑO Nuevo en Chocolate",
@@ -6552,6 +6695,46 @@
    "chk": "2026-12-06",
    "id": "792fb1ff33",
    "or": "show"
+  },
+  {
+   "t": "Media Maratón Tierra Santa",
+   "c": "Melipilla",
+   "d": "2027-01-17",
+   "h": "06:30",
+   "l": "Puangue, Ruta G-800 km 2, Melipilla",
+   "g": false,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Productora EPWorkout",
+   "u": "https://corre.cl/evento/12420",
+   "n": "1,6, 5, 10 y 21 km. Desde $13.000 a $18.000 según distancia y etapa. Cupos: 600.",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "8374605e24"
+  },
+  {
+   "t": "Barbie Run Santiago",
+   "c": "Santiago",
+   "d": "2027-01-17",
+   "h": "Por confirmar",
+   "l": "Plaza de la Ciudadanía, Alameda frente a La Moneda",
+   "g": false,
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Barnum Entertainment y Vibra Marketing",
+   "u": "https://corre.cl/evento/12286",
+   "n": "2 y 5 km recreativos y 10 km competitivo. Preventas desde $15.990 más cargos. Inscripción en barbierun.cl.",
+   "v": "partial",
+   "or": "pub",
+   "src": [
+    "web:corre.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "deb06fb435"
   },
   {
    "t": "Floating Sound Healing en Piscina temperada Parque O'higgins",
