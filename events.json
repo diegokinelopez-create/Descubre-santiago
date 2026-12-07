@@ -2147,6 +2147,29 @@
    "id": "d312b2bb4b"
   },
   {
+   "t": "HYROX PFT Tour Santiago · Vibra Athletic Center",
+   "c": "Padre Hurtado",
+   "d": "2026-12-11",
+   "h": "Horario por confirmar",
+   "l": "Vibra Athletic Center, Av. Padre Hurtado 16360 L5, San Bernardo, Santiago, Av. Padre Hurtado 16360 L5, Santiago",
+   "g": true,
+   "k": "cul",
+   "tp": "Recorrido patrimonial",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/hyrox-pft-santiago-vibra-athletic-center-2026",
+   "v": "partial",
+   "n": "Falta confirmar horario en la fuente oficial.",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-07",
+   "id": "cc27b1bee4",
+   "u2": [
+    "https://tumeta.cl/events/hyrox-pft-tour-santiago-vibra-athletic-center-turno-2-2026"
+   ]
+  },
+  {
    "t": "Encendido de árboles navideños",
    "c": "Peñalolén",
    "d": "2026-12-11",

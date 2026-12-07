@@ -1,7 +1,7 @@
 {
  "version": 1,
  "timezone": "America/Santiago",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "provinces": {
   "Santiago": [
    "Santiago",
@@ -5577,12 +5577,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.santiagocultura.cl/agenda-cultural/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.santiagocultura.cl/agenda-cultural/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Agenda Cultural Comunal – Santiago Cultura') y menciona la comuna."
   },
   {
    "source_id": "web:munistgo.cl/deporte",
@@ -5592,12 +5592,12 @@
    "category": "deportes",
    "type": "web",
    "url": "https://www.munistgo.cl/deporte/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.munistgo.cl/deporte/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Deporte – Ilustre Municipalidad de Santiago') y menciona la comuna."
   },
   {
    "source_id": "web:providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html",
@@ -5607,12 +5607,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Providencia') y menciona la comuna."
   },
   {
    "source_id": "web:providencia.cl/provi/2026-actividades-de-diciembre",
@@ -5622,12 +5622,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.providencia.cl/provi/2026-actividades-de-diciembre",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.providencia.cl/provi/2026-actividades-de-diciembre",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Agenda mensual: muni_leads.py busca la URL del mes en curso y del siguiente.",
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Agenda mensual: muni_leads.py busca la URL del mes en curso y del siguiente. Verificada automáticamente el 2026-12-07: responde ('Providencia') y menciona la comuna.",
    "monthly": true
   },
   {
@@ -5638,12 +5638,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.lascondes.cl/vive-las-condes/panorama-mensual/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.lascondes.cl/vive-las-condes/panorama-mensual/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Panorama mensual - Las Condes') y menciona la comuna."
   },
   {
    "source_id": "web:vitacuracultura.cl/actividades",
@@ -5653,12 +5653,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://vitacuracultura.cl/actividades/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://vitacuracultura.cl/actividades/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Vitacura - Corporación Cultural') y menciona la comuna."
   },
   {
    "source_id": "web:culturalareina.cl/actividades",
@@ -5668,12 +5668,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://culturalareina.cl/actividades/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://culturalareina.cl/actividades/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Actividades - Corporación Cultural de La Reina') y menciona la comuna."
   },
   {
    "source_id": "web:culturalareina.cl/talleres",
@@ -5683,12 +5683,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://culturalareina.cl/talleres/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://culturalareina.cl/talleres/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Talleres - Corporación Cultural de La Reina') y menciona la comuna."
   },
   {
    "source_id": "web:elimpulso.penalolen.cl/noticias",
@@ -5698,12 +5698,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://elimpulso.penalolen.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://elimpulso.penalolen.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias - Todo Terreno Peñalolén') y menciona la comuna."
   },
   {
    "source_id": "web:culturalaflorida.cl",
@@ -5758,12 +5758,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.munimacul.cl/portalnv/index.php/noticias-comunales/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.munimacul.cl/portalnv/index.php/noticias-comunales/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias Comunales') y menciona la comuna."
   },
   {
    "source_id": "web:munimacul.cl/portalnv/index.php/category/noticias",
@@ -5773,12 +5773,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.munimacul.cl/portalnv/index.php/category/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.munimacul.cl/portalnv/index.php/category/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias') y menciona la comuna."
   },
   {
    "source_id": "web:municipalidadmaipu.cl/noticias",
@@ -5788,12 +5788,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.municipalidadmaipu.cl/noticias",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.municipalidadmaipu.cl/noticias",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Ilustre Municipalidad de Maipú.') y menciona la comuna."
   },
   {
    "source_id": "web:ecentral.cl/noticias",
@@ -5803,12 +5803,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.ecentral.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.ecentral.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – Municipalidad Estación Central') y menciona la comuna."
   },
   {
    "source_id": "web:mpudahuel.cl/noticias",
@@ -5818,12 +5818,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.mpudahuel.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.mpudahuel.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Municipalidad de Pudahuel') y menciona la comuna."
   },
   {
    "source_id": "web:soypudahuel.mpudahuel.cl",
@@ -5833,12 +5833,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://soypudahuel.mpudahuel.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://soypudahuel.mpudahuel.cl/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Soy Pudahuel') y menciona la comuna."
   },
   {
    "source_id": "web:corporacion.cerronavia.cl/eventos",
@@ -5878,12 +5878,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://loprado.cl/category/destacado/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://loprado.cl/category/destacado/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Destacado – Ilustre Municipalidad de Lo Prado') y menciona la comuna."
   },
   {
    "source_id": "web:quintanormal.cl/noticias",
@@ -5893,12 +5893,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.quintanormal.cl/noticias",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.quintanormal.cl/noticias",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Quinta Normal') y menciona la comuna."
   },
   {
    "source_id": "web:sites.google.com/recoleta.cl/escuelabiertarecoleta/p%C3%A1gina-principal",
@@ -5908,12 +5908,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://sites.google.com/recoleta.cl/escuelabiertarecoleta/p%C3%A1gina-principal",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://sites.google.com/recoleta.cl/escuelabiertarecoleta/p%C3%A1gina-principal",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Programa Escuela Abierta Recoleta') y menciona la comuna."
   },
   {
    "source_id": "web:independencia.cl/talleres-y-actividades",
@@ -5923,12 +5923,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.independencia.cl/talleres-y-actividades/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.independencia.cl/talleres-y-actividades/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Talleres y Actividades – Municipalidad de Independencia') y menciona la comuna."
   },
   {
    "source_id": "web:independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio",
@@ -5938,12 +5938,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Corporación de cultura y patrimonio – Municipalidad de Indep') y menciona la comuna."
   },
   {
    "source_id": "web:conchalienmovimiento.cl",
@@ -5968,12 +5968,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://huechuraba.cl/sala-de-prensa/noticias",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://huechuraba.cl/sala-de-prensa/noticias",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Municipalidad de Huechuraba') y menciona la comuna."
   },
   {
    "source_id": "web:corporaciondehuechuraba.cl/category/cultura",
@@ -5983,12 +5983,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://corporaciondehuechuraba.cl/category/cultura/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://corporaciondehuechuraba.cl/category/cultura/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Cultura – Corporación Huechuraba') y menciona la comuna."
   },
   {
    "source_id": "web:corporaciondehuechuraba.cl/category/noticias",
@@ -5998,12 +5998,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://corporaciondehuechuraba.cl/category/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://corporaciondehuechuraba.cl/category/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – Corporación Huechuraba') y menciona la comuna."
   },
   {
    "source_id": "web:ww2.muniquilicura.cl",
@@ -6028,12 +6028,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://renca.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://renca.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – Ilustre Municipalidad de Renca') y menciona la comuna."
   },
   {
    "source_id": "web:culturasanjoaquin.cl",
@@ -6043,12 +6043,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://culturasanjoaquin.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://culturasanjoaquin.cl/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Cultura | San Joaquin') y menciona la comuna."
   },
   {
    "source_id": "web:culturasanjoaquin.cl/teatro-municipal",
@@ -6058,12 +6058,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://culturasanjoaquin.cl/teatro-municipal/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://culturasanjoaquin.cl/teatro-municipal/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Cultura | Teatro Municipal') y menciona la comuna."
   },
   {
    "source_id": "web:munipedroaguirrecerda.gob.cl/cultura",
@@ -6073,12 +6073,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://munipedroaguirrecerda.gob.cl/cultura/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://munipedroaguirrecerda.gob.cl/cultura/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Cultura') y menciona la comuna."
   },
   {
    "source_id": "web:loespejo.cl/noticias",
@@ -6088,12 +6088,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.loespejo.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.loespejo.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias - Municipalidad Lo Espejo') y menciona la comuna."
   },
   {
    "source_id": "web:loespejo.cl/talleres-cultura",
@@ -6103,12 +6103,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.loespejo.cl/talleres-cultura/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.loespejo.cl/talleres-cultura/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Inscripciones abiertas: revisa los talleres gratuitos del De') y menciona la comuna."
   },
   {
    "source_id": "web:cisterna.cl/noticias",
@@ -6118,12 +6118,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.cisterna.cl/noticias",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.cisterna.cl/noticias",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Ilustre Municipalidad de La Cisterna') y menciona la comuna."
   },
   {
    "source_id": "web:cisterna.cl/paginas/oficina-de-deportes",
@@ -6133,12 +6133,12 @@
    "category": "deportes",
    "type": "web",
    "url": "https://cisterna.cl/paginas/oficina-de-deportes",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://cisterna.cl/paginas/oficina-de-deportes",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Oficina de Deportes | Ilustre Municipalidad de La Cisterna') y menciona la comuna."
   },
   {
    "source_id": "web:cisterna.cl/paginas/casa-de-la-cultura-victor-jara",
@@ -6148,12 +6148,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.cisterna.cl/paginas/casa-de-la-cultura-victor-jara",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.cisterna.cl/paginas/casa-de-la-cultura-victor-jara",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Casa de la Cultura Víctor Jara | Ilustre Municipalidad de La') y menciona la comuna."
   },
   {
    "source_id": "web:municipalidadsanramon.cl/centro-cutural-san-ramon",
@@ -6163,12 +6163,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://municipalidadsanramon.cl/centro-cutural-san-ramon/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://municipalidadsanramon.cl/centro-cutural-san-ramon/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('CENTRO CULTURAL SAN RAMÓN – Ilustre Municipalidad de San Ram') y menciona la comuna."
   },
   {
    "source_id": "web:espaciomatta.cl/web/category/cartelera",
@@ -6178,12 +6178,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.espaciomatta.cl/web/category/cartelera/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.espaciomatta.cl/web/category/cartelera/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('CARTELERA – espaciomatta') y menciona la comuna."
   },
   {
    "source_id": "web:espaciomatta.cl/web/category/noticias",
@@ -6193,12 +6193,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.espaciomatta.cl/web/category/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.espaciomatta.cl/web/category/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('NOTICIAS – espaciomatta') y menciona la comuna."
   },
   {
    "source_id": "web:dideco.cl",
@@ -6208,12 +6208,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.dideco.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.dideco.cl/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('DIDECO - Municipalidad de La Pintana - Municipalidad de La P') y menciona la comuna."
   },
   {
    "source_id": "web:culturapintana.cl",
@@ -6223,12 +6223,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://www.culturapintana.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.culturapintana.cl/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Corporación Cultural de La Pintana – La Corporación, tiene p') y menciona la comuna."
   },
   {
    "source_id": "web:municipalidadelbosque.cl",
@@ -6238,12 +6238,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.municipalidadelbosque.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.municipalidadelbosque.cl/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Inicio - Ilustre Municipalidad de El Bosque') y menciona la comuna."
   },
   {
    "source_id": "web:municipalidadelbosque.cl/noticias-elbosque",
@@ -6253,12 +6253,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.municipalidadelbosque.cl/noticias-elbosque/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.municipalidadelbosque.cl/noticias-elbosque/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias El Bosque - Ilustre Municipalidad de El Bosque') y menciona la comuna."
   },
   {
    "source_id": "web:mpuentealto.cl/noticias",
@@ -6268,12 +6268,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.mpuentealto.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.mpuentealto.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – MUNICIPALIDAD DE PUENTE ALTO') y menciona la comuna."
   },
   {
    "source_id": "web:mpuentealto.cl/category/noticias",
@@ -6283,12 +6283,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.mpuentealto.cl/category/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.mpuentealto.cl/category/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – MUNICIPALIDAD DE PUENTE ALTO') y menciona la comuna."
   },
   {
    "source_id": "web:pirque.cl/actividades-del-mes",
@@ -6298,12 +6298,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.pirque.cl/actividades-del-mes/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.pirque.cl/actividades-del-mes/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Actividades del Mes – Municipalidad de Pirque') y menciona la comuna."
   },
   {
    "source_id": "web:pirque.cl/noticias",
@@ -6313,12 +6313,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.pirque.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.pirque.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – Municipalidad de Pirque') y menciona la comuna."
   },
   {
    "source_id": "web:sanjosedemaipo.cl/eventos",
@@ -6328,12 +6328,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.sanjosedemaipo.cl/eventos/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.sanjosedemaipo.cl/eventos/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Eventos - Ilustre Municipalidad de San José de Maipo') y menciona la comuna."
   },
   {
    "source_id": "web:colinacultura.cl/category/agenda",
@@ -6343,12 +6343,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://colinacultura.cl/category/agenda/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://colinacultura.cl/category/agenda/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Agenda - Corporación de Artes y Cultura de Colina') y menciona la comuna."
   },
   {
    "source_id": "web:colina.cl",
@@ -6358,12 +6358,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.colina.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.colina.cl/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Municipalidad De Colina – Somos Todos') y menciona la comuna."
   },
   {
    "source_id": "web:lampa.cl/noticias",
@@ -6373,12 +6373,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://lampa.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://lampa.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – Municipalidad de Lampa') y menciona la comuna."
   },
   {
    "source_id": "web:munitiltil.cl/noticias",
@@ -6388,12 +6388,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://munitiltil.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://munitiltil.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – Municipalidad de Tiltil') y menciona la comuna."
   },
   {
    "source_id": "web:teatro.buin.cl",
@@ -6433,12 +6433,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.caleradetango.cl/noticias",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.caleradetango.cl/noticias",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias') y menciona la comuna."
   },
   {
    "source_id": "web:munitalagante.cl/noticias",
@@ -6448,12 +6448,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.munitalagante.cl/noticias",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.munitalagante.cl/noticias",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('NOTICIAS | Municipalidad de Talagante') y menciona la comuna."
   },
   {
    "source_id": "web:penaflor.cl/noticias",
@@ -6463,12 +6463,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://penaflor.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://penaflor.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – Municipalidad de Peñaflor') y menciona la comuna."
   },
   {
    "source_id": "web:portal.mph.cl/?cat=3",
@@ -6478,12 +6478,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://portal.mph.cl/?cat=3",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://portal.mph.cl/?cat=3",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Cartelera') y menciona la comuna."
   },
   {
    "source_id": "web:portal.mph.cl/?cat=6",
@@ -6493,12 +6493,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://portal.mph.cl/?cat=6",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://portal.mph.cl/?cat=6",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias') y menciona la comuna."
   },
   {
    "source_id": "web:munielmonte.cl/NoticiasDiciembre2026_1.html",
@@ -6508,12 +6508,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.munielmonte.cl/NoticiasDiciembre2026_1.html",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.munielmonte.cl/NoticiasDiciembre2026_1.html",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Agenda mensual: muni_leads.py busca la URL del mes en curso y del siguiente.",
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Agenda mensual: muni_leads.py busca la URL del mes en curso y del siguiente. Verificada automáticamente el 2026-12-07: responde ('Noticias - Municipalidad de El Monte') y menciona la comuna.",
    "monthly": true
   },
   {
@@ -6524,12 +6524,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.islademaipo.cl/category/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.islademaipo.cl/category/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias | Municipalidad de Isla de Maipo') y menciona la comuna."
   },
   {
    "source_id": "web:melipilla.cl/noticias",
@@ -6569,12 +6569,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://municipalidadcuracavi.cl/category/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://municipalidadcuracavi.cl/category/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias – Municipalidad de Curacaví') y menciona la comuna."
   },
   {
    "source_id": "web:municipalidadcuracavi.cl/deporte-cultura-y-tiempo-libre",
@@ -6584,12 +6584,12 @@
    "category": "cultura",
    "type": "web",
    "url": "https://municipalidadcuracavi.cl/deporte-cultura-y-tiempo-libre/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://municipalidadcuracavi.cl/deporte-cultura-y-tiempo-libre/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Talleres municipales anuales – Municipalidad de Curacaví') y menciona la comuna."
   },
   {
    "source_id": "web:municipalidadcuracavi.cl/vive-curacavi",
@@ -6599,12 +6599,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://municipalidadcuracavi.cl/vive-curacavi/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://municipalidadcuracavi.cl/vive-curacavi/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Vive Curacaví – Municipalidad de Curacaví') y menciona la comuna."
   },
   {
    "source_id": "web:mpinto.cl",
@@ -6614,12 +6614,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.mpinto.cl/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.mpinto.cl/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Ilustre Municipalidad de María Pinto') y menciona la comuna."
   },
   {
    "source_id": "web:municipalidadalhue.cl/noticias",
@@ -6629,12 +6629,12 @@
    "category": "municipalidad",
    "type": "web",
    "url": "https://www.municipalidadalhue.cl/noticias/",
-   "official_status": "pending",
-   "verification_url": null,
+   "official_status": "verified",
+   "verification_url": "https://www.municipalidadalhue.cl/noticias/",
    "access_method": "web_scrape_llm",
    "enabled": true,
    "freq_hours": 6,
-   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07."
+   "notes": "Agregada desde el directorio municipal entregado por el usuario el 2026-12-07. Verificada automáticamente el 2026-12-07: responde ('Noticias de Alhué - Actualidad Municipal y Comunal') y menciona la comuna."
   }
  ],
  "priority_topics": [
