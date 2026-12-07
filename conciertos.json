@@ -1,61 +1,82 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-07",
  "shows": [
   {
-   "t": "Nicky Jam",
+   "t": "Kidd Voodoo: Euforia Stadium",
    "k": "concierto",
-   "d": "2026-12-04",
-   "h": "21:00",
+   "d": "2026-12-07",
+   "h": "",
+   "l": "Estadio Monumental",
+   "c": "Macul",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/kidd-voodoo"
+  },
+  {
+   "t": "Manuel Turizo",
+   "k": "concierto",
+   "d": "2026-12-07",
+   "h": "",
+   "l": "Monticello",
+   "c": "San Francisco de Mostazal",
+   "p": "",
+   "n": "",
+   "u": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html"
+  },
+  {
+   "t": "Omar Courtz",
+   "k": "concierto",
+   "d": "2026-12-07",
+   "h": "",
    "l": "Santander Arena (ex Movistar Arena)",
    "c": "Santiago",
    "p": "",
    "n": "",
-   "u": "https://www.puntoticket.com/musica"
+   "u": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html"
   },
   {
-   "t": "Gorillaz: The Mountain Tour",
+   "t": "Candelabro",
    "k": "concierto",
-   "d": "2026-12-04",
-   "h": "21:00",
-   "l": "Estadio Bicentenario de La Florida",
-   "c": "La Florida",
-   "p": "Desde $66.700",
-   "n": "Venta solo por Ticketmaster.",
-   "u": "https://www.theclinic.cl/2026/02/27/gorillaz-vuelve-a-chile-con-the-mountain-tour-2026-cuando-y-donde-comprar-las-entradas/"
-  },
-  {
-   "t": "Maná: Vivir Sin Aire Tour",
-   "k": "concierto",
-   "d": "2026-12-05",
-   "h": "21:00",
-   "l": "Estadio Monumental, Av. Marathon 5300",
-   "c": "Macul",
-   "p": "$46.000 a $276.000",
-   "n": "",
-   "u": "https://www.ex-ante.cl/cultura/panoramas-diciembre-2026-santiago/"
-  },
-  {
-   "t": "Feria Pulsar 2026",
-   "k": "festival",
-   "d": "2026-12-05",
-   "h": "Desde las 12:00",
-   "l": "Centro Cultural Estación Mapocho",
+   "d": "2026-12-08",
+   "h": "",
+   "l": "Teatro Caupolicán",
    "c": "Santiago",
-   "p": "$18.000 por día",
-   "n": "El gran encuentro de la música chilena.",
-   "u": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-del-4-al-6-de-diciembre.html",
-   "d2": "2026-12-06"
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
   },
   {
-   "t": "Huechuraba Fest 2026",
-   "k": "festival",
-   "d": "2026-12-05",
-   "h": "Desde las 14:30",
-   "l": "",
-   "c": "Huechuraba",
+   "t": "Slaughter to Prevail",
+   "k": "concierto",
+   "d": "2026-12-08",
+   "h": "",
+   "l": "Teatro Coliseo",
+   "c": "Santiago",
    "p": "",
-   "n": "Con Gondwana y Quique Neira, Karen Paola, Pablito Pesadilla y Otra Otra.",
-   "u": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-mejores-panoramas-eventos-y-actividades-para-disfrutar-durante-diciembre/"
+   "n": "",
+   "u": "https://www.puntoticket.com/slaughtertoprevail-coliseo"
+  },
+  {
+   "t": "Vibra Fest 2026",
+   "k": "festival",
+   "d": "2026-12-08",
+   "h": "",
+   "l": "Cerrillos",
+   "c": "Cerrillos",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/vibra-fest-2026"
+  },
+  {
+   "t": "Javiera Mena: 20 años de Esquemas Juveniles",
+   "k": "concierto",
+   "d": "2026-12-09",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "Con Gepe como invitado.",
+   "u": "https://www.puntoticket.com/javiera-mena-2026"
   },
   {
    "t": "Daniel Caesar",
@@ -69,6 +90,73 @@
    "u": "https://www.puntoticket.com/daniel-caesar-son-of-spergy-tour-2026-scl"
   },
   {
+   "t": "Slayer",
+   "k": "concierto",
+   "d": "2026-12-10",
+   "h": "",
+   "l": "Estadio Santa Laura",
+   "c": "Independencia",
+   "p": "",
+   "n": "",
+   "u": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html"
+  },
+  {
+   "t": "The Wailers",
+   "k": "concierto",
+   "d": "2026-12-10",
+   "h": "",
+   "l": "Club Chocolate",
+   "c": "Recoleta",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
+   "t": "Jere Klein: El Llamado",
+   "k": "concierto",
+   "d": "2026-12-11",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/el-llamado-jere-klein-2026"
+  },
+  {
+   "t": "Macha y el Bloque Depresivo",
+   "k": "concierto",
+   "d": "2026-12-11",
+   "h": "",
+   "l": "Estadio Nacional",
+   "c": "Ñuñoa",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/macha-y-el-bloque-depresivo",
+   "d2": "2026-12-12"
+  },
+  {
+   "t": "Sleeping With Sirens",
+   "k": "concierto",
+   "d": "2026-12-11",
+   "h": "",
+   "l": "Teatro Coliseo",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
+   "t": "Akriila",
+   "k": "concierto",
+   "d": "2026-12-12",
+   "h": "",
+   "l": "Centro Cultural Estación Mapocho",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
    "t": "Los Vásquez: El Último Movistar Arena",
    "k": "concierto",
    "d": "2026-12-12",
@@ -77,7 +165,7 @@
    "c": "Santiago",
    "p": "",
    "n": "",
-   "u": "https://www.puntoticket.com/musica"
+   "u": "https://www.puntoticket.com/los-vasquez-el-ultimo-movistar-2026"
   },
   {
    "t": "Anuel AA",
@@ -92,6 +180,50 @@
    "d2": "2026-12-19"
   },
   {
+   "t": "Santiago Rocks",
+   "k": "festival",
+   "d": "2026-12-13",
+   "h": "",
+   "l": "Hipódromo Chile",
+   "c": "Independencia",
+   "p": "",
+   "n": "Con Los Auténticos Decadentes, Illya Kuryaki and the Valderramas, Vilma Palma e Vampiros y más.",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
+   "t": "La Reina del Flow",
+   "k": "concierto",
+   "d": "2026-12-16",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/la-reina-del-flow-santander-arena-2026"
+  },
+  {
+   "t": "Angelo Pierattini",
+   "k": "concierto",
+   "d": "2026-12-19",
+   "h": "",
+   "l": "Sala Metrónomo",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
+   "t": "Astro",
+   "k": "concierto",
+   "d": "2026-12-19",
+   "h": "",
+   "l": "Teatro Coliseo",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
    "t": "Mercado París Londres: edición aniversario",
    "k": "festival",
    "d": "2026-12-19",
@@ -104,6 +236,72 @@
    "u": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-mejores-panoramas-eventos-y-actividades-para-disfrutar-durante-diciembre/"
   },
   {
+   "t": "Santaferia",
+   "k": "concierto",
+   "d": "2026-12-19",
+   "h": "",
+   "l": "Estadio Santa Laura",
+   "c": "Independencia",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
+   "t": "31 Minutos",
+   "k": "concierto",
+   "d": "2026-12-20",
+   "h": "",
+   "l": "Claro Arena",
+   "c": "Las Condes",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
+   "t": "Caribe Music Fest",
+   "k": "festival",
+   "d": "2026-12-21",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/caribe-music-fest-2026"
+  },
+  {
+   "t": "Inti-Illimani Histórico, Eva Ayllón y Cuarteto Austral",
+   "k": "concierto",
+   "d": "2026-12-27",
+   "h": "",
+   "l": "Teatro Municipal de Santiago",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
+   "t": "Manuel García",
+   "k": "concierto",
+   "d": "2026-12-30",
+   "h": "",
+   "l": "Gran Sala Nacional",
+   "c": "",
+   "p": "",
+   "n": "",
+   "u": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+  },
+  {
+   "t": "Anyma",
+   "k": "concierto",
+   "d": "2026-12-31",
+   "h": "",
+   "l": "Espacio Riesco",
+   "c": "Huechuraba",
+   "p": "",
+   "n": "Fiesta electrónica de Año Nuevo.",
+   "u": "https://www.puntoticket.com/anyma-2026"
+  },
+  {
    "t": "Festival Teatro a Mil 2027",
    "k": "festival",
    "d": "2027-01-03",
@@ -114,6 +312,17 @@
    "n": "34.ª edición, con más de 90 obras de 16 países. Revisa la cartelera completa en el sitio de Fundación Teatro a Mil.",
    "u": "https://www.emol.com/noticias/Espectaculos/2026/10/08/1213633/teatro-a-mil-2027.html",
    "d2": "2027-01-24"
+  },
+  {
+   "t": "Noche de Cumbión con Chico Trujillo",
+   "k": "concierto",
+   "d": "2027-01-15",
+   "h": "",
+   "l": "Teatro Caupolicán",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/evento/noche-de-cumbion-teatro-caupolican-ene-2027"
   },
   {
    "t": "Rush",
@@ -140,6 +349,39 @@
    "d2": "2027-01-31"
   },
   {
+   "t": "Respira presenta Kuko y Johannes Schuster",
+   "k": "concierto",
+   "d": "2027-01-29",
+   "h": "",
+   "l": "Espacio Riesco",
+   "c": "Huechuraba",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster"
+  },
+  {
+   "t": "Pitbull",
+   "k": "concierto",
+   "d": "2027-02-11",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/pitbull-live-scl-2027"
+  },
+  {
+   "t": "Lali + Miranda!: BOM (Bailar O Morir Tour)",
+   "k": "concierto",
+   "d": "2027-02-14",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/miranda-y-lali-2027"
+  },
+  {
    "t": "Festival de Viña del Mar 2027",
    "k": "festival",
    "d": "2027-02-22",
@@ -148,8 +390,64 @@
    "c": "Viña del Mar",
    "p": "",
    "n": "Con Laura Pausini, Pablo Alborán, Reik, La Ley, Farruko, Jihyo y más. A unos 120 km de Santiago.",
-   "u": "https://www.elcomercio.com/tendencias/musica/vina-del-mar-festival-artistas/",
+   "u": "https://www.puntoticket.com/festival-de-vina",
    "d2": "2027-02-27"
+  },
+  {
+   "t": "Laura Pausini: Yo Canto World Tour 2027",
+   "k": "concierto",
+   "d": "2027-02-23",
+   "h": "",
+   "l": "Claro Arena",
+   "c": "Las Condes",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/laura-pausini"
+  },
+  {
+   "t": "Fuerza Regida",
+   "k": "concierto",
+   "d": "2027-02-28",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/fuerza-regida",
+   "d2": "2027-03-01"
+  },
+  {
+   "t": "LP: Alternativa",
+   "k": "concierto",
+   "d": "2027-02-28",
+   "h": "21:00",
+   "l": "Teatro Caupolicán",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/lp-2027"
+  },
+  {
+   "t": "Cavalera: Chaos A.D.",
+   "k": "concierto",
+   "d": "2027-03-04",
+   "h": "",
+   "l": "Teatro Caupolicán",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/cavalera-chaos-en-chile"
+  },
+  {
+   "t": "Peter Hook & The Light",
+   "k": "concierto",
+   "d": "2027-03-11",
+   "h": "",
+   "l": "Teatro Coliseo",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/evento/peter-hook-the-light-teatro-coliseo"
   },
   {
    "t": "Lollapalooza Chile 2027",
@@ -162,6 +460,40 @@
    "n": "Encabezan Travis Scott, Charli XCX, The Killers y David Guetta. Celebra 15 años en Chile.",
    "u": "https://www.cnnchile.com/cultura/lollapalooza-chile-2027-line-up-artistas/",
    "d2": "2027-03-14"
+  },
+  {
+   "t": "Ricardo Montaner: El Último Regreso",
+   "k": "concierto",
+   "d": "2027-03-18",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/ricardo-montaner-el-ultimo-regreso-2027"
+  },
+  {
+   "t": "Love the 90's 2027",
+   "k": "festival",
+   "d": "2027-03-21",
+   "h": "",
+   "l": "Espacio Riesco",
+   "c": "Huechuraba",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027"
+  },
+  {
+   "t": "Festival Fauna Otoño 2027",
+   "k": "festival",
+   "d": "2027-03-23",
+   "h": "",
+   "l": "",
+   "c": "",
+   "p": "",
+   "n": "Recinto por confirmar.",
+   "u": "https://www.puntoticket.com/festival-otono-fauna-2027",
+   "d2": "2027-03-24"
   },
   {
    "t": "Louis Tomlinson",
@@ -186,6 +518,17 @@
    "u": "https://www.cnnchile.com/cultura/jungle-en-chile-cuando-es-el-concierto-donde-sera-y-cual-sera-el-precio-de-las-entradas/"
   },
   {
+   "t": "Patrick Watson",
+   "k": "concierto",
+   "d": "2027-04-04",
+   "h": "",
+   "l": "Cúpula Parque O'Higgins",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/evento/patrick-watson-teatro-la-cupula"
+  },
+  {
    "t": "Deep Purple",
    "k": "concierto",
    "d": "2027-04-15",
@@ -194,7 +537,184 @@
    "c": "Santiago",
    "p": "",
    "n": "Reprogramado desde el 8 de diciembre de 2026; las entradas compradas siguen válidas.",
-   "u": "https://www.meganoticias.cl/tendencias/537232-deep-purple-confirma-nueva-fecha-chile-santander-arena-entradas-25-11-2026.html"
+   "u": "https://www.puntoticket.com/deep-purple"
+  },
+  {
+   "t": "Fito Páez",
+   "k": "concierto",
+   "d": "2027-04-16",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/fito-paez-2027"
+  },
+  {
+   "t": "The Human League",
+   "k": "concierto",
+   "d": "2027-04-16",
+   "h": "",
+   "l": "Teatro Caupolicán",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/evento/the-human-league-teatro-caupolican-abr-2026"
+  },
+  {
+   "t": "Europe: Come This Madness Tour",
+   "k": "concierto",
+   "d": "2027-04-18",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "Con Jayler como invitado especial.",
+   "u": "https://www.puntoticket.com/europe"
+  },
+  {
+   "t": "Till Lindemann: World Tour 2027",
+   "k": "concierto",
+   "d": "2027-04-20",
+   "h": "",
+   "l": "Teatro Caupolicán",
+   "c": "Santiago",
+   "p": "",
+   "n": "Dos fechas: 20 (agotada) y 21 de abril. Solo mayores de 18.",
+   "u": "https://www.puntoticket.com/till-lindemann-live-scl-2027",
+   "d2": "2027-04-21"
+  },
+  {
+   "t": "El Mató a un Policía Motorizado",
+   "k": "concierto",
+   "d": "2027-04-24",
+   "h": "",
+   "l": "Teatro Caupolicán",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/evento/el-mato-un-policia-motorizado-caupolican"
+  },
+  {
+   "t": "Cultura Profética",
+   "k": "concierto",
+   "d": "2027-04-25",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/cultura-profetica-2027"
+  },
+  {
+   "t": "Mon Laferte: Femme Fatale Tour",
+   "k": "concierto",
+   "d": "2027-05-01",
+   "h": "",
+   "l": "Estadio Nacional",
+   "c": "Ñuñoa",
+   "p": "",
+   "n": "Venta solo por Ticketmaster.",
+   "u": "https://www.concierto.cl/2026/11/entradas-salen-a-la-venta-este-lunes-la-historica-artista-chilena-que-se-tomara-el-estadio-nacional-el-proximo-1-de-mayo-de-2027"
+  },
+  {
+   "t": "Simple Plan",
+   "k": "concierto",
+   "d": "2027-05-08",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/simple-plan-2027"
+  },
+  {
+   "t": "Dave Matthews Band",
+   "k": "concierto",
+   "d": "2027-05-13",
+   "h": "21:00",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "Venta por PuntoTicket.",
+   "u": "https://www.concierto.cl/2026/11/el-sonido-que-conquisto-a-millones-vuelve-a-chile-dave-matthews-band-anuncia-show"
+  },
+  {
+   "t": "Marc Martel y Starship",
+   "k": "concierto",
+   "d": "2027-05-15",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/marc-martel-starship"
+  },
+  {
+   "t": "Nicky Jam",
+   "k": "concierto",
+   "d": "2027-05-20",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/nicky-jam"
+  },
+  {
+   "t": "Isabel Pantoja",
+   "k": "concierto",
+   "d": "2027-05-25",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/isabel-pantoja"
+  },
+  {
+   "t": "Tarja: Frisson Live 2027",
+   "k": "concierto",
+   "d": "2027-06-07",
+   "h": "",
+   "l": "Teatro Coliseo",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/tarja"
+  },
+  {
+   "t": "Within Temptation: Through Fire and Ashes",
+   "k": "concierto",
+   "d": "2027-06-10",
+   "h": "",
+   "l": "Teatro Caupolicán",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/evento/within-temptation-junio-2027"
+  },
+  {
+   "t": "Natalia Jiménez: La Jiménez",
+   "k": "concierto",
+   "d": "2027-06-12",
+   "h": "",
+   "l": "Santander Arena (ex Movistar Arena)",
+   "c": "Santiago",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/natalia-jimenez"
+  },
+  {
+   "t": "Kobosil All Night Long x Respira",
+   "k": "concierto",
+   "d": "2027-07-17",
+   "h": "",
+   "l": "Espacio Riesco",
+   "c": "Huechuraba",
+   "p": "",
+   "n": "",
+   "u": "https://www.puntoticket.com/44-kobosil-all-night-long"
   },
   {
    "t": "Slipknot",
@@ -206,6 +726,39 @@
    "p": "",
    "n": "Con Marilyn Manson, Hatebreed y los chilenos Mawiza.",
    "u": "https://www.t13.cl/noticia/espectaculos/slipknot-regresa-chile-junto-marilyn-manson-hatebreed-entradas-28-9-2026"
+  },
+  {
+   "t": "Don Omar: The Last King World Tour",
+   "k": "concierto",
+   "d": "2027-10-27",
+   "h": "",
+   "l": "",
+   "c": "",
+   "p": "",
+   "n": "Recinto por confirmar.",
+   "u": "https://www.puntoticket.com/don-omar-2027"
+  },
+  {
+   "t": "Eros Ramazzotti: Una Historia Importante",
+   "k": "concierto",
+   "d": "2027-11-03",
+   "h": "",
+   "l": "",
+   "c": "",
+   "p": "",
+   "n": "Recinto por confirmar.",
+   "u": "https://www.puntoticket.com/eros-ramazzotti"
+  },
+  {
+   "t": "Faith No More",
+   "k": "concierto",
+   "d": "2027-11-04",
+   "h": "",
+   "l": "Parque Cerrillos",
+   "c": "Cerrillos",
+   "p": "",
+   "n": "Con Alice in Chains y Mastodon.",
+   "u": "https://www.puntoticket.com/faith-no-more-2027"
   }
  ]
 }
