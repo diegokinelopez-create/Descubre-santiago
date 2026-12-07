@@ -754,6 +754,22 @@
    "or": "show"
   },
   {
+   "t": "Navidad Móvil: música en vivo y villancicos por los barrios",
+   "c": "Santiago",
+   "d": "2026-12-07",
+   "d2": "2026-12-20",
+   "h": "Casi todas las fechas a las 20:30",
+   "l": "Distintas plazas y barrios de Santiago",
+   "g": false,
+   "k": "plaza",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Santiago",
+   "u": "https://www.instagram.com/p/DgpdHK4Fdhr/",
+   "v": "verified",
+   "n": "Lun 7 20:15 Parque Almagro · mar 8 Plaza Brasil · mié 9 Plaza Stuttgart · jue 10 16:30 Franklin (Placer y Bío-Bío) · vie 11 Plaza Bogotá · sáb 12 Plaza Yungay · dom 13 Parque San Borja · lun 14 18:30 Plaza Yarur y 19:30 Plaza Arauco · mar 15 Juan Espejo con Pilcomayo · mié 16 18:30 Merced con Lastarria y 19:30 Metro Bellas Artes · jue 17 Plaza Santa Teresa de Los Andes · vie 18 Plaza Manuel Rodríguez · sáb 19 Paseo Bulnes · dom 20 Plaza Bernardo Leighton. Actividad municipal en el espacio público; la publicación no indica costo.",
+   "or": "muni"
+  },
+  {
    "t": "Feria Navideña de Independencia",
    "c": "Independencia",
    "d": "2026-12-08",
@@ -1434,20 +1450,6 @@
    "or": "muni"
   },
   {
-   "t": "Provillancicos",
-   "c": "Providencia",
-   "d": "2026-12-10",
-   "h": "19:30",
-   "l": "Plaza A La Alcaldesa",
-   "g": true,
-   "k": "cul",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "tp": "Concierto",
-   "id": "df48ca30f1",
-   "or": "muni"
-  },
-  {
    "t": "Provillancicos: villancicos en plazas y parroquias",
    "c": "Providencia",
    "d": "2026-12-10",
@@ -1570,7 +1572,7 @@
    "t": "Ferias Navideñas Barriales",
    "c": "Renca",
    "d": "2026-12-10",
-   "d2": "2026-12-13",
+   "d2": "2026-12-24",
    "h": "19:00–23:00 (siguen hasta el 24)",
    "l": "Distintos barrios (ubicaciones en somosrenca.cl)",
    "g": true,
@@ -1579,7 +1581,8 @@
    "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
    "tp": "Feria",
    "id": "e4b4743054",
-   "or": "muni"
+   "or": "muni",
+   "n": "Del 10 al 24 de diciembre, de 19:00 a 23:00 (según la cartelera municipal en Instagram)."
   },
   {
    "t": "Festival Coreográficas (Danza U. de Chile)",
@@ -3064,6 +3067,22 @@
    "or": "muni"
   },
   {
+   "t": "Renca al calor de la Navidad: tour con música y dulces",
+   "c": "Renca",
+   "d": "2026-12-15",
+   "d2": "2026-12-23",
+   "h": "19:30",
+   "l": "Distintos barrios de Renca",
+   "g": false,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Renca",
+   "u": "https://www.instagram.com/p/DgU7H9mo5ir/",
+   "v": "partial",
+   "n": "15, 16, 17, 18, 21, 22 y 23 de diciembre. Las ubicaciones se publican en la App Somos Renca.",
+   "or": "muni"
+  },
+  {
    "t": "Exposición «Tesoros de Monte Albán»",
    "c": "Providencia",
    "d": "2026-12-16",
@@ -3787,6 +3806,21 @@
    "or": "show"
   },
   {
+   "t": "«El Cascanueces» de la Escuela Comunitaria de las Artes",
+   "c": "Renca",
+   "d": "2026-12-18",
+   "h": "20:00",
+   "l": "Casa de la Cultura de Renca, Av. Domingo Santa María 3929",
+   "g": false,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Municipalidad de Renca",
+   "u": "https://www.instagram.com/p/DgU7H9mo5ir/",
+   "v": "partial",
+   "n": "Obra del Taller de Ballet y Pre Ballet de Renca. La publicación no indica costo; algunas actividades navideñas de Renca piden Tarjeta Vecino.",
+   "or": "muni"
+  },
+  {
    "t": "Crave en Parque de los gasómetros",
    "c": "Estación Central",
    "d": "2026-12-19",
@@ -4054,6 +4088,21 @@
    "or": "muni"
   },
   {
+   "t": "Provikids navideño",
+   "c": "Providencia",
+   "d": "2026-12-19",
+   "h": "12:00",
+   "l": "Parque Inés de Suárez",
+   "g": false,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "v": "partial",
+   "n": "La cartelera no indica costo.",
+   "or": "muni"
+  },
+  {
    "t": "Feria Freak navideña",
    "c": "Estación Central",
    "d": "2026-12-20",
@@ -4080,25 +4129,9 @@
    "tp": "Evento de temporada",
    "o": "Municipalidad de Ñuñoa",
    "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
-   "n": "El recorrido y horario pueden cambiar.",
+   "n": "El recorrido y horario pueden cambiar. Sale del frontis de la Municipalidad de Ñuñoa y llega al Estadio Nacional, pasando por Irarrázaval, Grecia, Pedro de Valdivia y Marathon. Recorrido sujeto a cambios.",
    "id": "fd9d748060",
    "or": "muni"
-  },
-  {
-   "t": "Recorrido del Viejito Pascuero por Ñuñoa",
-   "c": "Ñuñoa",
-   "d": "2026-12-20",
-   "h": "",
-   "l": "Desde la Municipalidad de Ñuñoa hasta el Estadio Nacional",
-   "g": false,
-   "k": "fam",
-   "tp": "Evento de temporada",
-   "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.instagram.com/muninunoa/p/Dgh1QngkaJe/",
-   "v": "partial",
-   "n": "Horario en nunoa.cl.",
-   "or": "muni",
-   "id": "a32ec1a0b6"
   },
   {
    "t": "Concierto Sacred Emmuzikal Vocale",
