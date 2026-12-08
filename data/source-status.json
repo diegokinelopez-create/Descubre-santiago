@@ -6,9 +6,9 @@
    "name": "Web municipal de El Bosque",
    "comuna": "El Bosque",
    "url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -17,7 +17,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:somosrenca.cl": {
    "consecutive_failures": 0,
@@ -25,9 +25,9 @@
    "name": "Web municipal de Renca",
    "comuna": "Renca",
    "url": "https://somosrenca.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -36,7 +36,7 @@
     "mentions_comuna": false,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:vitacuracultura.cl": {
    "consecutive_failures": 0,
@@ -44,9 +44,9 @@
    "name": "Web municipal de Vitacura",
    "comuna": "Vitacura",
    "url": "https://vitacuracultura.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -55,7 +55,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturallascondes.cl": {
    "consecutive_failures": 14,
@@ -74,9 +74,9 @@
    "name": "Web municipal de Santiago",
    "comuna": "Santiago",
    "url": "https://www.munistgo.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -85,7 +85,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:providencia.cl/provi/site/edic/base/port/actividades.html": {
    "consecutive_failures": 0,
@@ -93,9 +93,9 @@
    "name": "Web municipal de Providencia",
    "comuna": "Providencia",
    "url": "https://providencia.cl/provi/site/edic/base/port/actividades.html",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -104,7 +104,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:disfrutanunoa.cl/panoramas": {
    "consecutive_failures": 0,
@@ -112,9 +112,9 @@
    "name": "Web municipal de Ñuñoa",
    "comuna": "Ñuñoa",
    "url": "https://disfrutanunoa.cl/panoramas",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -123,7 +123,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturalareina.cl": {
    "consecutive_failures": 0,
@@ -131,9 +131,9 @@
    "name": "Web municipal de La Reina",
    "comuna": "La Reina",
    "url": "http://www.culturalareina.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -142,7 +142,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:recoleta.cl": {
    "consecutive_failures": 14,
@@ -161,9 +161,9 @@
    "name": "Web municipal de Lo Barnechea",
    "comuna": "Lo Barnechea",
    "url": "https://lobarnechea.cl/eventos/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -172,7 +172,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:penalolen.cl": {
    "consecutive_failures": 0,
@@ -180,9 +180,9 @@
    "name": "Web municipal de Peñalolén",
    "comuna": "Peñalolén",
    "url": "https://www.penalolen.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -191,7 +191,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:mpuentealto.cl": {
    "consecutive_failures": 0,
@@ -199,9 +199,9 @@
    "name": "Web municipal de Puente Alto",
    "comuna": "Puente Alto",
    "url": "https://www.mpuentealto.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -210,7 +210,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadmaipu.cl": {
    "consecutive_failures": 0,
@@ -218,9 +218,9 @@
    "name": "Web municipal de Maipú",
    "comuna": "Maipú",
    "url": "https://www.municipalidadmaipu.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -229,7 +229,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:quintanormal.cl": {
    "consecutive_failures": 0,
@@ -237,9 +237,9 @@
    "name": "Web municipal de Quinta Normal",
    "comuna": "Quinta Normal",
    "url": "https://www.quintanormal.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -248,7 +248,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:ecentral.cl": {
    "consecutive_failures": 0,
@@ -256,9 +256,9 @@
    "name": "Web municipal de Estación Central",
    "comuna": "Estación Central",
    "url": "https://www.ecentral.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -267,7 +267,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:huechuraba.cl": {
    "consecutive_failures": 0,
@@ -275,9 +275,9 @@
    "name": "Web municipal de Huechuraba",
    "comuna": "Huechuraba",
    "url": "https://www.huechuraba.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -286,7 +286,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munimacul.cl": {
    "consecutive_failures": 0,
@@ -294,9 +294,9 @@
    "name": "Web municipal de Macul",
    "comuna": "Macul",
    "url": "https://www.munimacul.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -305,7 +305,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:laflorida.cl": {
    "consecutive_failures": 14,
@@ -335,9 +335,9 @@
    "name": "Web municipal de La Pintana",
    "comuna": "La Pintana",
    "url": "https://www.pintana.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -346,7 +346,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:independencia.cl": {
    "consecutive_failures": 0,
@@ -354,9 +354,9 @@
    "name": "Web municipal de Independencia",
    "comuna": "Independencia",
    "url": "https://www.independencia.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -365,7 +365,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:quilicura.cl": {
    "consecutive_failures": 14,
@@ -384,9 +384,9 @@
    "name": "Web municipal de Conchalí",
    "comuna": "Conchalí",
    "url": "https://www.conchali.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -395,7 +395,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:cisterna.cl": {
    "consecutive_failures": 0,
@@ -403,9 +403,9 @@
    "name": "Web municipal de La Cisterna",
    "comuna": "La Cisterna",
    "url": "https://www.cisterna.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -414,7 +414,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:sanjoaquin.cl": {
    "consecutive_failures": 14,
@@ -455,9 +455,9 @@
    "name": "Web municipal de Lo Espejo",
    "comuna": "Lo Espejo",
    "url": "https://www.loespejo.cl",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -466,7 +466,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:mcerrillos.cl": {
    "consecutive_failures": 0,
@@ -474,9 +474,9 @@
    "name": "Web municipal de Cerrillos",
    "comuna": "Cerrillos",
    "url": "https://mcerrillos.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -485,7 +485,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munipedroaguirrecerda.gob.cl": {
    "consecutive_failures": 0,
@@ -493,9 +493,9 @@
    "name": "Web municipal de Pedro Aguirre Cerda",
    "comuna": "Pedro Aguirre Cerda",
    "url": "https://munipedroaguirrecerda.gob.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -504,7 +504,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadsanramon.cl": {
    "consecutive_failures": 0,
@@ -512,9 +512,9 @@
    "name": "Web municipal de San Ramón",
    "comuna": "San Ramón",
    "url": "https://municipalidadsanramon.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -523,7 +523,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadlagranja.cl": {
    "consecutive_failures": 14,
@@ -542,9 +542,9 @@
    "name": "Web municipal de Pirque",
    "comuna": "Pirque",
    "url": "https://www.pirque.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -553,7 +553,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:sanjosedemaipo.cl": {
    "consecutive_failures": 0,
@@ -561,9 +561,9 @@
    "name": "Web municipal de San José de Maipo",
    "comuna": "San José de Maipo",
    "url": "https://www.sanjosedemaipo.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -572,7 +572,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:santiagocultura.cl": {
    "consecutive_failures": 0,
@@ -580,9 +580,9 @@
    "name": "Web cultural de Santiago",
    "comuna": "Santiago",
    "url": "https://www.santiagocultura.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -591,7 +591,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:renca.cl/cultura": {
    "consecutive_failures": 0,
@@ -599,9 +599,9 @@
    "name": "Web cultural de Renca",
    "comuna": "Renca",
    "url": "https://renca.cl/cultura/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -610,7 +610,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:corporaciondehuechuraba.cl/cultura": {
    "consecutive_failures": 0,
@@ -618,9 +618,9 @@
    "name": "Web cultural de Huechuraba",
    "comuna": "Huechuraba",
    "url": "https://corporaciondehuechuraba.cl/cultura/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -629,7 +629,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:cmsm.cl/direccion-cultura": {
    "consecutive_failures": 0,
@@ -637,9 +637,9 @@
    "name": "Web cultural de San Miguel",
    "comuna": "San Miguel",
    "url": "https://cmsm.cl/direccion-cultura/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -651,7 +651,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:espaciomatta.cl": {
    "consecutive_failures": 0,
@@ -659,9 +659,9 @@
    "name": "Web cultural de La Granja",
    "comuna": "La Granja",
    "url": "https://www.espaciomatta.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -670,7 +670,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturapuentealto.cl": {
    "consecutive_failures": 0,
@@ -678,9 +678,9 @@
    "name": "Web cultural de Puente Alto",
    "comuna": "Puente Alto",
    "url": "https://www.culturapuentealto.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -689,7 +689,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:colinacultura.cl": {
    "consecutive_failures": 0,
@@ -697,9 +697,9 @@
    "name": "Web cultural de Colina",
    "comuna": "Colina",
    "url": "https://colinacultura.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -711,7 +711,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:centroculturaldepaine.cl": {
    "consecutive_failures": 0,
@@ -719,9 +719,9 @@
    "name": "Web cultural de Paine",
    "comuna": "Paine",
    "url": "https://centroculturaldepaine.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -730,7 +730,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturatalagante.cl/cartelera": {
    "consecutive_failures": 0,
@@ -738,9 +738,9 @@
    "name": "Web cultural de Talagante",
    "comuna": "Talagante",
    "url": "https://culturatalagante.cl/cartelera/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -749,7 +749,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:melipilla.cl/cultura": {
    "consecutive_failures": 14,
@@ -779,9 +779,9 @@
    "name": "Web cultural de Peñaflor",
    "comuna": "Peñaflor",
    "url": "https://penaflor.cl/espacio-penaflor/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -790,7 +790,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munisanpedro.cl/cultura": {
    "consecutive_failures": 0,
@@ -798,9 +798,9 @@
    "name": "Web cultural de San Pedro",
    "comuna": "San Pedro",
    "url": "https://www.munisanpedro.cl/cultura/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -809,7 +809,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadalhue.cl/portal/category/cultura": {
    "consecutive_failures": 0,
@@ -817,9 +817,9 @@
    "name": "Web cultural de Alhué",
    "comuna": "Alhué",
    "url": "https://municipalidadalhue.cl/portal/category/cultura/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -828,7 +828,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:corporacion.cerronavia.cl/redes-sociales": {
    "consecutive_failures": 14,
@@ -847,9 +847,9 @@
    "name": "Web municipal de Lampa",
    "comuna": "Lampa",
    "url": "https://www.lampa.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -858,7 +858,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:mph.cl": {
    "consecutive_failures": 0,
@@ -885,9 +885,9 @@
    "name": "Web municipal de El Monte",
    "comuna": "El Monte",
    "url": "https://munielmonte.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -896,7 +896,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:islademaipo.cl": {
    "consecutive_failures": 0,
@@ -904,9 +904,9 @@
    "name": "Web municipal de Isla de Maipo",
    "comuna": "Isla de Maipo",
    "url": "https://www.islademaipo.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -915,7 +915,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadcuracavi.cl": {
    "consecutive_failures": 0,
@@ -923,9 +923,9 @@
    "name": "Web municipal de Curacaví",
    "comuna": "Curacaví",
    "url": "https://municipalidadcuracavi.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -937,7 +937,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:mpinto.cl": {
    "consecutive_failures": 0,
@@ -945,9 +945,9 @@
    "name": "Web municipal de María Pinto (mpinto.cl)",
    "comuna": "María Pinto",
    "url": "https://www.mpinto.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -956,7 +956,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:buin.cl": {
    "consecutive_failures": 14,
@@ -975,9 +975,9 @@
    "name": "Web municipal de Calera de Tango",
    "comuna": "Calera de Tango",
    "url": "https://www.caleradetango.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -986,7 +986,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "ig:munistgo": {
    "name": "Municipalidad de Santiago",
@@ -1589,9 +1589,9 @@
    "name": "Web municipal de Pudahuel",
    "comuna": "Pudahuel",
    "url": "https://www.mpudahuel.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1600,7 +1600,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:web.sanmiguel.cl": {
    "consecutive_failures": 0,
@@ -1608,9 +1608,9 @@
    "name": "Web municipal de San Miguel",
    "comuna": "San Miguel",
    "url": "https://web.sanmiguel.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1619,7 +1619,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturalampa.cl": {
    "consecutive_failures": 0,
@@ -1627,9 +1627,9 @@
    "name": "Web cultura de Lampa",
    "comuna": "Lampa",
    "url": "https://culturalampa.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1638,7 +1638,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:deportelampa.cl": {
    "consecutive_failures": 0,
@@ -1646,9 +1646,9 @@
    "name": "Web deportes de Lampa",
    "comuna": "Lampa",
    "url": "https://www.deportelampa.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1657,7 +1657,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:dideco.buin.cl": {
    "consecutive_failures": 12,
@@ -1676,11 +1676,11 @@
    "name": "Web cultura de Buin",
    "comuna": "Buin",
    "url": "https://www.centroculturalmaipo.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
    "last_error": null,
-   "next_check": "2026-12-08T14:02-03:00",
-   "last_success": "2026-12-08T08:02-03:00",
+   "next_check": "2026-12-08T19:08-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "info": {
     "http": 200,
     "final_url": "https://www.centroculturalmaipo.cl/",
@@ -1695,9 +1695,9 @@
    "name": "Web cultura de Buin",
    "comuna": "Buin",
    "url": "https://www.arteyculturabuin.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1706,7 +1706,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:caleradetango.cl/oficina-de-deportes": {
    "consecutive_failures": 0,
@@ -1714,9 +1714,9 @@
    "name": "Web deportes de Calera de Tango",
    "comuna": "Calera de Tango",
    "url": "https://www.caleradetango.cl/oficina-de-deportes",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1725,7 +1725,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:corporacioncaleradetango.cl": {
    "consecutive_failures": 0,
@@ -1733,9 +1733,9 @@
    "name": "Web municipalidad de Calera de Tango",
    "comuna": "Calera de Tango",
    "url": "https://www.corporacioncaleradetango.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1744,7 +1744,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:penaflor.cl": {
    "consecutive_failures": 0,
@@ -1752,9 +1752,9 @@
    "name": "Web municipalidad de Peñaflor",
    "comuna": "Peñaflor",
    "url": "https://penaflor.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1763,7 +1763,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:corporaciondeportes.penaflor.cl": {
    "consecutive_failures": 0,
@@ -1771,9 +1771,9 @@
    "name": "Web deportes de Peñaflor",
    "comuna": "Peñaflor",
    "url": "https://corporaciondeportes.penaflor.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1782,7 +1782,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:portal.mph.cl": {
    "consecutive_failures": 1,
@@ -1809,9 +1809,9 @@
    "name": "Web municipalidad de Padre Hurtado",
    "comuna": "Padre Hurtado",
    "url": "https://www.cmdpadrehurtado.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1820,7 +1820,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munisanpedro.gob.cl": {
    "consecutive_failures": 0,
@@ -1828,9 +1828,9 @@
    "name": "Web municipalidad de San Pedro",
    "comuna": "San Pedro",
    "url": "https://www.munisanpedro.gob.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1839,7 +1839,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munisanpedro.cl/turismo": {
    "consecutive_failures": 0,
@@ -1847,9 +1847,9 @@
    "name": "Web turismo de San Pedro",
    "comuna": "San Pedro",
    "url": "https://www.munisanpedro.cl/turismo/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1858,7 +1858,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadalhue.cl": {
    "consecutive_failures": 0,
@@ -1866,9 +1866,9 @@
    "name": "Web municipalidad de Alhué",
    "comuna": "Alhué",
    "url": "https://www.municipalidadalhue.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -1877,7 +1877,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "ig:muni_lampa": {
    "name": "Municipalidad de Lampa",
@@ -4864,9 +4864,9 @@
    "name": "Cultura de Santiago (santiagocultura.cl/agenda-cultural)",
    "comuna": "Santiago",
    "url": "https://www.santiagocultura.cl/agenda-cultural/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4875,7 +4875,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munistgo.cl/deporte": {
    "consecutive_failures": 0,
@@ -4883,9 +4883,9 @@
    "name": "Deportes de Santiago (munistgo.cl/deporte)",
    "comuna": "Santiago",
    "url": "https://www.munistgo.cl/deporte/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4894,7 +4894,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html": {
    "consecutive_failures": 0,
@@ -4902,9 +4902,9 @@
    "name": "Web municipal de Providencia (providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html)",
    "comuna": "Providencia",
    "url": "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4913,7 +4913,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:providencia.cl/provi/2026-actividades-de-diciembre": {
    "consecutive_failures": 0,
@@ -4921,9 +4921,9 @@
    "name": "Web municipal de Providencia (providencia.cl/provi/2026-actividades-de-diciembre)",
    "comuna": "Providencia",
    "url": "https://www.providencia.cl/provi/2026-actividades-de-diciembre",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4932,7 +4932,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:lascondes.cl/vive-las-condes/panorama-mensual": {
    "consecutive_failures": 0,
@@ -4940,9 +4940,9 @@
    "name": "Web municipal de Las Condes (lascondes.cl/vive-las-condes/panorama-mensual)",
    "comuna": "Las Condes",
    "url": "https://www.lascondes.cl/vive-las-condes/panorama-mensual/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4951,7 +4951,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:vitacuracultura.cl/actividades": {
    "consecutive_failures": 0,
@@ -4959,9 +4959,9 @@
    "name": "Cultura de Vitacura (vitacuracultura.cl/actividades)",
    "comuna": "Vitacura",
    "url": "https://vitacuracultura.cl/actividades/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4970,7 +4970,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturalareina.cl/actividades": {
    "consecutive_failures": 0,
@@ -4978,9 +4978,9 @@
    "name": "Cultura de La Reina (culturalareina.cl/actividades)",
    "comuna": "La Reina",
    "url": "https://culturalareina.cl/actividades/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -4989,7 +4989,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturalareina.cl/talleres": {
    "consecutive_failures": 0,
@@ -4997,9 +4997,9 @@
    "name": "Cultura de La Reina (culturalareina.cl/talleres)",
    "comuna": "La Reina",
    "url": "https://culturalareina.cl/talleres/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5008,7 +5008,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:elimpulso.penalolen.cl/noticias": {
    "consecutive_failures": 0,
@@ -5016,9 +5016,9 @@
    "name": "Web municipal de Peñalolén (elimpulso.penalolen.cl/noticias)",
    "comuna": "Peñalolén",
    "url": "https://elimpulso.penalolen.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5027,7 +5027,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturalaflorida.cl": {
    "consecutive_failures": 2,
@@ -5068,9 +5068,9 @@
    "name": "Web municipal de Macul (munimacul.cl/portalnv/index.php/noticias-comunales)",
    "comuna": "Macul",
    "url": "https://www.munimacul.cl/portalnv/index.php/noticias-comunales/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5079,7 +5079,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munimacul.cl/portalnv/index.php/category/noticias": {
    "consecutive_failures": 0,
@@ -5087,9 +5087,9 @@
    "name": "Web municipal de Macul (munimacul.cl/portalnv/index.php/category/noticias)",
    "comuna": "Macul",
    "url": "https://www.munimacul.cl/portalnv/index.php/category/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5098,7 +5098,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadmaipu.cl/noticias": {
    "consecutive_failures": 0,
@@ -5106,9 +5106,9 @@
    "name": "Web municipal de Maipú (municipalidadmaipu.cl/noticias)",
    "comuna": "Maipú",
    "url": "https://www.municipalidadmaipu.cl/noticias",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5117,7 +5117,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:ecentral.cl/noticias": {
    "consecutive_failures": 0,
@@ -5125,9 +5125,9 @@
    "name": "Web municipal de Estación Central (ecentral.cl/noticias)",
    "comuna": "Estación Central",
    "url": "https://www.ecentral.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5136,7 +5136,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:mpudahuel.cl/noticias": {
    "consecutive_failures": 0,
@@ -5144,9 +5144,9 @@
    "name": "Web municipal de Pudahuel (mpudahuel.cl/noticias)",
    "comuna": "Pudahuel",
    "url": "https://www.mpudahuel.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5155,7 +5155,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:soypudahuel.mpudahuel.cl": {
    "consecutive_failures": 0,
@@ -5163,9 +5163,9 @@
    "name": "Web municipal de Pudahuel (soypudahuel.mpudahuel.cl)",
    "comuna": "Pudahuel",
    "url": "https://soypudahuel.mpudahuel.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5174,7 +5174,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:corporacion.cerronavia.cl/eventos": {
    "consecutive_failures": 2,
@@ -5204,9 +5204,9 @@
    "name": "Web municipal de Lo Prado (loprado.cl/category/destacado)",
    "comuna": "Lo Prado",
    "url": "https://loprado.cl/category/destacado/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5215,7 +5215,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:quintanormal.cl/noticias": {
    "consecutive_failures": 0,
@@ -5223,9 +5223,9 @@
    "name": "Web municipal de Quinta Normal (quintanormal.cl/noticias)",
    "comuna": "Quinta Normal",
    "url": "https://www.quintanormal.cl/noticias",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5234,7 +5234,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:sites.google.com/recoleta.cl/escuelabiertarecoleta/p%C3%A1gina-principal": {
    "consecutive_failures": 0,
@@ -5242,9 +5242,9 @@
    "name": "Cultura de Recoleta (sites.google.com/recoleta.cl/escuelabiertarecoleta/p%C3%A1gina-principal)",
    "comuna": "Recoleta",
    "url": "https://sites.google.com/recoleta.cl/escuelabiertarecoleta/p%C3%A1gina-principal",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5253,7 +5253,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:independencia.cl/talleres-y-actividades": {
    "consecutive_failures": 0,
@@ -5261,9 +5261,9 @@
    "name": "Web municipal de Independencia (independencia.cl/talleres-y-actividades)",
    "comuna": "Independencia",
    "url": "https://www.independencia.cl/talleres-y-actividades/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5272,7 +5272,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio": {
    "consecutive_failures": 0,
@@ -5280,9 +5280,9 @@
    "name": "Cultura de Independencia (independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio)",
    "comuna": "Independencia",
    "url": "https://www.independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5291,7 +5291,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:conchalienmovimiento.cl": {
    "consecutive_failures": 2,
@@ -5310,9 +5310,9 @@
    "name": "Web municipal de Huechuraba (huechuraba.cl/sala-de-prensa/noticias)",
    "comuna": "Huechuraba",
    "url": "https://huechuraba.cl/sala-de-prensa/noticias",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5321,7 +5321,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:corporaciondehuechuraba.cl/category/cultura": {
    "consecutive_failures": 0,
@@ -5329,9 +5329,9 @@
    "name": "Cultura de Huechuraba (corporaciondehuechuraba.cl/category/cultura)",
    "comuna": "Huechuraba",
    "url": "https://corporaciondehuechuraba.cl/category/cultura/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5340,7 +5340,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:corporaciondehuechuraba.cl/category/noticias": {
    "consecutive_failures": 0,
@@ -5348,9 +5348,9 @@
    "name": "Web municipal de Huechuraba (corporaciondehuechuraba.cl/category/noticias)",
    "comuna": "Huechuraba",
    "url": "https://corporaciondehuechuraba.cl/category/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5359,7 +5359,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:ww2.muniquilicura.cl": {
    "consecutive_failures": 2,
@@ -5378,9 +5378,9 @@
    "name": "Web municipal de Renca (renca.cl/noticias)",
    "comuna": "Renca",
    "url": "https://renca.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5389,7 +5389,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturasanjoaquin.cl": {
    "consecutive_failures": 0,
@@ -5397,9 +5397,9 @@
    "name": "Cultura de San Joaquín (culturasanjoaquin.cl)",
    "comuna": "San Joaquín",
    "url": "https://culturasanjoaquin.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5408,7 +5408,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturasanjoaquin.cl/teatro-municipal": {
    "consecutive_failures": 0,
@@ -5416,9 +5416,9 @@
    "name": "Cultura de San Joaquín (culturasanjoaquin.cl/teatro-municipal)",
    "comuna": "San Joaquín",
    "url": "https://culturasanjoaquin.cl/teatro-municipal/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5427,7 +5427,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munipedroaguirrecerda.gob.cl/cultura": {
    "consecutive_failures": 0,
@@ -5435,9 +5435,9 @@
    "name": "Cultura de Pedro Aguirre Cerda (munipedroaguirrecerda.gob.cl/cultura)",
    "comuna": "Pedro Aguirre Cerda",
    "url": "https://munipedroaguirrecerda.gob.cl/cultura/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5446,7 +5446,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:loespejo.cl/noticias": {
    "consecutive_failures": 0,
@@ -5454,9 +5454,9 @@
    "name": "Web municipal de Lo Espejo (loespejo.cl/noticias)",
    "comuna": "Lo Espejo",
    "url": "https://www.loespejo.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5465,7 +5465,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:loespejo.cl/talleres-cultura": {
    "consecutive_failures": 0,
@@ -5473,9 +5473,9 @@
    "name": "Cultura de Lo Espejo (loespejo.cl/talleres-cultura)",
    "comuna": "Lo Espejo",
    "url": "https://www.loespejo.cl/talleres-cultura/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5484,7 +5484,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:cisterna.cl/noticias": {
    "consecutive_failures": 0,
@@ -5492,9 +5492,9 @@
    "name": "Web municipal de La Cisterna (cisterna.cl/noticias)",
    "comuna": "La Cisterna",
    "url": "https://www.cisterna.cl/noticias",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5503,7 +5503,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:cisterna.cl/paginas/oficina-de-deportes": {
    "consecutive_failures": 0,
@@ -5511,9 +5511,9 @@
    "name": "Deportes de La Cisterna (cisterna.cl/paginas/oficina-de-deportes)",
    "comuna": "La Cisterna",
    "url": "https://cisterna.cl/paginas/oficina-de-deportes",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5522,7 +5522,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:cisterna.cl/paginas/casa-de-la-cultura-victor-jara": {
    "consecutive_failures": 0,
@@ -5530,9 +5530,9 @@
    "name": "Cultura de La Cisterna (cisterna.cl/paginas/casa-de-la-cultura-victor-jara)",
    "comuna": "La Cisterna",
    "url": "https://www.cisterna.cl/paginas/casa-de-la-cultura-victor-jara",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5541,7 +5541,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadsanramon.cl/centro-cutural-san-ramon": {
    "consecutive_failures": 0,
@@ -5549,9 +5549,9 @@
    "name": "Web municipal de San Ramón (municipalidadsanramon.cl/centro-cutural-san-ramon)",
    "comuna": "San Ramón",
    "url": "https://municipalidadsanramon.cl/centro-cutural-san-ramon/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5560,7 +5560,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:espaciomatta.cl/web/category/cartelera": {
    "consecutive_failures": 0,
@@ -5568,9 +5568,9 @@
    "name": "Cultura de La Granja (espaciomatta.cl/web/category/cartelera)",
    "comuna": "La Granja",
    "url": "https://www.espaciomatta.cl/web/category/cartelera/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5579,7 +5579,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:espaciomatta.cl/web/category/noticias": {
    "consecutive_failures": 0,
@@ -5587,9 +5587,9 @@
    "name": "Cultura de La Granja (espaciomatta.cl/web/category/noticias)",
    "comuna": "La Granja",
    "url": "https://www.espaciomatta.cl/web/category/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5598,7 +5598,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:dideco.cl": {
    "consecutive_failures": 0,
@@ -5606,9 +5606,9 @@
    "name": "Web municipal de La Pintana (dideco.cl)",
    "comuna": "La Pintana",
    "url": "https://www.dideco.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5617,7 +5617,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturapintana.cl": {
    "consecutive_failures": 0,
@@ -5625,9 +5625,9 @@
    "name": "Cultura de La Pintana (culturapintana.cl)",
    "comuna": "La Pintana",
    "url": "https://www.culturapintana.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5636,7 +5636,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadelbosque.cl": {
    "consecutive_failures": 0,
@@ -5644,9 +5644,9 @@
    "name": "Web municipal de El Bosque (municipalidadelbosque.cl)",
    "comuna": "El Bosque",
    "url": "https://www.municipalidadelbosque.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5655,7 +5655,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadelbosque.cl/noticias-elbosque": {
    "consecutive_failures": 0,
@@ -5663,9 +5663,9 @@
    "name": "Web municipal de El Bosque (municipalidadelbosque.cl/noticias-elbosque)",
    "comuna": "El Bosque",
    "url": "https://www.municipalidadelbosque.cl/noticias-elbosque/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5674,7 +5674,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:mpuentealto.cl/noticias": {
    "consecutive_failures": 0,
@@ -5682,9 +5682,9 @@
    "name": "Web municipal de Puente Alto (mpuentealto.cl/noticias)",
    "comuna": "Puente Alto",
    "url": "https://www.mpuentealto.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5693,7 +5693,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:mpuentealto.cl/category/noticias": {
    "consecutive_failures": 0,
@@ -5701,9 +5701,9 @@
    "name": "Web municipal de Puente Alto (mpuentealto.cl/category/noticias)",
    "comuna": "Puente Alto",
    "url": "https://www.mpuentealto.cl/category/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5712,7 +5712,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:pirque.cl/actividades-del-mes": {
    "consecutive_failures": 0,
@@ -5720,9 +5720,9 @@
    "name": "Web municipal de Pirque (pirque.cl/actividades-del-mes)",
    "comuna": "Pirque",
    "url": "https://www.pirque.cl/actividades-del-mes/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5731,7 +5731,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:pirque.cl/noticias": {
    "consecutive_failures": 0,
@@ -5739,9 +5739,9 @@
    "name": "Web municipal de Pirque (pirque.cl/noticias)",
    "comuna": "Pirque",
    "url": "https://www.pirque.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5750,7 +5750,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:sanjosedemaipo.cl/eventos": {
    "consecutive_failures": 0,
@@ -5758,9 +5758,9 @@
    "name": "Web municipal de San José de Maipo (sanjosedemaipo.cl/eventos)",
    "comuna": "San José de Maipo",
    "url": "https://www.sanjosedemaipo.cl/eventos/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5769,7 +5769,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:colinacultura.cl/category/agenda": {
    "consecutive_failures": 0,
@@ -5777,9 +5777,9 @@
    "name": "Cultura de Colina (colinacultura.cl/category/agenda)",
    "comuna": "Colina",
    "url": "https://colinacultura.cl/category/agenda/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5791,7 +5791,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:colina.cl": {
    "consecutive_failures": 0,
@@ -5799,9 +5799,9 @@
    "name": "Web municipal de Colina (colina.cl)",
    "comuna": "Colina",
    "url": "https://www.colina.cl/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5810,7 +5810,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:lampa.cl/noticias": {
    "consecutive_failures": 0,
@@ -5818,9 +5818,9 @@
    "name": "Web municipal de Lampa (lampa.cl/noticias)",
    "comuna": "Lampa",
    "url": "https://lampa.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5829,7 +5829,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munitiltil.cl/noticias": {
    "consecutive_failures": 0,
@@ -5837,9 +5837,9 @@
    "name": "Web municipal de Tiltil (munitiltil.cl/noticias)",
    "comuna": "Tiltil",
    "url": "https://munitiltil.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5848,7 +5848,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:teatro.buin.cl": {
    "consecutive_failures": 2,
@@ -5878,9 +5878,9 @@
    "name": "Web municipal de Calera de Tango (caleradetango.cl/noticias)",
    "comuna": "Calera de Tango",
    "url": "https://www.caleradetango.cl/noticias",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5889,7 +5889,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:munitalagante.cl/noticias": {
    "consecutive_failures": 0,
@@ -5897,9 +5897,9 @@
    "name": "Web municipal de Talagante (munitalagante.cl/noticias)",
    "comuna": "Talagante",
    "url": "https://www.munitalagante.cl/noticias",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5908,7 +5908,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:penaflor.cl/noticias": {
    "consecutive_failures": 0,
@@ -5916,9 +5916,9 @@
    "name": "Web municipal de Peñaflor (penaflor.cl/noticias)",
    "comuna": "Peñaflor",
    "url": "https://penaflor.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5927,7 +5927,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:portal.mph.cl/?cat=3": {
    "consecutive_failures": 1,
@@ -5973,9 +5973,9 @@
    "name": "Web municipal de El Monte (munielmonte.cl/NoticiasDiciembre2026_1.html)",
    "comuna": "El Monte",
    "url": "https://www.munielmonte.cl/NoticiasDiciembre2026_1.html",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -5984,7 +5984,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:islademaipo.cl/category/noticias": {
    "consecutive_failures": 0,
@@ -5992,9 +5992,9 @@
    "name": "Web municipal de Isla de Maipo (islademaipo.cl/category/noticias)",
    "comuna": "Isla de Maipo",
    "url": "https://www.islademaipo.cl/category/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -6003,7 +6003,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:melipilla.cl/noticias": {
    "consecutive_failures": 2,
@@ -6033,9 +6033,9 @@
    "name": "Web municipal de Curacaví (municipalidadcuracavi.cl/category/noticias)",
    "comuna": "Curacaví",
    "url": "https://municipalidadcuracavi.cl/category/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -6047,7 +6047,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadcuracavi.cl/deporte-cultura-y-tiempo-libre": {
    "consecutive_failures": 0,
@@ -6055,9 +6055,9 @@
    "name": "Cultura de Curacaví (municipalidadcuracavi.cl/deporte-cultura-y-tiempo-libre)",
    "comuna": "Curacaví",
    "url": "https://municipalidadcuracavi.cl/deporte-cultura-y-tiempo-libre/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -6069,7 +6069,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadcuracavi.cl/vive-curacavi": {
    "consecutive_failures": 0,
@@ -6077,9 +6077,9 @@
    "name": "Web municipal de Curacaví (municipalidadcuracavi.cl/vive-curacavi)",
    "comuna": "Curacaví",
    "url": "https://municipalidadcuracavi.cl/vive-curacavi/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -6091,7 +6091,7 @@
     ],
     "tribe_raw": 0
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:municipalidadalhue.cl/noticias": {
    "consecutive_failures": 0,
@@ -6099,9 +6099,9 @@
    "name": "Web municipal de Alhué (municipalidadalhue.cl/noticias)",
    "comuna": "Alhué",
    "url": "https://www.municipalidadalhue.cl/noticias/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -6110,7 +6110,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:mpudahuel.cl/actividades": {
    "consecutive_failures": 0,
@@ -6118,9 +6118,9 @@
    "name": "Actividades de Pudahuel (mpudahuel.cl/actividades)",
    "comuna": "Pudahuel",
    "url": "https://www.mpudahuel.cl/actividades/",
-   "last_check": "2026-12-08T08:02-03:00",
+   "last_check": "2026-12-08T13:08-03:00",
    "status": "active",
-   "last_success": "2026-12-08T08:02-03:00",
+   "last_success": "2026-12-08T13:08-03:00",
    "last_error": null,
    "info": {
     "http": 200,
@@ -6129,7 +6129,7 @@
     "mentions_comuna": true,
     "structured": []
    },
-   "next_check": "2026-12-08T14:02-03:00"
+   "next_check": "2026-12-08T19:08-03:00"
   },
   "web:culturallascondes.cl/talleres": {
    "consecutive_failures": 2,
@@ -6163,6 +6163,14 @@
   }
  },
  "runs": [
+  {
+   "fecha": "2026-12-08T13:08-03:00",
+   "fuentes_consultadas": 115,
+   "fuentes_ok": 115,
+   "eventos_nuevos": 0,
+   "archivados": 0,
+   "eventos_activos": 388
+  },
   {
    "fecha": "2026-12-08T08:02-03:00",
    "fuentes_consultadas": 120,
@@ -6356,16 +6364,16 @@
    "eventos_activos": 188
   }
  ],
- "last_run": "2026-12-08T08:02-03:00",
+ "last_run": "2026-12-08T13:08-03:00",
  "last_summary": {
-  "fecha": "2026-12-08T08:02-03:00",
-  "fuentes_consultadas": 120,
-  "fuentes_ok": 117,
-  "fuentes_con_datos_estructurados": 9,
-  "eventos_encontrados": 65,
-  "eventos_nuevos": 1,
-  "duplicados_unidos": 64,
-  "archivados": 12,
+  "fecha": "2026-12-08T13:08-03:00",
+  "fuentes_consultadas": 115,
+  "fuentes_ok": 115,
+  "fuentes_con_datos_estructurados": 7,
+  "eventos_encontrados": 0,
+  "eventos_nuevos": 0,
+  "duplicados_unidos": 0,
+  "archivados": 0,
   "rechazados": 0,
   "conflictos": [],
   "eventos_activos": 388,
