@@ -1148,13 +1148,22 @@
    "web": 5,
    "instagram": 2,
    "fuentes_verificadas": 7,
-   "fuentes_web_activas": 5,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-08",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 12,
-   "errores_extraccion": [],
+   "errores_extraccion": [
+    {
+     "url": "https://portal.mph.cl/",
+     "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+     "url": "https://portal.mph.cl/?cat=6",
+     "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_mph/",
     "https://www.instagram.com/deportesmph/"
