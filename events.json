@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
@@ -29,7 +29,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -60,7 +60,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -91,7 +91,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -121,7 +121,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -148,7 +148,7 @@
    "cl": "publica",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -178,7 +178,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -208,8 +208,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
+   "vu": "2026-12-09",
+   "ve": "error"
   },
   {
    "t": "Luis Vargas Rosas. Un museo al ritmo de lo contemporáneo (1946 - 1970)",
@@ -239,7 +239,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -266,7 +266,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -293,7 +293,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -324,7 +324,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -355,8 +355,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
+   "vu": "2026-12-09",
+   "ve": "error"
   },
   {
    "t": "Apertura Exposición temporal “Electrizando la mente. La chispa que iluminó el siglo XVIII”",
@@ -382,7 +382,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -413,7 +413,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -444,7 +444,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -475,7 +475,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -521,7 +521,7 @@
    "cl": "municipal",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -547,7 +547,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -577,7 +577,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -606,7 +606,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -637,7 +637,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -687,7 +687,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -812,7 +812,7 @@
    "di": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -840,72 +840,8 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
-  },
-  {
-   "t": "Chocolate Night",
-   "c": "Recoleta",
-   "d": "2026-12-07",
-   "d2": "2026-12-08",
-   "h": "Horario por confirmar",
-   "l": "Club Chocolate, Ernesto Pinto Lagarrigue 192, Recoleta",
-   "g": false,
-   "k": "top",
-   "tp": "Festival",
-   "o": "Club Chocolate",
-   "u": "https://clubchocolate.cl/evento/chocolate-night/",
-   "v": "partial",
-   "n": "Falta confirmar horario en la fuente oficial.",
-   "src": [
-    "web:clubchocolate.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "c92fb9d90e",
-   "or": "show",
-   "gr": "desconocido",
-   "cl": "privada",
-   "lu": "Club Chocolate",
-   "di": "Ernesto Pinto Lagarrigue 192, Recoleta",
-   "la": -33.43223,
-   "lo": -70.63738,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
-  },
-  {
-   "t": "Piedra Negra",
-   "c": "Recoleta",
-   "d": "2026-12-07",
-   "d2": "2026-12-08",
-   "h": "20:00",
-   "l": "Club Chocolate, Ernesto Pinto Lagarrigue 192, Recoleta",
-   "g": false,
-   "k": "cul",
-   "tp": "Concierto",
-   "o": "Club Chocolate",
-   "u": "https://clubchocolate.cl/evento/piedra-negra/",
-   "v": "verified",
-   "src": [
-    "web:clubchocolate.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "0a7296500d",
-   "or": "show",
-   "gr": "pagado",
-   "cl": "privada",
-   "lu": "Club Chocolate",
-   "di": "Ernesto Pinto Lagarrigue 192, Recoleta",
-   "la": -33.43223,
-   "lo": -70.63738,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok",
-   "pr": "$10.000"
   },
   {
    "t": "Navidad Móvil: música en vivo y villancicos por los barrios",
@@ -958,7 +894,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -990,38 +926,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
-  },
-  {
-   "t": "Vibra Fest 2026: festival de música urbana",
-   "c": "Cerrillos",
-   "d": "2026-12-08",
-   "h": "Puertas 12:00, hasta 00:00",
-   "l": "Parque Bicentenario de Cerrillos",
-   "g": false,
-   "k": "cul",
-   "tp": "Festival",
-   "o": "Iguana Producciones",
-   "u": "https://www.puntoticket.com/evento/vibrafest-2026-parque-cerrillos-dic-2026",
-   "v": "verified",
-   "n": "Encabezan Anuel AA, Manuel Turizo, Chencho Corleone y Omar Courtz. Se trasladó del Hipódromo Chile al Parque Cerrillos. Entradas en PuntoTicket (general desde $96.000 más cargo).",
-   "src": [
-    "web:puntoticket.com",
-    "ig:muni_cerrillos"
-   ],
-   "chk": "2026-12-07",
-   "or": "show",
-   "id": "23020c9e0f",
-   "gr": "pagado",
-   "cl": "privada",
-   "lu": "Parque Bicentenario de Cerrillos",
-   "la": -33.49488,
-   "lo": -70.70415,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1045,157 +950,6 @@
    "di": "Calle Soberanía entre Gamero y Salomón Sack",
    "ext": "2026-12-07",
    "est": "programada"
-  },
-  {
-   "t": "Inauguración de la Feria Navideña de Independencia",
-   "c": "Independencia",
-   "d": "2026-12-08",
-   "h": "19:00",
-   "l": "Soberanía con Gamero",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Independencia",
-   "u": "https://www.instagram.com/p/DggIf5Ln7cm/",
-   "n": "Villancicos, cuentacuentos y visita del Viejito Pascuero.",
-   "id": "0d0acf7e2a",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Soberanía con Gamero",
-   "la": -33.418,
-   "lo": -70.662,
-   "gp": "aprox",
-   "ext": "2026-12-05",
-   "est": "programada"
-  },
-  {
-   "t": "Encendido del árbol de Navidad de Maipú",
-   "c": "Maipú",
-   "d": "2026-12-08",
-   "h": "19:30",
-   "l": "Explanada de la Plaza de Maipú",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Maipú",
-   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
-   "tp": "Evento de temporada",
-   "id": "e7a04476c9",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Explanada de la Plaza de Maipú",
-   "la": -33.51,
-   "lo": -70.757,
-   "gp": "exacto",
-   "ext": "2026-12-05",
-   "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
-  },
-  {
-   "t": "Raíces de Lourdes: feria de artesanos",
-   "c": "Quinta Normal",
-   "d": "2026-12-08",
-   "h": "Desde las 9:00",
-   "l": "Santo Domingo 3747",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria artesanal",
-   "o": "Municipalidad de Quinta Normal",
-   "u": "https://www.instagram.com/p/DgiXot7mNe5/",
-   "id": "8a653fd152",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "di": "Santo Domingo 3747",
-   "la": -33.43866,
-   "lo": -70.68488,
-   "gp": "exacto",
-   "ext": "2026-12-05",
-   "est": "programada"
-  },
-  {
-   "t": "Candelabro en Teatro Caupolicán",
-   "c": "Santiago",
-   "d": "2026-12-08",
-   "h": "20:30",
-   "l": "Teatro Caupolicán, San Diego 850, Santiago Centro",
-   "g": false,
-   "k": "cul",
-   "tp": "Teatro",
-   "o": "PuntoTicket",
-   "u": "https://www.puntoticket.com/evento/candelabro-caupolican-dic-2026?utm_medium=organic&utm_source=microformat",
-   "v": "verified",
-   "src": [
-    "web:puntoticket.com/todos"
-   ],
-   "chk": "2026-12-06",
-   "id": "6938165cba",
-   "or": "show",
-   "gr": "desconocido",
-   "cl": "privada",
-   "lu": "Teatro Caupolicán",
-   "di": "San Diego 850, Santiago Centro",
-   "la": -33.45622,
-   "lo": -70.64924,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
-  },
-  {
-   "t": "Flores para Antonio",
-   "c": "Santiago",
-   "d": "2026-12-08",
-   "h": "16:00",
-   "l": "Sala de cine",
-   "g": true,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Cineteca Nacional",
-   "u": "https://cinetecanacional.gob.cl/eventos/flores-para-antonio/",
-   "v": "verified",
-   "src": [
-    "web:cinetecanacional.gob.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "d732cbc17f",
-   "or": "pub",
-   "gr": "gratis",
-   "cl": "publica",
-   "lu": "Sala de cine",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
-  },
-  {
-   "t": "Mis videos favoritos: Chini.PNG",
-   "c": "Santiago",
-   "d": "2026-12-08",
-   "h": "14:00",
-   "l": "Sala de cine",
-   "g": true,
-   "k": "cul",
-   "tp": "Cine",
-   "o": "Cineteca Nacional",
-   "u": "https://cinetecanacional.gob.cl/eventos/mis-videos-favoritos-chini-png/",
-   "v": "verified",
-   "src": [
-    "web:cinetecanacional.gob.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "524bf6f19a",
-   "or": "pub",
-   "gr": "gratis",
-   "cl": "publica",
-   "lu": "Sala de cine",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
   },
   {
    "t": "Gala de la Escuela de Formación Artística y Cultural (EFAC)",
@@ -1266,8 +1020,8 @@
    "di": "Los Nardos 5880",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
+   "vu": "2026-12-09",
+   "ve": "error"
   },
   {
    "t": "Caravana Navideña del Casco Histórico y encendido del árbol",
@@ -1292,7 +1046,7 @@
    "di": "Sale de Camino La Pirámide con Las Petunias y termina en la Plaza Cívica",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1390,7 +1144,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "error"
   },
   {
@@ -1418,7 +1172,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1464,7 +1218,7 @@
    "di": "Distintos barrios de Maipú (sigue hasta el 22 de diciembre)",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1522,7 +1276,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1550,7 +1304,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1580,7 +1334,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1608,7 +1362,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1636,7 +1390,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1663,7 +1417,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1690,7 +1444,7 @@
    "di": "Constitución 97, Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1789,7 +1543,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1815,7 +1569,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1845,7 +1599,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1872,7 +1626,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1899,7 +1653,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1927,7 +1681,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1954,7 +1708,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -1978,7 +1732,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2103,7 +1857,7 @@
    "di": "Av. Independencia 565",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2185,7 +1939,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2291,7 +2045,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2319,7 +2073,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2346,7 +2100,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2374,7 +2128,7 @@
    "gp": "aprox",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2402,7 +2156,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2430,7 +2184,7 @@
    "gp": "aprox",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2458,7 +2212,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2486,7 +2240,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2515,7 +2269,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2547,7 +2301,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2578,7 +2332,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok",
    "pr": "$25.000"
   },
@@ -2607,7 +2361,7 @@
    "gp": "aprox",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2633,7 +2387,7 @@
    "lu": "Distintos barrios (ubicaciones en somosrenca.cl)",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2658,7 +2412,7 @@
    "di": "Morandé 25",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2684,7 +2438,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2714,7 +2468,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2744,7 +2498,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2771,7 +2525,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2823,7 +2577,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2853,7 +2607,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2884,7 +2638,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2908,7 +2662,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2939,7 +2693,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2968,7 +2722,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -2995,7 +2749,7 @@
    "di": "Av. Hipodromo Chile 1715, Independencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3027,8 +2781,8 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
-   "ve": "ok"
+   "vu": "2026-12-09",
+   "ve": "522"
   },
   {
    "t": "Cine de Navidad al aire libre",
@@ -3132,7 +2886,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3182,7 +2936,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3208,7 +2962,7 @@
    "lu": "Farellones y Cordillera Central",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3311,7 +3065,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3339,7 +3093,7 @@
    "gp": "aprox",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3368,7 +3122,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3396,7 +3150,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3424,7 +3178,7 @@
    "gp": "aprox",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3451,7 +3205,7 @@
    "di": "Constitución 97, Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3479,7 +3233,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3506,7 +3260,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3537,7 +3291,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok",
    "pr": "$10.000"
   },
@@ -3565,7 +3319,7 @@
    "di": "Recoleta 345, Recoleta",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3614,7 +3368,7 @@
    "di": "Recoleta 345, Recoleta",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3646,7 +3400,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3696,7 +3450,7 @@
    "di": "Camino Los Morros 11333, San Bernardo, Chile, Miranda's Ski School, Camino Los Morros 11333, San Bernardo, Chile, San Bernardo",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3726,7 +3480,7 @@
    "di": "Av. Padre Hurtado 16360 L5, San Bernardo",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3747,7 +3501,7 @@
    "lu": "Recorrido por calles de San Joaquín",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3817,7 +3571,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3843,7 +3597,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3873,7 +3627,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3899,7 +3653,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3967,7 +3721,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -3996,7 +3750,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4092,7 +3846,7 @@
    "di": "Sale del Parque 3 Pulgas y termina en Condominio Cumbres de Girasoles",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4123,7 +3877,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4233,7 +3987,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4283,7 +4037,7 @@
    "lu": "Recorrido por calles de Las Condes",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4339,7 +4093,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4368,7 +4122,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4400,7 +4154,7 @@
    "di": "Villa Paulina, Parque Yerba Loca (Curva 15 Camino a Farellones G-21), Lo Barnechea, Región Metropo, Curva 15 Ruta G-21, Camino a Farellones, Sector Villa Paulina, Lo Barnechea",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4427,7 +4181,7 @@
    "gp": "aprox",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4457,7 +4211,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4534,7 +4288,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4635,7 +4389,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4662,7 +4416,7 @@
    "di": "Constitución 97, Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4734,7 +4488,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4782,7 +4536,7 @@
    "di": "Andrés Fuenzalida entre Av. Providencia y Av. Andrés Bello",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4810,7 +4564,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4838,7 +4592,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4865,7 +4619,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4915,7 +4669,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -4942,7 +4696,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5040,7 +4794,7 @@
    "di": "Av. Concha y Toro 1820, Puente Alto, Región Metropolitana, Av. Concha y Toro 1820, Puente Alto, Puente Alto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5071,7 +4825,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok",
    "pr": "$10.000"
   },
@@ -5104,7 +4858,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5176,7 +4930,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5203,7 +4957,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5230,7 +4984,7 @@
    "di": "Calle Eulogio Altamirano 7425, La Cisterna, Santiago",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5260,7 +5014,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5286,7 +5040,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5340,7 +5094,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5371,7 +5125,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5398,7 +5152,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5451,7 +5205,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5475,7 +5229,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5499,7 +5253,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5523,7 +5277,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5581,7 +5335,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5609,7 +5363,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5635,7 +5389,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5661,7 +5415,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5686,7 +5440,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5710,7 +5464,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5740,7 +5494,7 @@
    "lu": "Pista Atlética Mario Recordón",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5768,7 +5522,7 @@
    "lu": "Plaza de Armas de María Pinto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5796,7 +5550,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5848,7 +5602,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5880,7 +5634,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5904,7 +5658,7 @@
    "lu": "Centro Cultural Rosa Trauka",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5935,7 +5689,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5966,7 +5720,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -5996,7 +5750,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -6026,7 +5780,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -6098,7 +5852,7 @@
    "lu": "Paseo El Mañío",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-08",
+   "vu": "2026-12-09",
    "ve": "ok"
   },
   {
@@ -6149,7 +5903,9 @@
    "lo": -70.63196,
    "gp": "exacto",
    "ext": "2026-12-05",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Inauguración de «La Casita», Oficina de Juventud",
@@ -6174,7 +5930,9 @@
    "lo": -70.61162,
    "gp": "exacto",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Yerko Puchento en Casa Comedia",
@@ -6199,7 +5957,9 @@
    "lu": "Casa Comedia",
    "di": "Constitución 97, Providencia",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Recorrido patrimonial por el Ex Castellón",
@@ -6251,7 +6011,9 @@
    "lo": -70.64922,
    "gp": "exacto",
    "ext": "2026-12-05",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Burbujas de cuentos para despedir el año.",
@@ -6279,7 +6041,9 @@
    "lo": -70.67867,
    "gp": "exacto",
    "ext": "2026-12-07",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "De Renos y Burritos…",
@@ -6307,7 +6071,9 @@
    "lo": -70.67867,
    "gp": "exacto",
    "ext": "2026-12-07",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Exámenes abiertos de Danza U. de Chile",
@@ -6331,7 +6097,9 @@
    "lu": "Sala Antonio Varas del Teatro Nacional Chileno",
    "di": "Morandé 25",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Indómita Luz + cineforo",
@@ -6355,7 +6123,9 @@
    "cl": "publica",
    "lu": "Sala de cine",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Planeta No presenta ‘Un abrazo’ en Centro Arte Alameda",
@@ -6379,7 +6149,9 @@
    "lu": "Centro de Arte Alameda",
    "di": "Av. Arturo Prat 33, Santiago",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "error"
   },
   {
    "t": "Charla «Más que música»: Niñerías musicales",
@@ -6408,7 +6180,9 @@
    "lo": -70.60033,
    "gp": "exacto",
    "ext": "2026-12-07",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Cine + Tertulia: «Arráncame la vida»",
@@ -6436,7 +6210,9 @@
    "lo": -70.60028,
    "gp": "exacto",
    "ext": "2026-12-07",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Dog",
@@ -6470,7 +6246,9 @@
    "lo": -70.59439,
    "gp": "exacto",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Expo Navidad Plaza Ñuñoa",
@@ -6493,7 +6271,9 @@
    "lo": -70.5975,
    "gp": "exacto",
    "ext": "2026-12-05",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Navidad en los barrios: ferias navideñas",
@@ -6516,7 +6296,9 @@
    "lo": -70.605,
    "gp": "aprox",
    "ext": "2026-12-05",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Villancicos con el coro Chile Gospel",
@@ -6538,7 +6320,9 @@
    "lo": -70.584,
    "gp": "aprox",
    "ext": "2026-12-05",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-09",
+   "ve": "ok"
   },
   {
    "t": "Encuentros navideños familiares en los barrios",
