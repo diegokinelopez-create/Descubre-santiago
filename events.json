@@ -10332,6 +10332,34 @@
    "gp": "exacto",
    "ext": "2026-12-08",
    "est": "programada"
+  },
+  {
+   "t": "Abono Temporada de Música de Cámara 2027 en Teatro Zoco",
+   "c": "Lo Barnechea",
+   "d": "2027-03-31",
+   "h": "23:00",
+   "l": "Teatro Zoco, AVENIDA LA DEHESA 1.500, Lo Barnechea",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/abono-temporada-de-musica-de-camara-2027?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-08",
+   "id": "f038f5038f",
+   "cl": "privada",
+   "lu": "Teatro Zoco",
+   "di": "AVENIDA LA DEHESA 1.500, Lo Barnechea",
+   "la": -33.358,
+   "lo": -70.51793,
+   "gp": "exacto",
+   "ext": "2026-12-08",
+   "est": "programada"
   }
  ],
  "esquema": 2
