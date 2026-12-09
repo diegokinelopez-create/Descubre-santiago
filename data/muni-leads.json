@@ -787,7 +787,7 @@
    "title": "El espíritu navideño llega a Independencia con una serie de actividades para disfrutar en familia",
    "link": "https://www.independencia.cl/el-espiritu-navideno-llega-a-independencia-con-una-serie-de-actividades-para-disfrutar-en-familia/",
    "pub": "2026-12-07",
-   "excerpt": "Con la inauguración de la Feria Navideña y los encendidos de los árboles de Navidad en la Plaza Chacabuco y en la población Juan Antonio Ríos, la Municipalidad de Independencia programó una serie de actividades pensados para compartir en familia y llevar la magia de esta fecha a distintos sectores d",
+   "excerpt": "Actividades buscan recuperar las tradiciones con una amplia agenda de panoramas que llegarán a distintos barrios de la comuna. Con la inauguración de la Feria Navideña y los encendidos de los árboles de Navidad en la Plaza Chacabuco y en la población Juan Antonio Ríos, la Municipalidad de Independen",
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
@@ -3941,9 +3941,121 @@
    "last_seen": "2026-12-09",
    "status": "discarded",
    "reviewed": "2026-12-09"
+  },
+  "https://culturalareina.cl/2026/12/09/vecinos-de-la-reina-disfrutaron-del-concierto-dialogo-interculturas-en-la-iberia-medieval": {
+   "comuna": "La Reina",
+   "source_id": "web:culturalareina.cl",
+   "title": "Vecinos de La Reina disfrutaron del concierto «Diálogo Interculturas en la Iberia Medieval»",
+   "link": "https://culturalareina.cl/2026/12/09/vecinos-de-la-reina-disfrutaron-del-concierto-dialogo-interculturas-en-la-iberia-medieval/",
+   "pub": "2026-12-09",
+   "excerpt": "El pasado 26 de noviembre el conjunto portugués Ensemble Med llevó al Centro Cultural Vicente Bianchi su concierto «Diálogo Interculturas en la Iberia Medieval», dedicado al patrimonio musical de la península ibérica durante la Edad Media, con especial énfasis en la tradición cultural de Portugal. E",
+   "dates": [
+    "2026-11-26"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "past"
+  },
+  "https://culturalareina.cl/2026/12/09/peliculas-nominadas-a-los-golden-globes-estan-en-cartelera-en-sala-nemesio": {
+   "comuna": "La Reina",
+   "source_id": "web:culturalareina.cl",
+   "title": "Películas nominadas a los Golden Globes están en cartelera en Sala Nemesio",
+   "link": "https://culturalareina.cl/2026/12/09/peliculas-nominadas-a-los-golden-globes-estan-en-cartelera-en-sala-nemesio/",
+   "pub": "2026-12-09",
+   "excerpt": "Wild Horse Nine, Wildwood, You Can See Everything, Fatherland y Minotaur son parte de los títulos que forman parte de la programación de Sala Nemesio y que destacan entre las nominaciones a los Golden Globes, uno de los reconocimientos más importantes de la industria cinematográfica internacional. H",
+   "dates": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://www.independencia.cl/independencia-refuerza-la-limpieza-y-recuperacion-de-espacios-publicos-con-nuevos-servicios-de-aseo-y-areas-verdes": {
+   "comuna": "Independencia",
+   "source_id": "web:independencia.cl",
+   "title": "Independencia refuerza la limpieza y recuperación de espacios públicos con nuevos servicios de aseo y áreas verdes",
+   "link": "https://www.independencia.cl/independencia-refuerza-la-limpieza-y-recuperacion-de-espacios-publicos-con-nuevos-servicios-de-aseo-y-areas-verdes/",
+   "pub": "2026-11-17",
+   "excerpt": "La recolección de residuos domiciliarios funcionará los 365 días del año, de lunes a domingo, hasta las 23:00 horas. Además, se contempla la mantención, mejoramiento y reparación de más de 212 mil metros cuadrados de plazas y espacios públicos de la comuna. Este martes comenzaron a operar los nuevos",
+   "dates": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://municipalidadsanramon.cl/2026/12/09/san-ramon-encendio-su-arbol-de-navidad-en-emotiva-jornada-junto-a-sus-vecinos-y-vecinas": {
+   "comuna": "San Ramón",
+   "source_id": "web:municipalidadsanramon.cl",
+   "title": "San Ramón encendió su árbol de Navidad en emotiva jornada junto a sus vecinos y vecinas",
+   "link": "https://municipalidadsanramon.cl/2026/12/09/san-ramon-encendio-su-arbol-de-navidad-en-emotiva-jornada-junto-a-sus-vecinos-y-vecinas/",
+   "pub": "2026-12-09",
+   "excerpt": "Ver la entrada",
+   "dates": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://www.espaciomatta.cl/web/danzas-del-mundo-latinoamericanas-uacademia-2026": {
+   "comuna": "La Granja",
+   "source_id": "web:espaciomatta.cl",
+   "title": "Danzas del Mundo y Latinoamericanas UAcademia 2026",
+   "link": "https://www.espaciomatta.cl/web/danzas-del-mundo-latinoamericanas-uacademia-2026/",
+   "pub": "2026-12-09",
+   "excerpt": "Destacado Danzas del Mundo y Latinoamericanas UAcademia 2026 Evento: 09 de Diciembre, 2026. ¡La danza nos invita a recorrer el mundo a través del movimiento! El escenario de Centro Cultural […]",
+   "dates": [
+    "2026-12-09"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://www.espaciomatta.cl/web/el-desarrollo-de-la-luz-exposicion-espacio-matta": {
+   "comuna": "La Granja",
+   "source_id": "web:espaciomatta.cl",
+   "title": "El Desarrollo de la Luz: Exposición en Espacio Matta",
+   "link": "https://www.espaciomatta.cl/web/el-desarrollo-de-la-luz-exposicion-espacio-matta/",
+   "pub": "2026-12-09",
+   "excerpt": "Destacado El Desarrollo de la Luz: Exposición en Espacio Matta Evento: 09 de Diciembre, 2026. ¡Arte latinoamericano en Espacio Matta! Inauguramos “El desarrollo de la Luz”, una exposición que reúne […]",
+   "dates": [
+    "2026-12-09"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://www.espaciomatta.cl/web/un-nino-esta-por-llegar-musical-navideno-la-granja": {
+   "comuna": "La Granja",
+   "source_id": "web:espaciomatta.cl",
+   "title": "Un Niño Está por Llegar: Musical Navideño en La Granja",
+   "link": "https://www.espaciomatta.cl/web/un-nino-esta-por-llegar-musical-navideno-la-granja/",
+   "pub": "2026-12-09",
+   "excerpt": "Destacado Un Niño Está por Llegar: Musical Navideño en La Granja Evento: 09 de Diciembre, 2026. ¡Navidad al ritmo de Latinoamérica! Vivimos una hermosa jornada junto al estreno de “Un niño […]",
+   "dates": [
+    "2026-12-09"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://www.providencia.cl/provi/explora/noticias/municipalidad/lector-pro-2026": {
+   "comuna": "Providencia",
+   "source_id": "web:providencia.cl/provi/2026-actividades-de-diciembre",
+   "title": "“Soy Lector Pro”: 268 niñas y niños de Providencia fueron reconocidos por aprender a leer en 1° básico",
+   "link": "https://www.providencia.cl/provi/explora/noticias/municipalidad/lector-pro-2026",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
   }
  },
- "pendientes_por_revisar": [],
- "actualizado": "2026-12-09T09:58-03:00",
+ "pendientes_por_revisar": [
+  "https://www.espaciomatta.cl/web/danzas-del-mundo-latinoamericanas-uacademia-2026/",
+  "https://www.espaciomatta.cl/web/el-desarrollo-de-la-luz-exposicion-espacio-matta/",
+  "https://www.espaciomatta.cl/web/un-nino-esta-por-llegar-musical-navideno-la-granja/",
+  "https://culturalareina.cl/2026/12/09/peliculas-nominadas-a-los-golden-globes-estan-en-cartelera-en-sala-nemesio/",
+  "https://www.independencia.cl/independencia-refuerza-la-limpieza-y-recuperacion-de-espacios-publicos-con-nuevos-servicios-de-aseo-y-areas-verdes/",
+  "https://municipalidadsanramon.cl/2026/12/09/san-ramon-encendio-su-arbol-de-navidad-en-emotiva-jornada-junto-a-sus-vecinos-y-vecinas/",
+  "https://www.providencia.cl/provi/explora/noticias/municipalidad/lector-pro-2026"
+ ],
+ "actualizado": "2026-12-09T14:56-03:00",
  "nota": "Pistas detectadas automáticamente en webs municipales. status: new (por revisar), added (ya está en la agenda), discarded (no es panorama), past (ya ocurrió). La revisión diaria de Claude abre cada pista nueva, confirma fecha, hora, lugar y precio, y solo entonces crea el evento."
 }
