@@ -550,7 +550,10 @@
    "cl": "municipal",
    "lu": "Plaza Cooperativa",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.63304,
+   "lo": -70.75897,
+   "gp": "exacto"
   },
   {
    "t": "Programación navideña: talleres y cuentacuentos",
@@ -1032,7 +1035,10 @@
    "lu": "Lonquén Norte",
    "di": "paradero 9",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.57405,
+   "lo": -70.76945,
+   "gp": "exacto"
   },
   {
    "t": "Ferias navideñas de Cerro Navia",
@@ -1892,7 +1898,10 @@
    "cl": "municipal",
    "lu": "Plaza de Armas de Buin",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.73202,
+   "lo": -70.74195,
+   "gp": "exacto"
   },
   {
    "t": "Talleres de freestyle rap para niñas, niños y adolescentes",
@@ -2095,7 +2104,10 @@
    "lu": "Casa de la Cultura Víctor Jara",
    "di": "Gran Avenida José Miguel Carrera 8585-A",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.53463,
+   "lo": -70.664,
+   "gp": "exacto"
   },
   {
    "t": "«Showoman», con Carmen Gloria Bresky",
@@ -2734,7 +2746,10 @@
    "lu": "Casa de la Cultura Xaviera Rojas Neira",
    "di": "América 504",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.59132,
+   "lo": -70.7097,
+   "gp": "exacto"
   },
   {
    "t": "Festival Coreográficas (Danza U. de Chile)",
@@ -2810,7 +2825,10 @@
    "cl": "municipal",
    "lu": "Terraza Neptuno",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.44166,
+   "lo": -70.6441,
+   "gp": "exacto"
   },
   {
    "t": "Presentación del libro \"Escuchándote\" de Karim Zabib",
@@ -3388,7 +3406,10 @@
    "cl": "municipal",
    "lu": "Centro Cultural Las Condes",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.40607,
+   "lo": -70.56233,
+   "gp": "exacto"
   },
   {
    "t": "ULTRA-MAPOCHO: cine en vivo y fiesta electrónica",
@@ -4924,7 +4945,10 @@
    "lu": "Centro de Cuidados",
    "di": "Venus 3001, Lo Sierra C",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.50621,
+   "lo": -70.69435,
+   "gp": "exacto"
   },
   {
    "t": "Muestra de Talleres Artísticos DIDECO",
@@ -6104,7 +6128,10 @@
    "cl": "municipal",
    "lu": "Plaza Perú",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.41477,
+   "lo": -70.59848,
+   "gp": "exacto"
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -6503,7 +6530,10 @@
    "cl": "municipal",
    "lu": "Teatro Municipal de La Pintana",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.58428,
+   "lo": -70.63043,
+   "gp": "exacto"
   },
   {
    "t": "Encendido del árbol de Navidad de La Pintana",
@@ -6646,7 +6676,10 @@
    "lu": "Centro Cívico de Lo Barnechea",
    "di": "Av. El Rodeo 12.777",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.35371,
+   "lo": -70.52009,
+   "gp": "exacto"
   },
   {
    "t": "Alpharadio en Ramblas",
@@ -6851,7 +6884,10 @@
    "cl": "municipal",
    "lu": "Plaza San Luis",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.41708,
+   "lo": -70.66338,
+   "gp": "exacto"
   },
   {
    "t": "Zumbatón navideña en Villa Ríos",
@@ -6877,7 +6913,10 @@
    "lu": "Villa Ríos",
    "di": "Pdte. Eduardo Frei M. 1727",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.42692,
+   "lo": -70.66368,
+   "gp": "exacto"
   },
   {
    "t": "Cuentacuentos navideño para la primera infancia",
@@ -6903,7 +6942,10 @@
    "lu": "Centro Lector",
    "di": "Av. Lo Barnechea 1174",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.358,
+   "lo": -70.50686,
+   "gp": "exacto"
   },
   {
    "t": "«Navidad a la chilena», de Arrebol Barnecheíno",
@@ -6929,7 +6971,10 @@
    "lu": "Centro de las Tradiciones",
    "di": "Av. Lo Barnechea 1200",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.35763,
+   "lo": -70.50689,
+   "gp": "exacto"
   },
   {
    "t": "Exposición «Tesoros de Monte Albán»",
@@ -7062,7 +7107,10 @@
    "lu": "Centro Cultural de Puente Alto",
    "di": "Av. Eyzaguirre 02115",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.61105,
+   "lo": -70.54902,
+   "gp": "exacto"
   },
   {
    "t": "Feria Navideña de San Miguel",
@@ -7482,7 +7530,10 @@
    "cl": "municipal",
    "lu": "Plaza Lacrampette",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.4218,
+   "lo": -70.67311,
+   "gp": "exacto"
   },
   {
    "t": "Caravana navideña por los barrios",
@@ -8275,7 +8326,10 @@
    "lu": "Centro Cultural de Puente Alto",
    "di": "Av. Eyzaguirre 02115",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.61105,
+   "lo": -70.54902,
+   "gp": "exacto"
   },
   {
    "t": "SAIKO",
