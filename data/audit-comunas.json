@@ -11,7 +11,7 @@
    "actividades_futuras": 85,
    "actividades_municipales": 20,
    "actividades_gratuitas": 43,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [
     {
      "url": "https://www.tnch.uchile.cl/",
@@ -59,7 +59,7 @@
    "actividades_futuras": 65,
    "actividades_municipales": 46,
    "actividades_gratuitas": 39,
-   "pistas_por_verificar": 1,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [
     {
      "url": "https://www.parquemet.cl/",
@@ -199,7 +199,7 @@
    "actividades_futuras": 6,
    "actividades_municipales": 6,
    "actividades_gratuitas": 3,
-   "pistas_por_verificar": 1,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munilareina/",
@@ -370,7 +370,7 @@
    "web": 6,
    "instagram": 3,
    "fuentes_verificadas": 9,
-   "fuentes_web_activas": 5,
+   "fuentes_web_activas": 3,
    "ultima_revision": "2026-12-09",
    "actividades_futuras": 8,
    "actividades_municipales": 6,
@@ -378,7 +378,15 @@
    "pistas_por_verificar": 0,
    "errores_extraccion": [
     {
+     "url": "https://www.ecentral.cl",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
      "url": "https://www.artequin.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.ecentral.cl/noticias/",
      "error": "URLError: <urlopen error timed out>"
     }
    ],
@@ -590,7 +598,7 @@
    "actividades_futuras": 11,
    "actividades_municipales": 10,
    "actividades_gratuitas": 7,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munihuechuraba/"
@@ -876,7 +884,7 @@
    "web": 5,
    "instagram": 1,
    "fuentes_verificadas": 6,
-   "fuentes_web_activas": 3,
+   "fuentes_web_activas": 0,
    "ultima_revision": "2026-12-09",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
@@ -884,11 +892,23 @@
    "pistas_por_verificar": 0,
    "errores_extraccion": [
     {
+     "url": "https://www.pirque.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
      "url": "https://conchaytoro.com/turismo/",
      "error": "HTTP 404"
     },
     {
      "url": "https://www.harasdepirque.com/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.pirque.cl/actividades-del-mes/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.pirque.cl/noticias/",
      "error": "URLError: <urlopen error timed out>"
     }
    ],
@@ -899,7 +919,7 @@
     "https://conchaytoro.com/turismo/",
     "https://www.harasdepirque.com/"
    ],
-   "cubierta": true
+   "cubierta": false
   },
   "San José de Maipo": {
    "fuentes_identificadas": 3,
@@ -1340,7 +1360,7 @@
  "resumen": {
   "comunas": 52,
   "con_actividades": 48,
-  "con_fuente_web_activa": 47,
+  "con_fuente_web_activa": 46,
   "sin_actividades": [
    "Padre Hurtado",
    "Curacaví",

@@ -4045,17 +4045,115 @@
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
    "status": "new"
+  },
+  "https://www.munistgo.cl/navidad-segura-2026-santiago-intensifica-acciones-preventivas-durante-las-fiestas-de-fin-de-ano": {
+   "comuna": "Santiago",
+   "source_id": "web:munistgo.cl",
+   "title": "Navidad Segura 2026: Santiago intensifica acciones preventivas durante las fiestas de fin de año",
+   "link": "https://www.munistgo.cl/navidad-segura-2026-santiago-intensifica-acciones-preventivas-durante-las-fiestas-de-fin-de-ano/",
+   "pub": "2026-12-09",
+   "excerpt": "Mediante distintos servicios preventivos las autoridades buscan que las familias puedan recorrer el centro de la capital con total tranquilidad en estas fiesta de fin de año. La Plaza de Armas de la comuna de Santiago, punto neurálgico de la ciudad, fue el escenario del lanzamiento del plan Navidad ",
+   "dates": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://www.munistgo.cl/trece-arboles-de-navidad-reunen-a-chile-y-doce-paises-en-una-muestra-internacional-por-la-paz-en-santiago": {
+   "comuna": "Santiago",
+   "source_id": "web:munistgo.cl",
+   "title": "Trece árboles de Navidad reúnen a Chile y doce países en una muestra internacional por la paz en Santiago",
+   "link": "https://www.munistgo.cl/trece-arboles-de-navidad-reunen-a-chile-y-doce-paises-en-una-muestra-internacional-por-la-paz-en-santiago/",
+   "pub": "2026-12-09",
+   "excerpt": "El alcalde Mario Desbordes encabezó la inauguración de “La Navidad Brilla en Santiago: Unidos por la Paz”, una exhibición internacional que reúne 13 árboles decorados con tradiciones de distintos países y que estará abierta gratuitamente a la comunidad hasta el 6 de enero de 2027. El Palacio Consist",
+   "dates": [
+    "2027-01-06"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://culturalareina.cl/2026/12/09/mas-de-2-000-vecinos-disfrutaron-del-encendido-del-gran-arbol-de-navidad-2026": {
+   "comuna": "La Reina",
+   "source_id": "web:culturalareina.cl",
+   "title": "Más de 2.000 vecinos disfrutaron del Encendido del Gran Árbol de Navidad 2026",
+   "link": "https://culturalareina.cl/2026/12/09/mas-de-2-000-vecinos-disfrutaron-del-encendido-del-gran-arbol-de-navidad-2026/",
+   "pub": "2026-12-09",
+   "excerpt": "El viernes 4 de diciembre la Plaza Ossandón vivió una noche llena de magia, alegría y espíritu navideño. Junto a la participación del alcalde, José Manuel Palacios, las familias de La Reina recibieron este mes especial con el encendido de nuestro árbol de 14 metros. Más de 2.000 vecinos disfrutaron ",
+   "dates": [
+    "2026-12-04"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "past"
+  },
+  "https://culturalareina.cl/2026/12/09/se-acerca-el-festival-alma-de-barro-la-reina-florece": {
+   "comuna": "La Reina",
+   "source_id": "web:culturalareina.cl",
+   "title": "¡Se acerca el Festival Alma de Barro – La Reina Florece!",
+   "link": "https://culturalareina.cl/2026/12/09/se-acerca-el-festival-alma-de-barro-la-reina-florece/",
+   "pub": "2026-12-09",
+   "excerpt": "11, 12 y 13 de diciembre · Centro Cultural Casona Nemesio Antúnez | Carlos Ossandón 11 · Entrada liberada La Casona Nemesio Antúnez será el escenario de la segunda edición del Festival Alma de Barro, un encuentro que reunirá a más de 40 ceramistas, con talleres para todas las edades, charlas, demost",
+   "dates": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://www.providencia.cl/provi/explora/noticias/municipalidad/balance-aqui-se-construye-una-nueva-providencia": {
+   "comuna": "Providencia",
+   "source_id": "web:providencia.cl/provi/2026-actividades-de-diciembre",
+   "title": "Balance de “Aquí se Construye una Nueva Providencia”: obras ya tienen un 60% de avance",
+   "link": "https://www.providencia.cl/provi/explora/noticias/municipalidad/balance-aqui-se-construye-una-nueva-providencia",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://huechuraba.cl/sala-de-prensa/2608/detalle/luces-villancicos-y-el-gran-encendido-del-arbol-en-la-plaza-civica": {
+   "comuna": "Huechuraba",
+   "source_id": "web:huechuraba.cl/sala-de-prensa/noticias",
+   "title": "09 Diciembre 2026 Luces, villancicos y el gran encendido del árbol en la Plaza Cívica Así comienza hoy la Navidad en Huechuraba.... Más Información",
+   "link": "https://huechuraba.cl/sala-de-prensa/2608/detalle/luces-villancicos-y-el-gran-encendido-del-arbol-en-la-plaza-civica",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
+  },
+  "https://huechuraba.cl/sala-de-prensa/2607/detalle/mas-de-10-mil-personas-hicieron-historia-en-el-primer-huechuraba-fest": {
+   "comuna": "Huechuraba",
+   "source_id": "web:huechuraba.cl/sala-de-prensa/noticias",
+   "title": "09 Diciembre 2026 Más de 10 mil personas hicieron historia en el primer Huechuraba Fest Así fue el regreso de Gondwana & Quique Neira después de 25 años.... Más Información",
+   "link": "https://huechuraba.cl/sala-de-prensa/2607/detalle/mas-de-10-mil-personas-hicieron-historia-en-el-primer-huechuraba-fest",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "new"
   }
  },
  "pendientes_por_revisar": [
   "https://www.espaciomatta.cl/web/danzas-del-mundo-latinoamericanas-uacademia-2026/",
   "https://www.espaciomatta.cl/web/el-desarrollo-de-la-luz-exposicion-espacio-matta/",
   "https://www.espaciomatta.cl/web/un-nino-esta-por-llegar-musical-navideno-la-granja/",
+  "https://culturalareina.cl/2026/12/09/se-acerca-el-festival-alma-de-barro-la-reina-florece/",
+  "https://www.munistgo.cl/trece-arboles-de-navidad-reunen-a-chile-y-doce-paises-en-una-muestra-internacional-por-la-paz-en-santiago/",
   "https://culturalareina.cl/2026/12/09/peliculas-nominadas-a-los-golden-globes-estan-en-cartelera-en-sala-nemesio/",
   "https://www.independencia.cl/independencia-refuerza-la-limpieza-y-recuperacion-de-espacios-publicos-con-nuevos-servicios-de-aseo-y-areas-verdes/",
   "https://municipalidadsanramon.cl/2026/12/09/san-ramon-encendio-su-arbol-de-navidad-en-emotiva-jornada-junto-a-sus-vecinos-y-vecinas/",
-  "https://www.providencia.cl/provi/explora/noticias/municipalidad/lector-pro-2026"
+  "https://www.providencia.cl/provi/explora/noticias/municipalidad/lector-pro-2026",
+  "https://www.munistgo.cl/navidad-segura-2026-santiago-intensifica-acciones-preventivas-durante-las-fiestas-de-fin-de-ano/",
+  "https://www.providencia.cl/provi/explora/noticias/municipalidad/balance-aqui-se-construye-una-nueva-providencia",
+  "https://huechuraba.cl/sala-de-prensa/2608/detalle/luces-villancicos-y-el-gran-encendido-del-arbol-en-la-plaza-civica",
+  "https://huechuraba.cl/sala-de-prensa/2607/detalle/mas-de-10-mil-personas-hicieron-historia-en-el-primer-huechuraba-fest"
  ],
- "actualizado": "2026-12-09T14:56-03:00",
+ "actualizado": "2026-12-09T20:35-03:00",
  "nota": "Pistas detectadas automáticamente en webs municipales. status: new (por revisar), added (ya está en la agenda), discarded (no es panorama), past (ya ocurrió). La revisión diaria de Claude abre cada pista nueva, confirma fecha, hora, lugar y precio, y solo entonces crea el evento."
 }

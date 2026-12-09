@@ -3,7 +3,7 @@
   "web:municipalidadelbosque.cl/cartelera-de-eventos": {
    "comuna": "El Bosque",
    "url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
-   "final": "https://www.municipalidadelbosque.cl/cartelera-de-eventos/",
+   "final": "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
    "status": "ok",
    "http": 200,
    "title": "Cartelera de Eventos archivos - Ilustre Municipalidad de El Bosque",
@@ -12,7 +12,7 @@
    "items": 20,
    "leads": 12,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:somosrenca.cl": {
    "comuna": "Renca",
@@ -26,7 +26,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:vitacuracultura.cl": {
    "comuna": "Vitacura",
@@ -40,7 +40,7 @@
    "items": 13,
    "leads": 8,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturallascondes.cl": {
    "comuna": "Las Condes",
@@ -54,7 +54,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munistgo.cl": {
    "comuna": "Santiago",
@@ -66,9 +66,9 @@
    "method": "wp_api",
    "spa": false,
    "items": 20,
-   "leads": 10,
+   "leads": 11,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:providencia.cl/provi/site/edic/base/port/actividades.html": {
    "comuna": "Providencia",
@@ -82,7 +82,7 @@
    "items": 55,
    "leads": 10,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:disfrutanunoa.cl/panoramas": {
    "comuna": "Ñuñoa",
@@ -96,7 +96,7 @@
    "items": 2,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturalareina.cl": {
    "comuna": "La Reina",
@@ -108,9 +108,9 @@
    "method": "wp_api",
    "spa": false,
    "items": 20,
-   "leads": 5,
+   "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:recoleta.cl": {
    "comuna": "Recoleta",
@@ -124,7 +124,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:lobarnechea.cl/eventos": {
    "comuna": "Lo Barnechea",
@@ -138,7 +138,7 @@
    "items": 5,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:penalolen.cl": {
    "comuna": "Peñalolén",
@@ -152,7 +152,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:mpuentealto.cl": {
    "comuna": "Puente Alto",
@@ -166,7 +166,7 @@
    "items": 20,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadmaipu.cl": {
    "comuna": "Maipú",
@@ -180,7 +180,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:quintanormal.cl": {
    "comuna": "Quinta Normal",
@@ -194,21 +194,21 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:ecentral.cl": {
    "comuna": "Estación Central",
    "url": "https://www.ecentral.cl",
-   "final": "https://www.ecentral.cl",
-   "status": "ok",
-   "http": 200,
-   "title": "Ilustre Municipalidad de Estación Central",
-   "method": "wp_api",
+   "final": null,
+   "status": "error",
+   "http": null,
+   "title": null,
+   "method": null,
    "spa": false,
-   "items": 20,
-   "leads": 3,
-   "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "items": 0,
+   "leads": 0,
+   "error": "URLError: <urlopen error timed out>",
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:huechuraba.cl": {
    "comuna": "Huechuraba",
@@ -222,7 +222,7 @@
    "items": 19,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munimacul.cl": {
    "comuna": "Macul",
@@ -236,7 +236,7 @@
    "items": 37,
    "leads": 6,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:laflorida.cl": {
    "comuna": "La Florida",
@@ -250,7 +250,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error timed out>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:sanbernardo.cl": {
    "comuna": "San Bernardo",
@@ -264,7 +264,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:pintana.cl": {
    "comuna": "La Pintana",
@@ -278,7 +278,7 @@
    "items": 9,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:independencia.cl": {
    "comuna": "Independencia",
@@ -292,7 +292,7 @@
    "items": 21,
    "leads": 10,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:quilicura.cl": {
    "comuna": "Quilicura",
@@ -306,7 +306,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:conchali.cl": {
    "comuna": "Conchalí",
@@ -320,7 +320,7 @@
    "items": 15,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:mpudahuel.cl": {
    "comuna": "Pudahuel",
@@ -334,7 +334,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:web.sanmiguel.cl": {
    "comuna": "San Miguel",
@@ -348,7 +348,7 @@
    "items": 20,
    "leads": 11,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:cisterna.cl": {
    "comuna": "La Cisterna",
@@ -362,7 +362,7 @@
    "items": 9,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:sanjoaquin.cl": {
    "comuna": "San Joaquín",
@@ -376,7 +376,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:cerronavia.cl": {
    "comuna": "Cerro Navia",
@@ -390,7 +390,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error timed out>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:loprado.cl": {
    "comuna": "Lo Prado",
@@ -404,7 +404,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lo",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:loespejo.cl": {
    "comuna": "Lo Espejo",
@@ -418,7 +418,7 @@
    "items": 20,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:mcerrillos.cl": {
    "comuna": "Cerrillos",
@@ -432,7 +432,7 @@
    "items": 12,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munipedroaguirrecerda.gob.cl": {
    "comuna": "Pedro Aguirre Cerda",
@@ -446,7 +446,7 @@
    "items": 12,
    "leads": 6,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadsanramon.cl": {
    "comuna": "San Ramón",
@@ -460,7 +460,7 @@
    "items": 20,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadlagranja.cl": {
    "comuna": "La Granja",
@@ -474,21 +474,21 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:pirque.cl": {
    "comuna": "Pirque",
    "url": "https://www.pirque.cl/",
-   "final": "https://www.pirque.cl/",
-   "status": "ok",
-   "http": 200,
-   "title": "Municipalidad de Pirque",
-   "method": "wp_api",
+   "final": null,
+   "status": "error",
+   "http": null,
+   "title": null,
+   "method": null,
    "spa": false,
-   "items": 20,
-   "leads": 8,
-   "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "items": 0,
+   "leads": 0,
+   "error": "URLError: <urlopen error timed out>",
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:sanjosedemaipo.cl": {
    "comuna": "San José de Maipo",
@@ -502,7 +502,7 @@
    "items": 49,
    "leads": 6,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:santiagocultura.cl": {
    "comuna": "Santiago",
@@ -516,7 +516,7 @@
    "items": 20,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:renca.cl/cultura": {
    "comuna": "Renca",
@@ -530,7 +530,7 @@
    "items": 20,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:corporaciondehuechuraba.cl/cultura": {
    "comuna": "Huechuraba",
@@ -544,7 +544,7 @@
    "items": 20,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:cmsm.cl/direccion-cultura": {
    "comuna": "San Miguel",
@@ -558,7 +558,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:espaciomatta.cl": {
    "comuna": "La Granja",
@@ -572,7 +572,7 @@
    "items": 10,
    "leads": 9,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturapuentealto.cl": {
    "comuna": "Puente Alto",
@@ -586,7 +586,7 @@
    "items": 13,
    "leads": 6,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:colinacultura.cl": {
    "comuna": "Colina",
@@ -600,7 +600,7 @@
    "items": 20,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:centroculturaldepaine.cl": {
    "comuna": "Paine",
@@ -614,7 +614,7 @@
    "items": 16,
    "leads": 11,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturatalagante.cl/cartelera": {
    "comuna": "Talagante",
@@ -628,7 +628,7 @@
    "items": 20,
    "leads": 12,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:melipilla.cl/cultura": {
    "comuna": "Melipilla",
@@ -642,7 +642,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:sanbernardo.cl/cultura-y-turismo": {
    "comuna": "San Bernardo",
@@ -656,7 +656,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:penaflor.cl/espacio-penaflor": {
    "comuna": "Peñaflor",
@@ -670,7 +670,7 @@
    "items": 20,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munisanpedro.cl/cultura": {
    "comuna": "San Pedro",
@@ -684,7 +684,7 @@
    "items": 20,
    "leads": 4,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadalhue.cl/portal/category/cultura": {
    "comuna": "Alhué",
@@ -698,7 +698,7 @@
    "items": 20,
    "leads": 8,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:corporacion.cerronavia.cl/redes-sociales": {
    "comuna": "Cerro Navia",
@@ -712,7 +712,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error timed out>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:lampa.cl": {
    "comuna": "Lampa",
@@ -726,7 +726,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munielmonte.cl": {
    "comuna": "El Monte",
@@ -740,7 +740,7 @@
    "items": 8,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:islademaipo.cl": {
    "comuna": "Isla de Maipo",
@@ -754,7 +754,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadcuracavi.cl": {
    "comuna": "Curacaví",
@@ -768,7 +768,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:buin.cl": {
    "comuna": "Buin",
@@ -782,7 +782,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error timed out>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:caleradetango.cl": {
    "comuna": "Calera de Tango",
@@ -796,7 +796,7 @@
    "items": 26,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturalampa.cl": {
    "comuna": "Lampa",
@@ -810,7 +810,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:deportelampa.cl": {
    "comuna": "Lampa",
@@ -824,7 +824,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:dideco.buin.cl": {
    "comuna": "Buin",
@@ -838,7 +838,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error timed out>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:centroculturalmaipo.cl": {
    "comuna": "Buin",
@@ -852,7 +852,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:arteyculturabuin.cl": {
    "comuna": "Buin",
@@ -866,7 +866,7 @@
    "items": 4,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:caleradetango.cl/oficina-de-deportes": {
    "comuna": "Calera de Tango",
@@ -880,7 +880,7 @@
    "items": 24,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:corporacioncaleradetango.cl": {
    "comuna": "Calera de Tango",
@@ -894,7 +894,7 @@
    "items": 4,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:penaflor.cl": {
    "comuna": "Peñaflor",
@@ -908,7 +908,7 @@
    "items": 20,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:corporaciondeportes.penaflor.cl": {
    "comuna": "Peñaflor",
@@ -922,7 +922,7 @@
    "items": 20,
    "leads": 4,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:portal.mph.cl": {
    "comuna": "Padre Hurtado",
@@ -936,7 +936,7 @@
    "items": 51,
    "leads": 11,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:cmdpadrehurtado.cl": {
    "comuna": "Padre Hurtado",
@@ -950,7 +950,7 @@
    "items": 20,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munisanpedro.gob.cl": {
    "comuna": "San Pedro",
@@ -964,7 +964,7 @@
    "items": 20,
    "leads": 4,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munisanpedro.cl/turismo": {
    "comuna": "San Pedro",
@@ -978,7 +978,7 @@
    "items": 20,
    "leads": 4,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadalhue.cl": {
    "comuna": "Alhué",
@@ -992,7 +992,7 @@
    "items": 20,
    "leads": 8,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:santiagocultura.cl/agenda-cultural": {
    "comuna": "Santiago",
@@ -1006,7 +1006,7 @@
    "items": 20,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munistgo.cl/deporte": {
    "comuna": "Santiago",
@@ -1018,9 +1018,9 @@
    "method": "wp_api",
    "spa": false,
    "items": 20,
-   "leads": 10,
+   "leads": 11,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html": {
    "comuna": "Providencia",
@@ -1034,7 +1034,7 @@
    "items": 50,
    "leads": 5,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:providencia.cl/provi/2026-actividades-de-diciembre": {
    "comuna": "Providencia",
@@ -1048,7 +1048,7 @@
    "items": 53,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:lascondes.cl/vive-las-condes/panorama-mensual": {
    "comuna": "Las Condes",
@@ -1062,7 +1062,7 @@
    "items": 31,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:vitacuracultura.cl/actividades": {
    "comuna": "Vitacura",
@@ -1076,7 +1076,7 @@
    "items": 10,
    "leads": 5,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturalareina.cl/actividades": {
    "comuna": "La Reina",
@@ -1088,9 +1088,9 @@
    "method": "wp_api",
    "spa": false,
    "items": 20,
-   "leads": 5,
+   "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturalareina.cl/talleres": {
    "comuna": "La Reina",
@@ -1102,9 +1102,9 @@
    "method": "wp_api",
    "spa": false,
    "items": 20,
-   "leads": 5,
+   "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:elimpulso.penalolen.cl/noticias": {
    "comuna": "Peñalolén",
@@ -1118,7 +1118,7 @@
    "items": 20,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturalaflorida.cl": {
    "comuna": "La Florida",
@@ -1132,7 +1132,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:teatrolaflorida.cl": {
    "comuna": "La Florida",
@@ -1146,7 +1146,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:linktr.ee/culturaenlaflorida": {
    "comuna": "La Florida",
@@ -1160,7 +1160,7 @@
    "items": 0,
    "leads": 0,
    "error": "bloqueado por robots.txt",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munimacul.cl/portalnv/index.php/noticias-comunales": {
    "comuna": "Macul",
@@ -1174,7 +1174,7 @@
    "items": 10,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munimacul.cl/portalnv/index.php/category/noticias": {
    "comuna": "Macul",
@@ -1188,7 +1188,7 @@
    "items": 10,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadmaipu.cl/noticias": {
    "comuna": "Maipú",
@@ -1202,21 +1202,21 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:ecentral.cl/noticias": {
    "comuna": "Estación Central",
    "url": "https://www.ecentral.cl/noticias/",
-   "final": "https://www.ecentral.cl/noticias/",
-   "status": "ok",
-   "http": 200,
-   "title": "Noticias – Municipalidad Estación Central",
-   "method": "wp_api",
+   "final": null,
+   "status": "error",
+   "http": null,
+   "title": null,
+   "method": null,
    "spa": false,
-   "items": 20,
-   "leads": 3,
-   "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "items": 0,
+   "leads": 0,
+   "error": "URLError: <urlopen error timed out>",
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:mpudahuel.cl/noticias": {
    "comuna": "Pudahuel",
@@ -1230,7 +1230,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:soypudahuel.mpudahuel.cl": {
    "comuna": "Pudahuel",
@@ -1244,7 +1244,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:corporacion.cerronavia.cl/eventos": {
    "comuna": "Cerro Navia",
@@ -1258,7 +1258,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error timed out>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:cerrofem.cerronavia.cl": {
    "comuna": "Cerro Navia",
@@ -1272,7 +1272,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error timed out>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:loprado.cl/category/destacado": {
    "comuna": "Lo Prado",
@@ -1286,7 +1286,7 @@
    "items": 20,
    "leads": 5,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:quintanormal.cl/noticias": {
    "comuna": "Quinta Normal",
@@ -1300,7 +1300,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:sites.google.com/recoleta.cl/escuelabiertarecoleta/p%C3%A1gina-principal": {
    "comuna": "Recoleta",
@@ -1314,7 +1314,7 @@
    "items": 7,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:independencia.cl/talleres-y-actividades": {
    "comuna": "Independencia",
@@ -1328,7 +1328,7 @@
    "items": 21,
    "leads": 10,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio": {
    "comuna": "Independencia",
@@ -1342,7 +1342,7 @@
    "items": 21,
    "leads": 10,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:conchalienmovimiento.cl": {
    "comuna": "Conchalí",
@@ -1356,7 +1356,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:huechuraba.cl/sala-de-prensa/noticias": {
    "comuna": "Huechuraba",
@@ -1368,9 +1368,9 @@
    "method": "html",
    "spa": false,
    "items": 18,
-   "leads": 1,
+   "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:corporaciondehuechuraba.cl/category/cultura": {
    "comuna": "Huechuraba",
@@ -1384,7 +1384,7 @@
    "items": 17,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:corporaciondehuechuraba.cl/category/noticias": {
    "comuna": "Huechuraba",
@@ -1398,7 +1398,7 @@
    "items": 19,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:ww2.muniquilicura.cl": {
    "comuna": "Quilicura",
@@ -1412,7 +1412,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:renca.cl/noticias": {
    "comuna": "Renca",
@@ -1426,7 +1426,7 @@
    "items": 20,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturasanjoaquin.cl": {
    "comuna": "San Joaquín",
@@ -1440,7 +1440,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturasanjoaquin.cl/teatro-municipal": {
    "comuna": "San Joaquín",
@@ -1454,7 +1454,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munipedroaguirrecerda.gob.cl/cultura": {
    "comuna": "Pedro Aguirre Cerda",
@@ -1468,7 +1468,7 @@
    "items": 12,
    "leads": 6,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:loespejo.cl/noticias": {
    "comuna": "Lo Espejo",
@@ -1482,7 +1482,7 @@
    "items": 20,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:loespejo.cl/talleres-cultura": {
    "comuna": "Lo Espejo",
@@ -1496,7 +1496,7 @@
    "items": 20,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:cisterna.cl/noticias": {
    "comuna": "La Cisterna",
@@ -1510,7 +1510,7 @@
    "items": 26,
    "leads": 8,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:cisterna.cl/paginas/oficina-de-deportes": {
    "comuna": "La Cisterna",
@@ -1524,7 +1524,7 @@
    "items": 1,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:cisterna.cl/paginas/casa-de-la-cultura-victor-jara": {
    "comuna": "La Cisterna",
@@ -1538,7 +1538,7 @@
    "items": 1,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadsanramon.cl/centro-cutural-san-ramon": {
    "comuna": "San Ramón",
@@ -1552,7 +1552,7 @@
    "items": 20,
    "leads": 3,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:espaciomatta.cl/web/category/cartelera": {
    "comuna": "La Granja",
@@ -1566,7 +1566,7 @@
    "items": 11,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:espaciomatta.cl/web/category/noticias": {
    "comuna": "La Granja",
@@ -1580,7 +1580,7 @@
    "items": 10,
    "leads": 9,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:dideco.cl": {
    "comuna": "La Pintana",
@@ -1594,7 +1594,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturapintana.cl": {
    "comuna": "La Pintana",
@@ -1608,7 +1608,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadelbosque.cl": {
    "comuna": "El Bosque",
@@ -1622,7 +1622,7 @@
    "items": 20,
    "leads": 12,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadelbosque.cl/noticias-elbosque": {
    "comuna": "El Bosque",
@@ -1636,7 +1636,7 @@
    "items": 20,
    "leads": 12,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:mpuentealto.cl/noticias": {
    "comuna": "Puente Alto",
@@ -1650,7 +1650,7 @@
    "items": 20,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:mpuentealto.cl/category/noticias": {
    "comuna": "Puente Alto",
@@ -1664,35 +1664,35 @@
    "items": 20,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:pirque.cl/actividades-del-mes": {
    "comuna": "Pirque",
    "url": "https://www.pirque.cl/actividades-del-mes/",
-   "final": "https://www.pirque.cl/actividades-del-mes/",
-   "status": "ok",
-   "http": 200,
-   "title": "Actividades del Mes – Municipalidad de Pirque",
-   "method": "wp_api",
+   "final": null,
+   "status": "error",
+   "http": null,
+   "title": null,
+   "method": null,
    "spa": false,
-   "items": 20,
-   "leads": 8,
-   "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "items": 0,
+   "leads": 0,
+   "error": "URLError: <urlopen error timed out>",
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:pirque.cl/noticias": {
    "comuna": "Pirque",
    "url": "https://www.pirque.cl/noticias/",
-   "final": "https://www.pirque.cl/noticias/",
-   "status": "ok",
-   "http": 200,
-   "title": "Noticias – Municipalidad de Pirque",
-   "method": "wp_api",
+   "final": null,
+   "status": "error",
+   "http": null,
+   "title": null,
+   "method": null,
    "spa": false,
-   "items": 20,
-   "leads": 8,
-   "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "items": 0,
+   "leads": 0,
+   "error": "URLError: <urlopen error timed out>",
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:sanjosedemaipo.cl/eventos": {
    "comuna": "San José de Maipo",
@@ -1706,7 +1706,7 @@
    "items": 45,
    "leads": 9,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:colinacultura.cl/category/agenda": {
    "comuna": "Colina",
@@ -1720,7 +1720,7 @@
    "items": 9,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:colina.cl": {
    "comuna": "Colina",
@@ -1734,7 +1734,7 @@
    "items": 20,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:lampa.cl/noticias": {
    "comuna": "Lampa",
@@ -1748,21 +1748,21 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munitiltil.cl/noticias": {
    "comuna": "Tiltil",
    "url": "https://munitiltil.cl/noticias/",
-   "final": null,
-   "status": "error",
-   "http": null,
-   "title": null,
-   "method": null,
+   "final": "https://munitiltil.cl/noticias/",
+   "status": "ok",
+   "http": 200,
+   "title": "Noticias – Municipalidad de Tiltil",
+   "method": "wp_api",
    "spa": false,
-   "items": 0,
-   "leads": 0,
-   "error": "TimeoutError: The read operation timed out",
-   "checked": "2026-12-09T14:56-03:00"
+   "items": 20,
+   "leads": 2,
+   "error": null,
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:teatro.buin.cl": {
    "comuna": "Buin",
@@ -1776,7 +1776,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error timed out>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:paine.cl/sala-de-prensa": {
    "comuna": "Paine",
@@ -1790,7 +1790,7 @@
    "items": 0,
    "leads": 0,
    "error": "bloqueado por robots.txt",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:caleradetango.cl/noticias": {
    "comuna": "Calera de Tango",
@@ -1804,7 +1804,7 @@
    "items": 25,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munitalagante.cl/noticias": {
    "comuna": "Talagante",
@@ -1818,7 +1818,7 @@
    "items": 45,
    "leads": 5,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:penaflor.cl/noticias": {
    "comuna": "Peñaflor",
@@ -1832,7 +1832,7 @@
    "items": 20,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:portal.mph.cl/?cat=3": {
    "comuna": "Padre Hurtado",
@@ -1846,7 +1846,7 @@
    "items": 39,
    "leads": 9,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:portal.mph.cl/?cat=6": {
    "comuna": "Padre Hurtado",
@@ -1860,7 +1860,7 @@
    "items": 39,
    "leads": 7,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:munielmonte.cl/NoticiasDiciembre2026_1.html": {
    "comuna": "El Monte",
@@ -1874,7 +1874,7 @@
    "items": 8,
    "leads": 2,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:islademaipo.cl/category/noticias": {
    "comuna": "Isla de Maipo",
@@ -1888,7 +1888,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:melipilla.cl/noticias": {
    "comuna": "Melipilla",
@@ -1902,7 +1902,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:melipilla.cl/categorias/noticias": {
    "comuna": "Melipilla",
@@ -1916,7 +1916,7 @@
    "items": 0,
    "leads": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadcuracavi.cl/category/noticias": {
    "comuna": "Curacaví",
@@ -1930,7 +1930,7 @@
    "items": 3,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadcuracavi.cl/deporte-cultura-y-tiempo-libre": {
    "comuna": "Curacaví",
@@ -1944,7 +1944,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadcuracavi.cl/vive-curacavi": {
    "comuna": "Curacaví",
@@ -1958,7 +1958,7 @@
    "items": 20,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:mpinto.cl": {
    "comuna": "María Pinto",
@@ -1972,7 +1972,7 @@
    "items": 20,
    "leads": 1,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:municipalidadalhue.cl/noticias": {
    "comuna": "Alhué",
@@ -1986,7 +1986,7 @@
    "items": 20,
    "leads": 8,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:mpudahuel.cl/actividades": {
    "comuna": "Pudahuel",
@@ -2000,7 +2000,7 @@
    "items": 0,
    "leads": 0,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:culturallascondes.cl/talleres": {
    "comuna": "Las Condes",
@@ -2014,7 +2014,7 @@
    "items": 0,
    "leads": 0,
    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   },
   "web:agendacultural.culturallascondes.cl": {
    "comuna": "Las Condes",
@@ -2028,8 +2028,8 @@
    "items": 21,
    "leads": 18,
    "error": null,
-   "checked": "2026-12-09T14:56-03:00"
+   "checked": "2026-12-09T20:35-03:00"
   }
  },
- "last_run": "2026-12-09T14:56-03:00"
+ "last_run": "2026-12-09T20:35-03:00"
 }
