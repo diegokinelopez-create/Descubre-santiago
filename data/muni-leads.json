@@ -10,7 +10,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.municipalidadelbosque.cl/cartelera-de-eventos/el-bosque-celebrara-la-fiesta-de-navidad-2026-en-plaza-lo-lillo-con-el-tradicional-encendido-del-arbol-y-musica-en-vivo": {
    "comuna": "El Bosque",
@@ -177,7 +178,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://vitacuracultura.cl/programas/vitacultura": {
    "comuna": "Vitacura",
@@ -213,7 +215,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://vitacuracultura.cl/noticia/se-acercan-las-inscripciones-de-los-talleres-de-verano-2027": {
    "comuna": "Vitacura",
@@ -249,7 +252,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://vitacuracultura.cl/quienes-somos": {
    "comuna": "Vitacura",
@@ -273,7 +277,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munistgo.cl/tras-15-anos-de-espera-familias-de-santiago-concretan-el-sueno-de-la-vivienda-propia": {
    "comuna": "Santiago",
@@ -285,7 +290,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munistgo.cl/salud-municipal-promueve-el-envejecimiento-activo-personas-mayores-disfrutan-de-un-encuentro-con-la-cultura-y-el-patrimonio": {
    "comuna": "Santiago",
@@ -297,7 +303,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munistgo.cl/el-mas-grande-de-chile-santiago-enciende-la-navidad-con-arbol-de-26-metros-35-mil-luces-led-e-inedita-iluminacion-de-plaza-de-armas": {
    "comuna": "Santiago",
@@ -445,7 +452,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html": {
    "comuna": "Providencia",
@@ -457,7 +465,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4_42_1.html": {
    "comuna": "Providencia",
@@ -469,7 +478,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4_4_1.html": {
    "comuna": "Providencia",
@@ -481,7 +491,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4_43_1.html": {
    "comuna": "Providencia",
@@ -493,7 +504,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4_44_1.html": {
    "comuna": "Providencia",
@@ -505,7 +517,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturalareina.cl/2026/12/03/cierres-talleres-2026": {
    "comuna": "La Reina",
@@ -557,7 +570,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "past",
+   "reviewed": "2026-12-09"
   },
   "https://lobarnechea.cl/eventos/talleres-de-fin-de-ano-crear-compartir-y-celebrar": {
    "comuna": "Lo Barnechea",
@@ -569,7 +583,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://lobarnechea.cl/eventos/taller-tradicion-en-la-mesa-recetas-clasicas-navidenas": {
    "comuna": "Lo Barnechea",
@@ -581,7 +596,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://lobarnechea.cl/eventos/festival-yerba-loca": {
    "comuna": "Lo Barnechea",
@@ -593,7 +609,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://www.ecentral.cl/noticias/temporada-de-piscina-2026-2027": {
    "comuna": "Estación Central",
@@ -619,7 +636,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.ecentral.cl/noticias/alcalde-felipe-munoz-lidero-delegacion-de-estacion-central-en-china": {
    "comuna": "Estación Central",
@@ -631,7 +649,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://huechuraba.cl/sala-de-prensa/2578/detalle/todo-lo-que-necesitas-saber-para-vivir-la-gran-fiesta-de-la-comuna": {
    "comuna": "Huechuraba",
@@ -643,7 +662,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08",
-   "status": "new"
+   "status": "past",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/centro-integral-del-adulto-mayor-ciam": {
    "comuna": "Macul",
@@ -655,7 +675,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/complejo-deportivo-social-y-cultural-ivan-zamoranoivan-zamorano": {
    "comuna": "Macul",
@@ -667,7 +688,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/complejo-deportivo-violeta-parra": {
    "comuna": "Macul",
@@ -679,7 +701,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/dir-de-obras-municipales-dom": {
    "comuna": "Macul",
@@ -691,7 +714,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/2026/11/11/macul-realiza-capacitacion-para-fortalecer-el-trabajo-cultural-comunitario": {
    "comuna": "Macul",
@@ -703,7 +727,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/2026/11/11/macul-celebro-el-iv-festival-coral-de-primavera-2026": {
    "comuna": "Macul",
@@ -715,7 +740,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://pintana.cl/?p=12704": {
    "comuna": "La Pintana",
@@ -727,7 +753,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://pintana.cl/?p=12604": {
    "comuna": "La Pintana",
@@ -739,7 +766,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.independencia.cl/talleres-y-actividades": {
    "comuna": "Independencia",
@@ -763,7 +791,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://www.independencia.cl/independencia-tendra-su-primer-canil-para-perros-en-la-renovada-plaza-venecia": {
    "comuna": "Independencia",
@@ -803,7 +832,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.independencia.cl/masiva-asistencia-a-feria-laboral-2026-de-independencia": {
    "comuna": "Independencia",
@@ -815,7 +845,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.independencia.cl/en-independencia-las-cuentas-de-electricidad-bajaran-un-48": {
    "comuna": "Independencia",
@@ -827,7 +858,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.independencia.cl/feria-laboral-de-independencia-reunira-a-una-treintena-de-empresas-con-mas-de-2-000-oportunidades-laborales": {
    "comuna": "Independencia",
@@ -853,7 +885,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://conchali.cl/?page_id=3686": {
    "comuna": "Conchalí",
@@ -865,7 +898,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://web.sanmiguel.cl/descubre-como-formalizar-tu-emprendimiento-como-microempresa": {
    "comuna": "San Miguel",
@@ -877,7 +911,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://web.sanmiguel.cl/colorido-y-baile-en-el-cierre-de-los-talleres-municipales-de-personas-mayores": {
    "comuna": "San Miguel",
@@ -931,7 +966,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://web.sanmiguel.cl/inscribete-en-la-corrida-por-el-deporte-2026": {
    "comuna": "San Miguel",
@@ -983,7 +1019,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://web.sanmiguel.cl/san-miguel-inaugura-la-renovada-plaza-12-de-octubre": {
    "comuna": "San Miguel",
@@ -1010,7 +1047,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.cisterna.cl/noticias/noticia-4": {
    "comuna": "La Cisterna",
@@ -1046,7 +1084,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.loespejo.cl/talleres-cultura": {
    "comuna": "Lo Espejo",
@@ -1070,7 +1109,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.loespejo.cl/concurso-cuentos-de-navidad": {
    "comuna": "Lo Espejo",
@@ -1094,7 +1134,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://munipedroaguirrecerda.gob.cl/comunidad-deporte-y-alegria-en-cada-kilometro": {
    "comuna": "Pedro Aguirre Cerda",
@@ -1106,7 +1147,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://munipedroaguirrecerda.gob.cl/avanzamos-hacia-una-comuna-libre-de-violencias": {
    "comuna": "Pedro Aguirre Cerda",
@@ -1118,7 +1160,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://munipedroaguirrecerda.gob.cl/celebramos-el-talento-de-nuestras-infancias": {
    "comuna": "Pedro Aguirre Cerda",
@@ -1130,7 +1173,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://munipedroaguirrecerda.gob.cl/en-el-dia-de-las-personas-cuidadoras-realizamos-la-2da-expo-comunal-de-cuidados": {
    "comuna": "Pedro Aguirre Cerda",
@@ -1142,7 +1186,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://munipedroaguirrecerda.gob.cl/inauguramos-la-nueva-ruta-accesible-mehuin": {
    "comuna": "Pedro Aguirre Cerda",
@@ -1154,7 +1199,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://municipalidadsanramon.cl/2026/11/12/las-torcazas-y-cesar-gravert-nuevas-plazas-fueron-inauguradas-con-la-comunidad": {
    "comuna": "San Ramón",
@@ -1178,7 +1224,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.pirque.cl/mas-de-200-vecinos-y-vecinas-participaron-del-tradicional-encendido-del-arbol-de-navidad-en-pirque": {
    "comuna": "Pirque",
@@ -1190,7 +1237,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.pirque.cl/orquesta-infantil-municipal-de-pirque-y-grupo-origen-cautivaron-al-publico-con-concierto-de-musica-chilena": {
    "comuna": "Pirque",
@@ -1216,7 +1264,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.pirque.cl/mas-de-120-jovenes-protagonizan-exitoso-ciclo-artistico-organizado-por-la-municipalidad-de-pirque-en-el-pueblo-de-artesanos": {
    "comuna": "Pirque",
@@ -1228,7 +1277,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.pirque.cl/pirque-realizo-la-tradicional-exposicion-del-gallo-y-la-gallina-mapuche": {
    "comuna": "Pirque",
@@ -1252,7 +1302,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.pirque.cl/pirque-fortalece-el-turismo-con-capacitacion-para-emprendedores": {
    "comuna": "Pirque",
@@ -1264,7 +1315,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.pirque.cl/exitoso-taller-capacita-a-apicultores-en-el-salon-municipal-de-pirque-sobre-parametros-de-calidad-de-la-miel": {
    "comuna": "Pirque",
@@ -1276,7 +1328,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.sanjosedemaipo.cl/direcciones/direccion-de-obras-municipales": {
    "comuna": "San José de Maipo",
@@ -1288,7 +1341,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.sanjosedemaipo.cl/servicios/actividad-fisica-y-deporte": {
    "comuna": "San José de Maipo",
@@ -1300,7 +1354,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.sanjosedemaipo.cl/tramites/certificados-de-direccion-de-obras": {
    "comuna": "San José de Maipo",
@@ -1312,7 +1367,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.sanjosedemaipo.cl/noticias/2026/11/16/nos-queda-una-ultima-audicion-antes-de-la-gran-noche-del-festival-de-la-voz-2026": {
    "comuna": "San José de Maipo",
@@ -1324,7 +1380,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.sanjosedemaipo.cl/eventos/2026/11/04/regresa-el-festival-de-la-voz-2026": {
    "comuna": "San José de Maipo",
@@ -1387,7 +1444,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.santiagocultura.cl/registros-ineditos-de-la-decada-de-los-90-se-presentan-en-la-exposicion-antartica-habitar-lo-extremo": {
    "comuna": "Santiago",
@@ -1505,7 +1563,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://renca.cl/la-sabana-africana-llega-a-renca": {
    "comuna": "Renca",
@@ -1531,7 +1590,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://renca.cl/leer-es-un-regalo": {
    "comuna": "Renca",
@@ -1543,7 +1603,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://corporaciondehuechuraba.cl/humor-teatro-danza-y-cine-conoce-la-cartelera-cultural-de-diciembre-en-huechuraba": {
    "comuna": "Huechuraba",
@@ -1739,7 +1800,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://colinacultura.cl/colina-cultura-cerro-con-exito-un-nuevo-ano-de-talleres-con-una-gran-jornada-en-el-centro-cultural": {
    "comuna": "Colina",
@@ -1765,7 +1827,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://centroculturaldepaine.cl/index.php?pag=PAG0000011": {
    "comuna": "Paine",
@@ -1777,7 +1840,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://centroculturaldepaine.cl/index.php?pag=PAG0000012": {
    "comuna": "Paine",
@@ -1789,7 +1853,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://centroculturaldepaine.cl/index.php?pag=PAG0000018": {
    "comuna": "Paine",
@@ -1801,7 +1866,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://centroculturaldepaine.cl/?pag=PAG0000137&amp;contenido=CON0000856": {
    "comuna": "Paine",
@@ -1909,7 +1975,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/cierre-de-talleres-artisticos-2026": {
    "comuna": "Talagante",
@@ -1949,7 +2016,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/concierto-de-fin-de-ano-orquesta-sinfonica-infantil-y-juvenil-de-talagante-2026": {
    "comuna": "Talagante",
@@ -1975,7 +2043,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/lanzamiento-de-la-antologia-caudal-creativo-del-mapocho": {
    "comuna": "Talagante",
@@ -1987,7 +2056,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/sumate-a-la-jornada-de-participacion-pladeco": {
    "comuna": "Talagante",
@@ -1999,7 +2069,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/asi-finalizamos-la-expo-tattoo-2026": {
    "comuna": "Talagante",
@@ -2011,7 +2082,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/te-invitamos-a-participar-en-nuestro-taller-de-biodanza": {
    "comuna": "Talagante",
@@ -2023,7 +2095,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/talagante-se-suma-a-al-teleton": {
    "comuna": "Talagante",
@@ -2035,7 +2108,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/true-love-2-tattoo-meeting-2026": {
    "comuna": "Talagante",
@@ -2064,7 +2138,8 @@
    ],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://penaflor.cl/mas-de-300-familias-de-penaflor-reciben-las-llaves-de-su-casa-propia": {
    "comuna": "Peñaflor",
@@ -2090,7 +2165,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://penaflor.cl/alcalde-rodrigo-cornejo-participa-en-lanzamiento-de-munilab-52-para-levantar-recursos-que-fortalezcan-el-emprendimiento": {
    "comuna": "Peñaflor",
@@ -2102,7 +2178,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://penaflor.cl/nuevo-subprefecto-asume-la-jefatura-de-la-bicrim-penaflor": {
    "comuna": "Peñaflor",
@@ -2126,7 +2203,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://penaflor.cl/inaugurado-nuevo-parque-de-calistenia-en-malloquito": {
    "comuna": "Peñaflor",
@@ -2138,7 +2216,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://penaflor.cl/entregan-terreno-para-edificio-modular-para-ampliar-hospital-de-penaflor-alcalde-pide-avanzar-hacia-un-hospital-definitivo": {
    "comuna": "Peñaflor",
@@ -2150,7 +2229,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munisanpedro.gob.cl/noticias/bono-de-reconocimiento-al-merito-deportivo-y-cultural-2026": {
    "comuna": "San Pedro",
@@ -2213,7 +2293,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.municipalidadalhue.cl/gala-de-ballet-de-la-cenicienta-deslumbro-con-talento-y-arte-a-comunidad-de-alhue": {
    "comuna": "Alhué",
@@ -2225,7 +2306,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.municipalidadalhue.cl/alcaldesa-marcela-chamorro-macias-se-reune-con-vialidad-provincial-para-gestionar-mejoramientos-de-caminos-publicos-en-alhue": {
    "comuna": "Alhué",
@@ -2237,7 +2319,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.municipalidadalhue.cl/alhue-se-movio-por-la-teleton-gracias-comunidad": {
    "comuna": "Alhué",
@@ -2287,7 +2370,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.municipalidadalhue.cl/alhue-realiza-feria-de-cambio-climatico-para-promover-la-sustentabilidad-y-cuidado-del-medio-ambiente": {
    "comuna": "Alhué",
@@ -2299,7 +2383,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.municipalidadalhue.cl/alcaldesa-marcela-chamorro-macias-destaca-inicio-de-las-atenciones-de-la-unidad-dental-movil-de-alhue": {
    "comuna": "Alhué",
@@ -2311,7 +2396,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://lampa.cl/noticias/ruta-inclusiva-municipalidad-de-lampa-entrega-ayudas-tecnicas-de-alto-costo-para-mejorar-la-calidad-de-vida-de-sus-vecinos": {
    "comuna": "Lampa",
@@ -2323,7 +2409,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://munielmonte.cl/NoticiasDiciembre2026_1.html": {
    "comuna": "El Monte",
@@ -2347,7 +2434,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.islademaipo.cl/este-sabado-5-de-diciembre-isla-de-maipo-abraza-a-la-navidad-en-plaza-central": {
    "comuna": "Isla de Maipo",
@@ -2387,7 +2475,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.islademaipo.cl/veterinaria-municipal-comienza-atencion-cada-viernes-en-plaza-central-de-isla-centro": {
    "comuna": "Isla de Maipo",
@@ -2399,7 +2488,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.islademaipo.cl/marcamos-un-hito-deportivo-con-el-1-challenger-brazilian-jiu-jitsu": {
    "comuna": "Isla de Maipo",
@@ -2423,7 +2513,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.islademaipo.cl/muevete-por-la-infancia-tenemos-nueva-corrida-y-cicletada-recreativa": {
    "comuna": "Isla de Maipo",
@@ -2449,7 +2540,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.islademaipo.cl/ahora-realiza-tus-solicitudes-municipales-online-24-7": {
    "comuna": "Isla de Maipo",
@@ -2461,7 +2553,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.islademaipo.cl/ven-a-disfrutar-del-1-challenger-brazilian-jiu-jitsu-de-isla-de-maipo": {
    "comuna": "Isla de Maipo",
@@ -2504,7 +2597,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.caleradetango.cl/oficina-de-deportes": {
    "comuna": "Calera de Tango",
@@ -2516,7 +2610,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.caleradetango.cl/club-deportivo-santa-ines": {
    "comuna": "Calera de Tango",
@@ -2540,7 +2635,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://corporaciondeportes.penaflor.cl/penaflor-disfruto-de-la-7a-version-de-penaflor-classic-cars-2026": {
    "comuna": "Peñaflor",
@@ -2552,7 +2648,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://corporaciondeportes.penaflor.cl/gala-comunal-de-patinaje-reunio-talento-y-pasion-deportiva-en-penaflor": {
    "comuna": "Peñaflor",
@@ -2564,7 +2661,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://corporaciondeportes.penaflor.cl/penaflor-reconoce-el-talento-deportivo-con-la-entrega-de-mas-de-80-becas-a-deportistas-de-la-comuna": {
    "comuna": "Peñaflor",
@@ -2576,7 +2674,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://corporaciondeportes.penaflor.cl/penaflor-inaugura-nuevo-parque-de-calistenia-en-malloquito-y-anuncia-otro-en-malloco": {
    "comuna": "Peñaflor",
@@ -2600,7 +2699,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.cmdpadrehurtado.cl/programa-de-becas-deportivas-2027-conoce-el-cronograma-de-postulacion-del-primer-semestre": {
    "comuna": "Padre Hurtado",
@@ -2724,7 +2824,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.providencia.cl/provi/explora/noticias/cultura/provillancicos-en-plazas-y-parroquias-de-providencia": {
    "comuna": "Providencia",
@@ -2798,7 +2899,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://vitacuracultura.cl/actividades": {
    "comuna": "Vitacura",
@@ -2822,7 +2924,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad": {
    "comuna": "Peñalolén",
@@ -2846,7 +2949,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/2026/11/11/macul-se-unio-por-la-teleton-con-la-tuercaton-modelaton-y-podoloton": {
    "comuna": "Macul",
@@ -2858,7 +2962,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/2026/11/11/macul-se-unio-por-la-teleton-con-la-tuercaton-modelaton-y-podoloton-2": {
    "comuna": "Macul",
@@ -2870,7 +2975,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munimacul.cl/portalnv/index.php/2026/11/05/macul-disfruto-de-una-jornada-de-arte-y-pantomima-en-el-castillo-municipal": {
    "comuna": "Macul",
@@ -2894,7 +3000,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://loprado.cl/encuentro-intercultural-y-de-convivencia-territorial": {
    "comuna": "Lo Prado",
@@ -2906,7 +3013,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://loprado.cl/halloween-en-lo-prado-2026": {
    "comuna": "Lo Prado",
@@ -2918,7 +3026,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://loprado.cl/inauguracion-plaza-30-de-agosto": {
    "comuna": "Lo Prado",
@@ -2944,7 +3053,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://loprado.cl/celebramos-el-mes-de-la-ninez-en-lo-prado": {
    "comuna": "Lo Prado",
@@ -2956,7 +3066,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://sites.google.com/recoleta.cl/escuelabiertarecoleta/página-principal/área-temática/cultura-urbana-y-artes-carnavaleras": {
    "comuna": "Recoleta",
@@ -2968,7 +3079,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://huechuraba.cl/sala-de-prensa/2598/detalle/caravanas-ferias-y-mucho-mas-para-disfrutar-en-familia": {
    "comuna": "Huechuraba",
@@ -2992,7 +3104,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.cisterna.cl/noticias/noticia-21": {
    "comuna": "La Cisterna",
@@ -3076,7 +3189,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.sanjosedemaipo.cl/eventos/2026/09/09/tercera-fiesta-de-la-chilenidad": {
    "comuna": "San José de Maipo",
@@ -3160,7 +3274,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://munitiltil.cl/serviu-dispone-traspaso-de-terreno-para-futura-casa-del-adulto-mayor-y-oficina-de-la-mujer-en-tiltil": {
    "comuna": "Tiltil",
@@ -3172,7 +3287,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munitalagante.cl/obras": {
    "comuna": "Talagante",
@@ -3196,7 +3312,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munitalagante.cl/centro-diurno": {
    "comuna": "Talagante",
@@ -3208,7 +3325,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munitalagante.cl/inscripcion-emprendedores": {
    "comuna": "Talagante",
@@ -3220,7 +3338,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munitalagante.cl/post/alcalde-sebastián-rosas-destacó-la-importancia-de-la-pequeña-agricultura-familiar-en-talagante-duran": {
    "comuna": "Talagante",
@@ -3232,7 +3351,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=34598": {
    "comuna": "Padre Hurtado",
@@ -3244,7 +3364,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=34595": {
    "comuna": "Padre Hurtado",
@@ -3256,7 +3377,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=34543": {
    "comuna": "Padre Hurtado",
@@ -3268,7 +3390,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?page_id=50": {
    "comuna": "Padre Hurtado",
@@ -3280,7 +3403,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=33796": {
    "comuna": "Padre Hurtado",
@@ -3292,7 +3416,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=33312": {
    "comuna": "Padre Hurtado",
@@ -3304,7 +3429,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=23158": {
    "comuna": "Padre Hurtado",
@@ -3340,7 +3466,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=33943": {
    "comuna": "Padre Hurtado",
@@ -3352,7 +3479,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.munielmonte.cl/NoticiasDiciembre2026_1.html": {
    "comuna": "El Monte",
@@ -3376,7 +3504,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.mpinto.cl/horario-buses": {
    "comuna": "María Pinto",
@@ -3388,7 +3517,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=20516": {
    "comuna": "Padre Hurtado",
@@ -3400,7 +3530,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=20129": {
    "comuna": "Padre Hurtado",
@@ -3412,7 +3543,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://portal.mph.cl/?p=26860": {
    "comuna": "Padre Hurtado",
@@ -3424,7 +3556,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://culturatalagante.cl/el-taller-de-teatro-adulto-y-espacio-de-formacion-teatro-del-campo-presenta-tierra-de-brujas": {
    "comuna": "Talagante",
@@ -3450,7 +3583,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/gps-26": {
    "comuna": "Las Condes",
@@ -3462,7 +3596,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/biblioteca-digital-54": {
    "comuna": "Las Condes",
@@ -3474,7 +3609,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/museo-de-cera-las-condes-21": {
    "comuna": "Las Condes",
@@ -3486,7 +3622,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/museo-de-la-chilenidad-50": {
    "comuna": "Las Condes",
@@ -3498,7 +3635,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/oleccion-de-pintura-chilena": {
    "comuna": "Las Condes",
@@ -3510,7 +3648,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/vistas-de-taller-3": {
    "comuna": "Las Condes",
@@ -3522,7 +3661,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/ceiba-el-arbol-que-conecta-los-mundos-5": {
    "comuna": "Las Condes",
@@ -3534,7 +3674,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/biblioteca-68": {
    "comuna": "Las Condes",
@@ -3560,7 +3701,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/familias-que-encantan-2026-2": {
    "comuna": "Las Condes",
@@ -3572,7 +3714,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/legally-blonde": {
    "comuna": "Las Condes",
@@ -3584,7 +3727,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/coros-encanta-e-infantil-de-las-condes": {
    "comuna": "Las Condes",
@@ -3596,7 +3740,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/fiesta-de-los-talleres-2026": {
    "comuna": "Las Condes",
@@ -3608,7 +3753,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/musicos-emergentes-5": {
    "comuna": "Las Condes",
@@ -3620,7 +3766,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "past",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/baile-de-la-rosa-4": {
    "comuna": "Las Condes",
@@ -3632,7 +3779,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "past",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/anticuarios-plaza-peru-62": {
    "comuna": "Las Condes",
@@ -3644,7 +3792,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://agendacultural.culturallascondes.cl/concierto-de-navidad-2026": {
    "comuna": "Las Condes",
@@ -3656,7 +3805,8 @@
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://www.mpuentealto.cl/puente-alto-celebro-el-talento-local-en-el-cierre-anual-de-los-talleres-municipales": {
    "comuna": "Puente Alto",
@@ -3668,7 +3818,8 @@
    "dates": [],
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://huechuraba.cl/sala-de-prensa/2539/detalle/la-plaza-civica-se-lleno-de-juventud-en-una-exitosa-jornada-de-vive-tu-plaza": {
    "comuna": "Huechuraba",
@@ -3680,7 +3831,8 @@
    "dates": [],
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://pintana.cl/?p=12716": {
    "comuna": "La Pintana",
@@ -3692,7 +3844,8 @@
    "dates": [],
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "added",
+   "reviewed": "2026-12-09"
   },
   "https://www.espaciomatta.cl/web/musica-espacios-salud-navidad-la-granja": {
    "comuna": "La Granja",
@@ -3760,7 +3913,8 @@
    "dates": [],
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.culturapuentealto.cl/noticias/bafopal-invita-a-recorrer-chile-a-traves-de-sus-danzas-y-tradiciones": {
    "comuna": "Puente Alto",
@@ -3772,7 +3926,8 @@
    "dates": [],
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   },
   "https://www.culturapuentealto.cl/noticias/municipalidad-de-puente-alto-abre-convocatoria-para-que-organizaciones-sociales-sean-sede-de-los-talleres-artistico-culturales-2027": {
    "comuna": "Puente Alto",
@@ -3784,167 +3939,11 @@
    "dates": [],
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "status": "new"
+   "status": "discarded",
+   "reviewed": "2026-12-09"
   }
  },
- "pendientes_por_revisar": [
-  "https://culturatalagante.cl/el-teatro-llega-a-talagante-con-funciones-gratuitas/",
-  "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
-  "https://vitacuracultura.cl/lugares/parque-bicentenario/",
-  "https://vitacuracultura.cl/noticia/vitacura-celebra-a-los-ganadores-de-la-xxvii-edicion-del-concurso-literario-vitamayor/",
-  "https://vitacuracultura.cl/noticia/el-museo-del-prado-llego-a-vitacura-con-una-muestra-de-grandes-obras-en-tamano-real/",
-  "https://www.munistgo.cl/alcalde-desbordes-reconoce-labor-de-secretarias-y-secretarios-con-anuncios-de-mejoras-para-funcionarios-municipales/",
-  "https://www.munistgo.cl/tras-15-anos-de-espera-familias-de-santiago-concretan-el-sueno-de-la-vivienda-propia/",
-  "https://www.munistgo.cl/salud-municipal-promueve-el-envejecimiento-activo-personas-mayores-disfrutan-de-un-encuentro-con-la-cultura-y-el-patrimonio/",
-  "https://providencia.cl/provi/site/artic/20191010/pags/20191010090757.html",
-  "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4__1.html",
-  "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4_42_1.html",
-  "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4_4_1.html",
-  "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4_43_1.html",
-  "https://providencia.cl/provi/site/tax/port/fid_actividades/taxport_3_4_44_1.html",
-  "https://lobarnechea.cl/eventos/exposicion-las-montanas-que-me-eligieron-de-matt-maynard/",
-  "https://lobarnechea.cl/eventos/talleres-de-fin-de-ano-crear-compartir-y-celebrar/",
-  "https://lobarnechea.cl/eventos/taller-tradicion-en-la-mesa-recetas-clasicas-navidenas/",
-  "https://lobarnechea.cl/eventos/festival-yerba-loca/",
-  "https://www.ecentral.cl/noticias/gran-feria-de-talleres-y-talentos-de-estacion-central/",
-  "https://www.ecentral.cl/noticias/alcalde-felipe-munoz-lidero-delegacion-de-estacion-central-en-china/",
-  "https://huechuraba.cl/sala-de-prensa/2578/detalle/todo-lo-que-necesitas-saber-para-vivir-la-gran-fiesta-de-la-comuna",
-  "https://www.munimacul.cl/portalnv/index.php/centro-integral-del-adulto-mayor-ciam/",
-  "https://www.munimacul.cl/portalnv/index.php/complejo-deportivo-social-y-cultural-ivan-zamoranoivan-zamorano/",
-  "https://www.munimacul.cl/portalnv/index.php/complejo-deportivo-violeta-parra/",
-  "https://www.munimacul.cl/portalnv/index.php/dir-de-obras-municipales-dom/",
-  "https://www.munimacul.cl/portalnv/index.php/2026/11/11/macul-realiza-capacitacion-para-fortalecer-el-trabajo-cultural-comunitario/",
-  "https://www.munimacul.cl/portalnv/index.php/2026/11/11/macul-celebro-el-iv-festival-coral-de-primavera-2026/",
-  "https://pintana.cl/?p=12704",
-  "https://pintana.cl/?p=12604",
-  "https://www.independencia.cl/el-espiritu-navideno-llega-a-independencia-con-una-serie-de-actividades-para-disfrutar-en-familia/",
-  "https://www.independencia.cl/independencia-recupera-dos-sectores-emblematicos-con-una-inversion-de-mas-de-7-mil-millones/",
-  "https://www.independencia.cl/masiva-asistencia-a-feria-laboral-2026-de-independencia/",
-  "https://www.independencia.cl/en-independencia-las-cuentas-de-electricidad-bajaran-un-48/",
-  "https://www.independencia.cl/mtt-santiago-e-independencia-impulsan-proyecto-para-dar-continuidad-al-eje-bandera-y-mejorar-la-conectividad-del-transporte-publico/",
-  "https://conchali.cl/?page_id=3686",
-  "https://web.sanmiguel.cl/descubre-como-formalizar-tu-emprendimiento-como-microempresa/",
-  "https://web.sanmiguel.cl/aprende-a-promover-habitos-saludables-en-el-uso-de-pantallas-durante-las-vacaciones/",
-  "https://web.sanmiguel.cl/participa-en-nuestra-charla-online-como-enfrentar-el-duelo/",
-  "https://web.sanmiguel.cl/yoga-para-todos-una-jornada-de-bienestar-y-conexion-para-toda-la-familia/",
-  "https://www.cisterna.cl/noticias/noticia-17",
-  "https://www.loespejo.cl/feria-de-emprendedores-y-foodtrucks/",
-  "https://munipedroaguirrecerda.gob.cl/una-noche-magica-de-contrabajo-y-piano-en-el-corazon-de-pedro-aguirre-cerda/",
-  "https://munipedroaguirrecerda.gob.cl/comunidad-deporte-y-alegria-en-cada-kilometro/",
-  "https://munipedroaguirrecerda.gob.cl/avanzamos-hacia-una-comuna-libre-de-violencias/",
-  "https://munipedroaguirrecerda.gob.cl/celebramos-el-talento-de-nuestras-infancias/",
-  "https://munipedroaguirrecerda.gob.cl/en-el-dia-de-las-personas-cuidadoras-realizamos-la-2da-expo-comunal-de-cuidados/",
-  "https://munipedroaguirrecerda.gob.cl/inauguramos-la-nueva-ruta-accesible-mehuin/",
-  "https://municipalidadsanramon.cl/2026/11/04/5-mil-personas-participaron-en-fiesta-de-halloween-en-el-frontis-municipal/",
-  "https://www.pirque.cl/mas-de-200-vecinos-y-vecinas-participaron-del-tradicional-encendido-del-arbol-de-navidad-en-pirque/",
-  "https://www.pirque.cl/con-mas-de-80-iniciativas-comunitarias-pirque-celebro-el-cierre-oficial-de-sus-talleres-municipales-2026/",
-  "https://www.pirque.cl/mas-de-120-jovenes-protagonizan-exitoso-ciclo-artistico-organizado-por-la-municipalidad-de-pirque-en-el-pueblo-de-artesanos/",
-  "https://www.pirque.cl/pirque-reconoce-y-celebra-la-importante-labor-de-sus-vecinas-cuidadoras/",
-  "https://www.pirque.cl/pirque-fortalece-el-turismo-con-capacitacion-para-emprendedores/",
-  "https://www.pirque.cl/exitoso-taller-capacita-a-apicultores-en-el-salon-municipal-de-pirque-sobre-parametros-de-calidad-de-la-miel/",
-  "https://www.sanjosedemaipo.cl/direcciones/direccion-de-obras-municipales/",
-  "https://www.sanjosedemaipo.cl/servicios/actividad-fisica-y-deporte/",
-  "https://www.sanjosedemaipo.cl/tramites/certificados-de-direccion-de-obras/",
-  "https://www.sanjosedemaipo.cl/noticias/2026/11/16/nos-queda-una-ultima-audicion-antes-de-la-gran-noche-del-festival-de-la-voz-2026/",
-  "https://www.santiagocultura.cl/arte-contemporaneo-en-santiago-conoce-a-los-ganadores-de-la-26-edicion-del-premio-santiago-arte-joven/",
-  "https://renca.cl/renca-instala-el-primer-sistema-local-de-ninez-de-chile-y-aprueba-plan-de-accion-para-los-proximos-tres-anos/",
-  "https://renca.cl/vuelve-la-feria-laboral-conoce-las-fechas-talleres-y-como-preparar-tu-cv/",
-  "https://renca.cl/leer-es-un-regalo/",
-  "https://www.culturapuentealto.cl/entrevistas/mirtha-iturra-entre-cuecas-y-tonadas/",
-  "https://colinacultura.cl/la-compania-floristeria-de-colina-cultura-se-presento-en-el-festival-avanti-2026-en-el-gam/",
-  "https://centroculturaldepaine.cl/index.php?pag=PAG0000011",
-  "https://centroculturaldepaine.cl/index.php?pag=PAG0000012",
-  "https://centroculturaldepaine.cl/index.php?pag=PAG0000018",
-  "https://culturatalagante.cl/cartelera/",
-  "https://culturatalagante.cl/lonquen-se-ilumina-con-la-magia-de-la-navidad/",
-  "https://culturatalagante.cl/con-profundo-pesar-despedimos-a-nuestra-querida-companera-maria-carolina-highet-garcia-q-e-p-d/",
-  "https://culturatalagante.cl/lanzamiento-de-la-antologia-caudal-creativo-del-mapocho/",
-  "https://culturatalagante.cl/sumate-a-la-jornada-de-participacion-pladeco/",
-  "https://culturatalagante.cl/asi-finalizamos-la-expo-tattoo-2026/",
-  "https://culturatalagante.cl/te-invitamos-a-participar-en-nuestro-taller-de-biodanza/",
-  "https://culturatalagante.cl/talagante-se-suma-a-al-teleton/",
-  "https://penaflor.cl/inauguran-nuevo-patio-para-la-educacion-parvularia-de-la-escuela-mandatario-eduardo-frei-montalva/",
-  "https://penaflor.cl/alcalde-rodrigo-cornejo-participa-en-lanzamiento-de-munilab-52-para-levantar-recursos-que-fortalezcan-el-emprendimiento/",
-  "https://penaflor.cl/blessd-e-igor-lichnovsky-entregan-filtros-de-agua-a-familias-de-penaflor/",
-  "https://penaflor.cl/inaugurado-nuevo-parque-de-calistenia-en-malloquito/",
-  "https://penaflor.cl/entregan-terreno-para-edificio-modular-para-ampliar-hospital-de-penaflor-alcalde-pide-avanzar-hacia-un-hospital-definitivo/",
-  "https://www.municipalidadalhue.cl/alhue-inaugura-su-primer-bosque-de-bolsillo-para-acercar-a-ninos-ninas-y-adolescentes-a-la-naturaleza/",
-  "https://www.municipalidadalhue.cl/gala-de-ballet-de-la-cenicienta-deslumbro-con-talento-y-arte-a-comunidad-de-alhue/",
-  "https://www.municipalidadalhue.cl/alcaldesa-marcela-chamorro-macias-se-reune-con-vialidad-provincial-para-gestionar-mejoramientos-de-caminos-publicos-en-alhue/",
-  "https://www.municipalidadalhue.cl/se-realizo-primer-seminario-de-innovacion-educativa-2026-destacando-el-trabajo-de-alhue-digital/",
-  "https://www.municipalidadalhue.cl/alhue-realiza-feria-de-cambio-climatico-para-promover-la-sustentabilidad-y-cuidado-del-medio-ambiente/",
-  "https://www.municipalidadalhue.cl/alcaldesa-marcela-chamorro-macias-destaca-inicio-de-las-atenciones-de-la-unidad-dental-movil-de-alhue/",
-  "https://lampa.cl/noticias/ruta-inclusiva-municipalidad-de-lampa-entrega-ayudas-tecnicas-de-alto-costo-para-mejorar-la-calidad-de-vida-de-sus-vecinos/",
-  "https://munielmonte.cl/NoticiasDiciembre2026_4.html",
-  "https://www.islademaipo.cl/130-vecinos-certificados-en-talleres-de-prevencion-de-alcohol-y-drogas/",
-  "https://www.islademaipo.cl/veterinaria-municipal-comienza-atencion-cada-viernes-en-plaza-central-de-isla-centro/",
-  "https://www.islademaipo.cl/ceremonia-de-termino-de-programa-prodesal-2026-junto-a-nuestros-180-usuarios/",
-  "https://www.islademaipo.cl/si-eres-adulto-mayor-de-60-anos-accede-a-vales-de-gas-licuado-a-precio-justo/",
-  "https://www.islademaipo.cl/ahora-realiza-tus-solicitudes-municipales-online-24-7/",
-  "https://www.islademaipo.cl/muniemprende-habilitado-edificio-consistorial-para-emprendedores/",
-  "https://www.caleradetango.cl/oficina-de-deportes",
-  "https://www.arteyculturabuin.cl/gestores-culturales",
-  "https://corporaciondeportes.penaflor.cl/penaflor-disfruto-de-la-7a-version-de-penaflor-classic-cars-2026/",
-  "https://corporaciondeportes.penaflor.cl/gala-comunal-de-patinaje-reunio-talento-y-pasion-deportiva-en-penaflor/",
-  "https://corporaciondeportes.penaflor.cl/penaflor-reconoce-el-talento-deportivo-con-la-entrega-de-mas-de-80-becas-a-deportistas-de-la-comuna/",
-  "https://www.cmdpadrehurtado.cl/la-corporacion-de-deportes-de-padre-hurtado-junto-a-la-ilustre-municipalidad-presenta-el-cronograma-del-programa-de-becas-deportivas-2027-correspondiente-al-primer-semestre/",
-  "https://www.providencia.cl/provi/site/artic/20191010/pags/20191010090757.html",
-  "https://www.lascondes.cl/servicios/empleo-y-emprendimiento",
-  "https://elimpulso.penalolen.cl/mas-de-900-ofertas-laborales-acerco-feria-de-empleo-a-vecinos-de-penalolen/",
-  "https://www.munimacul.cl/portalnv/index.php/2026/11/25/la-primavera-mayor-se-vivio-con-todo-en-macul/",
-  "https://www.munimacul.cl/portalnv/index.php/2026/11/11/macul-se-unio-por-la-teleton-con-la-tuercaton-modelaton-y-podoloton/",
-  "https://www.munimacul.cl/portalnv/index.php/2026/11/11/macul-se-unio-por-la-teleton-con-la-tuercaton-modelaton-y-podoloton-2/",
-  "https://www.munimacul.cl/portalnv/index.php/2026/11/05/macul-aborda-los-desafios-y-oportunidades-de-la-economia-plateada/",
-  "https://loprado.cl/encuentro-intercultural-y-de-convivencia-territorial/",
-  "https://loprado.cl/halloween-en-lo-prado-2026/",
-  "https://loprado.cl/concientizacion-del-cancer-de-mama-en-lo-prado/",
-  "https://loprado.cl/celebramos-el-mes-de-la-ninez-en-lo-prado/",
-  "https://sites.google.com/recoleta.cl/escuelabiertarecoleta/página-principal/área-temática/cultura-urbana-y-artes-carnavaleras",
-  "https://huechuraba.cl/sala-de-prensa/2597/detalle/69-deportistas-de-huechuraba-recibieron-la-beca-deportiva-municipal-2026",
-  "https://www.sanjosedemaipo.cl/eventos/",
-  "https://munitiltil.cl/agricultores-de-tiltil-participaron-en-taller-de-elaboracion-de-biofertilizantes-para-mejorar-sus-cultivos/",
-  "https://munitiltil.cl/serviu-dispone-traspaso-de-terreno-para-futura-casa-del-adulto-mayor-y-oficina-de-la-mujer-en-tiltil/",
-  "https://www.munitalagante.cl/deporte",
-  "https://www.munitalagante.cl/centro-diurno",
-  "https://www.munitalagante.cl/inscripcion-emprendedores",
-  "https://www.munitalagante.cl/post/alcalde-sebastián-rosas-destacó-la-importancia-de-la-pequeña-agricultura-familiar-en-talagante-duran",
-  "https://portal.mph.cl/?p=34598",
-  "https://portal.mph.cl/?p=34595",
-  "https://portal.mph.cl/?p=34543",
-  "https://portal.mph.cl/?page_id=50",
-  "https://portal.mph.cl/?p=33796",
-  "https://portal.mph.cl/?p=33312",
-  "https://portal.mph.cl/?p=21951",
-  "https://portal.mph.cl/?p=33943",
-  "https://www.munielmonte.cl/NoticiasDiciembre2026_4.html",
-  "https://www.mpinto.cl/horario-buses/",
-  "https://portal.mph.cl/?p=20516",
-  "https://portal.mph.cl/?p=20129",
-  "https://portal.mph.cl/?p=26860",
-  "https://agendacultural.culturallascondes.cl/",
-  "https://agendacultural.culturallascondes.cl/gps-26/",
-  "https://agendacultural.culturallascondes.cl/biblioteca-digital-54/",
-  "https://agendacultural.culturallascondes.cl/museo-de-cera-las-condes-21/",
-  "https://agendacultural.culturallascondes.cl/museo-de-la-chilenidad-50/",
-  "https://agendacultural.culturallascondes.cl/oleccion-de-pintura-chilena/",
-  "https://agendacultural.culturallascondes.cl/vistas-de-taller-3/",
-  "https://agendacultural.culturallascondes.cl/ceiba-el-arbol-que-conecta-los-mundos-5/",
-  "https://agendacultural.culturallascondes.cl/promocion-2026/",
-  "https://agendacultural.culturallascondes.cl/familias-que-encantan-2026-2/",
-  "https://agendacultural.culturallascondes.cl/legally-blonde/",
-  "https://agendacultural.culturallascondes.cl/coros-encanta-e-infantil-de-las-condes/",
-  "https://agendacultural.culturallascondes.cl/fiesta-de-los-talleres-2026/",
-  "https://agendacultural.culturallascondes.cl/musicos-emergentes-5/",
-  "https://agendacultural.culturallascondes.cl/baile-de-la-rosa-4/",
-  "https://agendacultural.culturallascondes.cl/anticuarios-plaza-peru-62/",
-  "https://agendacultural.culturallascondes.cl/concierto-de-navidad-2026/",
-  "https://www.mpuentealto.cl/puente-alto-celebro-el-talento-local-en-el-cierre-anual-de-los-talleres-municipales/",
-  "https://huechuraba.cl/sala-de-prensa/2539/detalle/la-plaza-civica-se-lleno-de-juventud-en-una-exitosa-jornada-de-vive-tu-plaza",
-  "https://pintana.cl/?p=12716",
-  "https://culturapuentealto.cl/noticias/puente-alto-celebrara-la-navidad-con-dos-conciertos-sinfonicos-y-karaoke-para-toda-la-familia/",
-  "https://www.culturapuentealto.cl/noticias/bafopal-invita-a-recorrer-chile-a-traves-de-sus-danzas-y-tradiciones/",
-  "https://www.culturapuentealto.cl/noticias/municipalidad-de-puente-alto-abre-convocatoria-para-que-organizaciones-sociales-sean-sede-de-los-talleres-artistico-culturales-2027/"
- ],
+ "pendientes_por_revisar": [],
  "actualizado": "2026-12-09T09:58-03:00",
  "nota": "Pistas detectadas automáticamente en webs municipales. status: new (por revisar), added (ya está en la agenda), discarded (no es panorama), past (ya ocurrió). La revisión diaria de Claude abre cada pista nueva, confirma fecha, hora, lugar y precio, y solo entonces crea el evento."
 }
