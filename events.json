@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T13:30:00-03:00",
+ "actualizado": "2026-12-09",
  "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
@@ -2280,7 +2280,10 @@
    "cl": "municipal",
    "lu": "Centro Cultural de Paine",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.80794,
+   "lo": -70.74114,
+   "gp": "exacto"
   },
   {
    "t": "Teatro: El Principito",
@@ -4122,7 +4125,10 @@
    "lu": "Palacio Cousiño",
    "di": "Dieciocho 438",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.45217,
+   "lo": -70.65666,
+   "gp": "exacto"
   },
   {
    "t": "El ritual del Nahual",
@@ -4204,7 +4210,10 @@
    "lu": "Museo de Santiago Casa Colorada",
    "di": "Merced 860",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.43849,
+   "lo": -70.64935,
+   "gp": "exacto"
   },
   {
    "t": "The Fence",
@@ -4886,7 +4895,10 @@
    "cl": "municipal",
    "lu": "Centro Cultural El Tranque",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.36077,
+   "lo": -70.54123,
+   "gp": "exacto"
   },
   {
    "t": "40 años del Taller de Cine para Niños de Alicia Vega",
@@ -6760,7 +6772,10 @@
    "lu": "Museo de Santiago Casa Colorada",
    "di": "Merced 860",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.43849,
+   "lo": -70.64935,
+   "gp": "exacto"
   },
   {
    "t": "Pop Up Music Vitacura",
@@ -7245,7 +7260,8 @@
    "d2": "2026-12-20",
    "n": "Nuevas fechas por pronóstico de lluvia. Más de 100 emprendimientos locales.",
    "chk": "2026-12-09",
-   "v": "verified"
+   "v": "verified",
+   "lu": "Av. Bicentenario 3800"
   },
   {
    "t": "Charla «Más que música»: Niñerías musicales",
@@ -7827,7 +7843,10 @@
    "lu": "Museo de Santiago Casa Colorada",
    "di": "Merced 860",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "programada",
+   "la": -33.43849,
+   "lo": -70.64935,
+   "gp": "exacto"
   },
   {
    "t": "La balandra Isabel llegó esta tarde",
