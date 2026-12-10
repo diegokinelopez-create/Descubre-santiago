@@ -9,7 +9,7 @@
    "excerpt": "Menciona 1 fechas próximas",
    "dates": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "status": "discarded",
    "reviewed": "2026-12-09"
   },
@@ -3579,7 +3579,7 @@
    "title": "Página de agenda: Agenda Cultural CLAC",
    "link": "https://agendacultural.culturallascondes.cl/",
    "pub": null,
-   "excerpt": "Menciona 14 fechas próximas",
+   "excerpt": "Menciona 16 fechas próximas",
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-10",
@@ -4215,12 +4215,63 @@
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
    "status": "new"
+  },
+  "https://www.municipalidadelbosque.cl/cartelera-de-eventos/exposicion-el-muro-nomade-se-presenta-en-casa-de-la-cultura-anselmo-cadiz": {
+   "comuna": "El Bosque",
+   "source_id": "web:municipalidadelbosque.cl/cartelera-de-eventos",
+   "title": "Exposición “El Muro Nómade” se presenta en Casa de la Cultura Anselmo Cádiz",
+   "link": "https://www.municipalidadelbosque.cl/cartelera-de-eventos/exposicion-el-muro-nomade-se-presenta-en-casa-de-la-cultura-anselmo-cadiz/",
+   "pub": "2026-12-10",
+   "excerpt": "La instalación se presentará entre el 10 y el 31 de diciembre en la Casa de la Cultura Anselmo Cádiz de la comuna de El Bosque. La entrada es liberada y la muestra es apta para todo público. La exposición es la primera parte de un proceso de creación colectiva con vecinas y vecinos de […]",
+   "dates": [
+    "2026-12-31"
+   ],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "new"
+  },
+  "https://www.independencia.cl/independencia-tuvo-una-multitudinaria-celebracion-con-el-encendido-de-su-arbol-de-navidad-en-plaza-chacabuco": {
+   "comuna": "Independencia",
+   "source_id": "web:independencia.cl",
+   "title": "Independencia tuvo una multitudinaria celebración con el encendido de su Árbol de Navidad en Plaza Chacabuco",
+   "link": "https://www.independencia.cl/independencia-tuvo-una-multitudinaria-celebracion-con-el-encendido-de-su-arbol-de-navidad-en-plaza-chacabuco/",
+   "pub": "2026-12-10",
+   "excerpt": "Con una multitudinaria convocatoria de vecinos y vecinas, la Municipalidad de Independencia realizó el tradicional encendido de su Árbol de Navidad, transformando este emblemático espacio de la comuna en un punto de encuentro para celebrar juntos una de las fechas más esperadas del año. La actividad",
+   "dates": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "new"
+  },
+  "https://web.sanmiguel.cl/barrio-germania-celebra-el-cierre-del-programa-quiero-mi-barrio-tras-un-proceso-de-recuperacion-urbana-y-social": {
+   "comuna": "San Miguel",
+   "source_id": "web:web.sanmiguel.cl",
+   "title": "Barrio Germania celebra el cierre del Programa Quiero mi Barrio tras un proceso de recuperación urbana y social",
+   "link": "https://web.sanmiguel.cl/barrio-germania-celebra-el-cierre-del-programa-quiero-mi-barrio-tras-un-proceso-de-recuperacion-urbana-y-social/",
+   "pub": "2026-12-10",
+   "excerpt": "Con una ceremonia junto a vecinos, dirigentes sociales y autoridades, se realizó el hito de cierre del Programa de Recuperación de Barrios Quiero Mi Barrio en el sector Germania, de nuestra comuna, iniciativa impulsada por el Ministerio de Vivienda y Urbanismo (Minvu) que busca mejorar los espacios ",
+   "dates": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "new"
+  },
+  "https://huechuraba.cl/sala-de-prensa/2610/detalle/la-navidad-llego-a-la-plaza-civica": {
+   "comuna": "Huechuraba",
+   "source_id": "web:huechuraba.cl/sala-de-prensa/noticias",
+   "title": "10 Diciembre 2026 La Navidad llegó a la Plaza Cívica Caravana navideña recorrió el Casco Antiguo.... Más Información",
+   "link": "https://huechuraba.cl/sala-de-prensa/2610/detalle/la-navidad-llego-a-la-plaza-civica",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "new"
   }
  },
  "pendientes_por_revisar": [
   "https://culturalareina.cl/2026/12/09/se-acerca-el-festival-alma-de-barro-la-reina-florece/",
   "https://web.sanmiguel.cl/feria-navidena-del-parque-el-llano-210-puestos-para-disfrutar-y-comprar-esta-navidad/",
   "https://www.mpuentealto.cl/la-magia-de-la-navidad-llega-a-los-barrios-de-puente-alto-con-16-plazas-navidenas-revisa-las-fechas-y-ubicaciones/",
+  "https://www.municipalidadelbosque.cl/cartelera-de-eventos/exposicion-el-muro-nomade-se-presenta-en-casa-de-la-cultura-anselmo-cadiz/",
   "https://www.munistgo.cl/trece-arboles-de-navidad-reunen-a-chile-y-doce-paises-en-una-muestra-internacional-por-la-paz-en-santiago/",
   "https://culturalareina.cl/2026/12/09/peliculas-nominadas-a-los-golden-globes-estan-en-cartelera-en-sala-nemesio/",
   "https://www.independencia.cl/independencia-refuerza-la-limpieza-y-recuperacion-de-espacios-publicos-con-nuevos-servicios-de-aseo-y-areas-verdes/",
@@ -4232,8 +4283,11 @@
   "https://huechuraba.cl/sala-de-prensa/2607/detalle/mas-de-10-mil-personas-hicieron-historia-en-el-primer-huechuraba-fest",
   "https://web.sanmiguel.cl/ferias-navidenas-en-los-territorios%f0%9f%8e%84/",
   "https://www.santiagocultura.cl/finaliza-la-version-14-de-la-escuela-de-radio-primavera-2026/",
-  "https://municipalidadcuracavi.cl/2026/12/10/mapika/"
+  "https://municipalidadcuracavi.cl/2026/12/10/mapika/",
+  "https://www.independencia.cl/independencia-tuvo-una-multitudinaria-celebracion-con-el-encendido-de-su-arbol-de-navidad-en-plaza-chacabuco/",
+  "https://web.sanmiguel.cl/barrio-germania-celebra-el-cierre-del-programa-quiero-mi-barrio-tras-un-proceso-de-recuperacion-urbana-y-social/",
+  "https://huechuraba.cl/sala-de-prensa/2610/detalle/la-navidad-llego-a-la-plaza-civica"
  ],
- "actualizado": "2026-12-10T15:00-03:00",
+ "actualizado": "2026-12-10T20:46-03:00",
  "nota": "Pistas detectadas automáticamente en webs municipales. status: new (por revisar), added (ya está en la agenda), discarded (no es panorama), past (ya ocurrió). La revisión diaria de Claude abre cada pista nueva, confirma fecha, hora, lugar y precio, y solo entonces crea el evento."
 }
