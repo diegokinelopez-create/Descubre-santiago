@@ -11,7 +11,7 @@
    "actividades_futuras": 84,
    "actividades_municipales": 20,
    "actividades_gratuitas": 41,
-   "pistas_por_verificar": 2,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [
     {
      "url": "https://www.tnch.uchile.cl/",
@@ -661,7 +661,7 @@
    "actividades_futuras": 2,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 1,
+   "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/sanmiguel_cl/"
@@ -1266,7 +1266,7 @@
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/municuracavi/"

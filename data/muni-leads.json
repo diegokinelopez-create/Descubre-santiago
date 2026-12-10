@@ -3579,7 +3579,7 @@
    "title": "Página de agenda: Agenda Cultural CLAC",
    "link": "https://agendacultural.culturallascondes.cl/",
    "pub": null,
-   "excerpt": "Menciona 13 fechas próximas",
+   "excerpt": "Menciona 14 fechas próximas",
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-10",
@@ -3736,7 +3736,7 @@
    "title": "COROS ENCANTA E INFANTIL DE LAS CONDES",
    "link": "https://agendacultural.culturallascondes.cl/coros-encanta-e-infantil-de-las-condes/",
    "pub": "2026-11-30",
-   "excerpt": "La Fiesta de los Talleres 2026 comenzará con una presentación musical a cargo del Coro Encanta y el Coro Infantil de Las Condes. El Coro Encanta, integrado por más de 100 voces de vecinos de la comuna, interpretará canciones como Open Arms, Insane, Snowman, Blackbird y Somebody to Love. Por su parte",
+   "excerpt": "Debido a las lluvias pronosticadas para el fin de semana de la actividad, la Fiesta de los Talleres 2026 tendrá algunos ajustes en su programación. En este contexto, la presentación del Coro Encanta queda suspendida, mientras que la del Coro Infantil de Las Condes se traslada al Teatro del Centro Cu",
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-10",
@@ -3749,7 +3749,7 @@
    "title": "FIESTA DE LOS TALLERES 2026",
    "link": "https://agendacultural.culturallascondes.cl/fiesta-de-los-talleres-2026/",
    "pub": "2026-11-30",
-   "excerpt": "En diciembre se realizará una nueva edición de la Fiesta de los Talleres en el Centro Cultural Las Condes, instancia que reúne y da a conocer el trabajo desarrollado en los distintos talleres de la Corporación Cultural. La jornada inaugural, el viernes 11, comenzará a las 18:00 horas e incluirá la p",
+   "excerpt": "Entre el 11 y el 13 de diciembre, el Centro Cultural Las Condes realizará una nueva edición de la Fiesta de los Talleres, encuentro que reúne y da a conocer el trabajo desarrollado durante el año en los distintos talleres de la Corporación Cultural. La programación comenzará el viernes 11, a las 16:",
    "dates": [],
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-10",
@@ -4165,6 +4165,56 @@
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
    "status": "new"
+  },
+  "https://web.sanmiguel.cl/ferias-navidenas-en-los-territorios%f0%9f%8e%84": {
+   "comuna": "San Miguel",
+   "source_id": "web:web.sanmiguel.cl",
+   "title": "284 puestos llenan de vida los barrios de San Miguel🎄",
+   "link": "https://web.sanmiguel.cl/ferias-navidenas-en-los-territorios%f0%9f%8e%84/",
+   "pub": "2026-12-07",
+   "excerpt": "Durante diciembre, las organizaciones sociales de San Miguel dan vida a los distintos territorios con sus tradicionales Ferias Navideñas, una iniciativa que busca fortalecer el encuentro comunitario y apoyar el emprendimiento local. Este año, las ferias reúnen 284 puestos, distribuidos en 7 unidades",
+   "dates": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "new"
+  },
+  "https://www.santiagocultura.cl/finaliza-la-version-14-de-la-escuela-de-radio-primavera-2026": {
+   "comuna": "Santiago",
+   "source_id": "web:santiagocultura.cl",
+   "title": "Finaliza la versión 14 de la Escuela de Radio Primavera 2026",
+   "link": "https://www.santiagocultura.cl/finaliza-la-version-14-de-la-escuela-de-radio-primavera-2026/",
+   "pub": "2026-12-10",
+   "excerpt": "Los principios éticos para uso de la Inteligencia Artificial en radio y el formato radioteatro, además de su vigencia y actualidad, fueron los temas que más interés generaron entre los estudiantes. La 14ª Escuela de Radio 2026, que organiza el Programa Radio Escuela de la Subdirección de Cultura y P",
+   "dates": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "new"
+  },
+  "https://www.municipalidadalhue.cl/con-alegria-se-celebro-graduacion-de-8-basico-de-escuela-hacienda-alhue": {
+   "comuna": "Alhué",
+   "source_id": "web:municipalidadalhue.cl/portal/category/cultura",
+   "title": "Con alegría se celebró graduación de 8° Básico de Escuela Hacienda Alhué",
+   "link": "https://www.municipalidadalhue.cl/con-alegria-se-celebro-graduacion-de-8-basico-de-escuela-hacienda-alhue/",
+   "pub": "2026-12-10",
+   "excerpt": "El 9 de diciembre la Escuela Hacienda Alhué realizó la ceremonia de graduación de sus 25 estudiantes de 8° Básico, quienes culminan su enseñanza básica y comienzan una nueva etapa en la enseñanza media. La actividad contó con la presencia de nuestra Alcaldesa Marcela Chamorro Macías; de los Concejal",
+   "dates": [
+    "2026-12-09"
+   ],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "past"
+  },
+  "https://municipalidadcuracavi.cl/2026/12/10/mapika": {
+   "comuna": "Curacaví",
+   "source_id": "web:municipalidadcuracavi.cl",
+   "title": "MAPIKA",
+   "link": "https://municipalidadcuracavi.cl/2026/12/10/mapika/",
+   "pub": "2026-12-10",
+   "excerpt": "Descubre Curacaví y arma tu recorrido Súmate como negocio Te invitamos a sumarte gratuitamente y haz que más personas conozcan tu negocio. Haz clic aquí Descubre Curacaví, vive sus experiencias […]",
+   "dates": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "status": "new"
   }
  },
  "pendientes_por_revisar": [
@@ -4179,8 +4229,11 @@
   "https://www.munistgo.cl/navidad-segura-2026-santiago-intensifica-acciones-preventivas-durante-las-fiestas-de-fin-de-ano/",
   "https://www.providencia.cl/provi/explora/noticias/municipalidad/balance-aqui-se-construye-una-nueva-providencia",
   "https://huechuraba.cl/sala-de-prensa/2608/detalle/luces-villancicos-y-el-gran-encendido-del-arbol-en-la-plaza-civica",
-  "https://huechuraba.cl/sala-de-prensa/2607/detalle/mas-de-10-mil-personas-hicieron-historia-en-el-primer-huechuraba-fest"
+  "https://huechuraba.cl/sala-de-prensa/2607/detalle/mas-de-10-mil-personas-hicieron-historia-en-el-primer-huechuraba-fest",
+  "https://web.sanmiguel.cl/ferias-navidenas-en-los-territorios%f0%9f%8e%84/",
+  "https://www.santiagocultura.cl/finaliza-la-version-14-de-la-escuela-de-radio-primavera-2026/",
+  "https://municipalidadcuracavi.cl/2026/12/10/mapika/"
  ],
- "actualizado": "2026-12-10T10:03-03:00",
+ "actualizado": "2026-12-10T15:00-03:00",
  "nota": "Pistas detectadas automáticamente en webs municipales. status: new (por revisar), added (ya está en la agenda), discarded (no es panorama), past (ya ocurrió). La revisión diaria de Claude abre cada pista nueva, confirma fecha, hora, lugar y precio, y solo entonces crea el evento."
 }
