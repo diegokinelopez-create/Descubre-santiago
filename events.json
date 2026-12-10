@@ -10050,6 +10050,34 @@
    "pr": "$18.000"
   },
   {
+   "t": "Los Mirlos en Teatro Coliseo",
+   "c": "Santiago",
+   "d": "2026-12-31",
+   "h": "23:59",
+   "l": "Teatro Coliseo, Nataniel Cox 59, Santiago Centro",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/los-mirlos-teatro-coliseo-dic-2026?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-10",
+   "id": "c760c7b993",
+   "cl": "privada",
+   "lu": "Teatro Coliseo",
+   "di": "Nataniel Cox 59, Santiago Centro",
+   "la": -33.44585,
+   "lo": -70.65437,
+   "gp": "exacto",
+   "ext": "2026-12-10",
+   "est": "programada"
+  },
+  {
    "t": "LOVECATS (The Cure)",
    "c": "Recoleta",
    "d": "2027-01-02",
@@ -10875,6 +10903,34 @@
    "est": "programada"
   },
   {
+   "t": "TURMA DO PAGODE en Cúpula Parque O'Higgins",
+   "c": "Santiago",
+   "d": "2027-03-05",
+   "h": "20:30",
+   "l": "Cúpula Parque O'Higgins, Fábrica 1503, Santiago Centro",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/turma-do-pagode-cupula-mar-2027?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-10",
+   "id": "32404ba778",
+   "cl": "privada",
+   "lu": "Cúpula Parque O'Higgins",
+   "di": "Fábrica 1503, Santiago Centro",
+   "la": -33.46636,
+   "lo": -70.65845,
+   "gp": "exacto",
+   "ext": "2026-12-10",
+   "est": "programada"
+  },
+  {
    "t": "Salsa Fest Golden en Centro de Eventos Basel",
    "c": "Independencia",
    "d": "2027-03-06",
@@ -10897,6 +10953,34 @@
    "lu": "Centro de Eventos Basel",
    "di": "Av independencia 565, Independencia",
    "ext": "2026-12-06",
+   "est": "programada"
+  },
+  {
+   "t": "2 GENERACIONES 2 LEYENDAS en Teatro Caupolicán",
+   "c": "Santiago",
+   "d": "2027-03-06",
+   "h": "21:00",
+   "l": "Teatro Caupolicán, San Diego 850, Santiago Centro",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/2-generaciones-2-leyendas-teatro-caupolican-marzo-2027?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-10",
+   "id": "fbdecc32ad",
+   "cl": "privada",
+   "lu": "Teatro Caupolicán",
+   "di": "San Diego 850, Santiago Centro",
+   "la": -33.45622,
+   "lo": -70.64924,
+   "gp": "exacto",
+   "ext": "2026-12-10",
    "est": "programada"
   },
   {
@@ -11066,7 +11150,10 @@
    "lo": -70.51793,
    "gp": "exacto",
    "ext": "2026-12-08",
-   "est": "programada"
+   "est": "programada",
+   "u2": [
+    "https://www.puntoticket.com/evento/abono-temporada-piano-2027?utm_medium=organic&utm_source=microformat"
+   ]
   }
  ],
  "esquema": 2
