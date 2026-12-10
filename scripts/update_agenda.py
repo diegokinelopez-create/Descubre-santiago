@@ -46,7 +46,7 @@ STATUS = os.path.join(ROOT, "data", "source-status.json")
 ARCHIVE = os.path.join(ROOT, "data", "events-archive.json")
 SW = os.path.join(ROOT, "sw.js")
 
-RUN_HOURS = {7, 12, 18, 22}          # horas locales de Santiago
+RUN_HOURS = {18}                     # una vez al día, 18:00 de Santiago
 MIN_GAP_HOURS = 2.5                  # evita doble ejecución por los dos horarios UTC (verano/invierno)
 HORIZON_DAYS = 120                   # no importa eventos a más de 4 meses
 UA = "DescubreSantiagoBot/1.0 (+https://diegokinelopez-create.github.io/Descubre-santiago/)"

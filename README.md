@@ -27,7 +27,7 @@ La agenda se mantiene sola con dos procesos que se complementan:
 
 | Proceso | Cuándo | Qué hace |
 |---|---|---|
-| GitHub Actions (`.github/workflows/update-agenda.yml` + `scripts/update_agenda.py`) | 07:00, 12:00, 18:00 y 22:00 (hora de Santiago) | Revisa las webs del registro de fuentes, importa eventos publicados como datos estructurados (JSON-LD schema.org/Event, API de The Events Calendar), valida la agenda, une duplicados, archiva lo terminado o cancelado y guarda el estado de cada fuente. Gratis. |
+| GitHub Actions (`.github/workflows/update-agenda.yml` + `scripts/update_agenda.py`) | Una vez al día, 18:00 (hora de Santiago) | Revisa las webs del registro de fuentes, importa eventos publicados como datos estructurados (JSON-LD schema.org/Event, API de The Events Calendar), valida la agenda, une duplicados, archiva lo terminado o cancelado y guarda el estado de cada fuente. Gratis. |
 | Tarea diaria de Claude | 18:47 | Lee las páginas municipales y la prensa como lo haría una persona, y agrega los eventos que no vienen en formato estructurado. |
 | Revisión manual de Instagram | Cuando se pide | Con el navegador del usuario; Instagram no permite extracción automática. |
 
