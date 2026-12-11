@@ -4315,6 +4315,30 @@
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
    "status": "new"
+  },
+  "https://www.munistgo.cl/bus-turistico-museos-de-medianoche-y-nuevos-circuitos-patrimoniales-alcalde-desbordes-presenta-el-primer-pladetur-de-santiago": {
+   "comuna": "Santiago",
+   "source_id": "web:munistgo.cl",
+   "title": "Bus turístico, museos de medianoche y nuevos circuitos patrimoniales: Alcalde Desbordes presenta el primer PLADETUR de Santiago",
+   "link": "https://www.munistgo.cl/bus-turistico-museos-de-medianoche-y-nuevos-circuitos-patrimoniales-alcalde-desbordes-presenta-el-primer-pladetur-de-santiago/",
+   "pub": "2026-12-11",
+   "excerpt": "La inédita estrategia contempla cinco ejes y 40 iniciativas con proyección al 2036, orientadas a atraer más visitantes, potenciar los barrios, promover la inversión y generar empleo. Actualmente, más de 58 mil empleos formales dependen del turismo en la comuna. Santiago fue la segunda comuna más vis",
+   "dates": [],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "status": "new"
+  },
+  "https://www.sanjosedemaipo.cl/noticias/2026/12/11/ferias-navidenas-llegan-a-ocho-puntos-de-san-jose-de-maipo": {
+   "comuna": "San José de Maipo",
+   "source_id": "web:sanjosedemaipo.cl",
+   "title": "Ferias Navideñas llegan a ocho puntos de San José de Maipo",
+   "link": "https://www.sanjosedemaipo.cl/noticias/2026/12/11/ferias-navidenas-llegan-a-ocho-puntos-de-san-jose-de-maipo/",
+   "pub": null,
+   "excerpt": "",
+   "dates": [],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "status": "new"
   }
  },
  "pendientes_por_revisar": [
@@ -4340,8 +4364,10 @@
   "https://huechuraba.cl/sala-de-prensa/2610/detalle/la-navidad-llego-a-la-plaza-civica",
   "https://www.mpuentealto.cl/feria-laboral-cierra-el-ano-impulsando-mas-de-1-200-oportunidades-laborales/",
   "https://www.munistgo.cl/bus-turistico-museos-de-medianoche-y-nuevos-circuitos-patrimoniales-alcalde-desbordes-presenta-el-primer-plan-de-desarrollo-turistico-de-santiago/",
-  "https://www.colina.cl/2026/12/11/comites-de-seguridad-de-colina-concretan-nuevos-proyectos-de-vigilancia-e-iluminacion-en-sus-barrios/"
+  "https://www.colina.cl/2026/12/11/comites-de-seguridad-de-colina-concretan-nuevos-proyectos-de-vigilancia-e-iluminacion-en-sus-barrios/",
+  "https://www.munistgo.cl/bus-turistico-museos-de-medianoche-y-nuevos-circuitos-patrimoniales-alcalde-desbordes-presenta-el-primer-pladetur-de-santiago/",
+  "https://www.sanjosedemaipo.cl/noticias/2026/12/11/ferias-navidenas-llegan-a-ocho-puntos-de-san-jose-de-maipo/"
  ],
- "actualizado": "2026-12-11T14:58-03:00",
+ "actualizado": "2026-12-11T20:32-03:00",
  "nota": "Pistas detectadas automáticamente en webs municipales. status: new (por revisar), added (ya está en la agenda), discarded (no es panorama), past (ya ocurrió). La revisión diaria de Claude abre cada pista nueva, confirma fecha, hora, lugar y precio, y solo entonces crea el evento."
 }
