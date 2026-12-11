@@ -11,7 +11,7 @@
    "actividades_futuras": 81,
    "actividades_municipales": 18,
    "actividades_gratuitas": 39,
-   "pistas_por_verificar": 3,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [
     {
      "url": "https://www.tnch.uchile.cl/",
@@ -589,7 +589,7 @@
    "actividades_futuras": 10,
    "actividades_municipales": 9,
    "actividades_gratuitas": 7,
-   "pistas_por_verificar": 3,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munihuechuraba/"
@@ -928,7 +928,7 @@
    "actividades_futuras": 3,
    "actividades_municipales": 3,
    "actividades_gratuitas": 1,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/colinacultura/"
