@@ -1,11 +1,11 @@
 name: Pistas municipales
 
-# Revisa las webs de las 52 municipalidades y sus corporaciones 3 veces al día
-# (aprox. 08:30, 13:30 y 19:30 de Santiago) y guarda las publicaciones que anuncian
+# Revisa las webs de las 52 municipalidades y sus corporaciones una vez al día
+# (17:33 de Santiago en verano; 16:33 en invierno), antes de la agenda de las 18:00, y guarda las publicaciones que anuncian
 # actividades en data/muni-leads.json para la revisión diaria.
 on:
   schedule:
-    - cron: "33 11,16,22 * * *"
+    - cron: "33 20 * * *"
   workflow_dispatch:
 
 permissions:
