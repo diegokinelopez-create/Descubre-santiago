@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-11",
- "hora": "19:08",
+ "fecha": "2026-12-12",
+ "hora": "19:13",
  "resumen": {
-  "enlaces": 162,
-  "ok": 155,
+  "enlaces": 150,
+  "ok": 143,
   "caidos": 2,
   "precios": 0,
-  "omitidos": 127
+  "omitidos": 171
  },
  "alertas": [
   {
@@ -34,13 +34,6 @@
    "t": "Creando Navidad en familia: adornos navideños",
    "u": "https://vitacura.cl/actividad/creando-navidad-en-familia/",
    "problema": "enlace 404"
-  },
-  {
-   "id": "6cbe9667fd",
-   "t": "Cuentacuentos: Los tres cerditos",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
-   "problema": "la página dice cancelado/suspendido cerca del título",
-   "texto": "reprogramado"
   }
  ]
 }
