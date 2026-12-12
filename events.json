@@ -1284,6 +1284,31 @@
    "est": "programada"
   },
   {
+   "t": "Exposición «Derechos Humanos, Humanos Derechos», de Guillo",
+   "c": "Estación Central",
+   "d": "2026-12-10",
+   "h": "Horario del espacio",
+   "l": "Espacio Cultural E.C., Mall Plaza Alameda, Alameda 3470, 4.º piso",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Corporación Cultural Estación Central",
+   "u": "https://www.instagram.com/p/Dg0ziZQh7o4/",
+   "src": [
+    "ig:culturalestacioncentral"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "0ccd197576",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Espacio Cultural E.C.",
+   "di": "Mall Plaza Alameda, Alameda 3470, 4.º piso",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Taller abierto: muestra de artes visuales y manualidades",
    "c": "La Reina",
    "d": "2026-12-10",
@@ -1402,6 +1427,31 @@
    ],
    "chk": "2026-12-09",
    "v": "verified"
+  },
+  {
+   "t": "Ferias Navideñas de Quinta Normal",
+   "c": "Quinta Normal",
+   "d": "2026-12-10",
+   "d2": "2026-12-24",
+   "h": "17:00 a 24:00 (24 de diciembre 15:00 a 20:00)",
+   "l": "Distintos sectores de Quinta Normal",
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Quinta Normal",
+   "u": "https://www.instagram.com/p/DgxKCC6DfVF/",
+   "src": [
+    "ig:muniquintanormal"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "d2a33683d1",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Distintos sectores de Quinta Normal",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "PRIOR",
@@ -1572,6 +1622,31 @@
    "est": "programada"
   },
   {
+   "t": "Ferias navideñas comunitarias de El Bosque",
+   "c": "El Bosque",
+   "d": "2026-12-11",
+   "d2": "2026-12-24",
+   "h": "Desde las 17:00",
+   "l": "Distintos sectores de El Bosque",
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de El Bosque",
+   "u": "https://www.instagram.com/p/Dg0gFpPO-aG/",
+   "src": [
+    "ig:munielbosque"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "d66d8c19e9",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Distintos sectores de El Bosque",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Cierre de la Escuela de Música: guitarra, bajo, folclor y más",
    "c": "Huechuraba",
    "d": "2026-12-11",
@@ -1657,38 +1732,6 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
-  },
-  {
-   "t": "Feria Navideña 2026 de Isla de Maipo",
-   "c": "Isla de Maipo",
-   "d": "2026-12-11",
-   "d2": "2026-12-24",
-   "h": "Por confirmar",
-   "l": "Estadio Fernando Prieto Concha, Av. Jaime Guzmán 136",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Isla de Maipo",
-   "u": "https://www.islademaipo.cl/del-16-al-30-de-noviembre-comenzo-inscripcion-a-la-feria-navidena-2026/",
-   "n": "190 stands, foodtrucks y juegos inflables. Horario por confirmar.",
-   "v": "verified",
-   "src": [
-    "web:www.islademaipo.cl/del-16-al-30-de-noviembre-comenzo-inscripcion-a-la-feria-navidena-2026"
-   ],
-   "chk": "2026-12-07",
-   "or": "muni",
-   "id": "79fb5b43b2",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Estadio Fernando Prieto Concha",
-   "di": "Av. Jaime Guzmán 136",
-   "la": -33.75054,
-   "lo": -70.90562,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-11",
-   "ve": "403"
   },
   {
    "t": "Mercado Mágico de Navidad",
@@ -1952,6 +1995,55 @@
    "lo": -71.21459,
    "gp": "exacto",
    "ext": "2026-12-07",
+   "est": "programada"
+  },
+  {
+   "t": "Gala Cultural 2026 de Espacio Peñaflor",
+   "c": "Peñaflor",
+   "d": "2026-12-11",
+   "h": "19:00",
+   "l": "Espacio Peñaflor",
+   "g": true,
+   "k": "cul",
+   "tp": "Muestra de talleres",
+   "o": "Municipalidad de Peñaflor",
+   "u": "https://www.instagram.com/p/DgxeuAQCKId/",
+   "src": [
+    "ig:munipenaflor"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "c041683bf4",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Espacio Peñaflor",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Obra de teatro «Venecia» (Compañía La Patota)",
+   "c": "Peñaflor",
+   "d": "2026-12-11",
+   "h": "20:00",
+   "l": "Gimnasio Municipal, Central 110",
+   "g": true,
+   "k": "tea",
+   "tp": "Teatro",
+   "o": "Municipalidad de Peñaflor",
+   "u": "https://www.instagram.com/p/DgxwS7BAXzb/",
+   "src": [
+    "ig:munipenaflor"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "356ce0b4d4",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Gimnasio Municipal",
+   "di": "Central 110",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -2236,25 +2328,28 @@
    "ve": "ok"
   },
   {
-   "t": "Encendido del árbol de Navidad de Recoleta",
+   "t": "Ferias Navideñas 2026 de Recoleta",
    "c": "Recoleta",
    "d": "2026-12-11",
-   "h": "19:00 (encendido 21:30)",
-   "l": "Plaza San Alberto, Av. Recoleta 2774",
-   "g": false,
-   "k": "plaza",
-   "tp": "Celebración comunal",
+   "d2": "2026-12-25",
+   "h": "16:00 a 23:30",
+   "l": "Av. Valdivieso, Hubert Benítez, Av. Zapadores y Av. Adela Martínez",
+   "k": "shop",
+   "tp": "Feria navideña",
    "o": "Municipalidad de Recoleta",
-   "u": "https://www.instagram.com/municipalidadrecoleta/reel/Dgm6ZyVh0ac/",
+   "u": "https://www.instagram.com/p/Dg0X20dFnC1/",
+   "src": [
+    "ig:municipalidadrecoleta"
+   ],
    "v": "verified",
-   "n": "La publicación no indica costo. Incluye el «Pas de Deux» de El Cascanueces.",
+   "chk": "2026-12-11",
    "or": "muni",
-   "id": "6196ae3d70",
+   "id": "d200429f84",
    "gr": "desconocido",
+   "g": false,
    "cl": "municipal",
-   "lu": "Plaza San Alberto",
-   "di": "Av. Recoleta 2774",
-   "ext": "2026-12-07",
+   "lu": "Av. Valdivieso",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -2400,13 +2495,13 @@
    "t": "Caravana navideña Coca-Cola",
    "c": "San Joaquín",
    "d": "2026-12-11",
-   "h": "Noche (ruta y hora en coca-cola.com/cl)",
-   "l": "Recorrido por calles de San Joaquín",
+   "h": "19:00 a 21:00",
+   "l": "Desde Espacio Mujeres (Carmen Mena) hasta el exterior de la Embotelladora (Av. Carlos Valdovinos)",
    "g": true,
    "k": "fam",
    "o": "",
    "u": "https://meganoticias.cl/tendencias/537057-caravana-navidena-coca-cola-primera-comuna-en-recibirla-fechas-recorrido-23-11-2026.html",
-   "n": "La ruta exacta se publica unos días antes; puede cambiar.",
+   "n": "Horario adelantado por el clima. La ruta exacta se publica unos días antes; puede cambiar.",
    "tp": "Evento de temporada",
    "id": "952d84a0c3",
    "or": "pub",
@@ -2415,33 +2510,12 @@
    "ext": "2026-12-05",
    "est": "programada",
    "vu": "2026-12-11",
-   "ve": "ok"
-  },
-  {
-   "t": "Recorrido navideño municipal por las calles",
-   "c": "San Joaquín",
-   "d": "2026-12-11",
-   "h": "20:30 a 22:30",
-   "l": "Desde Carmen Mena por Las Industrias, Varas Mena y Santa Rosa hasta Av. Carlos Valdovinos",
-   "g": false,
-   "k": "fam",
-   "tp": "Evento de temporada",
-   "o": "Municipalidad de San Joaquín",
-   "u": "https://www.instagram.com/p/DgsS4usEQ85/",
+   "ve": "ok",
+   "chk": "2026-12-11",
    "v": "verified",
-   "chk": "2026-12-09",
-   "or": "muni",
-   "n": "Música y espíritu navideño recorriendo distintos sectores.",
-   "src": [
-    "ig:munisanjoaquin"
-   ],
-   "id": "ddd978cb5f",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Desde Carmen Mena por Las Industrias",
-   "di": "Varas Mena y Santa Rosa hasta Av. Carlos Valdovinos",
-   "ext": "2026-12-09",
-   "est": "programada"
+   "u2": [
+    "https://www.instagram.com/p/Dgx-MKMGDz1/"
+   ]
   },
   {
    "t": "«Navidad en comunidad, voces que nos unen»",
@@ -2728,6 +2802,56 @@
    "est": "programada"
   },
   {
+   "t": "Cartelera de cine: Slumdog Millionaire, El Grinch y La Haine",
+   "c": "Ñuñoa",
+   "d": "2026-12-11",
+   "d2": "2026-12-12",
+   "h": "Vie 11 19:00 Slumdog Millionaire · Sáb 12 16:00 El Grinch · Sáb 12 19:00 La Haine",
+   "l": "Sala de Cine, Casa de la Cultura de Ñuñoa",
+   "k": "cine",
+   "tp": "Cine",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.instagram.com/p/Dg0PfsRmoc0/",
+   "src": [
+    "ig:muninunoa"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "5602a962b0",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Sala de Cine",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Feria de Navidad Plaza Ñuñoa Sur",
+   "c": "Ñuñoa",
+   "d": "2026-12-11",
+   "d2": "2026-12-13",
+   "h": "Desde las 16:00",
+   "l": "Plaza Ñuñoa Sur",
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.instagram.com/p/Dg0PfsRmoc0/",
+   "src": [
+    "ig:muninunoa"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "7dfbfd441f",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Plaza Ñuñoa Sur",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Lanzamiento del libro «Charchazo»",
    "c": "Ñuñoa",
    "d": "2026-12-11",
@@ -2829,6 +2953,31 @@
    "est": "programada"
   },
   {
+   "t": "Final regional Sub-17: Curacaví vs. Histórica de Maipú",
+   "c": "Curacaví",
+   "d": "2026-12-12",
+   "h": "17:00",
+   "l": "Estadio Luis Cruchaga",
+   "g": false,
+   "pr": "Entrada general $3.000",
+   "k": "out",
+   "tp": "Fútbol",
+   "o": "Municipalidad de Curacaví",
+   "u": "https://www.instagram.com/p/Dg0fUuXherf/",
+   "src": [
+    "ig:municuracavi"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "10be22e027",
+   "gr": "pagado",
+   "cl": "municipal",
+   "lu": "Estadio Luis Cruchaga",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Caravana navideña de autos clásicos",
    "c": "El Monte",
    "d": "2026-12-12",
@@ -2840,9 +2989,9 @@
    "o": "Municipalidad de El Monte",
    "u": "https://www.instagram.com/p/DgqHuXzS7sU/",
    "v": "verified",
-   "chk": "2026-12-09",
+   "chk": "2026-12-11",
    "or": "muni",
-   "n": "",
+   "n": "Reagendada por el clima; nueva fecha por confirmar (junto al encendido del árbol).",
    "src": [
     "ig:muni_elmonte"
    ],
@@ -2851,6 +3000,36 @@
    "cl": "municipal",
    "lu": "Principales calles de El Monte",
    "ext": "2026-12-09",
+   "est": "cancelada",
+   "st": "cancelado",
+   "u2": [
+    "https://www.instagram.com/p/Dg0FDfJSJF9/"
+   ]
+  },
+  {
+   "t": "Concierto navideño «Papi Lindo» de Pablo Grazzy",
+   "c": "El Monte",
+   "d": "2026-12-12",
+   "h": "18:00",
+   "l": "Teatro Carrera, Av. Los Libertadores 277",
+   "g": false,
+   "pr": "Preventa $3.000; en puerta $5.000",
+   "k": "mus",
+   "tp": "Concierto",
+   "o": "Municipalidad de El Monte",
+   "u": "https://www.instagram.com/p/Dg0qYa9yPHz/",
+   "src": [
+    "ig:muni_elmonte"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "bcee647096",
+   "gr": "pagado",
+   "cl": "municipal",
+   "lu": "Teatro Carrera",
+   "di": "Av. Los Libertadores 277",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -3002,9 +3181,9 @@
    "o": "Municipalidad de Isla de Maipo",
    "u": "https://www.instagram.com/p/DgunAEuEU1d/",
    "v": "verified",
-   "chk": "2026-12-09",
+   "chk": "2026-12-11",
    "or": "muni",
-   "n": "Inscripción en islademaipo.cl.",
+   "n": "Suspendida por el frente de mal tiempo. Inscripción en islademaipo.cl.",
    "src": [
     "ig:muni.islademaipo"
    ],
@@ -3013,7 +3192,11 @@
    "cl": "municipal",
    "di": "Villa Teillery (calle Armijo) hasta Parque Villa El Maitén",
    "ext": "2026-12-09",
-   "est": "programada"
+   "est": "cancelada",
+   "st": "cancelado",
+   "u2": [
+    "https://www.instagram.com/p/Dgx0ddSzU-f/"
+   ]
   },
   {
    "t": "Corrida Navideña 2026 de La Cisterna",
@@ -3246,25 +3429,27 @@
    "o": "Lo Barnechea Servicios y Parque Yerba Loca (Outlife)",
    "u": "https://tumeta.cl/events/desafio-trail-running-festival-yerba-loca-2026",
    "v": "verified",
-   "n": "3 km (niños), 7 y 12 km. 3 km: $15.000 ($10.000 con Tarjeta Club Preferente); 7 km: $20.000 ($15.000). Cupos: 200. Bus de acercamiento desde el Gimnasio Municipal.",
+   "n": "Reprogramado por el pronóstico climático; nueva fecha por anunciar. Si compraste entrada, puedes reagendar o pedir devolución. 3 km (niños), 7 y 12 km. 3 km: $15.000 ($10.000 con Tarjeta Club Preferente); 7 km: $20.000 ($15.000). Cupos: 200. Bus de acercamiento desde el Gimnasio Municipal.",
    "or": "muni",
    "src": [
     "web:tumeta.cl",
     "web:corre.cl"
    ],
-   "chk": "2026-12-07",
+   "chk": "2026-12-11",
    "id": "f71b6ad0eb",
    "u2": [
-    "https://corre.cl/evento/12401"
+    "https://corre.cl/evento/12401",
+    "https://www.instagram.com/p/Dgx5x8alfdD/"
    ],
    "gr": "pagado",
    "cl": "municipal",
    "lu": "Centro del Visitante",
    "di": "Villa Paulina, Parque Yerba Loca (Curva 15 Camino a Farellones G-21), Lo Barnechea, Región Metropo, Curva 15 Ruta G-21, Camino a Farellones, Sector Villa Paulina, Lo Barnechea",
    "ext": "2026-12-07",
-   "est": "programada",
+   "est": "cancelada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "st": "cancelado"
   },
   {
    "t": "Festival Yerba Loca",
@@ -3289,9 +3474,15 @@
    "lo": -70.515,
    "gp": "aprox",
    "ext": "2026-12-05",
-   "est": "programada",
+   "est": "cancelada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "st": "cancelado",
+   "chk": "2026-12-11",
+   "n": "Reprogramado por el pronóstico climático; nueva fecha por anunciar. Si compraste entrada, puedes reagendar o pedir devolución.",
+   "u2": [
+    "https://www.instagram.com/p/Dgx5x8alfdD/"
+   ]
   },
   {
    "t": "Función Final Talleres de Danza en Teatro Zoco",
@@ -3404,29 +3595,28 @@
    "gp": "exacto"
   },
   {
-   "t": "Muestra de Talleres Artísticos DIDECO",
+   "t": "«Entre maderas y metales»: 9 años de la Orquesta Municipal de Macul",
    "c": "Macul",
    "d": "2026-12-12",
-   "h": "16:00 a 21:00",
-   "l": "Edificio Cardenal Raúl Silva Henríquez, Av. Quilín 3248",
-   "g": false,
+   "h": "12:00 a 13:00",
+   "l": "Sala Samuel Román, Av. Quilín 3250",
    "k": "cul",
-   "tp": "Actividad municipal",
+   "tp": "Concierto",
    "o": "Municipalidad de Macul",
-   "u": "https://www.instagram.com/p/DgqG8z6h9Ml/",
-   "v": "verified",
-   "chk": "2026-12-09",
-   "or": "muni",
-   "n": "Stands desde las 16:00 y presentaciones desde las 18:00.",
+   "u": "https://www.instagram.com/p/DgyY23esanw/",
    "src": [
     "ig:muni_macul"
    ],
-   "id": "1be07b8e2c",
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "0b7de1d8fa",
    "gr": "desconocido",
+   "g": false,
    "cl": "municipal",
-   "lu": "Edificio Cardenal Raúl Silva Henríquez",
-   "di": "Av. Quilín 3248",
-   "ext": "2026-12-09",
+   "lu": "Sala Samuel Román",
+   "di": "Av. Quilín 3250",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -3481,6 +3671,31 @@
    "lo": -71.21357,
    "gp": "exacto",
    "ext": "2026-12-07",
+   "est": "programada"
+  },
+  {
+   "t": "Jornada de graffiti y muralismo Graff Deluxe",
+   "c": "Melipilla",
+   "d": "2026-12-12",
+   "h": "09:00 a 21:00",
+   "l": "Sitio eriazo junto al Terminal de Buses Melitrán",
+   "k": "cul",
+   "tp": "Arte urbano",
+   "o": "Corporación Cultural de Melipilla",
+   "u": "https://www.instagram.com/p/DgxoDjbxLVh/",
+   "n": "Mural colectivo del taller. Al aire libre: puede cambiar por la lluvia.",
+   "src": [
+    "ig:melipillacultura"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "6fa241b103",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Sitio eriazo junto al Terminal de Buses Melitrán",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -3589,6 +3804,31 @@
    "u2": [
     "https://www.instagram.com/p/Dg0AP47Eejc/"
    ]
+  },
+  {
+   "t": "Bazar Navideño +60",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "10:00 a 14:00",
+   "l": "Espacio Mayor Diego de Almagro",
+   "k": "shop",
+   "tp": "Bazar",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.instagram.com/p/Dg0G3g-xarZ/",
+   "n": "Emprendimientos de personas mayores: adornos, pan de pascua y regalos.",
+   "src": [
+    "ig:didecoprovi"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "ad2f673776",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Espacio Mayor Diego de Almagro",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Beto Espinoza en Casa Comedia",
@@ -3821,6 +4061,31 @@
    "ve": "ok"
   },
   {
+   "t": "Provikids navideño: «Conectados de corazón»",
+   "c": "Providencia",
+   "d": "2026-12-12",
+   "h": "12:00",
+   "l": "Plaza Loreto Cousiño (Eliodoro Yáñez con Carlos Silva Vildósola)",
+   "g": true,
+   "k": "fam",
+   "tp": "Teatro infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.instagram.com/p/DgvB0ehGD7M/",
+   "n": "Al aire libre: revisa las redes por si cambia por la lluvia.",
+   "src": [
+    "ig:didecoprovi"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "4fb6b3d7cb",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Plaza Loreto Cousiño (Eliodoro Yáñez con Carlos Silva Vildósola)",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Ruta Navideña Barrio Italia",
    "c": "Providencia",
    "d": "2026-12-12",
@@ -3895,6 +4160,32 @@
    "lo": -70.59876,
    "gp": "exacto",
    "ext": "2026-12-05",
+   "est": "programada"
+  },
+  {
+   "t": "Calles Abiertas Familiares de Pudahuel",
+   "c": "Pudahuel",
+   "d": "2026-12-12",
+   "d2": "2026-12-13",
+   "h": "08:30 a 12:30",
+   "l": "Sáb: Ciudad de Los Valles · Dom: Av. General Bonilla y Teniente Cruz",
+   "g": true,
+   "k": "out",
+   "tp": "Calles abiertas",
+   "o": "Municipalidad de Pudahuel",
+   "u": "https://www.instagram.com/p/Dg0XtKluVmW/",
+   "n": "Se realiza si la lluvia lo permite.",
+   "src": [
+    "ig:deportespudahuel"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "f5e6dc9e6a",
+   "gr": "gratis",
+   "cl": "municipal",
+   "di": "Sáb: Ciudad de Los Valles · Dom: Av. General Bonilla y Teniente Cruz",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -4274,31 +4565,6 @@
    "ve": "ok"
   },
   {
-   "t": "Feria Artesanal y Sustentable de Caleu",
-   "c": "Tiltil",
-   "d": "2026-12-12",
-   "h": "11:00–21:00",
-   "l": "Capilla de Caleu, Tiltil",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria artesanal",
-   "o": "Centro Cultural de Tiltil",
-   "u": "https://www.instagram.com/centroculturaltiltil/p/DgnZjuSBPQK/",
-   "v": "verified",
-   "d2": "2026-12-13",
-   "n": "Artesanía, gastronomía, música y exposición fotográfica. La publicación no indica costo.",
-   "or": "muni",
-   "id": "2249d22cfc",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Capilla de Caleu",
-   "la": -33.00394,
-   "lo": -70.99272,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "programada"
-  },
-  {
    "t": "Creando Navidad en familia: adornos navideños",
    "c": "Vitacura",
    "d": "2026-12-12",
@@ -4645,6 +4911,35 @@
    ]
   },
   {
+   "t": "Caravana «Sueños de Navidad» y encendido del árbol",
+   "c": "Padre Hurtado",
+   "d": "2026-12-13",
+   "d2": "2026-12-14",
+   "h": "Encendido del árbol el 13 cerca de las 22:00",
+   "l": "Plaza de Armas de Padre Hurtado (árbol); caravana: 13 sector urbano, 14 sector rural",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad navideña",
+   "o": "Municipalidad de Padre Hurtado",
+   "u": "https://www.instagram.com/p/Dgvmz0BpYFP/",
+   "u2": [
+    "https://www.instagram.com/p/DgxcalWJZM2/"
+   ],
+   "n": "Reagendada por lluvia. Con la compañía Otro Arte.",
+   "src": [
+    "ig:muni_mph"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "978b95db2e",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Plaza de Armas de Padre Hurtado (árbol); caravana: 13 sector urbano",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Peñalolén",
    "d": "2026-12-13",
@@ -4671,6 +4966,32 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Caravanas Navideñas de Recoleta",
+   "c": "Recoleta",
+   "d": "2026-12-13",
+   "d2": "2026-12-15",
+   "h": "19:30",
+   "l": "Dom 13 Zona Norte Oriente · Lun 14 Zona Norte Poniente · Mar 15 Zona Sur Poniente y Oriente",
+   "g": true,
+   "k": "fam",
+   "tp": "Caravana navideña",
+   "o": "Municipalidad de Recoleta",
+   "u": "https://www.instagram.com/p/Dgx4LP2hfSP/",
+   "n": "La del sábado 12 se reprogramó al martes 15 por lluvia.",
+   "src": [
+    "ig:culturarecoleta"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "0d452eceee",
+   "gr": "gratis",
+   "cl": "municipal",
+   "di": "Dom 13 Zona Norte Oriente · Lun 14 Zona Norte Poniente · Mar 15 Zona Sur Poniente y Oriente",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Competencia Cortos Internacionales II | SHFF 2026",
@@ -4804,6 +5125,56 @@
    "ve": "ok"
   },
   {
+   "t": "Ferias Navideñas de Colina",
+   "c": "Colina",
+   "d": "2026-12-14",
+   "d2": "2026-12-24",
+   "h": "14 al 23: 18:00 a 00:00; 24: 11:00 a 20:00",
+   "l": "Lateral San Martín, entre Arturo Pérez del Campo y el ex Monserrat",
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Colina",
+   "u": "https://www.instagram.com/p/Dg0LnB7PXDJ/",
+   "n": "Suspendida del 11 al 13 por el sistema frontal; retoma el lunes 14.",
+   "src": [
+    "ig:colinacultura"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "f2e23038da",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Lateral San Martín",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Inauguración de la Feria Navideña de Curacaví",
+   "c": "Curacaví",
+   "d": "2026-12-14",
+   "l": "Curacaví (feria navideña municipal)",
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Curacaví",
+   "u": "https://www.instagram.com/p/DgvchzeBxuE/",
+   "n": "Trasladada al lunes 14 por el pronóstico de lluvia.",
+   "src": [
+    "ig:municuracavi"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "c342a7c3e1",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Curacaví (feria navideña municipal)",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Caravana Navideña del Sector Poniente",
    "c": "Huechuraba",
    "d": "2026-12-14",
@@ -4856,6 +5227,31 @@
    "cl": "municipal",
    "lu": "Retiro con Escanilla",
    "ext": "2026-12-09",
+   "est": "programada"
+  },
+  {
+   "t": "El Viejito Pascuero llega a La Islita",
+   "c": "Isla de Maipo",
+   "d": "2026-12-14",
+   "h": "18:00 a 21:00",
+   "l": "Plaza Central de La Islita",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad navideña",
+   "o": "Municipalidad de Isla de Maipo",
+   "u": "https://www.instagram.com/p/Dgz5Gk6B4BK/",
+   "n": "Los niños pueden entregar su carta.",
+   "src": [
+    "ig:muni.islademaipo"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "128146d9c1",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Plaza Central de La Islita",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -4915,6 +5311,31 @@
    "u2": [
     "https://www.instagram.com/p/Dgx4I8ZRY8n/"
    ]
+  },
+  {
+   "t": "Encendido del árbol navideño de Macul",
+   "c": "Macul",
+   "d": "2026-12-14",
+   "h": "Desde las 19:00",
+   "l": "Rotonda Quilín",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Macul",
+   "u": "https://www.instagram.com/p/Dgz_eGyh2dl/",
+   "n": "Reprogramado por lluvia (antes viernes 11).",
+   "src": [
+    "ig:muni_macul"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "657fc48a3a",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Rotonda Quilín",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Feria Navideña 2026 de María Pinto",
@@ -4997,6 +5418,32 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Encendido del árbol de Navidad de Recoleta",
+   "c": "Recoleta",
+   "d": "2026-12-14",
+   "h": "21:30",
+   "l": "Plaza San Alberto, Av. Recoleta 2774",
+   "g": false,
+   "k": "plaza",
+   "tp": "Celebración comunal",
+   "o": "Municipalidad de Recoleta",
+   "u": "https://www.instagram.com/municipalidadrecoleta/reel/Dgm6ZyVh0ac/",
+   "v": "verified",
+   "n": "Reprogramado por lluvia (antes viernes 11). La publicación no indica costo. Incluye el «Pas de Deux» de El Cascanueces.",
+   "or": "muni",
+   "id": "6196ae3d70",
+   "gr": "desconocido",
+   "cl": "municipal",
+   "lu": "Plaza San Alberto",
+   "di": "Av. Recoleta 2774",
+   "ext": "2026-12-07",
+   "est": "cambiada",
+   "chk": "2026-12-11",
+   "u2": [
+    "https://www.instagram.com/p/Dg0KQr1MdB5/"
+   ]
   },
   {
    "t": "Fiesta de Navidad en Renca",
@@ -5109,6 +5556,57 @@
    "ve": "ok"
   },
   {
+   "t": "Caravanas navideñas «Sueños de una Navidad dulce»",
+   "c": "Conchalí",
+   "d": "2026-12-15",
+   "d2": "2026-12-16",
+   "h": "Desde las 20:30",
+   "l": "Recorrido por barrios de Conchalí (paradas por publicar)",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Corporación de Conchalí",
+   "u": "https://www.instagram.com/p/Dg0s2muulyG/",
+   "n": "Tres carros alegóricos, 15 artistas y música en vivo.",
+   "src": [
+    "ig:conchalienmovimiento"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "4bfd09ded2",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Recorrido por barrios de Conchalí (paradas por publicar)",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Carro mágico de Navidad por los barrios",
+   "c": "Estación Central",
+   "d": "2026-12-15",
+   "d2": "2026-12-18",
+   "h": "21:00 a 23:00",
+   "l": "Cuatro sectores de Estación Central (un recorrido por noche)",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Estación Central",
+   "u": "https://www.instagram.com/p/DgxLlspkXhY/",
+   "src": [
+    "ig:muniecentral"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "53e6e70588",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Cuatro sectores de Estación Central (un recorrido por noche)",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "«Razones para no morir» en Huechuraba",
    "c": "Huechuraba",
    "d": "2026-12-15",
@@ -5131,6 +5629,41 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Feria Navideña 2026 de Isla de Maipo",
+   "c": "Isla de Maipo",
+   "d": "2026-12-15",
+   "d2": "2026-12-24",
+   "h": "Por confirmar",
+   "l": "Estadio Fernando Prieto Concha, Av. Jaime Guzmán 136",
+   "g": false,
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Isla de Maipo",
+   "u": "https://www.islademaipo.cl/del-16-al-30-de-noviembre-comenzo-inscripcion-a-la-feria-navidena-2026/",
+   "n": "Se posterga por el clima; abre el martes 15. 190 stands, foodtrucks y juegos inflables. Horario por confirmar.",
+   "v": "verified",
+   "src": [
+    "web:www.islademaipo.cl/del-16-al-30-de-noviembre-comenzo-inscripcion-a-la-feria-navidena-2026"
+   ],
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "79fb5b43b2",
+   "gr": "desconocido",
+   "cl": "municipal",
+   "lu": "Estadio Fernando Prieto Concha",
+   "di": "Av. Jaime Guzmán 136",
+   "la": -33.75054,
+   "lo": -70.90562,
+   "gp": "exacto",
+   "ext": "2026-12-07",
+   "est": "cambiada",
+   "vu": "2026-12-11",
+   "ve": "403",
+   "u2": [
+    "https://www.instagram.com/p/Dgx0ddSzU-f/"
+   ]
   },
   {
    "t": "Cierre de año de Teabrazo Teatro",
@@ -5417,6 +5950,31 @@
    "est": "programada"
   },
   {
+   "t": "La Plaza de Todos: tarde de juegos en familia",
+   "c": "San José de Maipo",
+   "d": "2026-12-15",
+   "h": "17:00 a 19:30",
+   "l": "Plaza de San José de Maipo, Paseo Peatonal Inmaculada",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de San José de Maipo",
+   "u": "https://www.instagram.com/p/Dgz5D14BWBV/",
+   "n": "Juegos de mesa, concursos y ferias navideñas.",
+   "src": [
+    "ig:munisanjosedemaipo"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "0cd03b9923",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Plaza de San José de Maipo",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Feria de Inclusión",
    "c": "San Ramón",
    "d": "2026-12-15",
@@ -5522,6 +6080,32 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Taller de manualidades «Dulces campanas»",
+   "c": "Cerro Navia",
+   "d": "2026-12-16",
+   "h": "17:00",
+   "l": "Ludoteca, Huelén 1549",
+   "k": "fam",
+   "tp": "Taller infantil",
+   "o": "Municipalidad de Cerro Navia",
+   "u": "https://www.instagram.com/p/Dgx0V9ORWTu/",
+   "n": "Campanas navideñas con material reciclado para niños y niñas.",
+   "src": [
+    "ig:ludoteca.cerronavia"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "c5c22e9c8f",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Ludoteca",
+   "di": "Huelén 1549",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Concierto de Navidad de la Orquesta",
@@ -5663,6 +6247,60 @@
    "gp": "exacto"
   },
   {
+   "t": "Encendido del árbol de Navidad municipal",
+   "c": "Lo Espejo",
+   "d": "2026-12-16",
+   "h": "19:30",
+   "l": "Explanada Municipal de Lo Espejo",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Lo Espejo",
+   "u": "https://www.instagram.com/p/Dg0ZeQdTr-l/",
+   "n": "Con personajes, la Orquesta Infantil y Juvenil, cheerleaders y ballet.",
+   "src": [
+    "ig:muniloespejo"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "da9024daf5",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Explanada Municipal de Lo Espejo",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Muestra de Talleres Artísticos DIDECO",
+   "c": "Macul",
+   "d": "2026-12-16",
+   "h": "16:00 a 21:00",
+   "l": "Edificio Cardenal Raúl Silva Henríquez, Av. Quilín 3248",
+   "g": false,
+   "k": "cul",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Macul",
+   "u": "https://www.instagram.com/p/DgqG8z6h9Ml/",
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "n": "Nueva fecha por lluvia: miércoles 16 de diciembre (antes sábado 12). Stands desde las 16:00 y presentaciones desde las 18:00.",
+   "src": [
+    "ig:muni_macul"
+   ],
+   "id": "1be07b8e2c",
+   "gr": "desconocido",
+   "cl": "municipal",
+   "lu": "Edificio Cardenal Raúl Silva Henríquez",
+   "di": "Av. Quilín 3248",
+   "ext": "2026-12-09",
+   "est": "cambiada",
+   "u2": [
+    "https://www.instagram.com/p/Dg0h--evare/"
+   ]
+  },
+  {
    "t": "Exposición «Tesoros de Monte Albán»",
    "c": "Providencia",
    "d": "2026-12-16",
@@ -5743,6 +6381,31 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Navidad en El Noviciado",
+   "c": "Pudahuel",
+   "d": "2026-12-16",
+   "h": "18:00 a 21:30",
+   "l": "Cancha Noviciado, Bernardo O'Higgins con Simón Bolívar",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Pudahuel",
+   "u": "https://www.instagram.com/p/Dg0PjmSRcvc/",
+   "n": "Para las familias de Pudahuel Rural, con el Viejito Pascuero.",
+   "src": [
+    "ig:mpudahuel"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "989e388e54",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Cancha Noviciado",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Recorrido patrimonial por el Ex Castellón",
@@ -5826,6 +6489,31 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Teatro: ¿Quién mató a don Ernesto?",
+   "c": "San Miguel",
+   "d": "2026-12-16",
+   "h": "20:30",
+   "l": "La Cava, Llano Subercaseaux 3519",
+   "k": "tea",
+   "tp": "Teatro",
+   "o": "Municipalidad de San Miguel",
+   "u": "https://www.instagram.com/p/DgyBNLoyoHP/",
+   "src": [
+    "ig:sanmiguel_cl"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "d7b7749a34",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "La Cava",
+   "di": "Llano Subercaseaux 3519",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Burbujas de cuentos para despedir el año.",
@@ -6302,6 +6990,107 @@
    "ve": "ok"
   },
   {
+   "t": "«Cantemos, cantemos»: villancicos latinoamericanos con la Orquesta Latinoamericana de Chile",
+   "c": "La Granja",
+   "d": "2026-12-17",
+   "h": "19:00",
+   "l": "Centro Cultural Espacio Matta",
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de La Granja",
+   "u": "https://www.instagram.com/p/Dg0i4yshg7E/",
+   "src": [
+    "ig:muni_lagranja"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "55d80199bc",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Centro Cultural Espacio Matta",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Carnavales y conciertos navideños de Lampa",
+   "c": "Lampa",
+   "d": "2026-12-17",
+   "d2": "2026-12-20",
+   "h": "19:00",
+   "l": "17 Plaza Tomás González (Batuco) · 18 Parque Inundable Larapinta · 19 Parque del Sol (Valle Grande) · 20 Villa Esperanza (Estación Colina)",
+   "g": true,
+   "k": "mus",
+   "tp": "Carnaval y concierto",
+   "o": "Corporación de Cultura de Lampa",
+   "u": "https://www.instagram.com/p/Dgz-C4dpS2R/",
+   "n": "Nuevas fechas por las alertas climáticas. Coro, Orquesta Sinfónica y ballet Cascanueces.",
+   "src": [
+    "ig:cultura_lampa"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "0afbd9990e",
+   "gr": "gratis",
+   "cl": "municipal",
+   "di": "17 Plaza Tomás González (Batuco) · 18 Parque Inundable Larapinta · 19 Parque del Sol (Valle Grande) · 20 Villa Esperanza (Estación Colina)",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Feria de Navidad 2026 de Lo Barnechea",
+   "c": "Lo Barnechea",
+   "d": "2026-12-17",
+   "d2": "2026-12-23",
+   "h": "17, 21-23: 12:00 a 23:00; 18-20: 10:00 a 23:00",
+   "l": "Explanada El Rodeo, Av. La Dehesa con Av. El Rodeo",
+   "g": true,
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Lo Barnechea",
+   "u": "https://www.instagram.com/p/Dg0uy81h8Vd/",
+   "n": "Emprendimientos, food trucks, pintacaritas y cuentacuentos. Entrada liberada.",
+   "src": [
+    "ig:mlobarnechea"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "adce9ff9a4",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Explanada El Rodeo",
+   "di": "Av. La Dehesa con Av. El Rodeo",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Documental sobre la historia de María Pinto en pantalla gigante",
+   "c": "María Pinto",
+   "d": "2026-12-17",
+   "h": "19:00",
+   "l": "Frontis de la Municipalidad de María Pinto",
+   "g": true,
+   "k": "cine",
+   "tp": "Cine al aire libre",
+   "o": "Municipalidad de María Pinto",
+   "u": "https://www.instagram.com/p/Dg0HyYetE3-/",
+   "src": [
+    "ig:muni_mariapinto"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "d7381d9879",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Frontis de la Municipalidad de María Pinto",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Presentación del Taller de Piano",
    "c": "Paine",
    "d": "2026-12-17",
@@ -6466,6 +7255,32 @@
    "est": "programada"
   },
   {
+   "t": "Ferias navideñas y persas de Quilicura",
+   "c": "Quilicura",
+   "d": "2026-12-17",
+   "d2": "2026-12-24",
+   "h": "17:00 a 23:00 (24 de diciembre desde las 09:00)",
+   "l": "San Enrique, Lo Marcoleta, Lo Cruzat, Tres Montes y Av. O'Higgins",
+   "k": "shop",
+   "tp": "Feria navideña",
+   "o": "Municipalidad de Quilicura",
+   "u": "https://www.instagram.com/p/Dg0pOX9zhmo/",
+   "src": [
+    "ig:muniquilicura"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "59d6b7fb4d",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "San Enrique",
+   "di": "Lo Marcoleta, Lo Cruzat, Tres Montes y Av. O'Higgins",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Visita al Viejito Pascuero en la Plaza de Armas",
    "c": "Quilicura",
    "d": "2026-12-17",
@@ -6550,6 +7365,31 @@
    "pr": "$15.000",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Obra navideña «Eufóricas Emociones» en los barrios",
+   "c": "San Miguel",
+   "d": "2026-12-17",
+   "d2": "2026-12-23",
+   "h": "19:30",
+   "l": "17 Plaza Atacama · 19 Villa San Miguel · 21 Estadio La Montura · 22 Plaza Cívica · 23 Plaza Bismarck",
+   "g": true,
+   "k": "tea",
+   "tp": "Teatro familiar",
+   "o": "Municipalidad de San Miguel",
+   "u": "https://www.instagram.com/p/Dgz5KpmGEiF/",
+   "src": [
+    "ig:sanmiguel_cl"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "e63794947c",
+   "gr": "gratis",
+   "cl": "municipal",
+   "di": "17 Plaza Atacama · 19 Villa San Miguel · 21 Estadio La Montura · 22 Plaza Cívica · 23 Plaza Bismarck",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Concierto del Ensamble Vocal Selah",
@@ -6771,6 +7611,32 @@
    "est": "programada"
   },
   {
+   "t": "«La Navidad te abraza»: villancicos con la Orquesta Municipal Latinoamericana",
+   "c": "Estación Central",
+   "d": "2026-12-18",
+   "h": "16:30",
+   "l": "Mall Plaza Estación, 4.º piso, explanada del patio de comidas, Alameda 3470",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural Estación Central",
+   "u": "https://www.instagram.com/p/Dgu1E3pODbz/",
+   "n": "Gratis y sin inscripción.",
+   "src": [
+    "ig:culturalestacioncentral"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "3403501a97",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Mall Plaza Estación",
+   "di": "4.º piso, explanada del patio de comidas, Alameda 3470",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Muestra anual de la Academia de Artes Visuales",
    "c": "Huechuraba",
    "d": "2026-12-18",
@@ -6898,6 +7764,32 @@
    "lo": -70.59565,
    "gp": "exacto",
    "ext": "2026-12-07",
+   "est": "programada"
+  },
+  {
+   "t": "Concierto de música de cámara de la Universidad de Chile",
+   "c": "Lo Espejo",
+   "d": "2026-12-18",
+   "h": "12:00",
+   "l": "Biblioteca Municipal - Casa de la Cultura, Av. Central Cardenal Raúl Silva Henríquez 7140",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Lo Espejo",
+   "u": "https://www.instagram.com/p/DgvcIekyEix/",
+   "n": "Estudiantes de la Orquesta de Cámara de la U. de Chile. Entrada liberada.",
+   "src": [
+    "ig:culturaloespejo"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "48dabc92a9",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Biblioteca Municipal - Casa de la Cultura",
+   "di": "Av. Central Cardenal Raúl Silva Henríquez 7140",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -7523,6 +8415,56 @@
    "ve": "ok"
   },
   {
+   "t": "Caravana Navideña Truckfest",
+   "c": "Cerrillos",
+   "d": "2026-12-19",
+   "h": "21:00",
+   "l": "Llegada: Av. Pedro Aguirre Cerda 5978, Cerrillos (sale desde Plaza de Isla de Maipo)",
+   "k": "fam",
+   "tp": "Caravana navideña",
+   "o": "Municipalidad de Cerrillos",
+   "u": "https://www.instagram.com/p/DgyVmpROon0/",
+   "n": "Autos y camiones personalizados; música en vivo con Santiago All Star y Javi Rous.",
+   "src": [
+    "ig:muni_cerrillos"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "17b373c07c",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Llegada: Av. Pedro Aguirre Cerda 5978",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Concierto navideño «Luz y Armonía»",
+   "c": "El Monte",
+   "d": "2026-12-19",
+   "h": "20:00",
+   "l": "Plaza Independencia, El Monte",
+   "k": "mus",
+   "tp": "Concierto",
+   "o": "Municipalidad de El Monte",
+   "u": "https://www.instagram.com/p/Dg0McoNBDmX/",
+   "n": "Gala de voces, piano y violín.",
+   "src": [
+    "ig:muni_elmonte"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "96b6b5ebad",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Plaza Independencia",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Crave en Parque de los gasómetros",
    "c": "Estación Central",
    "d": "2026-12-19",
@@ -7545,6 +8487,31 @@
    "lu": "Parque de los gasómetros",
    "di": "Antofagasta 3424, Estación Central",
    "ext": "2026-12-06",
+   "est": "programada"
+  },
+  {
+   "t": "Ruta gastronómica y patrimonial «Chuchunco»",
+   "c": "Estación Central",
+   "d": "2026-12-19",
+   "h": "Horario por confirmar",
+   "l": "Bares y lugares patrimoniales de Estación Central",
+   "g": true,
+   "k": "cul",
+   "tp": "Ruta patrimonial",
+   "o": "Corporación Cultural Estación Central",
+   "u": "https://www.instagram.com/p/Dg0ICC6lSOM/",
+   "n": "Gratis, cupos limitados. Inscripción en el perfil de @culturalestacioncentral.",
+   "src": [
+    "ig:muniecentral"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "66c6653d23",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Bares y lugares patrimoniales de Estación Central",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -7716,6 +8683,32 @@
    "est": "programada"
   },
   {
+   "t": "Navidad en Mampato para vecinos de Lo Barnechea",
+   "c": "Lo Barnechea",
+   "d": "2026-12-19",
+   "d2": "2026-12-20",
+   "h": "19: 9:30–13:30 y 16:00–20:00; 20: 16:00–20:00",
+   "l": "Parque Mampato",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Lo Barnechea",
+   "u": "https://www.instagram.com/p/Dg0x7FomBeT/",
+   "n": "Solo vecinos Club Preferente. Entradas gratuitas el lunes 14 y martes 15 a las 12:00 en lobarnechea.cl o la app.",
+   "src": [
+    "ig:mlobarnechea"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "2eb5a5de32",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Parque Mampato",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Feria de Vinilos de Maipú",
    "c": "Maipú",
    "d": "2026-12-19",
@@ -7818,6 +8811,31 @@
    "lo": -70.74114,
    "gp": "exacto",
    "ext": "2026-12-06",
+   "est": "programada"
+  },
+  {
+   "t": "Fiesta Navideña de Pedro Aguirre Cerda",
+   "c": "Pedro Aguirre Cerda",
+   "d": "2026-12-19",
+   "h": "Desde las 17:30",
+   "l": "Estadio La Marina",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Pedro Aguirre Cerda",
+   "u": "https://www.instagram.com/p/Dg0NmFCx1Mx/",
+   "n": "Musical, coro gospel y sorpresas. Gratis y familiar.",
+   "src": [
+    "ig:pacmunicipio"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "ab1f01dca2",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Estadio La Marina",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -8063,6 +9081,31 @@
    "est": "programada"
   },
   {
+   "t": "Festival de Hábitos Saludables 2026",
+   "c": "Quinta Normal",
+   "d": "2026-12-19",
+   "h": "16:00 a 21:00",
+   "l": "Recinto Deportivo Plaza México",
+   "g": true,
+   "k": "out",
+   "tp": "Deporte y salud",
+   "o": "Municipalidad de Quinta Normal",
+   "u": "https://www.instagram.com/p/Dg0LwOohtSV/",
+   "n": "Deporte, baile, orientación nutricional, masajes y taller de huertos.",
+   "src": [
+    "ig:quintanormaldeportes"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "425cd848ee",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Recinto Deportivo Plaza México",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Chocolate Night",
    "c": "Recoleta",
    "d": "2026-12-19",
@@ -8274,6 +9317,35 @@
    "est": "programada"
   },
   {
+   "t": "Feria Artesanal y Sustentable de Caleu",
+   "c": "Tiltil",
+   "d": "2026-12-19",
+   "h": "11:00–21:00",
+   "l": "Capilla de Caleu, Tiltil",
+   "g": false,
+   "k": "shop",
+   "tp": "Feria artesanal",
+   "o": "Centro Cultural de Tiltil",
+   "u": "https://www.instagram.com/centroculturaltiltil/p/DgnZjuSBPQK/",
+   "v": "verified",
+   "d2": "2026-12-20",
+   "n": "Postergada por el clima; mismos horarios. Artesanía, gastronomía, música y exposición fotográfica. La publicación no indica costo.",
+   "or": "muni",
+   "id": "2249d22cfc",
+   "gr": "desconocido",
+   "cl": "municipal",
+   "lu": "Capilla de Caleu",
+   "la": -33.00394,
+   "lo": -70.99272,
+   "gp": "exacto",
+   "ext": "2026-12-07",
+   "est": "cambiada",
+   "chk": "2026-12-11",
+   "u2": [
+    "https://www.instagram.com/p/DgxgnrrRqIb/"
+   ]
+  },
+  {
    "t": "Bci SportFest Vitacura 2026",
    "c": "Vitacura",
    "d": "2026-12-19",
@@ -8479,6 +9551,31 @@
    "g": false,
    "cl": "municipal",
    "lu": "Teatro Municipal de La Pintana",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Coro Ciudadano Ochagavía en concierto",
+   "c": "Pedro Aguirre Cerda",
+   "d": "2026-12-20",
+   "h": "19:00",
+   "l": "Frontis Plaza Ciudadanía",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Pedro Aguirre Cerda",
+   "u": "https://www.instagram.com/p/Dg0QgxXtkAw/",
+   "n": "Reprogramado por lluvia (antes domingo 13).",
+   "src": [
+    "ig:pacmunicipio"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "aba8330c68",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Frontis Plaza Ciudadanía",
    "ext": "2026-12-11",
    "est": "programada"
   },
@@ -9960,6 +11057,31 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$20.000"
+  },
+  {
+   "t": "Danza «Los Ruegos» y música por los Derechos Humanos",
+   "c": "San Joaquín",
+   "d": "2027-01-08",
+   "h": "Horario por confirmar",
+   "l": "Sitio de Memoria 3 y 4 Álamos, Canadá 5359",
+   "g": true,
+   "k": "cul",
+   "tp": "Danza",
+   "o": "Municipalidad de San Joaquín",
+   "u": "https://www.instagram.com/p/DgxxnAZsu2s/",
+   "n": "Reprogramada al viernes 8 de enero; los detalles se confirmarán. Compañía Movimiento, Carlos Legüero y La Chinganera.",
+   "src": [
+    "ig:munisanjoaquin"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "d0ac2e9eb9",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Sitio de Memoria 3 y 4 Álamos",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Facebrooklyn en Teatro Caupolicán",
