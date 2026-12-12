@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-11T22:30:00-03:00",
  "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
@@ -1150,7 +1150,7 @@
    "t": "Caravanas «Sueños de Navidad» por los barrios",
    "c": "Maipú",
    "d": "2026-12-09",
-   "d2": "2026-12-13",
+   "d2": "2026-12-15",
    "h": "Desde las 20:00",
    "l": "Distintos barrios de Maipú (sigue hasta el 22 de diciembre)",
    "g": true,
@@ -1166,7 +1166,39 @@
    "ext": "2026-12-05",
    "est": "programada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "n": "Por la lluvia, la parada de Clotario Blest pasa del sábado 12 al lunes 14 a las 20:00. Nuevas paradas: 12 de diciembre Clotario Blest, 13 Ciudad Satélite y 15 El Abrazo.",
+   "u2": [
+    "https://www.instagram.com/p/Dgx9pIFkUQz/",
+    "https://www.instagram.com/p/Dg0qF9zyTtB/"
+   ]
+  },
+  {
+   "t": "La Navidad Brilla en Santiago: árboles de 13 países",
+   "c": "Santiago",
+   "d": "2026-12-09",
+   "d2": "2027-01-06",
+   "h": "09:00 a 17:00",
+   "l": "Hall Central del Palacio Consistorial, Plaza de Armas s/n",
+   "g": true,
+   "k": "fam",
+   "tp": "Exposición",
+   "o": "Municipalidad de Santiago y Cordesan",
+   "u": "https://www.instagram.com/p/Dgvlgb_mpXj/",
+   "src": [
+    "ig:munistgo"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "341f40b717",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Hall Central del Palacio Consistorial",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "«Compañeros incógnitos: huellas de animales en el Archivo del Escritor»",
@@ -1291,7 +1323,7 @@
    "tp": "Concierto",
    "o": "Corporación Cultural de Lo Barnechea",
    "u": "https://www.instagram.com/p/DgiAj20kd_P/",
-   "n": "Presentaciones el 10, 11, 14, 15 y 16; concierto de Navidad OJLB el sábado 12 a las 19:00. Entrada liberada.",
+   "n": "El concierto del sábado 12 se hará en el Gimnasio Municipal por la lluvia, misma hora. Presentaciones el 10, 11, 14, 15 y 16; concierto de Navidad OJLB el sábado 12 a las 19:00. Entrada liberada.",
    "id": "225ea65786",
    "or": "muni",
    "gr": "gratis",
@@ -1301,31 +1333,12 @@
    "lo": -70.54123,
    "gp": "exacto",
    "ext": "2026-12-05",
-   "est": "programada"
-  },
-  {
-   "t": "Obra «Gaudí»",
-   "c": "Lo Barnechea",
-   "d": "2026-12-10",
-   "d2": "2026-12-13",
-   "h": "20:00",
-   "l": "Parroquia María Madre de Misericordia",
-   "g": true,
-   "k": "cul",
-   "tp": "Teatro",
-   "o": "Corporación Cultural de Lo Barnechea",
-   "u": "https://www.instagram.com/p/DgiAj20kd_P/",
-   "n": "Entrada gratuita con inscripción en cclb.cl.",
-   "id": "2add327818",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Parroquia María Madre de Misericordia",
-   "la": -33.354,
-   "lo": -70.52,
-   "gp": "aprox",
-   "ext": "2026-12-05",
-   "est": "programada"
+   "est": "programada",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/DgyCMfcke8y/"
+   ]
   },
   {
    "t": "Exposición «Mujeres que pintan a mujeres»",
@@ -1678,30 +1691,6 @@
    "ve": "403"
   },
   {
-   "t": "Cine de Navidad al aire libre",
-   "c": "La Florida",
-   "d": "2026-12-11",
-   "d2": "2026-12-20",
-   "h": "18:30 y 20:30",
-   "l": "Parque Balneario Municipal",
-   "g": true,
-   "k": "fam",
-   "tp": "Cine al aire libre",
-   "o": "Municipalidad de La Florida",
-   "u": "https://www.instagram.com/p/DgU4OQum2d4/",
-   "n": "Dos películas navideñas por noche (Klaus, El Grinch, Elf, Mi pobre angelito y más). Entrada gratuita.",
-   "id": "ca8003c76c",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Parque Balneario Municipal",
-   "la": -33.533,
-   "lo": -70.571,
-   "gp": "aprox",
-   "ext": "2026-12-05",
-   "est": "programada"
-  },
-  {
    "t": "Mercado Mágico de Navidad",
    "c": "La Florida",
    "d": "2026-12-11",
@@ -1752,35 +1741,6 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada"
-  },
-  {
-   "t": "Alma de Barro: festival de cerámica",
-   "c": "La Reina",
-   "d": "2026-12-11",
-   "h": "Desde las 10:00",
-   "l": "Casona Nemesio Antúnez, Carlos Ossandón 11",
-   "g": true,
-   "k": "cul",
-   "o": "Corporación Cultural de La Reina",
-   "u": "https://www.culturalareina.cl/",
-   "d2": "2026-12-13",
-   "tp": "Feria de diseño",
-   "id": "2c0108a41a",
-   "or": "muni",
-   "src": [
-    "web:culturalareina.cl"
-   ],
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Casona Nemesio Antúnez",
-   "di": "Carlos Ossandón 11",
-   "la": -33.45055,
-   "lo": -70.54348,
-   "gp": "exacto",
-   "ext": "2026-12-05",
-   "est": "programada",
-   "vu": "2026-12-11",
-   "ve": "ok"
   },
   {
    "t": "Coro Encanta y coro infantil de Las Condes",
@@ -1948,12 +1908,12 @@
    "tp": "Concierto",
    "o": "Municipalidad de Maipú",
    "u": "https://www.instagram.com/maipu_cultura/p/DgpYPuIkWUU/",
-   "n": "La cartelera no indica precio.",
+   "n": "Suspendido por fuerza mayor según la Corporación Cultural de Maipú (aviso del 10 de diciembre). La cartelera no indica precio.",
    "v": "partial",
    "src": [
     "ig:maipu_cultura"
    ],
-   "chk": "2026-12-07",
+   "chk": "2026-12-11",
    "or": "muni",
    "id": "cb165f4fde",
    "gr": "desconocido",
@@ -1964,7 +1924,11 @@
    "lo": -70.78523,
    "gp": "exacto",
    "ext": "2026-12-07",
-   "est": "programada"
+   "est": "cancelada",
+   "st": "cancelado",
+   "u2": [
+    "https://www.instagram.com/p/DgxmfHDxRbU/"
+   ]
   },
   {
    "t": "Meli Christmas: presentación de talleres",
@@ -1989,34 +1953,6 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada"
-  },
-  {
-   "t": "Encendido de árboles navideños",
-   "c": "Peñalolén",
-   "d": "2026-12-11",
-   "h": "Desde las 19:00",
-   "l": "Edificio Consistorial, Av. Grecia 8735",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Peñalolén",
-   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
-   "tp": "Evento de temporada",
-   "id": "fc289f0e18",
-   "or": "muni",
-   "src": [
-    "web:elimpulso.penalolen.cl/noticias"
-   ],
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Edificio Consistorial",
-   "di": "Av. Grecia 8735",
-   "la": -33.458,
-   "lo": -70.544,
-   "gp": "exacto",
-   "ext": "2026-12-05",
-   "est": "programada",
-   "vu": "2026-12-11",
-   "ve": "ok"
   },
   {
    "t": "Bazar Jacinta",
@@ -2130,6 +2066,33 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Exposición «Un viento con mil ojos», de Javiera Marambio del Pino",
+   "c": "Providencia",
+   "d": "2026-12-11",
+   "d2": "2027-03-14",
+   "h": "Martes a domingo, 10:00 a 18:00",
+   "l": "Sala Nueva Providencia, Av. Nueva Providencia 1995",
+   "g": true,
+   "k": "cul",
+   "tp": "Exposición",
+   "o": "Fundación Cultural de Providencia",
+   "u": "https://www.instagram.com/p/DgyR33cGLuT/",
+   "n": "Más de 50 óleos, acuarelas y bordados. Entrada liberada.",
+   "src": [
+    "ig:culturaprovidencia"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "c106e2e772",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Sala Nueva Providencia",
+   "di": "Av. Nueva Providencia 1995",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Felipe Izquierdo en Casa Comedia",
@@ -2913,32 +2876,6 @@
    "est": "programada"
   },
   {
-   "t": "Caravana Navideña Los Libertadores",
-   "c": "Huechuraba",
-   "d": "2026-12-12",
-   "h": "Desde las 19:00",
-   "l": "Sale del Parque 3 Pulgas y termina en Condominio Cumbres de Girasoles",
-   "g": false,
-   "k": "fam",
-   "tp": "Evento de temporada",
-   "o": "Municipalidad de Huechuraba",
-   "u": "https://huechuraba.cl/sala-de-prensa/2598/detalle/caravanas-ferias-y-mucho-mas-para-disfrutar-en-familia",
-   "v": "verified",
-   "n": "Recorrido de unos 7 km con paradas en Plaza Punta Nogales, Villa Esperanza, Plaza Valle Verde y Plaza Las Tumbas. La municipalidad no indica costo.",
-   "or": "muni",
-   "id": "84b34048bb",
-   "src": [
-    "web:huechuraba.cl"
-   ],
-   "gr": "desconocido",
-   "cl": "municipal",
-   "di": "Sale del Parque 3 Pulgas y termina en Condominio Cumbres de Girasoles",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-11",
-   "ve": "ok"
-  },
-  {
    "t": "Stand-up de Álvaro Salas en Huechuraba",
    "c": "Huechuraba",
    "d": "2026-12-12",
@@ -2968,6 +2905,32 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Último cuentacuentos del año y lanzamiento de «Nuevas miradas, nuevas lecturas»",
+   "c": "Huechuraba",
+   "d": "2026-12-12",
+   "h": "11:00",
+   "l": "Café Literario, Av. Pedro Fontova 7668",
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Huechuraba",
+   "u": "https://www.instagram.com/p/Dgz17pyB-Ik/",
+   "n": "Con inscripción en el enlace de la biografía de @munihuechuraba.",
+   "src": [
+    "ig:munihuechuraba"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "5c9e2220f2",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Café Literario",
+   "di": "Av. Pedro Fontova 7668",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Aliwen Cuentacuentos en la Biblioteca",
@@ -3155,6 +3118,32 @@
    "ve": "ok"
   },
   {
+   "t": "Cuentos y taller de origami navideño",
+   "c": "Las Condes",
+   "d": "2026-12-12",
+   "h": "11:30 a 13:15",
+   "l": "Biblioteca de Las Condes, Nuestra Señora del Rosario 30",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Corporación Cultural de Las Condes",
+   "u": "https://www.instagram.com/p/DgxtzeizsSN/",
+   "n": "Desde 5 años con sus familias. Entrada liberada con inscripción en culturallascondes.cl.",
+   "src": [
+    "ig:culturallascondes"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "9e9c601db0",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Biblioteca de Las Condes",
+   "di": "Nuestra Señora del Rosario 30",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Exposición «Promoción 2026»: talleres de arte de la Corporación Cultural",
    "c": "Las Condes",
    "d": "2026-12-12",
@@ -3214,8 +3203,8 @@
    "t": "Navidad en concierto",
    "c": "Las Condes",
    "d": "2026-12-12",
-   "h": "Horario por confirmar",
-   "l": "Los Dominicos",
+   "h": "Sábado 17:00; domingo 12:00",
+   "l": "Teatro Centro Artesanal Los Dominicos, Apoquindo 9085",
    "g": false,
    "k": "cul",
    "o": "Municipalidad de Las Condes",
@@ -3237,7 +3226,13 @@
    "ext": "2026-12-05",
    "est": "programada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "pr": "General $5.000",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/Dgvc-yMqfG1/"
+   ]
   },
   {
    "t": "Desafío Trail Running Festival Yerba Loca 2026",
@@ -3464,31 +3459,6 @@
    "est": "programada"
   },
   {
-   "t": "Parque de Juegos de Navidad",
-   "c": "Maipú",
-   "d": "2026-12-12",
-   "d2": "2026-12-13",
-   "h": "Todo el día (abierto hasta el 23 de diciembre)",
-   "l": "Plaza de Maipú",
-   "g": true,
-   "k": "fam",
-   "o": "Municipalidad de Maipú",
-   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
-   "tp": "Evento de temporada",
-   "id": "ec12f42da2",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Plaza de Maipú",
-   "la": -33.5102,
-   "lo": -70.757,
-   "gp": "exacto",
-   "ext": "2026-12-05",
-   "est": "programada",
-   "vu": "2026-12-11",
-   "ve": "ok"
-  },
-  {
    "t": "Ballet «Cascanueces»",
    "c": "Melipilla",
    "d": "2026-12-12",
@@ -3610,9 +3580,15 @@
    "lo": -70.56279,
    "gp": "exacto",
    "ext": "2026-12-05",
-   "est": "programada",
+   "est": "cancelada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "st": "cancelado",
+   "chk": "2026-12-11",
+   "n": "Cancelada por el pronóstico de lluvia según la Municipalidad de Peñalolén.",
+   "u2": [
+    "https://www.instagram.com/p/Dg0AP47Eejc/"
+   ]
   },
   {
    "t": "Beto Espinoza en Casa Comedia",
@@ -3843,29 +3819,6 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
-  },
-  {
-   "t": "Provikids navideño",
-   "c": "Providencia",
-   "d": "2026-12-12",
-   "h": "12:00",
-   "l": "Plaza Loreto Cousiño",
-   "g": false,
-   "k": "fam",
-   "tp": "Actividad infantil",
-   "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
-   "n": "Se repite el sábado 19 de diciembre a las 12:00 en el Parque Inés de Suárez.",
-   "id": "36ddfbe8af",
-   "or": "muni",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Plaza Loreto Cousiño",
-   "la": -33.42718,
-   "lo": -70.59482,
-   "gp": "exacto",
-   "ext": "2026-12-05",
-   "est": "programada"
   },
   {
    "t": "Ruta Navideña Barrio Italia",
@@ -4135,6 +4088,31 @@
    "est": "programada"
   },
   {
+   "t": "Ropero Circular: intercambio de ropa",
+   "c": "San Bernardo",
+   "d": "2026-12-12",
+   "h": "12:00 a 17:00",
+   "l": "Oficina de la Mujer, Av. Colón Sur 807",
+   "k": "shop",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de San Bernardo",
+   "u": "https://www.instagram.com/p/Dg0ea5XxiUr/",
+   "src": [
+    "ig:sanbernardocl"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "07443c43c6",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Oficina de la Mujer",
+   "di": "Av. Colón Sur 807",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Super Feria Retro",
    "c": "San Bernardo",
    "d": "2026-12-12",
@@ -4382,19 +4360,19 @@
    "t": "Coro Comunitario Chirihue",
    "c": "Ñuñoa",
    "d": "2026-12-12",
-   "h": "19:00",
-   "l": "Casa de la Cultura de Ñuñoa, Av. Irarrázaval 4055",
+   "h": "14:00",
+   "l": "Sala de Cine de la Casa de la Cultura de Ñuñoa, Av. Irarrázaval 4055",
    "g": true,
    "k": "cul",
    "tp": "Concierto",
    "o": "Corporación Cultural de Ñuñoa",
    "u": "https://www.instagram.com/culturanunoa/p/Dgp48NkDUL3/",
-   "n": "Temporada de Conciertos. Entrada liberada.",
+   "n": "Se mantiene el sábado 12, ahora a las 14:00 y bajo techo. Temporada de Conciertos. Entrada liberada.",
    "v": "verified",
    "src": [
     "ig:culturanunoa"
    ],
-   "chk": "2026-12-07",
+   "chk": "2026-12-11",
    "or": "muni",
    "id": "aed8a1af78",
    "gr": "gratis",
@@ -4405,31 +4383,10 @@
    "lo": -70.58768,
    "gp": "exacto",
    "ext": "2026-12-07",
-   "est": "programada"
-  },
-  {
-   "t": "Coro navideño Ciudadano CEINA",
-   "c": "Ñuñoa",
-   "d": "2026-12-12",
-   "h": "20:00",
-   "l": "Anfiteatro Griego (Parque Juan XXIII)",
-   "g": true,
-   "k": "cul",
-   "tp": "Concierto",
-   "o": "Municipalidad de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
-   "id": "2720abf231",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Anfiteatro Griego (Parque Juan XXIII)",
-   "la": -33.443,
-   "lo": -70.603,
-   "gp": "exacto",
-   "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-11",
-   "ve": "ok"
+   "u2": [
+    "https://www.instagram.com/p/Dg0aY5ZF_sB/"
+   ]
   },
   {
    "t": "Cuentacuentos: Los tres cerditos",
@@ -4451,9 +4408,15 @@
    "lo": -70.603,
    "gp": "exacto",
    "ext": "2026-12-05",
-   "est": "programada",
+   "est": "cancelada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "st": "cancelado",
+   "chk": "2026-12-11",
+   "n": "Reprogramado por mal tiempo; la nueva fecha se anunciará en ccn.cl.",
+   "u2": [
+    "https://www.instagram.com/p/DgxOTw-jfPj/"
+   ]
   },
   {
    "t": "Gala Formativa de Talleres deportivos",
@@ -4504,6 +4467,32 @@
    "ve": "ok"
   },
   {
+   "t": "Planta tu bosque: plantación comunitaria en el bosque Miyawaki",
+   "c": "Independencia",
+   "d": "2026-12-13",
+   "h": "09:30 a 12:00",
+   "l": "Parque de la Sustentabilidad, Gamero 2748 (acceso por Plaza Lacrampette)",
+   "g": true,
+   "k": "out",
+   "tp": "Actividad municipal",
+   "o": "Municipalidad de Independencia",
+   "u": "https://www.instagram.com/p/Dg0F9hGRwuc/",
+   "n": "Recorrido guiado y plantación de especies nativas. 60 cupos para vecinos de Independencia; trae gorro y botella de agua.",
+   "src": [
+    "ig:muni_independencia"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "3b3f95f0c8",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Parque de la Sustentabilidad",
+   "di": "Gamero 2748 (acceso por Plaza Lacrampette)",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Corrida Familiar KM 0",
    "c": "La Florida",
    "d": "2026-12-13",
@@ -4515,11 +4504,12 @@
    "o": "Deportes La Florida",
    "u": "https://www.instagram.com/deporteslaflorida/p/DfPmBCrNSzm/",
    "v": "verified",
-   "n": "Distancias 3K y 5K. Hora e inscripción: revisa @deporteslaflorida. La publicación dice «sábado 13», pero el 13 de diciembre es domingo: confirma la fecha antes de ir.",
+   "n": "Confirmada para el domingo 13 de diciembre. Distancias 3K y 5K. Partida y meta en el Estadio Bicentenario Municipal. Inscripción en el link de la bio de @munilaflorida_.",
    "or": "muni",
    "id": "b2a5a69227",
    "u2": [
-    "https://corre.cl/evento/12350"
+    "https://corre.cl/evento/12350",
+    "https://www.instagram.com/p/DgyA8ibyBTa/"
    ],
    "gr": "desconocido",
    "cl": "municipal",
@@ -4529,7 +4519,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "chk": "2026-12-09"
+   "chk": "2026-12-11"
   },
   {
    "t": "Colo-Colo vs. Coquimbo Unido en Polideportivo La Granja",
@@ -4624,6 +4614,37 @@
    "ve": "ok"
   },
   {
+   "t": "Parque de Juegos de Navidad",
+   "c": "Maipú",
+   "d": "2026-12-13",
+   "d2": "2026-12-23",
+   "h": "17:30 a 22:30",
+   "l": "Plaza de Maipú",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Maipú",
+   "u": "https://www.radioagricultura.cl/entretencion/navidad-2026-en-maipu-revisa-el-calendario-de-actividades-gratuitas-para-toda-la-familia_20261125/",
+   "tp": "Evento de temporada",
+   "id": "ec12f42da2",
+   "or": "muni",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Plaza de Maipú",
+   "la": -33.5102,
+   "lo": -70.757,
+   "gp": "exacto",
+   "ext": "2026-12-05",
+   "est": "cambiada",
+   "vu": "2026-12-11",
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "n": "Apertura reprogramada por lluvia al domingo 13.",
+   "u2": [
+    "https://www.instagram.com/p/Dg0blgtA8_i/"
+   ]
+  },
+  {
    "t": "Caravana navideña Coca-Cola",
    "c": "Peñalolén",
    "d": "2026-12-13",
@@ -4704,29 +4725,29 @@
    "ve": "ok"
   },
   {
-   "t": "Cascanueces Late en Ñuñoa: ballet al aire libre",
-   "c": "Ñuñoa",
+   "t": "Social Run Series Vol. 3 rumbo a la Maratón de Santiago 2027",
+   "c": "Santiago",
    "d": "2026-12-13",
-   "h": "21:00",
-   "l": "Cancha Salvador Cruz Gana (Los Jazmines con San Juan)",
-   "g": true,
-   "k": "cul",
-   "tp": "Teatro",
-   "o": "Corporación Cultural de Ñuñoa",
-   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
-   "n": "Compañía Neolírica y Academia de Danza Ítalo Jorquera.",
-   "id": "b8b028dddb",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Cancha Salvador Cruz Gana (Los Jazmines con San Juan)",
-   "la": -33.46506,
-   "lo": -70.61431,
-   "gp": "exacto",
-   "ext": "2026-12-05",
-   "est": "programada",
-   "vu": "2026-12-11",
-   "ve": "ok"
+   "h": "09:00",
+   "l": "Parque O'Higgins, acceso por Av. Viel",
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "Maratón de Santiago y Municipalidad de Santiago",
+   "u": "https://www.instagram.com/p/DguuFtWilAT/",
+   "n": "Inscripción en el enlace de la historia de @munistgo.",
+   "src": [
+    "ig:munistgo"
+   ],
+   "or": "pub",
+   "v": "verified",
+   "chk": "2026-12-11",
+   "id": "de000e4cbe",
+   "gr": "desconocido",
+   "g": false,
+   "lu": "Parque O'Higgins",
+   "di": "acceso por Av. Viel",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Cuentacuentos navideño con Nico Toro",
@@ -4783,6 +4804,36 @@
    "ve": "ok"
   },
   {
+   "t": "Caravana Navideña del Sector Poniente",
+   "c": "Huechuraba",
+   "d": "2026-12-14",
+   "h": "Horario por confirmar",
+   "l": "Villa Esperanza, Valle Verde, Agua Marina, Las Bandurrias, Los Libertadores, René Escauriaza, Los Nogales y Villa Campanario hasta la Casa de Navidad (Av. Pedro Fontova)",
+   "g": false,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Huechuraba",
+   "u": "https://huechuraba.cl/sala-de-prensa/2598/detalle/caravanas-ferias-y-mucho-mas-para-disfrutar-en-familia",
+   "v": "verified",
+   "n": "Termina con el encendido del árbol en la Casa de Navidad e inicio de las ferias navideñas. Recorrido de unos 7 km con paradas en Plaza Punta Nogales, Villa Esperanza, Plaza Valle Verde y Plaza Las Tumbas. La municipalidad no indica costo.",
+   "or": "muni",
+   "id": "84b34048bb",
+   "src": [
+    "web:huechuraba.cl"
+   ],
+   "gr": "desconocido",
+   "cl": "municipal",
+   "di": "Sale del Parque 3 Pulgas y termina en Condominio Cumbres de Girasoles",
+   "ext": "2026-12-07",
+   "est": "cambiada",
+   "vu": "2026-12-11",
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "u2": [
+    "https://www.instagram.com/p/Dgyf7fHkWBL/"
+   ]
+  },
+  {
    "t": "Zumbatón navideña",
    "c": "Independencia",
    "d": "2026-12-14",
@@ -4806,6 +4857,64 @@
    "lu": "Retiro con Escanilla",
    "ext": "2026-12-09",
    "est": "programada"
+  },
+  {
+   "t": "Cine de Navidad al aire libre",
+   "c": "La Florida",
+   "d": "2026-12-14",
+   "d2": "2026-12-23",
+   "h": "18:30 y 20:30",
+   "l": "Parque Balneario, Alonso de Ercilla",
+   "g": true,
+   "k": "fam",
+   "tp": "Cine al aire libre",
+   "o": "Municipalidad de La Florida",
+   "u": "https://www.instagram.com/p/DgU4OQum2d4/",
+   "n": "Nueva fecha: del 14 al 23 de diciembre, mismas películas. Dos películas navideñas por noche (Klaus, El Grinch, Elf, Mi pobre angelito y más). Entrada gratuita.",
+   "id": "ca8003c76c",
+   "or": "muni",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Parque Balneario Municipal",
+   "la": -33.533,
+   "lo": -70.571,
+   "gp": "aprox",
+   "ext": "2026-12-05",
+   "est": "cambiada",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/DgyBB5rldEM/"
+   ]
+  },
+  {
+   "t": "Obra «Gaudí»",
+   "c": "Lo Barnechea",
+   "d": "2026-12-14",
+   "d2": "2026-12-15",
+   "h": "20:00",
+   "l": "Parroquia María Madre de Misericordia",
+   "g": true,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Corporación Cultural de Lo Barnechea",
+   "u": "https://www.instagram.com/p/DgiAj20kd_P/",
+   "n": "Nuevas funciones por el clima (antes 10 al 13 de diciembre). Entradas gratuitas en cclb.cl. Entrada gratuita con inscripción en cclb.cl.",
+   "id": "2add327818",
+   "or": "muni",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Parroquia María Madre de Misericordia",
+   "la": -33.354,
+   "lo": -70.52,
+   "gp": "aprox",
+   "ext": "2026-12-05",
+   "est": "cambiada",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/Dgx4I8ZRY8n/"
+   ]
   },
   {
    "t": "Feria Navideña 2026 de María Pinto",
@@ -4912,6 +5021,32 @@
    "lo": -70.74069,
    "gp": "exacto",
    "ext": "2026-12-07",
+   "est": "programada"
+  },
+  {
+   "t": "Recital de piano de estudiantes UC en el Palacio Cousiño",
+   "c": "Santiago",
+   "d": "2026-12-14",
+   "h": "19:00",
+   "l": "Palacio Cousiño, Dieciocho 438",
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Santiago",
+   "u": "https://www.instagram.com/p/DgziX2Vlb7S/",
+   "n": "Con inscripción en el enlace del perfil de @stgoculturapatrimonio.",
+   "src": [
+    "ig:stgoculturapatrimonio"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "5e49866029",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Palacio Cousiño",
+   "di": "Dieciocho 438",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -5172,6 +5307,41 @@
    "gp": "exacto"
   },
   {
+   "t": "Encendido de árboles navideños",
+   "c": "Peñalolén",
+   "d": "2026-12-15",
+   "h": "15 y 16 de diciembre; el 17 a las 19:00",
+   "l": "Edificio Consistorial, Av. Grecia 8735",
+   "g": true,
+   "k": "fam",
+   "o": "Municipalidad de Peñalolén",
+   "u": "https://elimpulso.penalolen.cl/encendido-de-arboles-caravana-coca-cola-teatro-y-mas-revisa-todas-las-actividades-gratuitas-y-familiares-en-navidad/",
+   "tp": "Evento de temporada",
+   "id": "fc289f0e18",
+   "or": "muni",
+   "src": [
+    "web:elimpulso.penalolen.cl/noticias"
+   ],
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Edificio Consistorial",
+   "di": "Av. Grecia 8735",
+   "la": -33.458,
+   "lo": -70.544,
+   "gp": "exacto",
+   "ext": "2026-12-05",
+   "est": "cambiada",
+   "vu": "2026-12-11",
+   "ve": "ok",
+   "d2": "2026-12-17",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "n": "15: Centro Cívico San Luis. 16: Plaza Los Mártires. 17 a las 19:00: Edificio Consistorial (reprogramado por lluvia desde el 11).",
+   "u2": [
+    "https://www.instagram.com/p/Dg0AP47Eejc/"
+   ]
+  },
+  {
    "t": "Alpharadio en Ramblas",
    "c": "Providencia",
    "d": "2026-12-15",
@@ -5299,6 +5469,32 @@
    "la": -33.43849,
    "lo": -70.64935,
    "gp": "exacto"
+  },
+  {
+   "t": "Recital de estudiantes y exestudiantes UC en el Palacio Cousiño",
+   "c": "Santiago",
+   "d": "2026-12-15",
+   "h": "19:00",
+   "l": "Palacio Cousiño, Dieciocho 438",
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Santiago",
+   "u": "https://www.instagram.com/p/DgziX2Vlb7S/",
+   "n": "Con inscripción en el enlace del perfil de @stgoculturapatrimonio.",
+   "src": [
+    "ig:stgoculturapatrimonio"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "b1b59ea5bd",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Palacio Cousiño",
+   "di": "Dieciocho 438",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Pop Up Music Vitacura",
@@ -5952,7 +6148,7 @@
    "t": "Villancicos con el coro Chile Gospel",
    "c": "Ñuñoa",
    "d": "2026-12-16",
-   "h": "19:00",
+   "h": "21:00",
    "l": "Las Encinas con Los Tres Antonios",
    "g": true,
    "k": "fam",
@@ -5970,7 +6166,37 @@
    "ext": "2026-12-05",
    "est": "programada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/Dgx-NHbFhd6/"
+   ]
+  },
+  {
+   "t": "Caravana Navideña: El Rodeo, La Pincoya y Villa Wolf",
+   "c": "Huechuraba",
+   "d": "2026-12-17",
+   "h": "Horario por confirmar",
+   "l": "El Rodeo, Última Hora, Simón Bolívar, 28 de Octubre, La Pincoya, Santa Victoria y Villa Wolf",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Municipalidad de Huechuraba",
+   "u": "https://www.instagram.com/p/Dgyf7fHkWBL/",
+   "src": [
+    "ig:munihuechuraba"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "279e3d4fd8",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "El Rodeo",
+   "di": "Última Hora, Simón Bolívar, 28 de Octubre, La Pincoya, Santa Victoria y Villa Wolf",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Encuentros navideños familiares en los barrios",
@@ -6214,6 +6440,30 @@
    "est": "programada",
    "vu": "2026-12-11",
    "ve": "ok"
+  },
+  {
+   "t": "Caravana navideña Coca-Cola",
+   "c": "Puente Alto",
+   "d": "2026-12-17",
+   "h": "Desde las 20:30",
+   "l": "Desde la Municipalidad por San Carlos, México, Troncal San Francisco, El Peñón y Av. Concha y Toro",
+   "g": true,
+   "k": "fam",
+   "tp": "Evento de temporada",
+   "o": "Coca-Cola y Municipalidad de Puente Alto",
+   "u": "https://www.instagram.com/p/DgyCj2tEX5r/",
+   "src": [
+    "ig:cultura_puentealto"
+   ],
+   "or": "pub",
+   "v": "verified",
+   "chk": "2026-12-11",
+   "id": "ef359ecf3c",
+   "gr": "gratis",
+   "lu": "Desde la Municipalidad por San Carlos",
+   "di": "México, Troncal San Francisco, El Peñón y Av. Concha y Toro",
+   "ext": "2026-12-11",
+   "est": "programada"
   },
   {
    "t": "Visita al Viejito Pascuero en la Plaza de Armas",
@@ -6751,6 +7001,32 @@
    "est": "programada"
   },
   {
+   "t": "Concierto navideño de Natalino",
+   "c": "Providencia",
+   "d": "2026-12-18",
+   "h": "18:00",
+   "l": "Jardín de las Artes, Av. Nueva Providencia 1995",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Fundación Cultural de Providencia",
+   "u": "https://www.instagram.com/p/DgzrqcCkUX-/",
+   "n": "Entrada liberada, cupos limitados por orden de llegada.",
+   "src": [
+    "ig:culturaprovidencia"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "bdca2f83bd",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Jardín de las Artes",
+   "di": "Av. Nueva Providencia 1995",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Navidad comunal y Coro Comunal de Providencia",
    "c": "Providencia",
    "d": "2026-12-18",
@@ -7110,6 +7386,32 @@
    "ve": "ok"
   },
   {
+   "t": "Villancicos en formato de ópera en el Palacio Cousiño",
+   "c": "Santiago",
+   "d": "2026-12-18",
+   "h": "19:00",
+   "l": "Palacio Cousiño, Dieciocho 438",
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Santiago",
+   "u": "https://www.instagram.com/p/DgziX2Vlb7S/",
+   "n": "Con inscripción en el enlace del perfil de @stgoculturapatrimonio.",
+   "src": [
+    "ig:stgoculturapatrimonio"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "f7b08eca03",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Palacio Cousiño",
+   "di": "Dieciocho 438",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Show de Navidad en la Plaza de Tiltil",
    "c": "Tiltil",
    "d": "2026-12-18",
@@ -7137,8 +7439,8 @@
    "t": "12ª Expo Artesanía de Ñuñoa",
    "c": "Ñuñoa",
    "d": "2026-12-18",
-   "h": "11:00–22:00",
-   "l": "Plaza Ñuñoa Norte",
+   "h": "10:00 a 22:00",
+   "l": "Plaza Ñuñoa",
    "g": true,
    "k": "shop",
    "tp": "Feria de diseño",
@@ -7157,14 +7459,19 @@
    "ext": "2026-12-05",
    "est": "programada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/Dgx-NHbFhd6/"
+   ]
   },
   {
    "t": "Concierto de Navidad: Andrea Tessa y Chile Gospel",
    "c": "Ñuñoa",
    "d": "2026-12-18",
-   "h": "20:00",
-   "l": "Calle Jorge Washington, junto a Plaza Ñuñoa",
+   "h": "21:00",
+   "l": "Plaza Ñuñoa, Jorge Washington",
    "g": true,
    "k": "fam",
    "tp": "Concierto",
@@ -7181,7 +7488,12 @@
    "ext": "2026-12-05",
    "est": "programada",
    "vu": "2026-12-11",
-   "ve": "ok"
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/Dgx-NHbFhd6/"
+   ]
   },
   {
    "t": "Gonzalez & Los Asistentes en Aula Magna Manuel de Salas",
@@ -7341,6 +7653,41 @@
    "est": "programada"
   },
   {
+   "t": "Alma de Barro: festival de cerámica",
+   "c": "La Reina",
+   "d": "2026-12-19",
+   "h": "Desde las 10:00",
+   "l": "Casona Nemesio Antúnez, Carlos Ossandón 11",
+   "g": true,
+   "k": "cul",
+   "o": "Corporación Cultural de La Reina",
+   "u": "https://www.culturalareina.cl/",
+   "d2": "2026-12-20",
+   "tp": "Feria de diseño",
+   "id": "2c0108a41a",
+   "or": "muni",
+   "src": [
+    "web:culturalareina.cl"
+   ],
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Casona Nemesio Antúnez",
+   "di": "Carlos Ossandón 11",
+   "la": -33.45055,
+   "lo": -70.54348,
+   "gp": "exacto",
+   "ext": "2026-12-05",
+   "est": "cambiada",
+   "vu": "2026-12-11",
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "n": "Reprogramado por el frente climático: el festival sigue el sábado 19 y domingo 20 (el viernes 11 funcionó hasta las 14:00).",
+   "u2": [
+    "https://www.instagram.com/p/Dg0J9QAnSAE/"
+   ]
+  },
+  {
    "t": "Concierto de Navidad en la Parroquia San Alberto Hurtado",
    "c": "Las Condes",
    "d": "2026-12-19",
@@ -7471,6 +7818,31 @@
    "lo": -70.74114,
    "gp": "exacto",
    "ext": "2026-12-06",
+   "est": "programada"
+  },
+  {
+   "t": "Trekking y limpieza en la Quebrada de Macul",
+   "c": "Peñalolén",
+   "d": "2026-12-19",
+   "h": "Desde las 09:00",
+   "l": "Parque Natural Quebrada de Macul, recorrido hasta la Cascada de San Juan",
+   "k": "out",
+   "tp": "Trekking y naturaleza",
+   "o": "Municipalidad de Peñalolén",
+   "u": "https://www.instagram.com/p/Dg0isJTBRjg/",
+   "n": "Recorrido recogiendo basura. Nueva fecha por el pronóstico de lluvias.",
+   "src": [
+    "ig:penalolen"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "f87ed2abe7",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Parque Natural Quebrada de Macul",
+   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -7852,6 +8224,32 @@
    "est": "programada"
   },
   {
+   "t": "Suite Cascanueces y Quinta de Beethoven en formato de cámara",
+   "c": "Santiago",
+   "d": "2026-12-19",
+   "h": "16:00",
+   "l": "Palacio Cousiño, Dieciocho 438",
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Santiago",
+   "u": "https://www.instagram.com/p/DgziX2Vlb7S/",
+   "n": "Con inscripción en el enlace del perfil de @stgoculturapatrimonio.",
+   "src": [
+    "ig:stgoculturapatrimonio"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "73625a41a8",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Palacio Cousiño",
+   "di": "Dieciocho 438",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Villancicos del Coro del Sindicato de Folcloristas",
    "c": "Santiago",
    "d": "2026-12-19",
@@ -7932,6 +8330,85 @@
    "est": "programada"
   },
   {
+   "t": "Coro navideño Ciudadano CEINA",
+   "c": "Ñuñoa",
+   "d": "2026-12-19",
+   "h": "20:00",
+   "l": "Anfiteatro Griego, Parque Juan XXIII",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "id": "2720abf231",
+   "or": "muni",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Anfiteatro Griego (Parque Juan XXIII)",
+   "la": -33.443,
+   "lo": -70.603,
+   "gp": "exacto",
+   "ext": "2026-12-05",
+   "est": "cambiada",
+   "vu": "2026-12-11",
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "n": "Nueva fecha según la programación de diciembre de Cultura Ñuñoa.",
+   "u2": [
+    "https://www.instagram.com/p/Dgx-NHbFhd6/"
+   ]
+  },
+  {
+   "t": "Cuentacuentos «La Navidad de Juan Pino»",
+   "c": "Ñuñoa",
+   "d": "2026-12-19",
+   "h": "18:30",
+   "l": "Anfiteatro Griego, Parque Juan XXIII",
+   "g": true,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://www.instagram.com/p/Dgx-NHbFhd6/",
+   "src": [
+    "ig:culturanunoa"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "7070e3ec5e",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Anfiteatro Griego",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Villancicos en tu plaza",
+   "c": "Ñuñoa",
+   "d": "2026-12-19",
+   "h": "20:00",
+   "l": "Plazas Augusto D'Halmar, Eusebio Lillo, Zañartu, Guillermo Franke y parques San Eugenio y Ramón Cruz",
+   "g": true,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://www.instagram.com/p/Dgx-NHbFhd6/",
+   "n": "Seis presentaciones simultáneas, entre ellas Ivonne Abril, Coro Contramundum, Navi Jazz y Mariel Mariel. Entrada liberada.",
+   "src": [
+    "ig:culturanunoa"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "7cf753321a",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Plazas Augusto D'Halmar",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Feria Freak navideña",
    "c": "Estación Central",
    "d": "2026-12-20",
@@ -7982,6 +8459,30 @@
    "est": "programada"
   },
   {
+   "t": "Concierto de Navidad del Coro Sinfónico de La Pintana",
+   "c": "La Pintana",
+   "d": "2026-12-20",
+   "h": "19:00",
+   "l": "Teatro Municipal de La Pintana",
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Corporación Cultural de La Pintana",
+   "u": "https://www.instagram.com/p/Dgx42U3B9Vf/",
+   "src": [
+    "ig:munilapintana"
+   ],
+   "v": "verified",
+   "chk": "2026-12-11",
+   "or": "muni",
+   "id": "a120b334c5",
+   "gr": "desconocido",
+   "g": false,
+   "cl": "municipal",
+   "lu": "Teatro Municipal de La Pintana",
+   "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
    "t": "Desafío Trail Running ParqueMet",
    "c": "Providencia",
    "d": "2026-12-20",
@@ -8009,6 +8510,34 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada"
+  },
+  {
+   "t": "Provikids navideño",
+   "c": "Providencia",
+   "d": "2026-12-20",
+   "h": "12:00",
+   "l": "Plaza Loreto Cousiño",
+   "g": false,
+   "k": "fam",
+   "tp": "Actividad infantil",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "n": "Reagendado por lluvia (antes sábado 12). Se repite el sábado 19 de diciembre a las 12:00 en el Parque Inés de Suárez.",
+   "id": "36ddfbe8af",
+   "or": "muni",
+   "gr": "desconocido",
+   "cl": "municipal",
+   "lu": "Plaza Loreto Cousiño",
+   "la": -33.42718,
+   "lo": -70.59482,
+   "gp": "exacto",
+   "ext": "2026-12-05",
+   "est": "cambiada",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/Dg0CHIqj5cc/"
+   ]
   },
   {
    "t": "Caravana navideña Coca-Cola",
@@ -8503,15 +9032,15 @@
    "t": "Coro Chile Gospel en Plaza Pucará",
    "c": "Ñuñoa",
    "d": "2026-12-22",
-   "h": "20:00",
-   "l": "Plaza Pucará",
+   "h": "21:00",
+   "l": "Calle Pucará, Parque Botánico",
    "g": true,
    "k": "plaza",
    "tp": "Concierto",
    "o": "Corporación Cultural de Ñuñoa",
    "u": "https://g5noticias.cl/?p=946162",
    "v": "verified",
-   "chk": "2026-12-06",
+   "chk": "2026-12-11",
    "id": "5819b24ccd",
    "or": "muni",
    "gr": "gratis",
@@ -8521,7 +9050,10 @@
    "lo": -70.57592,
    "gp": "exacto",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "u2": [
+    "https://www.instagram.com/p/Dgx-NHbFhd6/"
+   ]
   },
   {
    "t": "Concierto navideño: Orquesta Municipal Latinoamericana y Coro Sinfónico USACH",
@@ -8652,6 +9184,36 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada"
+  },
+  {
+   "t": "Cascanueces Late en Ñuñoa: ballet al aire libre",
+   "c": "Ñuñoa",
+   "d": "2026-12-23",
+   "h": "21:00",
+   "l": "Cancha de la Villa Salvador Cruz Gana",
+   "g": true,
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Corporación Cultural de Ñuñoa",
+   "u": "https://www.nunoa.cl/navidad-en-nunoa-2026/",
+   "n": "Reprogramado por lluvia (antes 13 de diciembre). Compañía Neolírica y Academia de Danza Ítalo Jorquera.",
+   "id": "b8b028dddb",
+   "or": "muni",
+   "gr": "gratis",
+   "cl": "municipal",
+   "lu": "Cancha Salvador Cruz Gana (Los Jazmines con San Juan)",
+   "la": -33.46506,
+   "lo": -70.61431,
+   "gp": "exacto",
+   "ext": "2026-12-05",
+   "est": "cambiada",
+   "vu": "2026-12-11",
+   "ve": "ok",
+   "chk": "2026-12-11",
+   "v": "verified",
+   "u2": [
+    "https://www.instagram.com/p/DgxeKeNjqcX/"
+   ]
   },
   {
    "t": "Villancicos y Misa de Navidad en el Centro Cívico",
