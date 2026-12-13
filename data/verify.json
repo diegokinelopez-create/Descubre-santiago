@@ -1,39 +1,12 @@
 {
- "fecha": "2026-12-12",
- "hora": "19:13",
+ "fecha": "2026-12-13",
+ "hora": "19:04",
  "resumen": {
-  "enlaces": 150,
-  "ok": 143,
-  "caidos": 2,
-  "precios": 0,
-  "omitidos": 171
+  "enlaces": 130,
+  "ok": 125,
+  "caidos": 0,
+  "precios": 3,
+  "omitidos": 136
  },
- "alertas": [
-  {
-   "id": "30ade66089",
-   "t": "Benja Valencia",
-   "u": "https://clubchocolate.cl/evento/benja-valencia/",
-   "problema": "enlace 404"
-  },
-  {
-   "id": "3bf609198f",
-   "t": "Patitas al parque",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "problema": "la página dice cancelado/suspendido cerca del título",
-   "texto": "SUSPENDIDO"
-  },
-  {
-   "id": "b0c03fd1d5",
-   "t": "Ruta Navideña Barrio Italia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "problema": "la página dice cancelado/suspendido cerca del título",
-   "texto": "SUSPENDIDO"
-  },
-  {
-   "id": "7be15ae8d0",
-   "t": "Creando Navidad en familia: adornos navideños",
-   "u": "https://vitacura.cl/actividad/creando-navidad-en-familia/",
-   "problema": "enlace 404"
-  }
- ]
+ "alertas": []
 }
