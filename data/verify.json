@@ -1,12 +1,19 @@
 {
- "fecha": "2026-12-14",
- "hora": "19:03",
+ "fecha": "2026-12-15",
+ "hora": "19:14",
  "resumen": {
-  "enlaces": 123,
-  "ok": 121,
-  "caidos": 0,
-  "precios": 2,
-  "omitidos": 129
+  "enlaces": 125,
+  "ok": 122,
+  "caidos": 1,
+  "precios": 1,
+  "omitidos": 120
  },
- "alertas": []
+ "alertas": [
+  {
+   "id": "eb6eac02d9",
+   "t": "La VIDA Festival",
+   "u": "https://clubchocolate.cl/evento/la-vida-festival/",
+   "problema": "enlace 404"
+  }
+ ]
 }
