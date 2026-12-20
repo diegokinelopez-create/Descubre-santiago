@@ -3614,6 +3614,32 @@
    "est": "programada"
   },
   {
+   "t": "Desafio Trail Running Caja Los Andes ParqueMet 2026",
+   "c": "Providencia",
+   "d": "2026-12-20",
+   "h": "7:00",
+   "l": "Parque Metropolitano de Santiago, Providencia",
+   "g": false,
+   "gr": "desconocido",
+   "k": "out",
+   "tp": "Corrida o cicletada",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/desafio-trail-running-caja-los-andes-parquemet-2026",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-19",
+   "id": "a2a1dd9abf",
+   "cl": "publica",
+   "lu": "Parque Metropolitano de Santiago",
+   "ext": "2026-12-19",
+   "est": "programada",
+   "vu": "2026-12-19",
+   "ve": "ok"
+  },
+  {
    "t": "Desafío Trail Running ParqueMet",
    "c": "Providencia",
    "d": "2026-12-20",
@@ -3628,7 +3654,8 @@
    "v": "verified",
    "or": "pub",
    "src": [
-    "web:corre.cl"
+    "web:corre.cl",
+    "web:tumeta.cl"
    ],
    "chk": "2026-12-07",
    "id": "59110dd08c",
@@ -3642,7 +3669,10 @@
    "ext": "2026-12-07",
    "est": "programada",
    "vu": "2026-12-19",
-   "ve": "ok"
+   "ve": "ok",
+   "u2": [
+    "https://tumeta.cl/events/desafio-trail-running-parquemet-2026"
+   ]
   },
   {
    "t": "Provikids navideño",
@@ -5101,6 +5131,34 @@
    "est": "programada"
   },
   {
+   "t": "Talleres Enero 2027 Area Educación",
+   "c": "Santiago",
+   "d": "2027-01-05",
+   "d2": "2027-01-29",
+   "h": "11:00",
+   "l": "Museo Nacional de Historia Natural, Parque Quinta Normal, Santiago, Chile. , Chile.",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Museo Nacional de Historia Natural",
+   "u": "https://www.mnhn.gob.cl/cartelera/talleres-enero-2027-area-educacion",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:mnhn.gob.cl"
+   ],
+   "chk": "2026-12-19",
+   "id": "685b6446b1",
+   "cl": "publica",
+   "lu": "Museo Nacional de Historia Natural",
+   "la": -33.44203,
+   "lo": -70.68174,
+   "gp": "exacto",
+   "ext": "2026-12-19",
+   "est": "programada"
+  },
+  {
    "t": "Be Here Now en Ramblas",
    "c": "Providencia",
    "d": "2027-01-06",
@@ -6060,6 +6118,30 @@
    "lo": -70.6196,
    "gp": "exacto",
    "ext": "2026-12-17",
+   "est": "programada"
+  },
+  {
+   "t": "El largo viaje de Ulk, una mascota presidencial",
+   "c": "Santiago",
+   "d": "2027-01-26",
+   "h": "14:30",
+   "l": "Otros inmuebles, Santiago",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Museo Histórico Nacional",
+   "u": "https://www.mhn.gob.cl/cartelera/el-largo-viaje-de-ulk-una-mascota-presidencial",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:mhn.gob.cl"
+   ],
+   "chk": "2026-12-19",
+   "id": "18da4090a6",
+   "cl": "publica",
+   "lu": "Otros inmuebles",
+   "ext": "2026-12-19",
    "est": "programada"
   },
   {
