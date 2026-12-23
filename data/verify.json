@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-22",
- "hora": "18:35",
+ "fecha": "2026-12-23",
+ "hora": "18:40",
  "resumen": {
-  "enlaces": 67,
-  "ok": 66,
+  "enlaces": 60,
+  "ok": 46,
   "caidos": 0,
   "precios": 0,
-  "omitidos": 64
+  "omitidos": 51
  },
  "alertas": []
 }
