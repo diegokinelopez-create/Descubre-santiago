@@ -1,18 +1,22 @@
 {
- "generado": "2026-12-23",
+ "generado": "2026-12-24",
  "comunas": {
   "Santiago": {
    "fuentes_identificadas": 43,
    "web": 40,
    "instagram": 3,
    "fuentes_verificadas": 40,
-   "fuentes_web_activas": 31,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 59,
+   "fuentes_web_activas": 28,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 58,
    "actividades_municipales": 3,
-   "actividades_gratuitas": 13,
-   "pistas_por_verificar": 22,
+   "actividades_gratuitas": 12,
+   "pistas_por_verificar": 23,
    "errores_extraccion": [
+    {
+     "url": "https://teatroictus.cl/",
+     "error": "HTTP 403"
+    },
     {
      "url": "https://www.tnch.uchile.cl/",
      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
@@ -22,20 +26,16 @@
      "error": "URLError: <urlopen error timed out>"
     },
     {
+     "url": "https://teatrocaupolican.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
      "url": "https://www.viajeinmovil.cl/",
      "error": "HTTP 522"
     },
     {
-     "url": "https://www.ceina.cl/",
-     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
-    },
-    {
-     "url": "https://www.mavi.cl/",
+     "url": "https://www.estacionmapocho.cl/",
      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-     "url": "https://centroartealameda.cl/",
-     "error": "HTTP 403"
     }
    ],
    "fuentes_restringidas": [
@@ -58,11 +58,11 @@
    "web": 20,
    "instagram": 4,
    "fuentes_verificadas": 23,
-   "fuentes_web_activas": 14,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 18,
-   "actividades_municipales": 9,
-   "actividades_gratuitas": 9,
+   "fuentes_web_activas": 12,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 19,
+   "actividades_municipales": 8,
+   "actividades_gratuitas": 8,
    "pistas_por_verificar": 3,
    "errores_extraccion": [
     {
@@ -80,6 +80,10 @@
     {
      "url": "https://www.costaneracenter.cl/",
      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+    },
+    {
+     "url": "https://www.institutofrances.cl/",
+     "error": "URLError: <urlopen error timed out>"
     },
     {
      "url": "https://www.goethe.de/ins/cl/es/ver.cfm",
@@ -107,13 +111,18 @@
    "web": 3,
    "instagram": 3,
    "fuentes_verificadas": 6,
-   "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 12,
-   "actividades_municipales": 4,
-   "actividades_gratuitas": 5,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 8,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 1,
    "pistas_por_verificar": 0,
-   "errores_extraccion": [],
+   "errores_extraccion": [
+    {
+     "url": "https://www.clubdejazz.cl/",
+     "error": "HTTP 403"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/muninunoa/",
     "https://www.instagram.com/culturanunoa/",
@@ -130,16 +139,20 @@
    "web": 12,
    "instagram": 2,
    "fuentes_verificadas": 14,
-   "fuentes_web_activas": 9,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 11,
-   "actividades_municipales": 3,
+   "fuentes_web_activas": 8,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 9,
+   "actividades_municipales": 2,
    "actividades_gratuitas": 1,
    "pistas_por_verificar": 0,
    "errores_extraccion": [
     {
      "url": "https://www.culturallascondes.cl/",
      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+     "url": "https://www.tmlascondes.cl/",
+     "error": "HTTP 403"
     },
     {
      "url": "https://www.altolascondes.cl/",
@@ -170,10 +183,10 @@
    "instagram": 3,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 3,
-   "actividades_municipales": 3,
-   "actividades_gratuitas": 2,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 2,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 1,
    "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
@@ -195,7 +208,7 @@
    "instagram": 3,
    "fuentes_verificadas": 8,
    "fuentes_web_activas": 5,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -219,10 +232,10 @@
    "instagram": 3,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 15,
-   "actividades_municipales": 5,
-   "actividades_gratuitas": 5,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 14,
+   "actividades_municipales": 4,
+   "actividades_gratuitas": 4,
    "pistas_por_verificar": 5,
    "errores_extraccion": [],
    "fuentes_restringidas": [
@@ -241,7 +254,7 @@
    "instagram": 2,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 6,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -266,9 +279,9 @@
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 0,
    "ultima_revision": "2026-12-19",
-   "actividades_futuras": 2,
-   "actividades_municipales": 2,
-   "actividades_gratuitas": 2,
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 1,
    "pistas_por_verificar": 0,
    "errores_extraccion": [
     {
@@ -306,13 +319,18 @@
    "web": 4,
    "instagram": 1,
    "fuentes_verificadas": 5,
-   "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 5,
-   "errores_extraccion": [],
+   "errores_extraccion": [
+    {
+     "url": "https://www.santacarolina.cl/",
+     "error": "HTTP 403"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_macul/"
    ],
@@ -327,10 +345,10 @@
    "instagram": 2,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 2,
-   "actividades_municipales": 2,
-   "actividades_gratuitas": 1,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 0,
    "errores_extraccion": [],
    "fuentes_restringidas": [
@@ -350,7 +368,7 @@
    "instagram": 2,
    "fuentes_verificadas": 2,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -370,13 +388,18 @@
    "web": 6,
    "instagram": 3,
    "fuentes_verificadas": 9,
-   "fuentes_web_activas": 6,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 2,
-   "actividades_municipales": 1,
-   "actividades_gratuitas": 1,
+   "fuentes_web_activas": 5,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 1,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 1,
-   "errores_extraccion": [],
+   "errores_extraccion": [
+    {
+     "url": "https://www.artequin.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/muniecentral/",
     "https://www.instagram.com/culturalestacioncentral/",
@@ -396,7 +419,7 @@
    "instagram": 3,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -421,8 +444,8 @@
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 0,
    "ultima_revision": "2026-12-19",
-   "actividades_futuras": 2,
-   "actividades_municipales": 2,
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
    "actividades_gratuitas": 1,
    "pistas_por_verificar": 0,
    "errores_extraccion": [
@@ -461,11 +484,11 @@
    "instagram": 3,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [
     {
      "url": "https://www.loprado.cl",
@@ -486,10 +509,10 @@
    "instagram": 2,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 4,
-   "actividades_municipales": 3,
-   "actividades_gratuitas": 3,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 3,
+   "actividades_municipales": 2,
+   "actividades_gratuitas": 2,
    "pistas_por_verificar": 0,
    "errores_extraccion": [],
    "fuentes_restringidas": [
@@ -507,9 +530,9 @@
    "instagram": 2,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 21,
-   "actividades_municipales": 3,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 20,
+   "actividades_municipales": 2,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 0,
    "errores_extraccion": [
@@ -535,11 +558,11 @@
    "instagram": 3,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 3,
-   "actividades_municipales": 2,
+   "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 7,
+   "pistas_por_verificar": 8,
    "errores_extraccion": [
     {
      "url": "https://www.independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio/",
@@ -562,7 +585,7 @@
    "instagram": 2,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -585,13 +608,30 @@
    "web": 6,
    "instagram": 1,
    "fuentes_verificadas": 7,
-   "fuentes_web_activas": 6,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 2,
-   "actividades_municipales": 1,
-   "actividades_gratuitas": 1,
+   "fuentes_web_activas": 2,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 1,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 12,
-   "errores_extraccion": [],
+   "errores_extraccion": [
+    {
+     "url": "https://corporaciondehuechuraba.cl/cultura/",
+     "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "url": "https://www.espacioriesco.cl/",
+     "error": "HTTP 403"
+    },
+    {
+     "url": "https://corporaciondehuechuraba.cl/category/cultura/",
+     "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "url": "https://corporaciondehuechuraba.cl/category/noticias/",
+     "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/munihuechuraba/"
    ],
@@ -609,14 +649,14 @@
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 0,
    "ultima_revision": "2026-12-19",
-   "actividades_futuras": 2,
-   "actividades_municipales": 2,
-   "actividades_gratuitas": 1,
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 0,
    "errores_extraccion": [
     {
      "url": "https://www.quilicura.cl",
-     "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+     "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
      "url": "https://ww2.muniquilicura.cl/",
@@ -636,9 +676,9 @@
    "instagram": 2,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 2,
-   "actividades_municipales": 2,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 1,
+   "actividades_municipales": 1,
    "actividades_gratuitas": 1,
    "pistas_por_verificar": 1,
    "errores_extraccion": [],
@@ -658,11 +698,11 @@
    "instagram": 1,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 3,
-   "actividades_municipales": 2,
-   "actividades_gratuitas": 2,
-   "pistas_por_verificar": 5,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 1,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/sanmiguel_cl/"
@@ -678,7 +718,7 @@
    "instagram": 2,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 1,
@@ -706,7 +746,7 @@
    "instagram": 1,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -726,7 +766,7 @@
    "instagram": 2,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -747,10 +787,10 @@
    "instagram": 3,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 2,
-   "actividades_municipales": 2,
-   "actividades_gratuitas": 1,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
@@ -762,7 +802,7 @@
     "https://cisterna.cl/paginas/oficina-de-deportes",
     "https://www.cisterna.cl/paginas/casa-de-la-cultura-victor-jara"
    ],
-   "cubierta": true
+   "cubierta": false
   },
   "San Ramón": {
    "fuentes_identificadas": 4,
@@ -770,10 +810,10 @@
    "instagram": 2,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 1,
-   "actividades_municipales": 1,
-   "actividades_gratuitas": 1,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
@@ -781,7 +821,7 @@
     "https://www.instagram.com/deportessanramon/"
    ],
    "fuentes_alternativas": [],
-   "cubierta": true
+   "cubierta": false
   },
   "La Granja": {
    "fuentes_identificadas": 6,
@@ -789,7 +829,7 @@
    "instagram": 1,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
@@ -817,10 +857,10 @@
    "instagram": 2,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 1,
-   "actividades_municipales": 1,
-   "actividades_gratuitas": 1,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
@@ -830,25 +870,38 @@
    "fuentes_alternativas": [
     "https://www.culturapintana.cl/"
    ],
-   "cubierta": true
+   "cubierta": false
   },
   "El Bosque": {
    "fuentes_identificadas": 4,
    "web": 3,
    "instagram": 1,
    "fuentes_verificadas": 4,
-   "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
+   "fuentes_web_activas": 0,
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 2,
-   "errores_extraccion": [],
+   "errores_extraccion": [
+    {
+     "url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.municipalidadelbosque.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://www.municipalidadelbosque.cl/noticias-elbosque/",
+     "error": "URLError: <urlopen error timed out>"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/munielbosque/"
    ],
    "fuentes_alternativas": [],
-   "cubierta": true
+   "cubierta": false
   },
   "Puente Alto": {
    "fuentes_identificadas": 6,
@@ -856,7 +909,7 @@
    "instagram": 2,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
@@ -877,7 +930,7 @@
    "instagram": 1,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -907,17 +960,17 @@
    "instagram": 1,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 1,
-   "actividades_municipales": 1,
-   "actividades_gratuitas": 1,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 2,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/munisanjosedemaipo/"
    ],
    "fuentes_alternativas": [],
-   "cubierta": true
+   "cubierta": false
   },
   "Colina": {
    "fuentes_identificadas": 4,
@@ -925,7 +978,7 @@
    "instagram": 1,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
@@ -946,7 +999,7 @@
    "instagram": 3,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -971,7 +1024,7 @@
    "instagram": 1,
    "fuentes_verificadas": 2,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1019,7 +1072,7 @@
    "instagram": 2,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
@@ -1062,7 +1115,7 @@
    "instagram": 1,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
@@ -1089,9 +1142,9 @@
    "instagram": 1,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 4,
-   "actividades_municipales": 4,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 3,
+   "actividades_municipales": 3,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 0,
    "errores_extraccion": [],
@@ -1109,7 +1162,7 @@
    "instagram": 1,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 2,
    "actividades_municipales": 2,
    "actividades_gratuitas": 0,
@@ -1130,7 +1183,7 @@
    "instagram": 4,
    "fuentes_verificadas": 8,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
@@ -1153,13 +1206,18 @@
    "web": 5,
    "instagram": 2,
    "fuentes_verificadas": 7,
-   "fuentes_web_activas": 5,
-   "ultima_revision": "2026-12-22",
-   "actividades_futuras": 1,
-   "actividades_municipales": 1,
-   "actividades_gratuitas": 1,
+   "fuentes_web_activas": 4,
+   "ultima_revision": "2026-12-23",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
+   "actividades_gratuitas": 0,
    "pistas_por_verificar": 1,
-   "errores_extraccion": [],
+   "errores_extraccion": [
+    {
+     "url": "https://www.odfjellvineyards.cl/",
+     "error": "HTTP 403"
+    }
+   ],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_mph/",
     "https://www.instagram.com/deportesmph/"
@@ -1167,7 +1225,7 @@
    "fuentes_alternativas": [
     "https://www.odfjellvineyards.cl/"
    ],
-   "cubierta": true
+   "cubierta": false
   },
   "El Monte": {
    "fuentes_identificadas": 5,
@@ -1175,7 +1233,7 @@
    "instagram": 3,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1195,7 +1253,7 @@
    "instagram": 1,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
@@ -1263,7 +1321,7 @@
    "instagram": 1,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1283,7 +1341,7 @@
    "instagram": 1,
    "fuentes_verificadas": 2,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
@@ -1301,7 +1359,7 @@
    "instagram": 1,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1322,7 +1380,7 @@
    "instagram": 1,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-22",
+   "ultima_revision": "2026-12-23",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1339,8 +1397,8 @@
  },
  "resumen": {
   "comunas": 52,
-  "con_actividades": 36,
-  "con_fuente_web_activa": 47,
+  "con_actividades": 31,
+  "con_fuente_web_activa": 46,
   "sin_actividades": [
    "La Reina",
    "Peñalolén",
@@ -1350,10 +1408,15 @@
    "Conchalí",
    "Pedro Aguirre Cerda",
    "Lo Espejo",
+   "La Cisterna",
+   "San Ramón",
+   "La Pintana",
    "Pirque",
+   "San José de Maipo",
    "Lampa",
    "Tiltil",
    "San Bernardo",
+   "Padre Hurtado",
    "El Monte",
    "Curacaví",
    "San Pedro",
