@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
@@ -29,7 +29,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -60,7 +60,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -91,7 +91,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -121,7 +121,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -148,8 +148,8 @@
    "cl": "publica",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "error"
+   "vu": "2026-12-25",
+   "ve": "ok"
   },
   {
    "t": "Me lo contó un pajarito",
@@ -178,7 +178,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -239,7 +239,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -266,7 +266,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -293,7 +293,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -324,7 +324,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -355,7 +355,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -382,7 +382,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -413,8 +413,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "error"
+   "vu": "2026-12-25",
+   "ve": "ok"
   },
   {
    "t": "El país en escena: Sergio Vodanovic, 100 años.",
@@ -444,7 +444,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -475,34 +475,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "error"
-  },
-  {
-   "t": "Ferias navideñas de San Joaquín",
-   "c": "San Joaquín",
-   "d": "2026-12-01",
-   "h": "Horario según sector",
-   "l": "13 sectores: La Plaza, La Castrina, Villa Venezuela y otros",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de San Joaquín",
-   "u": "https://www.instagram.com/p/DgqcYf1xHpl/",
-   "v": "verified",
-   "chk": "2026-12-09",
-   "or": "muni",
-   "n": "",
-   "d2": "2026-12-24",
-   "src": [
-    "ig:munisanjoaquin"
-   ],
-   "id": "eb3cc8791a",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "13 sectores: La Plaza",
-   "ext": "2026-12-09",
-   "est": "programada"
+   "vu": "2026-12-25",
+   "ve": "ok"
   },
   {
    "t": "Exposición homenaje a Madalena Lobão-Tello",
@@ -525,35 +499,6 @@
    "lu": "Foyer de la Casa de la Cultura de Talagante",
    "ext": "2026-12-07",
    "est": "programada"
-  },
-  {
-   "t": "Feria navideña Plaza Cooperativa",
-   "c": "Calera de Tango",
-   "d": "2026-12-04",
-   "h": "18:00 a 24:00",
-   "l": "Plaza Cooperativa",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Calera de Tango",
-   "u": "https://www.instagram.com/p/DgstLvIEWrQ/",
-   "v": "verified",
-   "chk": "2026-12-09",
-   "or": "muni",
-   "n": "Emprendedores y comercio local para las compras de Navidad.",
-   "d2": "2026-12-24",
-   "src": [
-    "ig:municdt"
-   ],
-   "id": "68e257b8de",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Plaza Cooperativa",
-   "ext": "2026-12-09",
-   "est": "programada",
-   "la": -33.63304,
-   "lo": -70.75897,
-   "gp": "exacto"
   },
   {
    "t": "Exposiciones de diciembre en Montecarmelo",
@@ -582,7 +527,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -611,7 +556,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -642,8 +587,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "error"
+   "vu": "2026-12-25",
+   "ve": "ok"
   },
   {
    "t": "Exposición «Burchard: trayectoria fundamental»",
@@ -691,31 +636,6 @@
    "lo": -70.50689,
    "gp": "exacto",
    "ext": "2026-12-05",
-   "est": "programada"
-  },
-  {
-   "t": "Aldea de Navidad: escribe tu carta al Viejito Pascuero",
-   "c": "Buin",
-   "d": "2026-12-07",
-   "h": "Lunes a domingo, 18:00–22:00",
-   "l": "Centro Cultural de Buin",
-   "g": false,
-   "k": "fam",
-   "tp": "Evento de temporada",
-   "o": "Municipalidad de Buin",
-   "u": "https://www.instagram.com/munibuin2028/reel/DgiKHewqb-M/",
-   "v": "partial",
-   "d2": "2026-12-24",
-   "n": "La publicación no indica fecha de término ni costo; la mostramos hasta el 24 de diciembre.",
-   "or": "muni",
-   "id": "4c9b6f9f96",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Centro Cultural de Buin",
-   "la": -33.732,
-   "lo": -70.743,
-   "gp": "aprox",
-   "ext": "2026-12-07",
    "est": "programada"
   },
   {
@@ -767,7 +687,7 @@
    "di": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -799,112 +719,8 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
-  },
-  {
-   "t": "Feria navideña Manuel Rodríguez",
-   "c": "Calera de Tango",
-   "d": "2026-12-08",
-   "h": "18:00 a 24:00",
-   "l": "Sector Manuel Rodríguez",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Calera de Tango",
-   "u": "https://www.instagram.com/p/DgstLvIEWrQ/",
-   "v": "verified",
-   "chk": "2026-12-09",
-   "or": "muni",
-   "n": "Emprendedores y comercio local para las compras de Navidad.",
-   "d2": "2026-12-24",
-   "src": [
-    "ig:municdt"
-   ],
-   "id": "1d1ce124c1",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Sector Manuel Rodríguez",
-   "ext": "2026-12-09",
-   "est": "programada"
-  },
-  {
-   "t": "Feria navideña Tanguito",
-   "c": "Calera de Tango",
-   "d": "2026-12-08",
-   "h": "18:00 a 24:00",
-   "l": "Lonquén Norte, paradero 9",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Calera de Tango",
-   "u": "https://www.instagram.com/p/DgstLvIEWrQ/",
-   "v": "verified",
-   "chk": "2026-12-09",
-   "or": "muni",
-   "n": "Emprendedores y comercio local para las compras de Navidad.",
-   "d2": "2026-12-24",
-   "src": [
-    "ig:municdt"
-   ],
-   "id": "7cf94386ad",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Lonquén Norte",
-   "di": "paradero 9",
-   "ext": "2026-12-09",
-   "est": "programada",
-   "la": -33.57405,
-   "lo": -70.76945,
-   "gp": "exacto"
-  },
-  {
-   "t": "Feria Navideña de Independencia",
-   "c": "Independencia",
-   "d": "2026-12-08",
-   "h": "Dom–jue 18:00–23:00; vie–sáb 18:00–00:00",
-   "l": "Calle Soberanía entre Gamero y Salomón Sack",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Independencia",
-   "u": "https://www.instagram.com/muni_independencia/reel/DgnyThARbBf/",
-   "v": "verified",
-   "d2": "2026-12-24",
-   "n": "250 emprendedores. Del 5 al 24 de diciembre; 21, 22 y 23 hasta las 00:00.",
-   "or": "muni",
-   "id": "15a1ceaa00",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "di": "Calle Soberanía entre Gamero y Salomón Sack",
-   "ext": "2026-12-07",
-   "est": "programada"
-  },
-  {
-   "t": "Juguetinas: ferias navideñas de Lo Prado",
-   "c": "Lo Prado",
-   "d": "2026-12-09",
-   "h": "Horario por confirmar",
-   "l": "Ferias Neptuno y Parque Bueras (Los Tamarindos desde el 15 y Gabriela Mistral desde el 14)",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Lo Prado",
-   "u": "https://www.instagram.com/p/Dgqshjro3K1/",
-   "v": "verified",
-   "chk": "2026-12-09",
-   "or": "muni",
-   "n": "",
-   "d2": "2026-12-24",
-   "src": [
-    "ig:muniloprado"
-   ],
-   "id": "7bd7e5fe63",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "di": "Ferias Neptuno y Parque Bueras (Los Tamarindos desde el 15 y Gabriela Mistral desde el 14)",
-   "ext": "2026-12-09",
-   "est": "programada"
   },
   {
    "t": "La Navidad Brilla en Santiago: árboles de 13 países",
@@ -959,7 +775,7 @@
    "gp": "exacto",
    "ext": "2026-12-09",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -990,82 +806,6 @@
    "lo": -70.75804,
    "gp": "exacto",
    "ext": "2026-12-07",
-   "est": "programada"
-  },
-  {
-   "t": "Ferias Navideñas de Quinta Normal",
-   "c": "Quinta Normal",
-   "d": "2026-12-10",
-   "d2": "2026-12-24",
-   "h": "17:00 a 24:00 (24 de diciembre 15:00 a 20:00)",
-   "l": "Distintos sectores de Quinta Normal",
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Quinta Normal",
-   "u": "https://www.instagram.com/p/DgxKCC6DfVF/",
-   "src": [
-    "ig:muniquintanormal"
-   ],
-   "v": "verified",
-   "chk": "2026-12-11",
-   "or": "muni",
-   "id": "d2a33683d1",
-   "gr": "desconocido",
-   "g": false,
-   "cl": "municipal",
-   "lu": "Distintos sectores de Quinta Normal",
-   "ext": "2026-12-11",
-   "est": "programada"
-  },
-  {
-   "t": "Ferias Navideñas Barriales",
-   "c": "Renca",
-   "d": "2026-12-10",
-   "d2": "2026-12-24",
-   "h": "19:00–23:00 (siguen hasta el 24)",
-   "l": "Distintos barrios (ubicaciones en somosrenca.cl)",
-   "g": true,
-   "k": "shop",
-   "o": "Municipalidad de Renca",
-   "u": "https://renca.cl/la-navidad-llega-a-renca-conoce-la-programacion-completa/",
-   "tp": "Feria",
-   "id": "e4b4743054",
-   "or": "muni",
-   "n": "Del 10 al 24 de diciembre, de 19:00 a 23:00 (según la cartelera municipal en Instagram).",
-   "src": [
-    "web:renca.cl/cultura"
-   ],
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Distintos barrios (ubicaciones en somosrenca.cl)",
-   "ext": "2026-12-05",
-   "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "ok"
-  },
-  {
-   "t": "Ferias navideñas comunitarias de El Bosque",
-   "c": "El Bosque",
-   "d": "2026-12-11",
-   "d2": "2026-12-24",
-   "h": "Desde las 17:00",
-   "l": "Distintos sectores de El Bosque",
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de El Bosque",
-   "u": "https://www.instagram.com/p/Dg0gFpPO-aG/",
-   "src": [
-    "ig:munielbosque"
-   ],
-   "v": "verified",
-   "chk": "2026-12-11",
-   "or": "muni",
-   "id": "d66d8c19e9",
-   "gr": "desconocido",
-   "g": false,
-   "cl": "municipal",
-   "lu": "Distintos sectores de El Bosque",
-   "ext": "2026-12-11",
    "est": "programada"
   },
   {
@@ -1151,30 +891,8 @@
    "gp": "exacto",
    "ext": "2026-12-14",
    "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "error"
-  },
-  {
-   "t": "Feria Navideña de Talagante",
-   "c": "Talagante",
-   "d": "2026-12-11",
-   "h": "11:00–23:00 (24 dic hasta las 17:00)",
-   "l": "Esmeralda esquina República, Talagante",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Cultura Talagante",
-   "u": "https://www.instagram.com/p/DgfO0-9ke0C/",
-   "v": "verified",
-   "d2": "2026-12-24",
-   "n": "Emprendedores locales.",
-   "or": "muni",
-   "id": "9b6852bef6",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Esmeralda esquina República",
-   "ext": "2026-12-07",
-   "est": "programada"
+   "vu": "2026-12-25",
+   "ve": "ok"
   },
   {
    "t": "Feria Mercado Drugstore",
@@ -1199,7 +917,7 @@
    "di": "Andrés Fuenzalida entre Av. Providencia y Av. Andrés Bello",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1230,97 +948,8 @@
    "la": -33.41477,
    "lo": -70.59848,
    "gp": "exacto",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
-  },
-  {
-   "t": "Ferias Navideñas de Colina",
-   "c": "Colina",
-   "d": "2026-12-14",
-   "d2": "2026-12-24",
-   "h": "14 al 23: 18:00 a 00:00; 24: 11:00 a 20:00",
-   "l": "Lateral San Martín, entre Arturo Pérez del Campo y el ex Monserrat",
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Colina",
-   "u": "https://www.instagram.com/p/Dg0LnB7PXDJ/",
-   "n": "Suspendida del 11 al 13 por el sistema frontal; retoma el lunes 14.",
-   "src": [
-    "ig:colinacultura"
-   ],
-   "v": "verified",
-   "chk": "2026-12-11",
-   "or": "muni",
-   "id": "f2e23038da",
-   "gr": "desconocido",
-   "g": false,
-   "cl": "municipal",
-   "lu": "Lateral San Martín",
-   "ext": "2026-12-11",
-   "est": "programada"
-  },
-  {
-   "t": "Feria Navideña 2026 de María Pinto",
-   "c": "María Pinto",
-   "d": "2026-12-14",
-   "d2": "2026-12-24",
-   "h": "Por confirmar",
-   "l": "Plaza de Armas de María Pinto",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de María Pinto",
-   "u": "https://www.mpinto.cl/",
-   "n": "Horario por confirmar.",
-   "v": "verified",
-   "src": [
-    "web:www.mpinto.cl"
-   ],
-   "chk": "2026-12-07",
-   "or": "muni",
-   "id": "9d84b0d68a",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Plaza de Armas de María Pinto",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "ok"
-  },
-  {
-   "t": "Feria Navideña 2026 de Isla de Maipo",
-   "c": "Isla de Maipo",
-   "d": "2026-12-15",
-   "d2": "2026-12-24",
-   "h": "Por confirmar",
-   "l": "Estadio Fernando Prieto Concha, Av. Jaime Guzmán 136",
-   "g": false,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Isla de Maipo",
-   "u": "https://www.islademaipo.cl/del-16-al-30-de-noviembre-comenzo-inscripcion-a-la-feria-navidena-2026/",
-   "n": "Se posterga por el clima; abre el martes 15. 190 stands, foodtrucks y juegos inflables. Horario por confirmar.",
-   "v": "verified",
-   "src": [
-    "web:www.islademaipo.cl/del-16-al-30-de-noviembre-comenzo-inscripcion-a-la-feria-navidena-2026"
-   ],
-   "chk": "2026-12-11",
-   "or": "muni",
-   "id": "79fb5b43b2",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Estadio Fernando Prieto Concha",
-   "di": "Av. Jaime Guzmán 136",
-   "la": -33.75054,
-   "lo": -70.90562,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "cambiada",
-   "vu": "2026-12-24",
-   "ve": "403",
-   "u2": [
-    "https://www.instagram.com/p/Dgx0ddSzU-f/"
-   ]
   },
   {
    "t": "Exposición «Tesoros de Monte Albán»",
@@ -1347,7 +976,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1378,66 +1007,6 @@
    "la": -33.43245,
    "lo": -70.61034,
    "gp": "exacto"
-  },
-  {
-   "t": "Ferias navideñas y persas de Quilicura",
-   "c": "Quilicura",
-   "d": "2026-12-17",
-   "d2": "2026-12-24",
-   "h": "17:00 a 23:00 (24 de diciembre desde las 09:00)",
-   "l": "San Enrique, Lo Marcoleta, Lo Cruzat, Tres Montes y Av. O'Higgins",
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Quilicura",
-   "u": "https://www.instagram.com/p/Dg0pOX9zhmo/",
-   "src": [
-    "ig:muniquilicura"
-   ],
-   "v": "verified",
-   "chk": "2026-12-11",
-   "or": "muni",
-   "id": "59d6b7fb4d",
-   "gr": "desconocido",
-   "g": false,
-   "cl": "municipal",
-   "lu": "San Enrique",
-   "di": "Lo Marcoleta, Lo Cruzat, Tres Montes y Av. O'Higgins",
-   "ext": "2026-12-11",
-   "est": "programada",
-   "la": -33.36193,
-   "lo": -70.7441,
-   "gp": "exacto"
-  },
-  {
-   "t": "Mercado Navidad Santiago 2026",
-   "c": "Santiago",
-   "d": "2026-12-18",
-   "h": "18 al 23: 10:00 a 22:00 · 24: 10:00 a 14:00",
-   "l": "Paseo Bulnes (desde Padre Alonso de Ovalle)",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria navideña",
-   "o": "Municipalidad de Santiago",
-   "u": "https://cnnchile.com/pais/santiago-inauguro-programa-de-navidad-con-encendido-de-luces-de-arbol-habra-actividades-gratis-durante-diciembre",
-   "v": "verified",
-   "chk": "2026-12-19",
-   "d2": "2026-12-24",
-   "id": "4c03e8f365",
-   "or": "muni",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Paseo Bulnes (desde Padre Alonso de Ovalle)",
-   "la": -33.44862,
-   "lo": -70.65276,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "ok",
-   "n": "Casi 200 puestos de emprendedores.",
-   "u2": [
-    "https://www.instagram.com/p/DhIZPMiRbTI/"
-   ]
   },
   {
    "t": "Exposición «Pixel y ruido» de CUBZ",
@@ -1515,7 +1084,7 @@
    "lu": "Explanada Metro Bellas Artes",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1543,35 +1112,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
-   "ve": "ok"
-  },
-  {
-   "t": "Villancicos y Misa de Navidad en el Centro Cívico",
-   "c": "Vitacura",
-   "d": "2026-12-24",
-   "h": "19:00 villancicos; 20:00 misa",
-   "l": "Atrio del Centro Cívico de Vitacura, Av. Bicentenario 3800",
-   "g": true,
-   "k": "cul",
-   "tp": "Concierto",
-   "o": "Municipalidad de Vitacura y parroquias Inmaculada Concepción y San Juan Apóstol",
-   "u": "https://vitacura.cl/actividad/villancicos-y-misa-de-navidad/",
-   "n": "Entrada liberada.",
-   "v": "verified",
-   "src": [
-    "web:vitacura.cl/actividades"
-   ],
-   "chk": "2026-12-07",
-   "or": "muni",
-   "id": "c0b8ec118e",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Atrio del Centro Cívico de Vitacura",
-   "di": "Av. Bicentenario 3800",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1603,7 +1144,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1632,7 +1173,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1662,7 +1203,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1690,7 +1231,7 @@
    "di": "Av. Concha y Toro 1820",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1722,7 +1263,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1754,7 +1295,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$14.000",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1780,7 +1321,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1806,7 +1347,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1833,7 +1374,7 @@
    "di": "Nunoa, Avenida Grecia 2001, Nunoa, Region Metropolitana, Chile, Ñuñoa",
    "ext": "2026-12-21",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok",
    "la": -33.46438,
    "lo": -70.61062,
@@ -1866,7 +1407,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1897,7 +1438,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1928,7 +1469,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -1999,7 +1540,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -2025,7 +1566,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -2080,7 +1621,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -2106,7 +1647,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -2136,7 +1677,7 @@
    "la": -33.38404,
    "lo": -70.62158,
    "gp": "exacto",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -2163,7 +1704,7 @@
    "di": "Av. Hipodromo Chile 1715, Independencia",
    "ext": "2026-12-23",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -2189,7 +1730,7 @@
    "lu": "Gimnasio de Pomaire",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -2222,7 +1763,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$18.000",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -2252,7 +1793,7 @@
    "gp": "exacto",
    "ext": "2026-12-10",
    "est": "programada",
-   "vu": "2026-12-24",
+   "vu": "2026-12-25",
    "ve": "ok"
   },
   {
@@ -3479,6 +3020,36 @@
    "est": "programada"
   },
   {
+   "t": "SOL y Lluvia",
+   "c": "Recoleta",
+   "d": "2027-01-22",
+   "d2": "2027-01-23",
+   "h": "20:00",
+   "l": "Club Chocolate, Ernesto Pinto Lagarrigue 192, Recoleta",
+   "g": false,
+   "gr": "pagado",
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Club Chocolate",
+   "u": "https://clubchocolate.cl/evento/sol-y-lluvia/",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:clubchocolate.cl"
+   ],
+   "chk": "2026-12-25",
+   "id": "21b73229c3",
+   "cl": "privada",
+   "lu": "Club Chocolate",
+   "di": "Ernesto Pinto Lagarrigue 192, Recoleta",
+   "la": -33.43223,
+   "lo": -70.63738,
+   "gp": "exacto",
+   "ext": "2026-12-25",
+   "est": "programada",
+   "pr": "$10.000"
+  },
+  {
    "t": "La Persona Deprimida en Teatro Zoco",
    "c": "Lo Barnechea",
    "d": "2027-01-23",
@@ -3984,6 +3555,34 @@
    "ext": "2026-12-20",
    "est": "programada",
    "pr": "$10.000"
+  },
+  {
+   "t": "Respira Presenta: Novah en Espacio Riesco",
+   "c": "Huechuraba",
+   "d": "2027-02-27",
+   "h": "21:00",
+   "l": "Espacio Riesco, Av. El Salto 5000, Huechuraba",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Espectáculo",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/respirapresenta-novah?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-25",
+   "id": "46962c40eb",
+   "cl": "privada",
+   "lu": "Espacio Riesco",
+   "di": "Av. El Salto 5000, Huechuraba",
+   "la": -33.38404,
+   "lo": -70.62158,
+   "gp": "exacto",
+   "ext": "2026-12-25",
+   "est": "programada"
   },
   {
    "t": "Cannons en Club Chocolate, Barrio Bellavista",
