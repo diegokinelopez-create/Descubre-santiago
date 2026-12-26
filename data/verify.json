@@ -1,12 +1,20 @@
 {
- "fecha": "2026-12-25",
- "hora": "18:36",
+ "fecha": "2026-12-26",
+ "hora": "18:33",
  "resumen": {
-  "enlaces": 49,
-  "ok": 49,
+  "enlaces": 52,
+  "ok": 43,
   "caidos": 0,
-  "precios": 1,
-  "omitidos": 21
+  "precios": 0,
+  "omitidos": 20
  },
- "alertas": []
+ "alertas": [
+  {
+   "id": "13a2f4c1db",
+   "t": "San Silvestre Pomaire",
+   "u": "https://corre.cl/evento/11898",
+   "problema": "la página dice cancelado/suspendido cerca del título",
+   "texto": "SUSPENDIDO"
+  }
+ ]
 }
