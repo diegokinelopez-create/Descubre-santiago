@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
@@ -29,8 +29,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "Roberto Matta. Abrir la mirada",
@@ -60,7 +60,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -91,8 +91,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "Vertebrados: anatomía, evolución, extinción",
@@ -121,8 +121,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "Podcast La Hora del Museo del Museo Histórico Nacional",
@@ -148,7 +148,7 @@
    "cl": "publica",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -178,8 +178,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "Muestra “Vertebrados, Anatomía–Evolución–Extinción” en el Museo Nacional de Historia Natural",
@@ -208,7 +208,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -239,8 +239,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "Vistas de taller, artistas, objetos e identidades (1880-1950)",
@@ -266,8 +266,8 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "Yeguas del Apocalipsis en Museo del Chopo México",
@@ -293,7 +293,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -324,8 +324,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "Te creo paisaje de Enrique Ramírez en MNBA",
@@ -355,7 +355,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -382,8 +382,8 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "“Valores de Chile: Personajes de nuestra historia en los billetes nacionales”",
@@ -413,8 +413,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "error"
+   "vu": "2026-12-27",
+   "ve": "ok"
   },
   {
    "t": "El país en escena: Sergio Vodanovic, 100 años.",
@@ -444,7 +444,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -475,7 +475,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -527,7 +527,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -556,7 +556,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -587,7 +587,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -687,7 +687,7 @@
    "di": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -719,7 +719,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -775,7 +775,7 @@
    "gp": "exacto",
    "ext": "2026-12-09",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -863,33 +863,7 @@
    "gp": "exacto",
    "ext": "2026-12-14",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "ok"
-  },
-  {
-   "t": "Feria Mercado Drugstore",
-   "c": "Providencia",
-   "d": "2026-12-12",
-   "d2": "2026-12-26",
-   "h": "Sábados, 10:00 a 17:00",
-   "l": "Andrés Fuenzalida entre Av. Providencia y Av. Andrés Bello",
-   "g": true,
-   "k": "shop",
-   "tp": "Feria de emprendimiento",
-   "o": "Municipalidad de Providencia",
-   "u": "https://providencia.cl/provi/2026-actividades-de-diciembre",
-   "v": "partial",
-   "n": "Solo los sábados (12, 19 y 26 de diciembre).",
-   "id": "46a6250e65",
-   "src": [
-    "web:providencia.cl/provi/site/edic/base/port/actividades.html"
-   ],
-   "gr": "gratis",
-   "cl": "municipal",
-   "di": "Andrés Fuenzalida entre Av. Providencia y Av. Andrés Bello",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -920,7 +894,7 @@
    "la": -33.41477,
    "lo": -70.59848,
    "gp": "exacto",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -948,7 +922,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1060,126 +1034,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "ok"
-  },
-  {
-   "t": "After XMAS",
-   "c": "Recoleta",
-   "d": "2026-12-25",
-   "d2": "2026-12-26",
-   "h": "Horario por confirmar",
-   "l": "Club Chocolate, Ernesto Pinto Lagarrigue 192, Recoleta",
-   "g": false,
-   "k": "top",
-   "tp": "Festival",
-   "o": "Club Chocolate",
-   "u": "https://clubchocolate.cl/evento/after-xmas/",
-   "v": "partial",
-   "n": "Falta confirmar horario en la fuente oficial.",
-   "src": [
-    "web:clubchocolate.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "753e25db82",
-   "or": "show",
-   "gr": "desconocido",
-   "cl": "privada",
-   "lu": "Club Chocolate",
-   "di": "Ernesto Pinto Lagarrigue 192, Recoleta",
-   "la": -33.43223,
-   "lo": -70.63738,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "ok"
-  },
-  {
-   "t": "Aerobica en Centro Cultural Matucana 100",
-   "c": "Estación Central",
-   "d": "2026-12-26",
-   "h": "19:00",
-   "l": "Centro Cultural Matucana 100, Av. Matucana N°100, Estación Central",
-   "g": false,
-   "k": "cul",
-   "tp": "Fiesta costumbrista",
-   "o": "PuntoTicket",
-   "u": "https://www.puntoticket.com/evento/aerobica-verano-caliente?utm_medium=organic&utm_source=microformat",
-   "v": "verified",
-   "src": [
-    "web:puntoticket.com/todos"
-   ],
-   "chk": "2026-12-06",
-   "id": "8703faa9e5",
-   "or": "show",
-   "gr": "desconocido",
-   "cl": "publica",
-   "lu": "Centro Cultural Matucana 100",
-   "la": -33.44474,
-   "lo": -70.67992,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "ok"
-  },
-  {
-   "t": "Presentación del Taller de Karate",
-   "c": "Paine",
-   "d": "2026-12-26",
-   "h": "10:00",
-   "l": "Centro Cultural de Paine",
-   "g": true,
-   "k": "out",
-   "tp": "Deporte",
-   "o": "Centro Cultural de Paine",
-   "u": "https://centroculturaldepaine.cl/",
-   "v": "verified",
-   "src": [
-    "web:centroculturaldepaine.cl"
-   ],
-   "chk": "2026-12-07",
-   "or": "muni",
-   "n": "Entrada liberada.",
-   "id": "72730b1261",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Centro Cultural de Paine",
-   "la": -33.80794,
-   "lo": -70.74114,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "ok"
-  },
-  {
-   "t": "Gran Corrida Nocturna de Puente Alto",
-   "c": "Puente Alto",
-   "d": "2026-12-26",
-   "h": "16:00",
-   "l": "Frente a la Municipalidad de Puente Alto, Av. Concha y Toro 1820",
-   "g": true,
-   "k": "out",
-   "tp": "Corrida o cicletada",
-   "o": "Corporación Municipal de Deportes de Puente Alto",
-   "u": "https://corre.cl/evento/12378",
-   "n": "3,5 km familiar y 7 km competitivo. Inscripción gratuita en deportespuentealto.cl. Cupos: 2.500.",
-   "v": "verified",
-   "or": "muni",
-   "src": [
-    "web:corre.cl"
-   ],
-   "chk": "2026-12-07",
-   "id": "27a1d463c6",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Frente a la Municipalidad de Puente Alto",
-   "di": "Av. Concha y Toro 1820",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1211,7 +1066,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1243,119 +1098,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$14.000",
-   "vu": "2026-12-26",
-   "ve": "ok"
-  },
-  {
-   "t": "Juguetes",
-   "c": "Santiago",
-   "d": "2026-12-26",
-   "h": "12:00",
-   "l": "Sala de cine",
-   "g": true,
-   "k": "cul",
-   "tp": "Cine",
-   "o": "Cineteca Nacional",
-   "u": "https://cinetecanacional.gob.cl/eventos/juguetes/",
-   "v": "verified",
-   "src": [
-    "web:cinetecanacional.gob.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "9113456461",
-   "or": "pub",
-   "gr": "gratis",
-   "cl": "publica",
-   "lu": "Sala de cine",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "ok"
-  },
-  {
-   "t": "Ojos bien cerrados",
-   "c": "Santiago",
-   "d": "2026-12-26",
-   "h": "15:00",
-   "l": "Sala de cine",
-   "g": true,
-   "k": "top",
-   "tp": "Festival",
-   "o": "Cineteca Nacional",
-   "u": "https://cinetecanacional.gob.cl/eventos/ojos-bien-cerrados/",
-   "v": "verified",
-   "src": [
-    "web:cinetecanacional.gob.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "4db78454d0",
-   "or": "pub",
-   "gr": "gratis",
-   "cl": "publica",
-   "lu": "Sala de cine",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "ok"
-  },
-  {
-   "t": "Thund3r Hybrid",
-   "c": "Ñuñoa",
-   "d": "2026-12-26",
-   "h": "Horario por confirmar",
-   "l": "Estadio Nacional, Nunoa, Avenida Grecia 2001, Nunoa, Region Metropolitana, Chile, Ñuñoa",
-   "g": true,
-   "gr": "gratis",
-   "k": "out",
-   "tp": "Deporte",
-   "o": "TuMeta",
-   "u": "https://tumeta.cl/events/thund3r-hybrid-2026",
-   "v": "partial",
-   "n": "Falta confirmar horario en la fuente oficial.",
-   "or": "pub",
-   "src": [
-    "web:tumeta.cl"
-   ],
-   "chk": "2026-12-21",
-   "id": "2d3bd35ba7",
-   "lu": "Estadio Nacional",
-   "di": "Nunoa, Avenida Grecia 2001, Nunoa, Region Metropolitana, Chile, Ñuñoa",
-   "ext": "2026-12-21",
-   "est": "programada",
-   "vu": "2026-12-26",
-   "ve": "ok",
-   "la": -33.46438,
-   "lo": -70.61062,
-   "gp": "exacto"
-  },
-  {
-   "t": "Thund3r Hybrid Ironside",
-   "c": "Ñuñoa",
-   "d": "2026-12-26",
-   "h": "08:00",
-   "l": "Estadio Nacional, Centro de Deportes de Contacto",
-   "g": false,
-   "k": "out",
-   "tp": "Deporte",
-   "o": "Thund3r Events",
-   "u": "https://corre.cl/evento/12181",
-   "n": "Carrera híbrida: 8 vueltas de trote con estación de ejercicio (4 y 6,4 km). Individual $75.000; dupla $130.000. Cupos: 800.",
-   "v": "verified",
-   "or": "pub",
-   "src": [
-    "web:corre.cl"
-   ],
-   "chk": "2026-12-07",
-   "id": "cb5c67b3a2",
-   "gr": "pagado",
-   "cl": "privada",
-   "lu": "Estadio Nacional",
-   "la": -33.46238,
-   "lo": -70.60622,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1386,7 +1129,7 @@
    "gp": "exacto",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1417,7 +1160,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1488,7 +1231,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1514,7 +1257,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1569,7 +1312,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1595,7 +1338,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1625,7 +1368,7 @@
    "la": -33.38404,
    "lo": -70.62158,
    "gp": "exacto",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1652,7 +1395,7 @@
    "di": "Av. Hipodromo Chile 1715, Independencia",
    "ext": "2026-12-23",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1678,7 +1421,7 @@
    "lu": "Gimnasio de Pomaire",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1711,7 +1454,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$18.000",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1741,7 +1484,7 @@
    "gp": "exacto",
    "ext": "2026-12-10",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1773,7 +1516,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$10.000",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1799,7 +1542,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-22",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1825,7 +1568,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-22",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
@@ -1855,7 +1598,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-26",
+   "vu": "2026-12-27",
    "ve": "ok"
   },
   {
