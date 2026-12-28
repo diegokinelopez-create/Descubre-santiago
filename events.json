@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
@@ -29,7 +29,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -60,7 +60,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -91,7 +91,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -121,7 +121,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -148,7 +148,7 @@
    "cl": "publica",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -178,7 +178,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -239,7 +239,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -266,7 +266,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -293,7 +293,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -324,7 +324,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -355,7 +355,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -382,7 +382,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -413,7 +413,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -444,7 +444,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -475,7 +475,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -527,7 +527,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -556,7 +556,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -587,7 +587,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -687,39 +687,7 @@
    "di": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
-   "ve": "ok"
-  },
-  {
-   "t": "«El Gran Camino Inca. Perú: integración y diversidad»",
-   "c": "Vitacura",
-   "d": "2026-12-07",
-   "d2": "2026-12-27",
-   "h": "Lun 15:00–19:00; mar a dom 10:00–19:00",
-   "l": "Lo Matta Cultural, Av. Kennedy 9350",
-   "g": false,
-   "k": "cul",
-   "tp": "Exposición",
-   "o": "Corporación Cultural de Vitacura",
-   "u": "https://vitacuracultura.cl/noticia/un-viaje-por-el-camino-que-unio-los-andes-llega-a-lo-matta-cultural-el-gran-camino-inca-peru-integracion-y-poder/",
-   "n": "Muestra de los ministerios de Cultura y Relaciones Exteriores del Perú. La nota no indica precio.",
-   "v": "verified",
-   "src": [
-    "web:vitacuracultura.cl/noticia/un-viaje-por-el-camino-que-unio-los-andes-llega-a-lo-matta-cultural-el-gran-camino-inca-peru-integracion-y-poder"
-   ],
-   "chk": "2026-12-07",
-   "or": "muni",
-   "id": "a7c267e211",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Lo Matta Cultural",
-   "di": "Av. Kennedy 9350",
-   "la": -33.38747,
-   "lo": -70.54474,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -775,7 +743,7 @@
    "gp": "exacto",
    "ext": "2026-12-09",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -863,38 +831,7 @@
    "gp": "exacto",
    "ext": "2026-12-14",
    "est": "programada",
-   "vu": "2026-12-27",
-   "ve": "ok"
-  },
-  {
-   "t": "Anticuarios de Plaza Perú: venta especial de Navidad",
-   "c": "Las Condes",
-   "d": "2026-12-13",
-   "d2": "2026-12-27",
-   "h": "10:00 a 19:00",
-   "l": "Plaza Perú",
-   "g": true,
-   "k": "shop",
-   "tp": "Mercado o bazar",
-   "o": "Corporación Cultural de Las Condes",
-   "u": "https://agendacultural.culturallascondes.cl/anticuarios-plaza-peru-62/",
-   "n": "Domingos 13, 20 y 27, y además lunes 21 y martes 22. Cerca de 20 puestos. Entrada liberada.",
-   "src": [
-    "web:agendacultural.culturallascondes.cl"
-   ],
-   "v": "verified",
-   "chk": "2026-12-09",
-   "or": "muni",
-   "id": "fb7cf86987",
-   "gr": "gratis",
-   "cl": "municipal",
-   "lu": "Plaza Perú",
-   "ext": "2026-12-09",
-   "est": "programada",
-   "la": -33.41477,
-   "lo": -70.59848,
-   "gp": "exacto",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -922,7 +859,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1034,102 +971,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
-   "ve": "ok"
-  },
-  {
-   "t": "Chocolate Sábado",
-   "c": "Recoleta",
-   "d": "2026-12-26",
-   "d2": "2026-12-27",
-   "h": "Horario por confirmar",
-   "l": "Club Chocolate, Ernesto Pinto Lagarrigue 192, Recoleta",
-   "g": false,
-   "k": "top",
-   "tp": "Festival",
-   "o": "Club Chocolate",
-   "u": "https://clubchocolate.cl/evento/chocolate-sabado-2026-12-26/",
-   "v": "partial",
-   "n": "Falta confirmar horario en la fuente oficial.",
-   "src": [
-    "web:clubchocolate.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "73dcf36041",
-   "or": "show",
-   "gr": "desconocido",
-   "cl": "privada",
-   "lu": "Club Chocolate",
-   "di": "Ernesto Pinto Lagarrigue 192, Recoleta",
-   "la": -33.43223,
-   "lo": -70.63738,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-27",
-   "ve": "ok"
-  },
-  {
-   "t": "Julius Popper",
-   "c": "Recoleta",
-   "d": "2026-12-26",
-   "d2": "2026-12-27",
-   "h": "21:00",
-   "l": "Club Chocolate, Ernesto Pinto Lagarrigue 192, Recoleta",
-   "g": false,
-   "k": "cul",
-   "tp": "Concierto",
-   "o": "Club Chocolate",
-   "u": "https://clubchocolate.cl/evento/julius-popper/",
-   "v": "verified",
-   "src": [
-    "web:clubchocolate.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "70f3d29d3d",
-   "or": "show",
-   "gr": "pagado",
-   "cl": "privada",
-   "lu": "Club Chocolate",
-   "di": "Ernesto Pinto Lagarrigue 192, Recoleta",
-   "la": -33.43223,
-   "lo": -70.63738,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "pr": "$14.000",
-   "vu": "2026-12-27",
-   "ve": "ok"
-  },
-  {
-   "t": "Muestra del Taller Rock Matta",
-   "c": "La Granja",
-   "d": "2026-12-27",
-   "h": "19:00",
-   "l": "Espacio Matta, Av. Santa Rosa 9014",
-   "g": false,
-   "k": "cul",
-   "tp": "Música en vivo",
-   "o": "Corporación de Cultura de La Granja (Espacio Matta)",
-   "u": "https://www.espaciomatta.cl/web/category/cartelera/",
-   "n": "Batería, guitarra y bajo eléctrico. La cartelera no indica precio.",
-   "v": "verified",
-   "src": [
-    "web:www.espaciomatta.cl/web/category/cartelera"
-   ],
-   "chk": "2026-12-07",
-   "or": "muni",
-   "id": "eae299fd01",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Espacio Matta",
-   "di": "Av. Santa Rosa 9014",
-   "la": -33.54372,
-   "lo": -70.6327,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1160,8 +1002,8 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
-   "ve": "ok"
+   "vu": "2026-12-28",
+   "ve": "403"
   },
   {
    "t": "Presentación navideña del Coro Comunal",
@@ -1231,7 +1073,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1257,7 +1099,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1312,7 +1154,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1338,7 +1180,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1368,7 +1210,7 @@
    "la": -33.38404,
    "lo": -70.62158,
    "gp": "exacto",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1395,7 +1237,7 @@
    "di": "Av. Hipodromo Chile 1715, Independencia",
    "ext": "2026-12-23",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1421,7 +1263,7 @@
    "lu": "Gimnasio de Pomaire",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1454,7 +1296,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$18.000",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1484,7 +1326,7 @@
    "gp": "exacto",
    "ext": "2026-12-10",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1516,7 +1358,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$10.000",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1542,7 +1384,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-22",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1568,7 +1410,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-22",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -1598,7 +1440,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-27",
+   "vu": "2026-12-28",
    "ve": "ok"
   },
   {
@@ -2083,6 +1925,30 @@
    "lo": -70.63738,
    "gp": "exacto",
    "ext": "2026-12-18",
+   "est": "programada"
+  },
+  {
+   "t": "Desafío Bci Subaru 2026 (edición enero 2027)",
+   "c": "Las Condes",
+   "d": "2027-01-10",
+   "h": "8:00",
+   "l": "Mall Sport, Avenida Las Condes, Mall Sport, Avenida Las Condes, Las Condes",
+   "g": false,
+   "gr": "desconocido",
+   "k": "out",
+   "tp": "Deporte",
+   "o": "TuMeta",
+   "u": "https://tumeta.cl/events/desafio-bci-subaru-2026-edicion-enero-las-condes-2027",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:tumeta.cl"
+   ],
+   "chk": "2026-12-28",
+   "id": "e3bf73f439",
+   "lu": "Mall Sport",
+   "di": "Avenida Las Condes, Mall Sport, Avenida Las Condes, Las Condes",
+   "ext": "2026-12-28",
    "est": "programada"
   },
   {
@@ -3870,6 +3736,34 @@
    "lo": -70.65845,
    "gp": "exacto",
    "ext": "2026-12-20",
+   "est": "programada"
+  },
+  {
+   "t": "KOKOROKO en Club Chocolate, Barrio Bellavista",
+   "c": "Recoleta",
+   "d": "2027-04-06",
+   "h": "20:30",
+   "l": "Club Chocolate, Barrio Bellavista, Ernesto Pinto Lagarrigue 192, Barrio Bellavista, Recoleta",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "PuntoTicket",
+   "u": "https://www.puntoticket.com/evento/kokoroko-club-chocolate-abr-2027?utm_medium=organic&utm_source=microformat",
+   "v": "verified",
+   "or": "show",
+   "src": [
+    "web:puntoticket.com/todos"
+   ],
+   "chk": "2026-12-28",
+   "id": "17ef93bf83",
+   "cl": "privada",
+   "lu": "Club Chocolate",
+   "di": "Barrio Bellavista, Ernesto Pinto Lagarrigue 192, Barrio Bellavista, Recoleta",
+   "la": -33.43223,
+   "lo": -70.63738,
+   "gp": "exacto",
+   "ext": "2026-12-28",
    "est": "programada"
   },
   {
