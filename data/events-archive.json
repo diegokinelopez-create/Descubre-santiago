@@ -1,6 +1,29 @@
 {
  "eventos": [
   {
+   "t": "Presentación navideña del Coro Comunal",
+   "c": "Providencia",
+   "d": "2026-12-28",
+   "h": "19:00",
+   "l": "Plaza Las Lilas",
+   "g": false,
+   "k": "cul",
+   "tp": "Concierto",
+   "o": "Municipalidad de Providencia",
+   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
+   "id": "820678b815",
+   "or": "muni",
+   "gr": "desconocido",
+   "cl": "municipal",
+   "lu": "Plaza Las Lilas",
+   "la": -33.42853,
+   "lo": -70.59432,
+   "gp": "exacto",
+   "ext": "2026-12-05",
+   "est": "programada",
+   "archivado": "2026-12-29"
+  },
+  {
    "t": "«El Gran Camino Inca. Perú: integración y diversidad»",
    "c": "Vitacura",
    "d": "2026-12-07",
