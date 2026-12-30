@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
@@ -29,7 +29,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -60,7 +60,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -91,7 +91,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -121,7 +121,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -148,7 +148,7 @@
    "cl": "publica",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -178,7 +178,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -239,7 +239,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -266,7 +266,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -293,7 +293,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -324,7 +324,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -355,7 +355,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -382,7 +382,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -413,7 +413,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -444,7 +444,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -475,7 +475,35 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
+   "ve": "ok"
+  },
+  {
+   "t": "Más de medio siglo de arte argentino en el Centro Cultural La Moneda",
+   "c": "Santiago",
+   "d": "2026-11-28",
+   "d2": "2027-03-07",
+   "h": "10:15",
+   "l": "Centro Cultural La Moneda, Plaza de la ciudadanía 26, Santiago, Región Metropolitana de Santiago",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Disfruta Santiago",
+   "u": "https://disfrutasantiago.cl/events/exposicion-arte-argentino-centro-cultural-la-moneda/",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:disfrutasantiago.cl"
+   ],
+   "chk": "2026-12-30",
+   "id": "3574334918",
+   "cl": "publica",
+   "lu": "Centro Cultural La Moneda",
+   "di": "Plaza de la ciudadanía 26, Santiago, Región Metropolitana de Santiago",
+   "ext": "2026-12-30",
+   "est": "programada",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -499,6 +527,34 @@
    "lu": "Foyer de la Casa de la Cultura de Talagante",
    "ext": "2026-12-07",
    "est": "programada"
+  },
+  {
+   "t": "Exposición Pepo: antes y después de Condorito",
+   "c": "Santiago",
+   "d": "2026-12-02",
+   "d2": "2027-05-30",
+   "h": "19:00",
+   "l": "Centro Cultural Gabriela Mistral, Av. Libertador Bernardo O'Higgins 227, Santiago, Chile",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Feria de libros",
+   "o": "Disfruta Santiago",
+   "u": "https://disfrutasantiago.cl/events/exposicion-pepo-antes-despues-condorito-gam/",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:disfrutasantiago.cl"
+   ],
+   "chk": "2026-12-30",
+   "id": "6c14a514f4",
+   "cl": "publica",
+   "lu": "Centro Cultural Gabriela Mistral",
+   "di": "Av. Libertador Bernardo O'Higgins 227, Santiago",
+   "ext": "2026-12-30",
+   "est": "programada",
+   "vu": "2026-12-30",
+   "ve": "ok"
   },
   {
    "t": "Exposiciones de diciembre en Montecarmelo",
@@ -527,7 +583,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -556,7 +612,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -587,7 +643,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -687,7 +743,7 @@
    "di": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -743,38 +799,8 @@
    "gp": "exacto",
    "ext": "2026-12-09",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
-  },
-  {
-   "t": "Exposición «Mujeres que pintan a mujeres»",
-   "c": "Maipú",
-   "d": "2026-12-10",
-   "d2": "2026-12-29",
-   "h": "Inauguración 10 dic a las 11:00",
-   "l": "Mall Pumay, Av. 5 de Abril 33, segundo piso",
-   "g": false,
-   "k": "cul",
-   "tp": "Exposición",
-   "o": "Municipalidad de Maipú",
-   "u": "https://www.instagram.com/maipu_cultura/p/DgpYPuIkWUU/",
-   "n": "La cartelera no indica precio ni horario de visita.",
-   "v": "partial",
-   "src": [
-    "ig:maipu_cultura"
-   ],
-   "chk": "2026-12-07",
-   "or": "muni",
-   "id": "d4a621012e",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Mall Pumay",
-   "di": "Av. 5 de Abril 33, segundo piso",
-   "la": -33.51016,
-   "lo": -70.75804,
-   "gp": "exacto",
-   "ext": "2026-12-07",
-   "est": "programada"
   },
   {
    "t": "Exposición «Un viento con mil ojos», de Javiera Marambio del Pino",
@@ -831,7 +857,7 @@
    "gp": "exacto",
    "ext": "2026-12-14",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -859,7 +885,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -971,38 +997,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
-   "ve": "ok"
-  },
-  {
-   "t": "Eva Ayllón, Inti-Illimani Histórico y Cuarteto Austral",
-   "c": "Las Condes",
-   "d": "2026-12-28",
-   "d2": "2026-12-29",
-   "h": "20:00",
-   "l": "Teatro Municipal de Las Condes, Av. Apoquindo 3300, Las Condes",
-   "g": false,
-   "k": "cul",
-   "tp": "Música en vivo",
-   "o": "Teatro Municipal de Las Condes",
-   "u": "https://tmlascondes.cl/eva-ayllon-inti-illimani-historico-y-cuarteto-austral/",
-   "v": "verified",
-   "src": [
-    "web:tmlascondes.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "a6e5558ae7",
-   "or": "show",
-   "gr": "desconocido",
-   "cl": "privada",
-   "lu": "Teatro Municipal de Las Condes",
-   "di": "Av. Apoquindo 3300, Las Condes",
-   "la": -33.41622,
-   "lo": -70.59565,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1027,58 +1022,6 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada"
-  },
-  {
-   "t": "Aquel año sin Santa Claus",
-   "c": "Santiago",
-   "d": "2026-12-29",
-   "h": "16:00",
-   "l": "Sala de cine",
-   "g": true,
-   "k": "cul",
-   "tp": "Cine",
-   "o": "Cineteca Nacional",
-   "u": "https://cinetecanacional.gob.cl/eventos/aquel-ano-sin-santa-claus/",
-   "v": "verified",
-   "src": [
-    "web:cinetecanacional.gob.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "dc8b3c3634",
-   "or": "pub",
-   "gr": "gratis",
-   "cl": "publica",
-   "lu": "Sala de cine",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-29",
-   "ve": "ok"
-  },
-  {
-   "t": "Scrooged",
-   "c": "Santiago",
-   "d": "2026-12-29",
-   "h": "14:00",
-   "l": "Sala de cine",
-   "g": true,
-   "k": "cul",
-   "tp": "Stand-up",
-   "o": "Cineteca Nacional",
-   "u": "https://cinetecanacional.gob.cl/eventos/scrooged/",
-   "v": "verified",
-   "src": [
-    "web:cinetecanacional.gob.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "ec1712aadb",
-   "or": "pub",
-   "gr": "gratis",
-   "cl": "publica",
-   "lu": "Sala de cine",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-29",
-   "ve": "ok"
   },
   {
    "t": "17ª Corrida Nocturna Alejandro Aros Rodríguez",
@@ -1132,7 +1075,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1158,7 +1101,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1188,7 +1131,7 @@
    "la": -33.38404,
    "lo": -70.62158,
    "gp": "exacto",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1215,7 +1158,7 @@
    "di": "Av. Hipodromo Chile 1715, Independencia",
    "ext": "2026-12-23",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1241,7 +1184,7 @@
    "lu": "Gimnasio de Pomaire",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1274,7 +1217,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$18.000",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1304,7 +1247,7 @@
    "gp": "exacto",
    "ext": "2026-12-10",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1336,7 +1279,7 @@
    "gp": "exacto",
    "ext": "2026-12-29",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1368,7 +1311,7 @@
    "gp": "exacto",
    "ext": "2026-12-29",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1400,7 +1343,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$10.000",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1426,7 +1369,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-22",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1452,7 +1395,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-22",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1482,7 +1425,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1564,7 +1507,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-18",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1594,7 +1537,7 @@
    "gp": "exacto",
    "ext": "2026-12-19",
    "est": "programada",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "ve": "ok"
   },
   {
@@ -1623,7 +1566,35 @@
    "lo": -70.61826,
    "gp": "exacto",
    "ext": "2026-12-13",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-30",
+   "ve": "ok"
+  },
+  {
+   "t": "El gran arco",
+   "c": "Santiago",
+   "d": "2027-01-06",
+   "h": "18:00",
+   "l": "Cineteca Nacional, Plaza de la Ciudadanía 26, Santiago (Metro La Moneda), Región Metropolitana.",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Taller",
+   "o": "Disfruta Santiago",
+   "u": "https://disfrutasantiago.cl/events/cine-el-gran-arco-cineteca-nacional-enero-2027/",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:disfrutasantiago.cl"
+   ],
+   "chk": "2026-12-30",
+   "id": "ff7e120c5c",
+   "lu": "Cineteca Nacional",
+   "di": "Plaza de la Ciudadanía 26, Santiago (Metro La Moneda)",
+   "ext": "2026-12-30",
+   "est": "programada",
+   "vu": "2026-12-30",
+   "ve": "ok"
   },
   {
    "t": "Chaika",
@@ -1656,7 +1627,9 @@
    "lo": -70.59439,
    "gp": "exacto",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-30",
+   "ve": "ok"
   },
   {
    "t": "«Exit», circo con globo aerostático (Teatro a Mil)",
@@ -4203,6 +4176,36 @@
    "la": -33.43667,
    "lo": -70.6089,
    "gp": "exacto"
+  },
+  {
+   "t": "Inter ALIA",
+   "c": "Providencia",
+   "d": "2027-04-29",
+   "d2": "2027-05-23",
+   "h": "Horario por confirmar",
+   "l": "Teatro Finis Terrae, Pocuro 1935",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Teatro",
+   "o": "Teatro Finis Terrae",
+   "u": "https://teatrofinisterrae.cl/evento/inter-alia/",
+   "v": "partial",
+   "n": "Falta confirmar horario en la fuente oficial.",
+   "or": "show",
+   "src": [
+    "web:teatrofinisterrae.cl"
+   ],
+   "chk": "2026-12-30",
+   "id": "23048ddae2",
+   "cl": "privada",
+   "lu": "Teatro Finis Terrae",
+   "di": "Pocuro 1935",
+   "la": -33.43667,
+   "lo": -70.6089,
+   "gp": "exacto",
+   "ext": "2026-12-30",
+   "est": "programada"
   }
  ],
  "esquema": 2
