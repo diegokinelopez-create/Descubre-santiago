@@ -1,22 +1,18 @@
 {
- "generado": "2026-12-30",
+ "generado": "2026-12-31",
  "comunas": {
   "Santiago": {
    "fuentes_identificadas": 43,
    "web": 40,
    "instagram": 3,
    "fuentes_verificadas": 40,
-   "fuentes_web_activas": 28,
-   "ultima_revision": "2026-12-29",
-   "actividades_futuras": 52,
+   "fuentes_web_activas": 32,
+   "ultima_revision": "2026-12-30",
+   "actividades_futuras": 53,
    "actividades_municipales": 1,
-   "actividades_gratuitas": 6,
-   "pistas_por_verificar": 26,
+   "actividades_gratuitas": 4,
+   "pistas_por_verificar": 28,
    "errores_extraccion": [
-    {
-     "url": "https://teatroictus.cl/",
-     "error": "HTTP 403"
-    },
     {
      "url": "https://www.tnch.uchile.cl/",
      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
@@ -26,16 +22,16 @@
      "error": "URLError: <urlopen error timed out>"
     },
     {
-     "url": "https://www.teatrocariola.cl/",
-     "error": "URLError: <urlopen error timed out>"
-    },
-    {
-     "url": "https://teatrocaupolican.cl/",
-     "error": "URLError: <urlopen error timed out>"
-    },
-    {
      "url": "https://www.viajeinmovil.cl/",
      "error": "HTTP 522"
+    },
+    {
+     "url": "https://www.mavi.cl/",
+     "error": "URLError: <urlopen error timed out>"
+    },
+    {
+     "url": "https://centroartealameda.cl/",
+     "error": "HTTP 403"
     }
    ],
    "fuentes_restringidas": [
@@ -59,9 +55,9 @@
    "instagram": 4,
    "fuentes_verificadas": 23,
    "fuentes_web_activas": 14,
-   "ultima_revision": "2026-12-29",
-   "actividades_futuras": 17,
-   "actividades_municipales": 7,
+   "ultima_revision": "2026-12-30",
+   "actividades_futuras": 16,
+   "actividades_municipales": 6,
    "actividades_gratuitas": 7,
    "pistas_por_verificar": 8,
    "errores_extraccion": [
@@ -107,18 +103,13 @@
    "web": 3,
    "instagram": 3,
    "fuentes_verificadas": 6,
-   "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 6,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 0,
-   "errores_extraccion": [
-    {
-     "url": "https://www.clubdejazz.cl/",
-     "error": "HTTP 403"
-    }
-   ],
+   "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muninunoa/",
     "https://www.instagram.com/culturanunoa/",
@@ -135,20 +126,16 @@
    "web": 12,
    "instagram": 2,
    "fuentes_verificadas": 14,
-   "fuentes_web_activas": 7,
-   "ultima_revision": "2026-12-29",
+   "fuentes_web_activas": 8,
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 8,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 17,
    "errores_extraccion": [
     {
      "url": "https://www.culturallascondes.cl/",
      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-     "url": "https://www.tmlascondes.cl/",
-     "error": "HTTP 403"
     },
     {
      "url": "https://www.altolascondes.cl/",
@@ -183,11 +170,11 @@
    "instagram": 3,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 2,
+   "pistas_por_verificar": 3,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/vitacura_/",
@@ -208,7 +195,7 @@
    "instagram": 3,
    "fuentes_verificadas": 8,
    "fuentes_web_activas": 5,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -232,7 +219,7 @@
    "instagram": 3,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 14,
    "actividades_municipales": 4,
    "actividades_gratuitas": 4,
@@ -254,7 +241,7 @@
    "instagram": 2,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 6,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -319,18 +306,13 @@
    "web": 4,
    "instagram": 1,
    "fuentes_verificadas": 5,
-   "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "fuentes_web_activas": 4,
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 7,
-   "errores_extraccion": [
-    {
-     "url": "https://www.santacarolina.cl/",
-     "error": "HTTP 403"
-    }
-   ],
+   "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_macul/"
    ],
@@ -345,7 +327,7 @@
    "instagram": 2,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -368,7 +350,7 @@
    "instagram": 2,
    "fuentes_verificadas": 2,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -389,7 +371,7 @@
    "instagram": 3,
    "fuentes_verificadas": 9,
    "fuentes_web_activas": 6,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -414,7 +396,7 @@
    "instagram": 3,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -479,7 +461,7 @@
    "instagram": 3,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
@@ -504,7 +486,7 @@
    "instagram": 2,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 2,
    "actividades_municipales": 1,
    "actividades_gratuitas": 2,
@@ -525,7 +507,7 @@
    "instagram": 2,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 32,
    "actividades_municipales": 1,
    "actividades_gratuitas": 0,
@@ -553,11 +535,11 @@
    "instagram": 3,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 2,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 8,
+   "pistas_por_verificar": 7,
    "errores_extraccion": [
     {
      "url": "https://www.independencia.cl/direcciones-municipales/corporacion-de-cultura-y-patrimonio/",
@@ -580,7 +562,7 @@
    "instagram": 2,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -603,8 +585,8 @@
    "web": 6,
    "instagram": 1,
    "fuentes_verificadas": 7,
-   "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "fuentes_web_activas": 3,
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 2,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -613,10 +595,6 @@
     {
      "url": "https://corporaciondehuechuraba.cl/cultura/",
      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-     "url": "https://www.espacioriesco.cl/",
-     "error": "HTTP 403"
     },
     {
      "url": "https://corporaciondehuechuraba.cl/category/cultura/",
@@ -671,7 +649,7 @@
    "instagram": 2,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -693,7 +671,7 @@
    "instagram": 1,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 1,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -713,7 +691,7 @@
    "instagram": 2,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 1,
    "actividades_municipales": 1,
    "actividades_gratuitas": 1,
@@ -741,7 +719,7 @@
    "instagram": 1,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -761,7 +739,7 @@
    "instagram": 2,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -782,11 +760,11 @@
    "instagram": 3,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 3,
+   "pistas_por_verificar": 4,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni.lacisterna/",
@@ -805,7 +783,7 @@
    "instagram": 2,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-27",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -829,7 +807,7 @@
    "instagram": 1,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -857,7 +835,7 @@
    "instagram": 2,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -896,11 +874,11 @@
    "instagram": 2,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 11,
+   "pistas_por_verificar": 10,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/mpuentealto/",
@@ -917,7 +895,7 @@
    "instagram": 1,
    "fuentes_verificadas": 6,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -947,7 +925,7 @@
    "instagram": 1,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -965,7 +943,7 @@
    "instagram": 1,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -986,7 +964,7 @@
    "instagram": 3,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1011,7 +989,7 @@
    "instagram": 1,
    "fuentes_verificadas": 2,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1059,7 +1037,7 @@
    "instagram": 2,
    "fuentes_verificadas": 7,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1102,7 +1080,7 @@
    "instagram": 1,
    "fuentes_verificadas": 3,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1129,7 +1107,7 @@
    "instagram": 1,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1149,11 +1127,11 @@
    "instagram": 1,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
-   "actividades_futuras": 1,
-   "actividades_municipales": 1,
+   "ultima_revision": "2026-12-30",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 2,
+   "pistas_por_verificar": 5,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/culturatalagante/"
@@ -1162,7 +1140,7 @@
     "https://culturatalagante.cl/cartelera/",
     "https://www.undurraga.cl/"
    ],
-   "cubierta": true
+   "cubierta": false
   },
   "Peñaflor": {
    "fuentes_identificadas": 8,
@@ -1170,9 +1148,9 @@
    "instagram": 4,
    "fuentes_verificadas": 8,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
-   "actividades_futuras": 1,
-   "actividades_municipales": 1,
+   "ultima_revision": "2026-12-30",
+   "actividades_futuras": 0,
+   "actividades_municipales": 0,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 3,
    "errores_extraccion": [],
@@ -1186,25 +1164,20 @@
     "https://penaflor.cl/espacio-penaflor/",
     "https://corporaciondeportes.penaflor.cl/"
    ],
-   "cubierta": true
+   "cubierta": false
   },
   "Padre Hurtado": {
    "fuentes_identificadas": 7,
    "web": 5,
    "instagram": 2,
    "fuentes_verificadas": 7,
-   "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "fuentes_web_activas": 5,
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
    "pistas_por_verificar": 1,
-   "errores_extraccion": [
-    {
-     "url": "https://www.odfjellvineyards.cl/",
-     "error": "HTTP 403"
-    }
-   ],
+   "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/muni_mph/",
     "https://www.instagram.com/deportesmph/"
@@ -1220,7 +1193,7 @@
    "instagram": 3,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 2,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1240,7 +1213,7 @@
    "instagram": 1,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1308,7 +1281,7 @@
    "instagram": 1,
    "fuentes_verificadas": 5,
    "fuentes_web_activas": 4,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1328,7 +1301,7 @@
    "instagram": 1,
    "fuentes_verificadas": 2,
    "fuentes_web_activas": 1,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1346,11 +1319,11 @@
    "instagram": 1,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
-   "pistas_por_verificar": 0,
+   "pistas_por_verificar": 1,
    "errores_extraccion": [],
    "fuentes_restringidas": [
     "https://www.instagram.com/sanpedromuni/"
@@ -1367,7 +1340,7 @@
    "instagram": 1,
    "fuentes_verificadas": 4,
    "fuentes_web_activas": 3,
-   "ultima_revision": "2026-12-29",
+   "ultima_revision": "2026-12-30",
    "actividades_futuras": 0,
    "actividades_municipales": 0,
    "actividades_gratuitas": 0,
@@ -1384,7 +1357,7 @@
  },
  "resumen": {
   "comunas": 52,
-  "con_actividades": 17,
+  "con_actividades": 15,
   "con_fuente_web_activa": 47,
   "sin_actividades": [
    "Vitacura",
@@ -1415,6 +1388,8 @@
    "Buin",
    "Paine",
    "Calera de Tango",
+   "Talagante",
+   "Peñaflor",
    "Padre Hurtado",
    "El Monte",
    "Isla de Maipo",
