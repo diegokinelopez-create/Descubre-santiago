@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "semana": "Viernes 4 al domingo 20 de diciembre",
  "eventos": [
   {
@@ -29,7 +29,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -60,7 +60,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -91,7 +91,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -121,7 +121,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -148,7 +148,7 @@
    "cl": "publica",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -178,7 +178,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -239,7 +239,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -266,7 +266,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -293,7 +293,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -324,7 +324,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -355,7 +355,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -382,7 +382,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -413,7 +413,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -444,7 +444,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -475,7 +475,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -503,30 +503,8 @@
    "di": "Plaza de la ciudadanía 26, Santiago, Región Metropolitana de Santiago",
    "ext": "2026-12-30",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
-  },
-  {
-   "t": "Exposición homenaje a Madalena Lobão-Tello",
-   "c": "Talagante",
-   "d": "2026-12-01",
-   "h": "9:00–18:00",
-   "l": "Foyer de la Casa de la Cultura de Talagante",
-   "g": false,
-   "k": "cul",
-   "tp": "Exposición",
-   "o": "Cultura Talagante",
-   "u": "https://www.instagram.com/p/DgfO0-9ke0C/",
-   "v": "verified",
-   "d2": "2026-12-30",
-   "n": "La cartelera no indica costo.",
-   "or": "muni",
-   "id": "1ecd47d092",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Foyer de la Casa de la Cultura de Talagante",
-   "ext": "2026-12-07",
-   "est": "programada"
   },
   {
    "t": "Exposición Pepo: antes y después de Condorito",
@@ -553,8 +531,11 @@
    "di": "Av. Libertador Bernardo O'Higgins 227, Santiago",
    "ext": "2026-12-30",
    "est": "programada",
-   "vu": "2026-12-30",
-   "ve": "ok"
+   "vu": "2026-12-31",
+   "ve": "ok",
+   "la": -33.43931,
+   "lo": -70.63993,
+   "gp": "exacto"
   },
   {
    "t": "Exposiciones de diciembre en Montecarmelo",
@@ -583,7 +564,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -612,7 +593,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -643,7 +624,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -743,7 +724,7 @@
    "di": "Luis Thayer Ojeda entre Nueva Providencia y Av. Providencia",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -799,7 +780,7 @@
    "gp": "exacto",
    "ext": "2026-12-09",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -857,7 +838,7 @@
    "gp": "exacto",
    "ext": "2026-12-14",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -885,7 +866,7 @@
    "gp": "exacto",
    "ext": "2026-12-05",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -973,138 +954,6 @@
    "est": "programada"
   },
   {
-   "t": "Cine navideño gratis en la Cineteca Nacional",
-   "c": "Santiago",
-   "d": "2026-12-23",
-   "h": "Según función",
-   "l": "Cineteca Nacional, Centro Cultural La Moneda",
-   "g": true,
-   "k": "cul",
-   "tp": "Cine",
-   "o": "Cineteca Nacional de Chile",
-   "u": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/cine-gratis-durante-diciembre-en-santiago-exhibiran-clasicos-navidenos-como-gremlins-y-peliculas-con-tom-cruise_20261203/",
-   "v": "verified",
-   "chk": "2026-12-06",
-   "d2": "2026-12-30",
-   "n": "Funciones en sala. Entrada liberada. 23: Gremlins · 26: Juguetes (15:00) y Ojos bien cerrados (18:00) · 29: Scrooged (17:00) y Aquel año sin Santa Claus (19:00) · 30: El apartamento (19:00).",
-   "id": "6567bfe407",
-   "or": "pub",
-   "gr": "gratis",
-   "cl": "publica",
-   "lu": "Cineteca Nacional",
-   "la": -33.43894,
-   "lo": -70.67949,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-30",
-   "ve": "ok"
-  },
-  {
-   "t": "Transmisión del ballet «El Cascanueces»",
-   "c": "Providencia",
-   "d": "2026-12-29",
-   "d2": "2026-12-30",
-   "h": "19:00",
-   "l": "Teatro Oriente",
-   "g": false,
-   "k": "cul",
-   "tp": "Teatro",
-   "o": "Municipalidad de Providencia",
-   "u": "https://www.instagram.com/p/DgdR3KhlZQ7/",
-   "id": "f31ab295c4",
-   "or": "muni",
-   "gr": "desconocido",
-   "cl": "municipal",
-   "lu": "Teatro Oriente",
-   "la": -33.4226,
-   "lo": -70.61298,
-   "gp": "exacto",
-   "ext": "2026-12-05",
-   "est": "programada"
-  },
-  {
-   "t": "17ª Corrida Nocturna Alejandro Aros Rodríguez",
-   "c": "Peñaflor",
-   "d": "2026-12-30",
-   "h": "Largadas 20:15 (10K) y 20:30 (4K); actividades desde las 18:00",
-   "l": "Frontis de la Municipalidad de Peñaflor",
-   "k": "out",
-   "tp": "Corrida",
-   "o": "Municipalidad de Peñaflor",
-   "u": "https://www.instagram.com/p/DhHNHpGo2_c/",
-   "n": "Inscripción en penaflor.cl.",
-   "src": [
-    "ig:munipenaflor"
-   ],
-   "v": "verified",
-   "chk": "2026-12-19",
-   "or": "muni",
-   "id": "e25782cadd",
-   "gr": "desconocido",
-   "g": false,
-   "cl": "municipal",
-   "lu": "Frontis de la Municipalidad de Peñaflor",
-   "ext": "2026-12-19",
-   "est": "programada"
-  },
-  {
-   "t": "Los Martin Revolver en Ramblas",
-   "c": "Providencia",
-   "d": "2026-12-30",
-   "h": "20:00",
-   "l": "Ramblas, Av. Manuel Montt 370, Providencia",
-   "g": false,
-   "k": "cul",
-   "tp": "Música en vivo",
-   "o": "PuntoTicket",
-   "u": "https://www.puntoticket.com/evento/en-sala-ramblas-los-martin-revolver?utm_medium=organic&utm_source=microformat",
-   "v": "verified",
-   "src": [
-    "web:puntoticket.com/todos"
-   ],
-   "chk": "2026-12-06",
-   "id": "571b68a179",
-   "or": "show",
-   "gr": "desconocido",
-   "cl": "privada",
-   "lu": "Ramblas",
-   "di": "Av. Manuel Montt 370, Providencia",
-   "la": -33.43168,
-   "lo": -70.61826,
-   "gp": "exacto",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-30",
-   "ve": "ok"
-  },
-  {
-   "t": "El apartamento",
-   "c": "Santiago",
-   "d": "2026-12-30",
-   "h": "16:00",
-   "l": "Sala de cine",
-   "g": true,
-   "k": "cul",
-   "tp": "Cine",
-   "o": "Cineteca Nacional",
-   "u": "https://cinetecanacional.gob.cl/eventos/el-apartamento/",
-   "v": "verified",
-   "src": [
-    "web:cinetecanacional.gob.cl"
-   ],
-   "chk": "2026-12-06",
-   "id": "b31520877d",
-   "or": "pub",
-   "gr": "gratis",
-   "cl": "publica",
-   "lu": "Sala de cine",
-   "ext": "2026-12-06",
-   "est": "programada",
-   "vu": "2026-12-30",
-   "ve": "ok"
-  },
-  {
    "t": "ÆDEN",
    "c": "Huechuraba",
    "d": "2026-12-31",
@@ -1131,7 +980,7 @@
    "la": -33.38404,
    "lo": -70.62158,
    "gp": "exacto",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1158,7 +1007,7 @@
    "di": "Av. Hipodromo Chile 1715, Independencia",
    "ext": "2026-12-23",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1184,7 +1033,7 @@
    "lu": "Gimnasio de Pomaire",
    "ext": "2026-12-07",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1217,7 +1066,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$18.000",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1247,7 +1096,7 @@
    "gp": "exacto",
    "ext": "2026-12-10",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1279,7 +1128,7 @@
    "gp": "exacto",
    "ext": "2026-12-29",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1311,7 +1160,7 @@
    "gp": "exacto",
    "ext": "2026-12-29",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1343,7 +1192,7 @@
    "ext": "2026-12-06",
    "est": "programada",
    "pr": "$10.000",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1369,7 +1218,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-22",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1395,7 +1244,7 @@
    "lu": "Sala de cine",
    "ext": "2026-12-22",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1425,7 +1274,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1484,6 +1333,32 @@
    "est": "programada"
   },
   {
+   "t": "Bestiario del Ruido – Cuarta temporada",
+   "c": "Santiago",
+   "d": "2027-01-05",
+   "h": "16:00",
+   "l": "Sala de cine",
+   "g": true,
+   "gr": "gratis",
+   "k": "cul",
+   "tp": "Música en vivo",
+   "o": "Cineteca Nacional",
+   "u": "https://cinetecanacional.gob.cl/eventos/bestiario-del-ruido-cuarta-temporada/",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:cinetecanacional.gob.cl"
+   ],
+   "chk": "2026-12-31",
+   "id": "f7f18e6f52",
+   "cl": "publica",
+   "lu": "Sala de cine",
+   "ext": "2026-12-31",
+   "est": "programada",
+   "vu": "2026-12-31",
+   "ve": "ok"
+  },
+  {
    "t": "Taller Naturalista por un día",
    "c": "Santiago",
    "d": "2027-01-05",
@@ -1507,7 +1382,7 @@
    "lu": "Otros inmuebles",
    "ext": "2026-12-18",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1537,7 +1412,7 @@
    "gp": "exacto",
    "ext": "2026-12-19",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1567,7 +1442,7 @@
    "gp": "exacto",
    "ext": "2026-12-13",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1593,8 +1468,11 @@
    "di": "Plaza de la Ciudadanía 26, Santiago (Metro La Moneda)",
    "ext": "2026-12-30",
    "est": "programada",
-   "vu": "2026-12-30",
-   "ve": "ok"
+   "vu": "2026-12-31",
+   "ve": "ok",
+   "la": -33.43894,
+   "lo": -70.67949,
+   "gp": "exacto"
   },
   {
    "t": "Chaika",
@@ -1628,7 +1506,7 @@
    "gp": "exacto",
    "ext": "2026-12-06",
    "est": "programada",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "ve": "ok"
   },
   {
@@ -1684,7 +1562,9 @@
    "lo": -70.63738,
    "gp": "exacto",
    "ext": "2026-12-29",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-31",
+   "ve": "ok"
   },
   {
    "t": "El CALA",
@@ -1717,7 +1597,9 @@
    "lo": -70.59439,
    "gp": "exacto",
    "ext": "2026-12-06",
-   "est": "programada"
+   "est": "programada",
+   "vu": "2026-12-31",
+   "ve": "ok"
   },
   {
    "t": "La Omision de la Familia Coleman",
@@ -1863,6 +1745,33 @@
    "cl": "municipal",
    "lu": "Sitio de Memoria 3 y 4 Álamos",
    "ext": "2026-12-11",
+   "est": "programada"
+  },
+  {
+   "t": "Cortometrajes españoles del Cine MOVILH en La Moneda",
+   "c": "Santiago",
+   "d": "2027-01-08",
+   "h": "17:00",
+   "l": "Cineteca Nacional, Plaza de la Ciudadanía 26, Santiago (Metro La Moneda), Región Metropolitana.",
+   "g": false,
+   "gr": "desconocido",
+   "k": "cul",
+   "tp": "Cine",
+   "o": "Disfruta Santiago",
+   "u": "https://disfrutasantiago.cl/events/cortometrajes-espanoles-cine-movilh-enero-2027/",
+   "v": "verified",
+   "or": "pub",
+   "src": [
+    "web:disfrutasantiago.cl"
+   ],
+   "chk": "2026-12-31",
+   "id": "786e299597",
+   "lu": "Cineteca Nacional",
+   "di": "Plaza de la Ciudadanía 26, Santiago (Metro La Moneda)",
+   "la": -33.43894,
+   "lo": -70.67949,
+   "gp": "exacto",
+   "ext": "2026-12-31",
    "est": "programada"
   },
   {
